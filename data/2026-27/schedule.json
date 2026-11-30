@@ -1,12 +1,12 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-11-30T03:28:03+00:00",
+ "generatedAt": "2026-11-30T09:00:34+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
   "final": 83,
   "scheduled": 48,
-  "withFiba": 110
+  "withFiba": 114
  },
  "teams": {
   "plzen": "BK Loko BaliMania Plzeň",
@@ -3750,7 +3750,7 @@
   },
   {
    "nblId": 544658,
-   "fibaId": null,
+   "fibaId": 2962313,
    "round": "19. kolo",
    "phase": "Základní část",
    "datetime": "2026-12-27T17:00:00+01:00",
@@ -3768,15 +3768,15 @@
    "status": "scheduled",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544658",
-    "livestats": null,
-    "fibaData": null,
-    "stats": null
+    "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2962313/",
+    "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2962313/data.json",
+    "stats": "matches/2962313.json"
    },
    "hasStats": false
   },
   {
    "nblId": 544655,
-   "fibaId": null,
+   "fibaId": 2962311,
    "round": "19. kolo",
    "phase": "Základní část",
    "datetime": "2026-12-27T17:45:00+01:00",
@@ -3794,15 +3794,15 @@
    "status": "scheduled",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544655",
-    "livestats": null,
-    "fibaData": null,
-    "stats": null
+    "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2962311/",
+    "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2962311/data.json",
+    "stats": "matches/2962311.json"
    },
    "hasStats": false
   },
   {
    "nblId": 544657,
-   "fibaId": null,
+   "fibaId": 2962312,
    "round": "19. kolo",
    "phase": "Základní část",
    "datetime": "2026-12-27T18:00:00+01:00",
@@ -3820,15 +3820,15 @@
    "status": "scheduled",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544657",
-    "livestats": null,
-    "fibaData": null,
-    "stats": null
+    "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2962312/",
+    "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2962312/data.json",
+    "stats": "matches/2962312.json"
    },
    "hasStats": false
   },
   {
    "nblId": 544659,
-   "fibaId": null,
+   "fibaId": 2962314,
    "round": "19. kolo",
    "phase": "Základní část",
    "datetime": "2026-12-27T19:00:00+01:00",
@@ -3846,9 +3846,9 @@
    "status": "scheduled",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544659",
-    "livestats": null,
-    "fibaData": null,
-    "stats": null
+    "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2962314/",
+    "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2962314/data.json",
+    "stats": "matches/2962314.json"
    },
    "hasStats": false
   },
