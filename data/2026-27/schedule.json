@@ -1,12 +1,12 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-02T15:47:47+00:00",
+ "generatedAt": "2026-12-02T16:30:26+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
   "final": 83,
   "scheduled": 48,
-  "withFiba": 114
+  "withFiba": 115
  },
  "teams": {
   "plzen": "BK Loko BaliMania Plzeň",
@@ -3932,7 +3932,7 @@
   },
   {
    "nblId": 544663,
-   "fibaId": null,
+   "fibaId": 2963729,
    "round": "20. kolo",
    "phase": "Základní část",
    "datetime": "2026-12-30T18:00:00+01:00",
@@ -3950,9 +3950,9 @@
    "status": "scheduled",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544663",
-    "livestats": null,
-    "fibaData": null,
-    "stats": null
+    "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2963729/",
+    "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2963729/data.json",
+    "stats": "matches/2963729.json"
    },
    "hasStats": false
   },
