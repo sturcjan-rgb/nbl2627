@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-02T16:30:26+00:00",
+ "generatedAt": "2026-12-02T18:54:11+00:00",
  "slug": "opava",
  "name": "BK Opava",
  "label": "Opava",
@@ -8,209 +8,209 @@
  "code": "OPA",
  "logo": "https://images.statsengine.playbyplay.api.geniussports.com/1d1218c08ef7c36394cde630381d58f5S1.png",
  "coach": "David Zach",
- "games": 13,
- "minutes": 520.0,
+ "games": 14,
+ "minutes": 560.0,
  "totals": {
-  "pts": 1075,
-  "fgm": 389,
-  "fga": 905,
-  "tpm": 119,
-  "tpa": 399,
-  "twopm": 270,
-  "twopa": 506,
-  "ftm": 178,
-  "fta": 293,
-  "oreb": 189,
-  "dreb": 347,
-  "reb": 536,
-  "ast": 270,
-  "to": 176,
-  "stl": 111,
+  "pts": 1155,
+  "fgm": 416,
+  "fga": 968,
+  "tpm": 131,
+  "tpa": 435,
+  "twopm": 285,
+  "twopa": 533,
+  "ftm": 192,
+  "fta": 317,
+  "oreb": 199,
+  "dreb": 376,
+  "reb": 575,
+  "ast": 282,
+  "to": 193,
+  "stl": 117,
   "blk": 25,
-  "blkr": 33,
-  "pf": 270,
-  "foulon": 272,
-  "paint": 502,
-  "fast": 143,
-  "second": 201,
-  "bench": 449,
-  "offto": 235
+  "blkr": 34,
+  "pf": 288,
+  "foulon": 294,
+  "paint": 532,
+  "fast": 152,
+  "second": 209,
+  "bench": 483,
+  "offto": 247
  },
  "oppTotals": {
-  "pts": 1161,
-  "fgm": 411,
-  "fga": 885,
-  "tpm": 149,
-  "tpa": 443,
-  "twopm": 262,
-  "twopa": 442,
-  "ftm": 190,
-  "fta": 272,
-  "oreb": 158,
-  "dreb": 371,
-  "reb": 529,
-  "ast": 260,
-  "to": 192,
-  "stl": 102,
-  "blk": 33,
+  "pts": 1266,
+  "fgm": 450,
+  "fga": 959,
+  "tpm": 164,
+  "tpa": 482,
+  "twopm": 286,
+  "twopa": 477,
+  "ftm": 202,
+  "fta": 288,
+  "oreb": 167,
+  "dreb": 401,
+  "reb": 568,
+  "ast": 288,
+  "to": 202,
+  "stl": 110,
+  "blk": 34,
   "blkr": 25,
-  "pf": 276,
-  "foulon": 266,
-  "paint": 478,
-  "fast": 176,
-  "second": 171,
-  "bench": 397,
-  "offto": 209
+  "pf": 298,
+  "foulon": 284,
+  "paint": 520,
+  "fast": 199,
+  "second": 186,
+  "bench": 451,
+  "offto": 230
  },
  "perGame": {
-  "pts": 82.7,
-  "fgm": 29.9,
-  "fga": 69.6,
-  "tpm": 9.2,
-  "tpa": 30.7,
-  "twopm": 20.8,
-  "twopa": 38.9,
+  "pts": 82.5,
+  "fgm": 29.7,
+  "fga": 69.1,
+  "tpm": 9.4,
+  "tpa": 31.1,
+  "twopm": 20.4,
+  "twopa": 38.1,
   "ftm": 13.7,
-  "fta": 22.5,
-  "oreb": 14.5,
-  "dreb": 26.7,
-  "reb": 41.2,
-  "ast": 20.8,
-  "to": 13.5,
-  "stl": 8.5,
-  "blk": 1.9,
-  "blkr": 2.5,
-  "pf": 20.8,
-  "foulon": 20.9,
-  "paint": 38.6,
-  "fast": 11.0,
-  "second": 15.5,
+  "fta": 22.6,
+  "oreb": 14.2,
+  "dreb": 26.9,
+  "reb": 41.1,
+  "ast": 20.1,
+  "to": 13.8,
+  "stl": 8.4,
+  "blk": 1.8,
+  "blkr": 2.4,
+  "pf": 20.6,
+  "foulon": 21.0,
+  "paint": 38.0,
+  "fast": 10.9,
+  "second": 14.9,
   "bench": 34.5,
-  "offto": 18.1,
-  "ppg": 82.7,
-  "oppg": 89.3,
-  "diff": -6.6
+  "offto": 17.6,
+  "ppg": 82.5,
+  "oppg": 90.4,
+  "diff": -7.9
  },
  "oppPerGame": {
-  "pts": 89.3,
-  "fgm": 31.6,
-  "fga": 68.1,
-  "tpm": 11.5,
-  "tpa": 34.1,
-  "twopm": 20.2,
-  "twopa": 34.0,
-  "ftm": 14.6,
-  "fta": 20.9,
-  "oreb": 12.2,
-  "dreb": 28.5,
-  "reb": 40.7,
-  "ast": 20.0,
-  "to": 14.8,
-  "stl": 7.8,
-  "blk": 2.5,
-  "blkr": 1.9,
-  "pf": 21.2,
-  "foulon": 20.5,
-  "paint": 36.8,
-  "fast": 13.5,
-  "second": 13.2,
-  "bench": 30.5,
-  "offto": 16.1
+  "pts": 90.4,
+  "fgm": 32.1,
+  "fga": 68.5,
+  "tpm": 11.7,
+  "tpa": 34.4,
+  "twopm": 20.4,
+  "twopa": 34.1,
+  "ftm": 14.4,
+  "fta": 20.6,
+  "oreb": 11.9,
+  "dreb": 28.6,
+  "reb": 40.6,
+  "ast": 20.6,
+  "to": 14.4,
+  "stl": 7.9,
+  "blk": 2.4,
+  "blkr": 1.8,
+  "pf": 21.3,
+  "foulon": 20.3,
+  "paint": 37.1,
+  "fast": 14.2,
+  "second": 13.3,
+  "bench": 32.2,
+  "offto": 16.4
  },
  "adv": {
-  "poss": 1020.9,
-  "pace": 79.2,
-  "ortg": 105.3,
-  "drtg": 111.8,
-  "net": -6.5,
-  "efg": 49.6,
-  "ts": 52.0,
-  "tov": 14.5,
-  "orb": 33.8,
-  "drb": 68.7,
-  "ftr": 19.7,
-  "fta_rate": 32.4,
-  "three_par": 44.1,
+  "poss": 1101.5,
+  "pace": 79.4,
+  "ortg": 104.9,
+  "drtg": 113.0,
+  "net": -8.1,
+  "efg": 49.7,
+  "ts": 52.1,
+  "tov": 14.8,
+  "orb": 33.2,
+  "drb": 69.2,
+  "ftr": 19.8,
+  "fta_rate": 32.7,
+  "three_par": 44.9,
   "fg": 43.0,
-  "two": 53.4,
-  "three": 29.8,
-  "ft": 60.8,
-  "ast_pct": 69.4,
-  "ast_to": 1.53,
-  "stl_pct": 10.7,
-  "blk_pct": 5.7,
+  "two": 53.5,
+  "three": 30.1,
+  "ft": 60.6,
+  "ast_pct": 67.8,
+  "ast_to": 1.46,
+  "stl_pct": 10.4,
+  "blk_pct": 5.2,
   "pts_per_shot": 1.04
  },
  "oppAdv": {
-  "opp_efg": 54.9,
-  "opp_ts": 57.8,
-  "opp_tov": 16.0,
-  "opp_ftr": 21.5,
-  "opp_three_par": 50.1,
-  "opp_fg": 46.4,
-  "opp_two": 59.3,
-  "opp_three": 33.6,
-  "opp_ft": 69.9
+  "opp_efg": 55.5,
+  "opp_ts": 58.3,
+  "opp_tov": 15.7,
+  "opp_ftr": 21.1,
+  "opp_three_par": 50.3,
+  "opp_fg": 46.9,
+  "opp_two": 60.0,
+  "opp_three": 34.0,
+  "opp_ft": 70.1
  },
  "factors": {
-  "efg": 49.6,
-  "tov": 14.5,
-  "orb": 33.8,
-  "ftr": 19.7,
-  "opp_efg": 54.9,
-  "opp_tov": 16.0,
-  "drb": 68.7,
-  "opp_ftr": 21.5
+  "efg": 49.7,
+  "tov": 14.8,
+  "orb": 33.2,
+  "ftr": 19.8,
+  "opp_efg": 55.5,
+  "opp_tov": 15.7,
+  "drb": 69.2,
+  "opp_ftr": 21.1
  },
  "zones": {
   "paint": {
-   "m": 254,
-   "a": 459,
-   "pct": 55.3,
-   "share": 50.7
+   "m": 269,
+   "a": 485,
+   "pct": 55.5,
+   "share": 50.1
   },
   "mid": {
    "m": 16,
-   "a": 47,
-   "pct": 34.0,
-   "share": 5.2
+   "a": 48,
+   "pct": 33.3,
+   "share": 5.0
   },
   "corner3": {
-   "m": 28,
-   "a": 85,
-   "pct": 32.9,
+   "m": 29,
+   "a": 91,
+   "pct": 31.9,
    "share": 9.4
   },
   "above3": {
-   "m": 91,
-   "a": 314,
-   "pct": 29.0,
-   "share": 34.7
+   "m": 102,
+   "a": 344,
+   "pct": 29.7,
+   "share": 35.5
   }
  },
  "oppZones": {
   "paint": {
-   "m": 243,
-   "a": 392,
-   "pct": 62.0,
+   "m": 263,
+   "a": 422,
+   "pct": 62.3,
    "share": null
   },
   "mid": {
-   "m": 19,
-   "a": 50,
-   "pct": 38.0,
+   "m": 23,
+   "a": 55,
+   "pct": 41.8,
    "share": null
   },
   "corner3": {
-   "m": 37,
-   "a": 94,
-   "pct": 39.4,
+   "m": 40,
+   "a": 99,
+   "pct": 40.4,
    "share": null
   },
   "above3": {
-   "m": 112,
-   "a": 349,
-   "pct": 32.1,
+   "m": 124,
+   "a": 383,
+   "pct": 32.4,
    "share": null
   }
  },
@@ -223,16 +223,16 @@
    "20+"
   ],
   "pts": [
-   158,
-   221,
-   303,
-   206,
-   185
+   165,
+   230,
+   322,
+   227,
+   209
   ],
   "unassigned": 2,
-  "possessions": 1052,
+  "possessions": 1135,
   "ptsPerPoss": 1.02,
-  "avgSec": 13.6
+  "avgSec": 13.8
  },
  "clutch": {
   "pts": 28,
@@ -252,34 +252,34 @@
   {
    "period": 1,
    "label": "Q1",
-   "ppg": 18.4,
-   "oppg": 24.2,
-   "diff": -5.8,
-   "n": 13
+   "ppg": 18.0,
+   "oppg": 24.1,
+   "diff": -6.1,
+   "n": 14
   },
   {
    "period": 2,
    "label": "Q2",
    "ppg": 21.8,
-   "oppg": 24.4,
-   "diff": -2.5,
-   "n": 13
+   "oppg": 24.7,
+   "diff": -2.9,
+   "n": 14
   },
   {
    "period": 3,
    "label": "Q3",
-   "ppg": 22.2,
-   "oppg": 19.8,
-   "diff": 2.3,
-   "n": 13
+   "ppg": 22.4,
+   "oppg": 20.6,
+   "diff": 1.9,
+   "n": 14
   },
   {
    "period": 4,
    "label": "Q4",
    "ppg": 20.3,
-   "oppg": 20.9,
-   "diff": -0.6,
-   "n": 13
+   "oppg": 21.0,
+   "diff": -0.7,
+   "n": 14
   }
  ],
  "flow": {
@@ -287,7 +287,7 @@
   "biggestDeficit": 33,
   "biggestRun": 14,
   "biggestRunAllowed": 18,
-  "leadChangesPerGame": 5.7
+  "leadChangesPerGame": 5.3
  },
  "lineups": {
   "fives": [
@@ -355,6 +355,28 @@
     "net": -60.8,
     "efg": 36.5,
     "oefg": 67.2,
+    "games": 4
+   },
+   {
+    "players": [
+     "Filip Zbránek",
+     "Jakub Šiřina",
+     "Jan Švandrlík",
+     "Marek Vyroubal",
+     "Šimon Puršl"
+    ],
+    "min": 16.3,
+    "pf": 33,
+    "pa": 43,
+    "pm": -10,
+    "poss": 31.1,
+    "pF": 32.6,
+    "pA": 29.6,
+    "ortg": 101.1,
+    "drtg": 145.1,
+    "net": -44.0,
+    "efg": 50.0,
+    "oefg": 74.1,
     "games": 4
    },
    {
@@ -493,6 +515,28 @@
     "players": [
      "Elijah Kole Tucker",
      "Ethan Maxwell Chargois",
+     "Jakub Slavík",
+     "Jalen Terence Montgomery",
+     "Kryštof Kavan"
+    ],
+    "min": 9.9,
+    "pf": 18,
+    "pa": 21,
+    "pm": -3,
+    "poss": 22.1,
+    "pF": 21.5,
+    "pA": 22.8,
+    "ortg": 83.6,
+    "drtg": 92.3,
+    "net": -8.6,
+    "efg": 53.6,
+    "oefg": 47.2,
+    "games": 2
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Ethan Maxwell Chargois",
      "Jalen Terence Montgomery",
      "Matěj Svoboda",
      "Radovan Kouřil"
@@ -558,6 +602,28 @@
    {
     "players": [
      "Elijah Kole Tucker",
+     "Filip Zbránek",
+     "Jakub Slavík",
+     "Jakub Šiřina",
+     "Jalen Terence Montgomery"
+    ],
+    "min": 8.4,
+    "pf": 15,
+    "pa": 16,
+    "pm": -1,
+    "poss": 14.7,
+    "pF": 15.8,
+    "pA": 13.6,
+    "ortg": 95.2,
+    "drtg": 117.3,
+    "net": -22.1,
+    "efg": 46.2,
+    "oefg": 42.3,
+    "games": 3
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
      "Ethan Maxwell Chargois",
      "Jakub Slavík",
      "Jakub Šiřina",
@@ -601,6 +667,28 @@
    },
    {
     "players": [
+     "Ethan Maxwell Chargois",
+     "Jakub Slavík",
+     "Jakub Šiřina",
+     "Jalen Terence Montgomery",
+     "Šimon Puršl"
+    ],
+    "min": 8.2,
+    "pf": 13,
+    "pa": 17,
+    "pm": -4,
+    "poss": 15.1,
+    "pF": 14.1,
+    "pA": 16.1,
+    "ortg": 92.3,
+    "drtg": 105.7,
+    "net": -13.4,
+    "efg": 40.9,
+    "oefg": 36.7,
+    "games": 4
+   },
+   {
+    "players": [
      "Filip Zbránek",
      "Jakub Šiřina",
      "Jalen Terence Montgomery",
@@ -623,25 +711,25 @@
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
      "Jakub Slavík",
      "Jakub Šiřina",
-     "Jalen Terence Montgomery",
+     "Jan Švandrlík",
+     "Marek Vyroubal",
      "Šimon Puršl"
     ],
-    "min": 7.8,
-    "pf": 13,
-    "pa": 17,
-    "pm": -4,
-    "poss": 14.1,
-    "pF": 13.1,
-    "pA": 15.1,
-    "ortg": 99.4,
-    "drtg": 112.7,
-    "net": -13.3,
-    "efg": 40.9,
-    "oefg": 39.3,
-    "games": 3
+    "min": 7.2,
+    "pf": 19,
+    "pa": 16,
+    "pm": 3,
+    "poss": 14.7,
+    "pF": 13.9,
+    "pA": 15.4,
+    "ortg": 136.9,
+    "drtg": 103.6,
+    "net": 33.3,
+    "efg": 70.8,
+    "oefg": 53.6,
+    "games": 2
    },
    {
     "players": [
@@ -667,6 +755,28 @@
    },
    {
     "players": [
+     "Elijah Kole Tucker",
+     "Filip Zbránek",
+     "Jakub Slavík",
+     "Jalen Terence Montgomery",
+     "Kryštof Kavan"
+    ],
+    "min": 7.2,
+    "pf": 26,
+    "pa": 16,
+    "pm": 10,
+    "poss": 16.1,
+    "pF": 16.1,
+    "pA": 16.1,
+    "ortg": 161.7,
+    "drtg": 99.5,
+    "net": 62.2,
+    "efg": 95.8,
+    "oefg": 54.5,
+    "games": 2
+   },
+   {
+    "players": [
      "Jan Švandrlík",
      "Kryštof Kavan",
      "Matěj Svoboda",
@@ -686,28 +796,6 @@
     "efg": 26.5,
     "oefg": 68.2,
     "games": 1
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Jakub Šiřina",
-     "Jan Švandrlík",
-     "Marek Vyroubal",
-     "Šimon Puršl"
-    ],
-    "min": 7.0,
-    "pf": 15,
-    "pa": 14,
-    "pm": 1,
-    "poss": 13.5,
-    "pF": 14.2,
-    "pA": 12.9,
-    "ortg": 105.6,
-    "drtg": 108.7,
-    "net": -3.1,
-    "efg": 41.7,
-    "oefg": 66.7,
-    "games": 3
    },
    {
     "players": [
@@ -866,50 +954,6 @@
    {
     "players": [
      "Elijah Kole Tucker",
-     "Filip Zbránek",
-     "Jakub Slavík",
-     "Jakub Šiřina",
-     "Jalen Terence Montgomery"
-    ],
-    "min": 5.7,
-    "pf": 13,
-    "pa": 9,
-    "pm": 4,
-    "poss": 10.3,
-    "pF": 10.9,
-    "pA": 9.6,
-    "ortg": 119.5,
-    "drtg": 93.4,
-    "net": 26.1,
-    "efg": 60.0,
-    "oefg": 25.0,
-    "games": 2
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
-     "Filip Zbránek",
-     "Jakub Slavík",
-     "Jalen Terence Montgomery",
-     "Kryštof Kavan"
-    ],
-    "min": 5.3,
-    "pf": 18,
-    "pa": 11,
-    "pm": 7,
-    "poss": 11.7,
-    "pF": 12.2,
-    "pA": 11.2,
-    "ortg": 147.5,
-    "drtg": 98.2,
-    "net": 49.3,
-    "efg": 88.9,
-    "oefg": 56.2,
-    "games": 1
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
      "Jakub Šiřina",
      "Jan Švandrlík",
      "Marek Vyroubal",
@@ -953,6 +997,50 @@
    },
    {
     "players": [
+     "Elijah Kole Tucker",
+     "Filip Zbránek",
+     "Jakub Šiřina",
+     "Jalen Terence Montgomery",
+     "Jan Švandrlík"
+    ],
+    "min": 5.2,
+    "pf": 13,
+    "pa": 8,
+    "pm": 5,
+    "poss": 10.1,
+    "pF": 9.8,
+    "pA": 10.4,
+    "ortg": 133.2,
+    "drtg": 76.6,
+    "net": 56.6,
+    "efg": 34.6,
+    "oefg": 57.1,
+    "games": 3
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
+     "Filip Zbránek",
+     "Jakub Slavík",
+     "Jakub Šiřina",
+     "Marek Vyroubal"
+    ],
+    "min": 4.8,
+    "pf": 10,
+    "pa": 11,
+    "pm": -1,
+    "poss": 9.2,
+    "pF": 9.6,
+    "pA": 8.8,
+    "ortg": 103.7,
+    "drtg": 125.6,
+    "net": -21.8,
+    "efg": 87.5,
+    "oefg": 90.0,
+    "games": 2
+   },
+   {
+    "players": [
      "Jakub Slavík",
      "Jan Švandrlík",
      "Marek Vyroubal",
@@ -972,28 +1060,6 @@
     "efg": 61.1,
     "oefg": 21.4,
     "games": 3
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
-     "Filip Zbránek",
-     "Jakub Šiřina",
-     "Jalen Terence Montgomery",
-     "Jan Švandrlík"
-    ],
-    "min": 4.6,
-    "pf": 13,
-    "pa": 6,
-    "pm": 7,
-    "poss": 8.1,
-    "pF": 7.8,
-    "pA": 8.4,
-    "ortg": 167.5,
-    "drtg": 71.1,
-    "net": 96.4,
-    "efg": 40.9,
-    "oefg": 50.0,
-    "games": 2
    },
    {
     "players": [
@@ -1170,6 +1236,28 @@
     "efg": 40.0,
     "oefg": 55.6,
     "games": 2
+   },
+   {
+    "players": [
+     "Jakub Slavík",
+     "Jakub Šiřina",
+     "Jalen Terence Montgomery",
+     "Jan Švandrlík",
+     "Šimon Puršl"
+    ],
+    "min": 3.7,
+    "pf": 12,
+    "pa": 11,
+    "pm": 1,
+    "poss": 7.8,
+    "pF": 7.8,
+    "pA": 7.9,
+    "ortg": 154.6,
+    "drtg": 139.6,
+    "net": 15.0,
+    "efg": 62.5,
+    "oefg": 83.3,
+    "games": 4
    },
    {
     "players": [
@@ -1371,6 +1459,28 @@
    },
    {
     "players": [
+     "Elijah Kole Tucker",
+     "Ethan Maxwell Chargois",
+     "Jakub Šiřina",
+     "Jalen Terence Montgomery",
+     "Kryštof Kavan"
+    ],
+    "min": 2.9,
+    "pf": 7,
+    "pa": 11,
+    "pm": -4,
+    "poss": 6.9,
+    "pF": 6.0,
+    "pA": 7.9,
+    "ortg": 116.7,
+    "drtg": 139.6,
+    "net": -22.9,
+    "efg": 58.3,
+    "oefg": 75.0,
+    "games": 2
+   },
+   {
+    "players": [
      "Adrian Skála",
      "David Motyčka",
      "Marek Hranoš",
@@ -1460,28 +1570,6 @@
    {
     "players": [
      "Jakub Slavík",
-     "Jakub Šiřina",
-     "Jalen Terence Montgomery",
-     "Jan Švandrlík",
-     "Šimon Puršl"
-    ],
-    "min": 2.8,
-    "pf": 11,
-    "pa": 6,
-    "pm": 5,
-    "poss": 5.4,
-    "pF": 5.9,
-    "pA": 4.9,
-    "ortg": 187.1,
-    "drtg": 123.0,
-    "net": 64.1,
-    "efg": 83.3,
-    "oefg": 83.3,
-    "games": 3
-   },
-   {
-    "players": [
-     "Jakub Slavík",
      "Jan Švandrlík",
      "Kryštof Kavan",
      "Radovan Kouřil",
@@ -1521,28 +1609,6 @@
     "net": 1.3,
     "efg": 87.5,
     "oefg": 100.0,
-    "games": 1
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
-     "Ethan Maxwell Chargois",
-     "Jakub Šiřina",
-     "Jalen Terence Montgomery",
-     "Kryštof Kavan"
-    ],
-    "min": 2.7,
-    "pf": 7,
-    "pa": 9,
-    "pm": -2,
-    "poss": 6.5,
-    "pF": 6.0,
-    "pA": 7.0,
-    "ortg": 116.7,
-    "drtg": 128.6,
-    "net": -11.9,
-    "efg": 58.3,
-    "oefg": 75.0,
     "games": 1
    },
    {
@@ -1663,18 +1729,18 @@
      "Jan Švandrlík",
      "Šimon Puršl"
     ],
-    "min": 104.5,
-    "pf": 221,
-    "pa": 240,
-    "pm": -19,
-    "poss": 202.7,
-    "pF": 200.3,
-    "pA": 205.2,
-    "ortg": 110.3,
-    "drtg": 117.0,
-    "net": -6.6,
-    "efg": 52.2,
-    "oefg": 57.6
+    "min": 107.0,
+    "pf": 227,
+    "pa": 248,
+    "pm": -21,
+    "poss": 207.2,
+    "pF": 204.2,
+    "pA": 210.2,
+    "ortg": 111.2,
+    "drtg": 118.0,
+    "net": -6.8,
+    "efg": 52.1,
+    "oefg": 58.2
    },
    {
     "players": [
@@ -1716,6 +1782,25 @@
    },
    {
     "players": [
+     "Ethan Maxwell Chargois",
+     "Jalen Terence Montgomery",
+     "Jan Švandrlík"
+    ],
+    "min": 90.1,
+    "pf": 181,
+    "pa": 197,
+    "pm": -16,
+    "poss": 179.3,
+    "pF": 180.4,
+    "pA": 178.1,
+    "ortg": 100.3,
+    "drtg": 110.6,
+    "net": -10.3,
+    "efg": 45.0,
+    "oefg": 57.3
+   },
+   {
+    "players": [
      "Jan Švandrlík",
      "Radovan Kouřil",
      "Šimon Puršl"
@@ -1735,22 +1820,22 @@
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
+     "Jakub Šiřina",
      "Jalen Terence Montgomery",
      "Jan Švandrlík"
     ],
-    "min": 86.8,
-    "pf": 174,
-    "pa": 189,
-    "pm": -15,
-    "poss": 173.2,
-    "pF": 174.6,
-    "pA": 171.8,
-    "ortg": 99.7,
-    "drtg": 110.0,
-    "net": -10.3,
-    "efg": 45.1,
-    "oefg": 57.6
+    "min": 84.5,
+    "pf": 176,
+    "pa": 197,
+    "pm": -21,
+    "poss": 168.4,
+    "pF": 166.6,
+    "pA": 170.1,
+    "ortg": 105.6,
+    "drtg": 115.8,
+    "net": -10.2,
+    "efg": 44.3,
+    "oefg": 57.9
    },
    {
     "players": [
@@ -1758,37 +1843,18 @@
      "Jakub Šiřina",
      "Jalen Terence Montgomery"
     ],
-    "min": 83.4,
+    "min": 84.0,
     "pf": 150,
-    "pa": 206,
-    "pm": -56,
-    "poss": 165.7,
-    "pF": 161.3,
-    "pA": 170.1,
-    "ortg": 93.0,
-    "drtg": 121.1,
-    "net": -28.1,
+    "pa": 208,
+    "pm": -58,
+    "poss": 167.1,
+    "pF": 162.3,
+    "pA": 172.0,
+    "ortg": 92.4,
+    "drtg": 121.0,
+    "net": -28.5,
     "efg": 41.1,
-    "oefg": 62.0
-   },
-   {
-    "players": [
-     "Jakub Šiřina",
-     "Jalen Terence Montgomery",
-     "Jan Švandrlík"
-    ],
-    "min": 83.0,
-    "pf": 175,
-    "pa": 190,
-    "pm": -15,
-    "poss": 163.9,
-    "pF": 162.7,
-    "pA": 165.1,
-    "ortg": 107.5,
-    "drtg": 115.1,
-    "net": -7.5,
-    "efg": 45.5,
-    "oefg": 57.0
+    "oefg": 61.5
    },
    {
     "players": [
@@ -1796,18 +1862,37 @@
      "Ethan Maxwell Chargois",
      "Jakub Šiřina"
     ],
-    "min": 73.5,
+    "min": 73.7,
     "pf": 162,
-    "pa": 185,
-    "pm": -23,
-    "poss": 151.8,
+    "pa": 187,
+    "pm": -25,
+    "poss": 152.2,
     "pF": 152.8,
-    "pA": 150.8,
+    "pA": 151.7,
     "ortg": 106.0,
-    "drtg": 122.7,
-    "net": -16.6,
+    "drtg": 123.3,
+    "net": -17.2,
     "efg": 49.6,
     "oefg": 65.1
+   },
+   {
+    "players": [
+     "Jakub Šiřina",
+     "Jan Švandrlík",
+     "Šimon Puršl"
+    ],
+    "min": 72.8,
+    "pf": 153,
+    "pa": 189,
+    "pm": -36,
+    "poss": 150.6,
+    "pF": 150.4,
+    "pA": 150.8,
+    "ortg": 101.8,
+    "drtg": 125.3,
+    "net": -23.5,
+    "efg": 51.2,
+    "oefg": 61.7
    },
    {
     "players": [
@@ -1834,18 +1919,18 @@
      "Jakub Šiřina",
      "Jan Švandrlík"
     ],
-    "min": 66.6,
+    "min": 68.0,
     "pf": 126,
-    "pa": 161,
-    "pm": -35,
-    "poss": 135.7,
-    "pF": 137.4,
-    "pA": 133.9,
-    "ortg": 91.7,
-    "drtg": 120.2,
-    "net": -28.5,
-    "efg": 39.1,
-    "oefg": 61.8
+    "pa": 164,
+    "pm": -38,
+    "poss": 137.2,
+    "pF": 138.4,
+    "pA": 135.9,
+    "ortg": 91.0,
+    "drtg": 120.7,
+    "net": -29.6,
+    "efg": 38.8,
+    "oefg": 61.0
    },
    {
     "players": [
@@ -1853,18 +1938,56 @@
      "Jalen Terence Montgomery",
      "Šimon Puršl"
     ],
-    "min": 63.7,
-    "pf": 142,
-    "pa": 131,
+    "min": 65.1,
+    "pf": 143,
+    "pa": 136,
+    "pm": 7,
+    "poss": 123.4,
+    "pF": 124.8,
+    "pA": 122.1,
+    "ortg": 114.6,
+    "drtg": 111.4,
+    "net": 3.2,
+    "efg": 53.7,
+    "oefg": 54.2
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
+     "Jakub Šiřina",
+     "Marek Vyroubal"
+    ],
+    "min": 64.4,
+    "pf": 108,
+    "pa": 165,
+    "pm": -57,
+    "poss": 129.1,
+    "pF": 125.4,
+    "pA": 132.9,
+    "ortg": 86.1,
+    "drtg": 124.2,
+    "net": -38.0,
+    "efg": 42.7,
+    "oefg": 61.2
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Jakub Šiřina",
+     "Jan Švandrlík"
+    ],
+    "min": 64.0,
+    "pf": 151,
+    "pa": 140,
     "pm": 11,
-    "poss": 120.0,
-    "pF": 121.9,
-    "pA": 118.1,
-    "ortg": 116.5,
-    "drtg": 110.9,
-    "net": 5.6,
-    "efg": 54.6,
-    "oefg": 53.9
+    "poss": 131.1,
+    "pF": 131.1,
+    "pA": 131.0,
+    "ortg": 115.2,
+    "drtg": 106.8,
+    "net": 8.3,
+    "efg": 50.4,
+    "oefg": 55.0
    },
    {
     "players": [
@@ -1888,40 +2011,40 @@
    {
     "players": [
      "Elijah Kole Tucker",
-     "Jakub Šiřina",
-     "Jan Švandrlík"
+     "Jakub Slavík",
+     "Jakub Šiřina"
     ],
-    "min": 63.4,
-    "pf": 151,
-    "pa": 138,
-    "pm": 13,
-    "poss": 129.1,
-    "pF": 129.1,
-    "pA": 129.0,
-    "ortg": 116.9,
-    "drtg": 106.9,
-    "net": 10.0,
-    "efg": 51.3,
-    "oefg": 54.5
+    "min": 61.9,
+    "pf": 123,
+    "pa": 149,
+    "pm": -26,
+    "poss": 123.1,
+    "pF": 122.5,
+    "pA": 123.7,
+    "ortg": 100.4,
+    "drtg": 120.4,
+    "net": -20.0,
+    "efg": 50.0,
+    "oefg": 59.9
    },
    {
     "players": [
      "Ethan Maxwell Chargois",
-     "Jakub Šiřina",
-     "Marek Vyroubal"
+     "Jalen Terence Montgomery",
+     "Šimon Puršl"
     ],
-    "min": 60.5,
-    "pf": 99,
-    "pa": 158,
-    "pm": -59,
-    "poss": 122.0,
-    "pF": 118.1,
-    "pA": 126.0,
-    "ortg": 83.8,
-    "drtg": 125.4,
-    "net": -41.6,
-    "efg": 41.0,
-    "oefg": 60.7
+    "min": 61.8,
+    "pf": 116,
+    "pa": 138,
+    "pm": -22,
+    "poss": 118.0,
+    "pF": 116.7,
+    "pA": 119.2,
+    "ortg": 99.4,
+    "drtg": 115.8,
+    "net": -16.4,
+    "efg": 44.7,
+    "oefg": 55.2
    },
    {
     "players": [
@@ -1944,44 +2067,6 @@
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Jalen Terence Montgomery",
-     "Šimon Puršl"
-    ],
-    "min": 59.7,
-    "pf": 111,
-    "pa": 135,
-    "pm": -24,
-    "poss": 115.0,
-    "pF": 113.7,
-    "pA": 116.2,
-    "ortg": 97.6,
-    "drtg": 116.2,
-    "net": -18.6,
-    "efg": 43.6,
-    "oefg": 55.4
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
-     "Jakub Slavík",
-     "Jakub Šiřina"
-    ],
-    "min": 59.1,
-    "pf": 121,
-    "pa": 142,
-    "pm": -21,
-    "poss": 118.7,
-    "pF": 117.6,
-    "pA": 119.7,
-    "ortg": 102.9,
-    "drtg": 118.6,
-    "net": -15.8,
-    "efg": 51.5,
-    "oefg": 59.4
-   },
-   {
-    "players": [
      "Jakub Slavík",
      "Jan Švandrlík",
      "Radovan Kouřil"
@@ -2001,79 +2086,60 @@
    },
    {
     "players": [
-     "Jakub Šiřina",
-     "Jan Švandrlík",
-     "Šimon Puršl"
-    ],
-    "min": 53.5,
-    "pf": 113,
-    "pa": 132,
-    "pm": -19,
-    "poss": 112.0,
-    "pF": 111.3,
-    "pA": 112.6,
-    "ortg": 101.5,
-    "drtg": 117.2,
-    "net": -15.6,
-    "efg": 50.6,
-    "oefg": 58.6
-   },
-   {
-    "players": [
      "Ethan Maxwell Chargois",
      "Jakub Slavík",
      "Jakub Šiřina"
     ],
-    "min": 53.1,
-    "pf": 105,
-    "pa": 145,
-    "pm": -40,
-    "poss": 105.3,
-    "pF": 102.1,
-    "pA": 108.6,
-    "ortg": 102.9,
-    "drtg": 133.5,
-    "net": -30.7,
-    "efg": 48.4,
-    "oefg": 68.8
-   },
-   {
-    "players": [
-     "Jakub Slavík",
-     "Jalen Terence Montgomery",
-     "Jan Švandrlík"
-    ],
-    "min": 52.1,
-    "pf": 124,
-    "pa": 117,
-    "pm": 7,
-    "poss": 98.3,
-    "pF": 97.4,
-    "pA": 99.2,
-    "ortg": 127.4,
-    "drtg": 117.9,
-    "net": 9.5,
-    "efg": 53.4,
-    "oefg": 58.5
+    "min": 57.5,
+    "pf": 114,
+    "pa": 152,
+    "pm": -38,
+    "poss": 113.4,
+    "pF": 110.4,
+    "pA": 116.5,
+    "ortg": 103.3,
+    "drtg": 130.5,
+    "net": -27.2,
+    "efg": 50.0,
+    "oefg": 68.3
    },
    {
     "players": [
      "Jakub Šiřina",
-     "Jalen Terence Montgomery",
-     "Šimon Puršl"
+     "Jan Švandrlík",
+     "Marek Vyroubal"
     ],
-    "min": 51.9,
-    "pf": 101,
-    "pa": 123,
-    "pm": -22,
-    "poss": 102.8,
-    "pF": 101.5,
-    "pA": 104.1,
-    "ortg": 99.5,
-    "drtg": 118.2,
-    "net": -18.7,
-    "efg": 48.7,
-    "oefg": 54.8
+    "min": 56.2,
+    "pf": 120,
+    "pa": 137,
+    "pm": -17,
+    "poss": 116.0,
+    "pF": 115.4,
+    "pA": 116.6,
+    "ortg": 104.0,
+    "drtg": 117.5,
+    "net": -13.5,
+    "efg": 52.0,
+    "oefg": 60.2
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Jakub Slavík",
+     "Jalen Terence Montgomery"
+    ],
+    "min": 55.8,
+    "pf": 116,
+    "pa": 139,
+    "pm": -23,
+    "poss": 109.5,
+    "pF": 107.3,
+    "pA": 111.8,
+    "ortg": 108.1,
+    "drtg": 124.4,
+    "net": -16.2,
+    "efg": 54.7,
+    "oefg": 59.8
    },
    {
     "players": [
@@ -2081,18 +2147,151 @@
      "Jakub Šiřina",
      "Jalen Terence Montgomery"
     ],
-    "min": 51.1,
-    "pf": 111,
-    "pa": 108,
+    "min": 54.6,
+    "pf": 113,
+    "pa": 119,
+    "pm": -6,
+    "poss": 109.6,
+    "pF": 108.6,
+    "pA": 110.5,
+    "ortg": 104.1,
+    "drtg": 107.7,
+    "net": -3.6,
+    "efg": 42.5,
+    "oefg": 56.0
+   },
+   {
+    "players": [
+     "Jakub Šiřina",
+     "Jalen Terence Montgomery",
+     "Šimon Puršl"
+    ],
+    "min": 53.3,
+    "pf": 102,
+    "pa": 128,
+    "pm": -26,
+    "poss": 106.2,
+    "pF": 104.4,
+    "pA": 108.1,
+    "ortg": 97.7,
+    "drtg": 118.4,
+    "net": -20.7,
+    "efg": 47.5,
+    "oefg": 55.2
+   },
+   {
+    "players": [
+     "Jakub Slavík",
+     "Jalen Terence Montgomery",
+     "Jan Švandrlík"
+    ],
+    "min": 53.0,
+    "pf": 125,
+    "pa": 122,
     "pm": 3,
-    "poss": 102.7,
-    "pF": 101.7,
-    "pA": 103.6,
-    "ortg": 109.1,
-    "drtg": 104.2,
-    "net": 4.9,
-    "efg": 44.7,
-    "oefg": 54.5
+    "poss": 100.7,
+    "pF": 99.2,
+    "pA": 102.2,
+    "ortg": 126.0,
+    "drtg": 119.3,
+    "net": 6.6,
+    "efg": 52.4,
+    "oefg": 59.3
+   },
+   {
+    "players": [
+     "Jakub Šiřina",
+     "Marek Vyroubal",
+     "Šimon Puršl"
+    ],
+    "min": 52.9,
+    "pf": 111,
+    "pa": 131,
+    "pm": -20,
+    "poss": 112.8,
+    "pF": 111.3,
+    "pA": 114.3,
+    "ortg": 99.7,
+    "drtg": 114.6,
+    "net": -14.9,
+    "efg": 50.0,
+    "oefg": 58.8
+   },
+   {
+    "players": [
+     "Jan Švandrlík",
+     "Marek Vyroubal",
+     "Šimon Puršl"
+    ],
+    "min": 51.3,
+    "pf": 119,
+    "pa": 110,
+    "pm": 9,
+    "poss": 107.7,
+    "pF": 107.0,
+    "pA": 108.4,
+    "ortg": 111.2,
+    "drtg": 101.5,
+    "net": 9.7,
+    "efg": 57.4,
+    "oefg": 50.0
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Ethan Maxwell Chargois",
+     "Jalen Terence Montgomery"
+    ],
+    "min": 51.2,
+    "pf": 106,
+    "pa": 131,
+    "pm": -25,
+    "poss": 110.1,
+    "pF": 107.6,
+    "pA": 112.5,
+    "ortg": 98.5,
+    "drtg": 116.4,
+    "net": -17.9,
+    "efg": 46.6,
+    "oefg": 62.0
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Jalen Terence Montgomery",
+     "Jan Švandrlík"
+    ],
+    "min": 50.1,
+    "pf": 112,
+    "pa": 106,
+    "pm": 6,
+    "poss": 98.3,
+    "pF": 97.4,
+    "pA": 99.2,
+    "ortg": 115.0,
+    "drtg": 106.8,
+    "net": 8.2,
+    "efg": 43.1,
+    "oefg": 52.9
+   },
+   {
+    "players": [
+     "Jakub Slavík",
+     "Jan Švandrlík",
+     "Šimon Puršl"
+    ],
+    "min": 49.4,
+    "pf": 122,
+    "pa": 104,
+    "pm": 18,
+    "poss": 97.5,
+    "pF": 97.5,
+    "pA": 97.5,
+    "ortg": 125.2,
+    "drtg": 106.7,
+    "net": 18.5,
+    "efg": 57.9,
+    "oefg": 56.2
    },
    {
     "players": [
@@ -2116,25 +2315,6 @@
    {
     "players": [
      "Elijah Kole Tucker",
-     "Jalen Terence Montgomery",
-     "Jan Švandrlík"
-    ],
-    "min": 47.8,
-    "pf": 110,
-    "pa": 99,
-    "pm": 11,
-    "poss": 92.2,
-    "pF": 91.5,
-    "pA": 92.9,
-    "ortg": 120.2,
-    "drtg": 106.5,
-    "net": 13.7,
-    "efg": 45.5,
-    "oefg": 53.1
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
      "Jakub Šiřina",
      "Marek Vyroubal"
     ],
@@ -2150,6 +2330,25 @@
     "net": -28.2,
     "efg": 50.0,
     "oefg": 63.9
+   },
+   {
+    "players": [
+     "Filip Zbránek",
+     "Jakub Šiřina",
+     "Marek Vyroubal"
+    ],
+    "min": 46.7,
+    "pf": 78,
+    "pa": 120,
+    "pm": -42,
+    "poss": 92.5,
+    "pF": 93.1,
+    "pA": 92.0,
+    "ortg": 83.8,
+    "drtg": 130.4,
+    "net": -46.6,
+    "efg": 40.0,
+    "oefg": 67.5
    },
    {
     "players": [
@@ -2191,60 +2390,79 @@
    },
    {
     "players": [
-     "Elijah Kole Tucker",
-     "Jakub Slavík",
-     "Jalen Terence Montgomery"
-    ],
-    "min": 43.5,
-    "pf": 92,
-    "pa": 110,
-    "pm": -18,
-    "poss": 83.5,
-    "pF": 82.0,
-    "pA": 85.0,
-    "ortg": 112.2,
-    "drtg": 129.4,
-    "net": -17.2,
-    "efg": 55.1,
-    "oefg": 61.5
-   },
-   {
-    "players": [
      "Ethan Maxwell Chargois",
      "Jakub Šiřina",
      "Šimon Puršl"
     ],
-    "min": 42.6,
+    "min": 44.5,
     "pf": 77,
-    "pa": 105,
-    "pm": -28,
-    "poss": 83.7,
-    "pF": 80.6,
-    "pA": 86.8,
-    "ortg": 95.5,
-    "drtg": 120.9,
-    "net": -25.4,
-    "efg": 44.0,
-    "oefg": 55.9
+    "pa": 108,
+    "pm": -31,
+    "poss": 86.2,
+    "pF": 82.6,
+    "pA": 89.8,
+    "ortg": 93.2,
+    "drtg": 120.2,
+    "net": -27.0,
+    "efg": 43.4,
+    "oefg": 54.1
    },
    {
     "players": [
      "Jakub Slavík",
+     "Jakub Šiřina",
+     "Jalen Terence Montgomery"
+    ],
+    "min": 44.2,
+    "pf": 81,
+    "pa": 106,
+    "pm": -25,
+    "poss": 83.7,
+    "pF": 82.6,
+    "pA": 84.8,
+    "ortg": 98.0,
+    "drtg": 125.1,
+    "net": -27.0,
+    "efg": 43.8,
+    "oefg": 59.7
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Ethan Maxwell Chargois",
+     "Jakub Slavík"
+    ],
+    "min": 43.7,
+    "pf": 93,
+    "pa": 116,
+    "pm": -23,
+    "poss": 92.3,
+    "pF": 90.8,
+    "pA": 93.8,
+    "ortg": 102.5,
+    "drtg": 123.7,
+    "net": -21.2,
+    "efg": 53.5,
+    "oefg": 68.9
+   },
+   {
+    "players": [
+     "Filip Zbránek",
      "Jan Švandrlík",
      "Šimon Puršl"
     ],
-    "min": 42.2,
-    "pf": 104,
-    "pa": 83,
-    "pm": 21,
-    "poss": 82.9,
-    "pF": 83.7,
-    "pA": 82.0,
-    "ortg": 124.2,
-    "drtg": 101.2,
-    "net": 23.1,
-    "efg": 57.9,
-    "oefg": 53.8
+    "min": 43.3,
+    "pf": 91,
+    "pa": 100,
+    "pm": -9,
+    "poss": 86.0,
+    "pF": 85.7,
+    "pA": 86.4,
+    "ortg": 106.2,
+    "drtg": 115.8,
+    "net": -9.6,
+    "efg": 52.7,
+    "oefg": 56.5
    },
    {
     "players": [
@@ -2267,22 +2485,22 @@
    },
    {
     "players": [
-     "Elijah Kole Tucker",
      "Ethan Maxwell Chargois",
-     "Jalen Terence Montgomery"
+     "Jan Švandrlík",
+     "Šimon Puršl"
     ],
     "min": 41.7,
-    "pf": 90,
-    "pa": 107,
-    "pm": -17,
-    "poss": 88.3,
-    "pF": 87.2,
-    "pA": 89.4,
-    "ortg": 103.2,
-    "drtg": 119.6,
-    "net": -16.4,
-    "efg": 47.9,
-    "oefg": 66.2
+    "pf": 76,
+    "pa": 95,
+    "pm": -19,
+    "poss": 79.0,
+    "pF": 77.9,
+    "pA": 80.0,
+    "ortg": 97.5,
+    "drtg": 118.7,
+    "net": -21.2,
+    "efg": 42.9,
+    "oefg": 57.5
    },
    {
     "players": [
@@ -2343,22 +2561,41 @@
    },
    {
     "players": [
+     "Ethan Maxwell Chargois",
+     "Jakub Slavík",
+     "Jalen Terence Montgomery"
+    ],
+    "min": 40.9,
+    "pf": 70,
+    "pa": 108,
+    "pm": -38,
+    "poss": 81.1,
+    "pF": 78.6,
+    "pA": 83.6,
+    "ortg": 89.1,
+    "drtg": 129.2,
+    "net": -40.1,
+    "efg": 46.8,
+    "oefg": 66.2
+   },
+   {
+    "players": [
+     "Jakub Slavík",
      "Jakub Šiřina",
-     "Jan Švandrlík",
-     "Marek Vyroubal"
+     "Jan Švandrlík"
     ],
     "min": 40.7,
-    "pf": 85,
-    "pa": 92,
-    "pm": -7,
-    "poss": 86.3,
-    "pF": 85.1,
-    "pA": 87.4,
-    "ortg": 99.9,
-    "drtg": 105.2,
-    "net": -5.4,
-    "efg": 48.6,
-    "oefg": 55.1
+    "pf": 90,
+    "pa": 94,
+    "pm": -4,
+    "poss": 82.2,
+    "pF": 80.0,
+    "pA": 84.5,
+    "ortg": 112.5,
+    "drtg": 111.3,
+    "net": 1.2,
+    "efg": 52.9,
+    "oefg": 57.7
    },
    {
     "players": [
@@ -2381,41 +2618,41 @@
    },
    {
     "players": [
-     "Jakub Slavík",
+     "Filip Zbránek",
      "Jakub Šiřina",
-     "Jalen Terence Montgomery"
+     "Jan Švandrlík"
     ],
     "min": 40.0,
-    "pf": 78,
-    "pa": 94,
-    "pm": -16,
-    "poss": 75.8,
-    "pF": 74.9,
-    "pA": 76.8,
-    "ortg": 104.2,
-    "drtg": 122.5,
-    "net": -18.3,
-    "efg": 47.0,
-    "oefg": 58.7
+    "pf": 92,
+    "pa": 89,
+    "pm": 3,
+    "poss": 81.0,
+    "pF": 81.2,
+    "pA": 80.8,
+    "ortg": 113.3,
+    "drtg": 110.1,
+    "net": 3.2,
+    "efg": 52.2,
+    "oefg": 54.3
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Jan Švandrlík",
+     "Filip Zbránek",
+     "Jakub Šiřina",
      "Šimon Puršl"
     ],
-    "min": 38.7,
-    "pf": 71,
-    "pa": 89,
-    "pm": -18,
-    "poss": 75.5,
-    "pF": 74.9,
-    "pA": 76.0,
-    "ortg": 94.8,
-    "drtg": 117.0,
-    "net": -22.3,
-    "efg": 41.7,
-    "oefg": 58.2
+    "min": 38.6,
+    "pf": 79,
+    "pa": 99,
+    "pm": -20,
+    "poss": 78.6,
+    "pF": 79.6,
+    "pA": 77.5,
+    "ortg": 99.2,
+    "drtg": 127.8,
+    "net": -28.6,
+    "efg": 44.7,
+    "oefg": 64.5
    },
    {
     "players": [
@@ -2438,60 +2675,79 @@
    },
    {
     "players": [
+     "Filip Zbránek",
      "Jakub Šiřina",
-     "Marek Vyroubal",
+     "Jalen Terence Montgomery"
+    ],
+    "min": 37.5,
+    "pf": 83,
+    "pa": 76,
+    "pm": 7,
+    "poss": 73.5,
+    "pF": 72.1,
+    "pA": 75.0,
+    "ortg": 115.1,
+    "drtg": 101.3,
+    "net": 13.8,
+    "efg": 50.0,
+    "oefg": 46.9
+   },
+   {
+    "players": [
+     "Filip Zbránek",
+     "Jakub Slavík",
+     "Jalen Terence Montgomery"
+    ],
+    "min": 36.1,
+    "pf": 91,
+    "pa": 69,
+    "pm": 22,
+    "poss": 70.2,
+    "pF": 72.8,
+    "pA": 67.6,
+    "ortg": 125.1,
+    "drtg": 102.1,
+    "net": 22.9,
+    "efg": 66.1,
+    "oefg": 47.5
+   },
+   {
+    "players": [
+     "Jakub Slavík",
+     "Jakub Šiřina",
      "Šimon Puršl"
     ],
-    "min": 37.4,
-    "pf": 76,
-    "pa": 86,
-    "pm": -10,
-    "poss": 83.1,
-    "pF": 81.0,
-    "pA": 85.1,
-    "ortg": 93.8,
-    "drtg": 101.0,
-    "net": -7.2,
-    "efg": 45.6,
-    "oefg": 52.5
+    "min": 35.9,
+    "pf": 81,
+    "pa": 78,
+    "pm": 3,
+    "poss": 67.8,
+    "pF": 65.8,
+    "pA": 69.8,
+    "ortg": 123.2,
+    "drtg": 111.7,
+    "net": 11.4,
+    "efg": 52.4,
+    "oefg": 50.0
    },
    {
     "players": [
      "Elijah Kole Tucker",
      "Ethan Maxwell Chargois",
-     "Jakub Slavík"
+     "Kryštof Kavan"
     ],
-    "min": 36.0,
-    "pf": 79,
-    "pa": 99,
-    "pm": -20,
-    "poss": 75.1,
+    "min": 35.7,
+    "pf": 76,
+    "pa": 91,
+    "pm": -15,
+    "poss": 75.0,
     "pF": 74.2,
-    "pA": 75.9,
-    "ortg": 106.4,
-    "drtg": 130.4,
-    "net": -24.0,
-    "efg": 54.1,
-    "oefg": 73.7
-   },
-   {
-    "players": [
-     "Jan Švandrlík",
-     "Marek Vyroubal",
-     "Šimon Puršl"
-    ],
-    "min": 35.8,
-    "pf": 84,
-    "pa": 65,
-    "pm": 19,
-    "poss": 77.9,
-    "pF": 76.7,
-    "pA": 79.2,
-    "ortg": 109.5,
-    "drtg": 82.1,
-    "net": 27.4,
-    "efg": 55.7,
-    "oefg": 39.8
+    "pA": 75.8,
+    "ortg": 102.4,
+    "drtg": 120.1,
+    "net": -17.6,
+    "efg": 50.9,
+    "oefg": 58.9
    },
    {
     "players": [
@@ -2534,59 +2790,40 @@
    {
     "players": [
      "Filip Zbránek",
-     "Jakub Šiřina",
-     "Jalen Terence Montgomery"
+     "Marek Vyroubal",
+     "Šimon Puršl"
     ],
-    "min": 34.1,
-    "pf": 81,
-    "pa": 67,
-    "pm": 14,
-    "poss": 67.1,
-    "pF": 65.2,
-    "pA": 69.0,
-    "ortg": 124.2,
-    "drtg": 97.1,
-    "net": 27.1,
-    "efg": 54.3,
-    "oefg": 44.1
+    "min": 34.4,
+    "pf": 75,
+    "pa": 79,
+    "pm": -4,
+    "poss": 68.3,
+    "pF": 68.5,
+    "pA": 68.2,
+    "ortg": 109.5,
+    "drtg": 115.9,
+    "net": -6.4,
+    "efg": 51.7,
+    "oefg": 62.7
    },
    {
     "players": [
      "Jakub Slavík",
      "Jakub Šiřina",
-     "Jan Švandrlík"
-    ],
-    "min": 33.6,
-    "pf": 72,
-    "pa": 73,
-    "pm": -1,
-    "poss": 67.6,
-    "pF": 66.2,
-    "pA": 69.0,
-    "ortg": 108.7,
-    "drtg": 105.7,
-    "net": 3.0,
-    "efg": 51.8,
-    "oefg": 55.4
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Jakub Šiřina",
      "Marek Vyroubal"
     ],
-    "min": 33.5,
-    "pf": 51,
-    "pa": 84,
-    "pm": -33,
-    "poss": 67.8,
-    "pF": 67.3,
-    "pA": 68.4,
-    "ortg": 75.8,
-    "drtg": 122.9,
-    "net": -47.1,
-    "efg": 31.8,
-    "oefg": 63.6
+    "min": 34.0,
+    "pf": 76,
+    "pa": 82,
+    "pm": -6,
+    "poss": 68.2,
+    "pF": 66.6,
+    "pA": 69.8,
+    "ortg": 114.1,
+    "drtg": 117.5,
+    "net": -3.4,
+    "efg": 58.5,
+    "oefg": 62.7
    },
    {
     "players": [
@@ -2628,79 +2865,41 @@
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Jakub Slavík",
-     "Jalen Terence Montgomery"
-    ],
-    "min": 32.8,
-    "pf": 56,
-    "pa": 91,
-    "pm": -35,
-    "poss": 62.9,
-    "pF": 61.0,
-    "pA": 64.7,
-    "ortg": 91.7,
-    "drtg": 140.7,
-    "net": -48.9,
-    "efg": 46.2,
-    "oefg": 72.1
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Jan Švandrlík",
-     "Šimon Puršl"
-    ],
-    "min": 32.5,
-    "pf": 69,
-    "pa": 67,
-    "pm": 2,
-    "poss": 63.5,
-    "pF": 61.4,
-    "pA": 65.6,
-    "ortg": 112.5,
-    "drtg": 102.1,
-    "net": 10.3,
-    "efg": 52.8,
-    "oefg": 49.1
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Jakub Slavík",
-     "Jalen Terence Montgomery"
-    ],
-    "min": 31.4,
-    "pf": 81,
-    "pa": 57,
-    "pm": 24,
-    "poss": 61.3,
-    "pF": 64.0,
-    "pA": 58.7,
-    "ortg": 126.6,
-    "drtg": 97.1,
-    "net": 29.4,
-    "efg": 67.0,
-    "oefg": 45.2
-   },
-   {
-    "players": [
      "Elijah Kole Tucker",
      "Ethan Maxwell Chargois",
      "Jan Švandrlík"
     ],
-    "min": 29.8,
-    "pf": 82,
-    "pa": 64,
-    "pm": 18,
-    "poss": 64.5,
-    "pF": 67.1,
-    "pA": 61.9,
-    "ortg": 122.2,
-    "drtg": 103.4,
-    "net": 18.9,
-    "efg": 51.7,
-    "oefg": 57.8
+    "min": 31.5,
+    "pf": 84,
+    "pa": 69,
+    "pm": 15,
+    "poss": 68.6,
+    "pF": 71.0,
+    "pA": 66.2,
+    "ortg": 118.4,
+    "drtg": 104.2,
+    "net": 14.2,
+    "efg": 49.2,
+    "oefg": 56.2
+   },
+   {
+    "players": [
+     "Filip Zbránek",
+     "Jalen Terence Montgomery",
+     "Jan Švandrlík"
+    ],
+    "min": 29.3,
+    "pf": 69,
+    "pa": 57,
+    "pm": 12,
+    "poss": 57.1,
+    "pF": 54.0,
+    "pA": 60.2,
+    "ortg": 127.8,
+    "drtg": 94.7,
+    "net": 33.0,
+    "efg": 56.2,
+    "oefg": 45.3
    },
    {
     "players": [
@@ -2720,44 +2919,6 @@
     "net": -33.8,
     "efg": 35.0,
     "oefg": 56.7
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Jakub Šiřina",
-     "Jan Švandrlík"
-    ],
-    "min": 28.6,
-    "pf": 70,
-    "pa": 54,
-    "pm": 16,
-    "poss": 56.5,
-    "pF": 54.9,
-    "pA": 58.0,
-    "ortg": 127.6,
-    "drtg": 93.0,
-    "net": 34.5,
-    "efg": 54.3,
-    "oefg": 43.8
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Jalen Terence Montgomery",
-     "Jan Švandrlík"
-    ],
-    "min": 28.6,
-    "pf": 69,
-    "pa": 55,
-    "pm": 14,
-    "poss": 55.1,
-    "pF": 52.0,
-    "pA": 58.2,
-    "ortg": 132.7,
-    "drtg": 94.6,
-    "net": 38.1,
-    "efg": 58.7,
-    "oefg": 44.2
    },
    {
     "players": [
@@ -2799,25 +2960,6 @@
    },
    {
     "players": [
-     "Jakub Slavík",
-     "Jakub Šiřina",
-     "Šimon Puršl"
-    ],
-    "min": 28.3,
-    "pf": 63,
-    "pa": 57,
-    "pm": 6,
-    "poss": 52.2,
-    "pF": 51.0,
-    "pA": 53.4,
-    "ortg": 123.5,
-    "drtg": 106.8,
-    "net": 16.7,
-    "efg": 51.0,
-    "oefg": 45.6
-   },
-   {
-    "players": [
      "Filip Zbránek",
      "Jakub Slavík",
      "Šimon Puršl"
@@ -2856,22 +2998,22 @@
    },
    {
     "players": [
-     "Filip Zbránek",
-     "Jakub Šiřina",
-     "Šimon Puršl"
+     "Elijah Kole Tucker",
+     "Jakub Slavík",
+     "Kryštof Kavan"
     ],
-    "min": 27.9,
-    "pf": 57,
-    "pa": 66,
-    "pm": -9,
-    "poss": 56.0,
-    "pF": 55.3,
-    "pA": 56.7,
-    "ortg": 103.0,
-    "drtg": 116.4,
-    "net": -13.3,
-    "efg": 41.3,
-    "oefg": 59.4
+    "min": 27.7,
+    "pf": 61,
+    "pa": 62,
+    "pm": -1,
+    "poss": 63.4,
+    "pF": 62.7,
+    "pA": 64.0,
+    "ortg": 97.3,
+    "drtg": 96.8,
+    "net": 0.5,
+    "efg": 49.0,
+    "oefg": 48.1
    },
    {
     "players": [
@@ -2894,22 +3036,60 @@
    },
    {
     "players": [
-     "Elijah Kole Tucker",
      "Ethan Maxwell Chargois",
+     "Jakub Slavík",
+     "Marek Vyroubal"
+    ],
+    "min": 27.4,
+    "pf": 60,
+    "pa": 63,
+    "pm": -3,
+    "poss": 56.3,
+    "pF": 56.2,
+    "pA": 56.4,
+    "ortg": 106.8,
+    "drtg": 111.8,
+    "net": -4.9,
+    "efg": 55.1,
+    "oefg": 60.7
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Jalen Terence Montgomery",
      "Kryštof Kavan"
     ],
-    "min": 26.2,
-    "pf": 60,
-    "pa": 67,
-    "pm": -7,
-    "poss": 53.3,
-    "pF": 53.8,
-    "pA": 52.7,
-    "ortg": 111.5,
-    "drtg": 127.1,
-    "net": -15.6,
-    "efg": 54.5,
-    "oefg": 63.6
+    "min": 26.7,
+    "pf": 63,
+    "pa": 64,
+    "pm": -1,
+    "poss": 58.4,
+    "pF": 55.7,
+    "pA": 61.0,
+    "ortg": 113.1,
+    "drtg": 104.8,
+    "net": 8.3,
+    "efg": 61.9,
+    "oefg": 55.4
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Filip Zbránek",
+     "Jalen Terence Montgomery"
+    ],
+    "min": 25.9,
+    "pf": 62,
+    "pa": 48,
+    "pm": 14,
+    "poss": 48.5,
+    "pF": 48.8,
+    "pA": 48.2,
+    "ortg": 127.0,
+    "drtg": 99.7,
+    "net": 27.4,
+    "efg": 58.1,
+    "oefg": 51.3
    },
    {
     "players": [
@@ -2932,22 +3112,22 @@
    },
    {
     "players": [
-     "Filip Zbránek",
-     "Marek Vyroubal",
+     "Ethan Maxwell Chargois",
+     "Jakub Slavík",
      "Šimon Puršl"
     ],
-    "min": 25.1,
-    "pf": 57,
-    "pa": 50,
-    "pm": 7,
-    "poss": 50.7,
-    "pF": 50.0,
-    "pA": 51.4,
-    "ortg": 113.9,
-    "drtg": 97.3,
-    "net": 16.6,
-    "efg": 50.0,
-    "oefg": 55.4
+    "min": 25.2,
+    "pf": 48,
+    "pa": 54,
+    "pm": -6,
+    "poss": 47.4,
+    "pF": 46.0,
+    "pA": 48.8,
+    "ortg": 104.3,
+    "drtg": 110.7,
+    "net": -6.4,
+    "efg": 43.8,
+    "oefg": 47.4
    },
    {
     "players": [
@@ -2967,25 +3147,6 @@
     "net": 10.3,
     "efg": 53.8,
     "oefg": 51.2
-   },
-   {
-    "players": [
-     "Ethan Maxwell Chargois",
-     "Jakub Slavík",
-     "Šimon Puršl"
-    ],
-    "min": 24.8,
-    "pf": 48,
-    "pa": 54,
-    "pm": -6,
-    "poss": 46.4,
-    "pF": 45.0,
-    "pA": 47.8,
-    "ortg": 106.6,
-    "drtg": 113.0,
-    "net": -6.4,
-    "efg": 43.8,
-    "oefg": 48.6
    },
    {
     "players": [
@@ -3027,22 +3188,41 @@
    },
    {
     "players": [
+     "Filip Zbránek",
      "Jakub Slavík",
-     "Jakub Šiřina",
-     "Marek Vyroubal"
+     "Jakub Šiřina"
     ],
-    "min": 23.9,
-    "pf": 50,
+    "min": 24.3,
+    "pf": 47,
     "pa": 59,
-    "pm": -9,
-    "poss": 48.9,
-    "pF": 47.4,
-    "pA": 50.5,
-    "ortg": 105.5,
-    "drtg": 116.9,
-    "net": -11.4,
-    "efg": 53.4,
-    "oefg": 61.5
+    "pm": -12,
+    "poss": 46.5,
+    "pF": 47.7,
+    "pA": 45.2,
+    "ortg": 98.6,
+    "drtg": 130.4,
+    "net": -31.8,
+    "efg": 54.7,
+    "oefg": 56.2
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
+     "Jakub Šiřina",
+     "Kryštof Kavan"
+    ],
+    "min": 24.2,
+    "pf": 56,
+    "pa": 64,
+    "pm": -8,
+    "poss": 47.8,
+    "pF": 48.5,
+    "pA": 47.0,
+    "ortg": 115.5,
+    "drtg": 136.1,
+    "net": -20.5,
+    "efg": 52.3,
+    "oefg": 62.2
    },
    {
     "players": [
@@ -3062,6 +3242,25 @@
     "net": -6.4,
     "efg": 43.8,
     "oefg": 56.1
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Filip Zbránek",
+     "Jakub Šiřina"
+    ],
+    "min": 23.7,
+    "pf": 39,
+    "pa": 45,
+    "pm": -6,
+    "poss": 43.3,
+    "pF": 43.9,
+    "pA": 42.6,
+    "ortg": 88.8,
+    "drtg": 105.6,
+    "net": -16.8,
+    "efg": 33.8,
+    "oefg": 45.8
    },
    {
     "players": [
@@ -3103,59 +3302,40 @@
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Jakub Slavík",
-     "Marek Vyroubal"
-    ],
-    "min": 23.4,
-    "pf": 51,
-    "pa": 56,
-    "pm": -5,
-    "poss": 49.2,
-    "pF": 48.8,
-    "pA": 49.5,
-    "ortg": 104.4,
-    "drtg": 113.2,
-    "net": -8.8,
-    "efg": 52.2,
-    "oefg": 59.2
-   },
-   {
-    "players": [
      "Elijah Kole Tucker",
      "Jakub Šiřina",
      "Kryštof Kavan"
     ],
-    "min": 23.2,
+    "min": 23.4,
     "pf": 50,
-    "pa": 67,
-    "pm": -17,
-    "poss": 47.9,
+    "pa": 69,
+    "pm": -19,
+    "poss": 48.3,
     "pF": 48.2,
-    "pA": 47.6,
+    "pA": 48.5,
     "ortg": 103.8,
-    "drtg": 140.8,
-    "net": -36.9,
+    "drtg": 142.3,
+    "net": -38.5,
     "efg": 47.7,
     "oefg": 67.1
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Jakub Šiřina",
-     "Kryštof Kavan"
+     "Filip Zbránek",
+     "Jan Švandrlík",
+     "Marek Vyroubal"
     ],
-    "min": 22.7,
-    "pf": 56,
-    "pa": 59,
-    "pm": -3,
-    "poss": 45.8,
-    "pF": 47.5,
-    "pA": 44.2,
-    "ortg": 117.9,
-    "drtg": 133.6,
-    "net": -15.7,
-    "efg": 53.6,
+    "min": 23.3,
+    "pf": 49,
+    "pa": 54,
+    "pm": -5,
+    "poss": 45.0,
+    "pF": 46.1,
+    "pA": 44.0,
+    "ortg": 106.3,
+    "drtg": 122.8,
+    "net": -16.5,
+    "efg": 52.4,
     "oefg": 64.9
    },
    {
@@ -3176,6 +3356,25 @@
     "net": -22.4,
     "efg": 41.9,
     "oefg": 50.0
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Jan Švandrlík",
+     "Kryštof Kavan"
+    ],
+    "min": 21.8,
+    "pf": 44,
+    "pa": 59,
+    "pm": -15,
+    "poss": 48.2,
+    "pF": 46.9,
+    "pA": 49.4,
+    "ortg": 93.8,
+    "drtg": 119.4,
+    "net": -25.7,
+    "efg": 37.8,
+    "oefg": 55.6
    },
    {
     "players": [
@@ -3217,6 +3416,63 @@
    },
    {
     "players": [
+     "Jakub Slavík",
+     "Marek Vyroubal",
+     "Šimon Puršl"
+    ],
+    "min": 21.3,
+    "pf": 52,
+    "pa": 34,
+    "pm": 18,
+    "poss": 43.8,
+    "pF": 42.3,
+    "pA": 45.3,
+    "ortg": 123.0,
+    "drtg": 75.1,
+    "net": 47.9,
+    "efg": 52.4,
+    "oefg": 33.3
+   },
+   {
+    "players": [
+     "Jakub Slavík",
+     "Jan Švandrlík",
+     "Marek Vyroubal"
+    ],
+    "min": 21.2,
+    "pf": 52,
+    "pa": 38,
+    "pm": 14,
+    "poss": 43.1,
+    "pF": 42.0,
+    "pA": 44.2,
+    "ortg": 123.9,
+    "drtg": 86.0,
+    "net": 38.0,
+    "efg": 60.8,
+    "oefg": 44.6
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
+     "Filip Zbránek",
+     "Jakub Šiřina"
+    ],
+    "min": 21.2,
+    "pf": 30,
+    "pa": 54,
+    "pm": -24,
+    "poss": 41.9,
+    "pF": 40.3,
+    "pA": 43.5,
+    "ortg": 74.5,
+    "drtg": 124.2,
+    "net": -49.7,
+    "efg": 44.6,
+    "oefg": 59.5
+   },
+   {
+    "players": [
      "Elijah Kole Tucker",
      "Ethan Maxwell Chargois",
      "Radovan Kouřil"
@@ -3255,25 +3511,6 @@
    },
    {
     "players": [
-     "Elijah Kole Tucker",
-     "Filip Zbránek",
-     "Jalen Terence Montgomery"
-    ],
-    "min": 20.6,
-    "pf": 52,
-    "pa": 34,
-    "pm": 18,
-    "poss": 37.7,
-    "pF": 38.0,
-    "pA": 37.3,
-    "ortg": 136.7,
-    "drtg": 91.2,
-    "net": 45.5,
-    "efg": 61.4,
-    "oefg": 46.6
-   },
-   {
-    "players": [
      "Jan Švandrlík",
      "Marek Vyroubal",
      "Matěj Svoboda"
@@ -3290,25 +3527,6 @@
     "net": -6.0,
     "efg": 47.1,
     "oefg": 46.1
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
-     "Filip Zbránek",
-     "Jakub Šiřina"
-    ],
-    "min": 20.2,
-    "pf": 37,
-    "pa": 36,
-    "pm": 1,
-    "poss": 36.8,
-    "pF": 37.0,
-    "pA": 36.6,
-    "ortg": 99.9,
-    "drtg": 98.4,
-    "net": 1.5,
-    "efg": 38.6,
-    "oefg": 40.0
    },
    {
     "players": [
@@ -3332,21 +3550,21 @@
    {
     "players": [
      "Elijah Kole Tucker",
-     "Jan Švandrlík",
-     "Kryštof Kavan"
+     "Filip Zbránek",
+     "Jakub Slavík"
     ],
-    "min": 20.1,
-    "pf": 42,
-    "pa": 54,
-    "pm": -12,
-    "poss": 44.1,
-    "pF": 43.0,
-    "pA": 45.1,
-    "ortg": 97.6,
-    "drtg": 119.8,
-    "net": -22.2,
-    "efg": 40.8,
-    "oefg": 57.1
+    "min": 19.9,
+    "pf": 47,
+    "pa": 46,
+    "pm": 1,
+    "poss": 39.5,
+    "pF": 39.6,
+    "pA": 39.4,
+    "ortg": 118.7,
+    "drtg": 116.9,
+    "net": 1.8,
+    "efg": 65.0,
+    "oefg": 51.6
    },
    {
     "players": [
@@ -3465,6 +3683,25 @@
    {
     "players": [
      "Ethan Maxwell Chargois",
+     "Jalen Terence Montgomery",
+     "Kryštof Kavan"
+    ],
+    "min": 18.5,
+    "pf": 43,
+    "pa": 44,
+    "pm": -1,
+    "poss": 40.1,
+    "pF": 38.7,
+    "pA": 41.4,
+    "ortg": 111.1,
+    "drtg": 106.3,
+    "net": 4.8,
+    "efg": 57.8,
+    "oefg": 51.5
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
      "Jakub Slavík",
      "Radovan Kouřil"
     ],
@@ -3483,22 +3720,22 @@
    },
    {
     "players": [
-     "Elijah Kole Tucker",
-     "Jakub Slavík",
-     "Kryštof Kavan"
+     "Ethan Maxwell Chargois",
+     "Filip Zbránek",
+     "Marek Vyroubal"
     ],
-    "min": 18.1,
-    "pf": 39,
-    "pa": 40,
-    "pm": -1,
-    "poss": 41.8,
-    "pF": 42.3,
-    "pA": 41.3,
-    "ortg": 92.2,
-    "drtg": 96.9,
-    "net": -4.7,
-    "efg": 43.2,
-    "oefg": 47.1
+    "min": 18.3,
+    "pf": 30,
+    "pa": 46,
+    "pm": -16,
+    "poss": 39.0,
+    "pF": 38.3,
+    "pA": 39.7,
+    "ortg": 78.4,
+    "drtg": 115.8,
+    "net": -37.4,
+    "efg": 42.9,
+    "oefg": 65.5
    },
    {
     "players": [
@@ -3521,41 +3758,22 @@
    },
    {
     "players": [
-     "Filip Zbránek",
-     "Jakub Slavík",
-     "Jakub Šiřina"
+     "Jan Švandrlík",
+     "Kryštof Kavan",
+     "Šimon Puršl"
     ],
-    "min": 17.6,
-    "pf": 36,
-    "pa": 45,
-    "pm": -9,
-    "poss": 34.9,
-    "pF": 35.5,
-    "pA": 34.4,
-    "ortg": 101.5,
-    "drtg": 131.0,
-    "net": -29.5,
-    "efg": 56.0,
-    "oefg": 51.6
-   },
-   {
-    "players": [
-     "Ethan Maxwell Chargois",
-     "Filip Zbránek",
-     "Jakub Šiřina"
-    ],
-    "min": 17.3,
-    "pf": 21,
-    "pa": 47,
-    "pm": -26,
-    "poss": 34.8,
-    "pF": 33.0,
-    "pA": 36.6,
-    "ortg": 63.7,
-    "drtg": 128.4,
-    "net": -64.7,
-    "efg": 37.5,
-    "oefg": 57.6
+    "min": 17.9,
+    "pf": 34,
+    "pa": 41,
+    "pm": -7,
+    "poss": 36.7,
+    "pF": 36.3,
+    "pA": 37.1,
+    "ortg": 93.6,
+    "drtg": 110.6,
+    "net": -17.0,
+    "efg": 43.4,
+    "oefg": 59.4
    },
    {
     "players": [
@@ -3594,6 +3812,25 @@
     "net": -17.0,
     "efg": 45.3,
     "oefg": 55.4
+   },
+   {
+    "players": [
+     "Jakub Slavík",
+     "Jalen Terence Montgomery",
+     "Kryštof Kavan"
+    ],
+    "min": 17.1,
+    "pf": 44,
+    "pa": 37,
+    "pm": 7,
+    "poss": 38.2,
+    "pF": 37.6,
+    "pA": 38.8,
+    "ortg": 117.0,
+    "drtg": 95.3,
+    "net": 21.8,
+    "efg": 73.1,
+    "oefg": 50.0
    },
    {
     "players": [
@@ -3730,79 +3967,22 @@
    },
    {
     "players": [
-     "Elijah Kole Tucker",
-     "Jalen Terence Montgomery",
+     "Ethan Maxwell Chargois",
+     "Jan Švandrlík",
      "Kryštof Kavan"
     ],
-    "min": 15.3,
-    "pf": 39,
-    "pa": 35,
-    "pm": 4,
-    "poss": 32.2,
-    "pF": 31.4,
-    "pA": 33.1,
-    "ortg": 124.2,
-    "drtg": 105.8,
-    "net": 18.4,
-    "efg": 68.0,
-    "oefg": 62.0
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
-     "Filip Zbránek",
-     "Jakub Slavík"
-    ],
-    "min": 15.3,
-    "pf": 37,
-    "pa": 34,
-    "pm": 3,
-    "poss": 30.7,
-    "pF": 30.8,
-    "pA": 30.5,
-    "ortg": 120.0,
-    "drtg": 111.5,
-    "net": 8.4,
-    "efg": 66.7,
-    "oefg": 47.8
-   },
-   {
-    "players": [
-     "Jakub Slavík",
-     "Jan Švandrlík",
-     "Marek Vyroubal"
-    ],
-    "min": 15.1,
-    "pf": 35,
-    "pa": 22,
-    "pm": 13,
-    "poss": 30.9,
-    "pF": 30.1,
-    "pA": 31.8,
-    "ortg": 116.4,
-    "drtg": 69.3,
-    "net": 47.1,
-    "efg": 57.7,
-    "oefg": 36.0
-   },
-   {
-    "players": [
-     "Jakub Slavík",
-     "Marek Vyroubal",
-     "Šimon Puršl"
-    ],
-    "min": 15.1,
-    "pf": 35,
-    "pa": 18,
-    "pm": 17,
-    "poss": 31.6,
-    "pF": 30.4,
-    "pA": 32.8,
-    "ortg": 115.1,
-    "drtg": 54.8,
-    "net": 60.3,
-    "efg": 46.8,
-    "oefg": 16.7
+    "min": 15.6,
+    "pf": 33,
+    "pa": 49,
+    "pm": -16,
+    "poss": 31.1,
+    "pF": 29.3,
+    "pA": 33.0,
+    "ortg": 112.7,
+    "drtg": 148.7,
+    "net": -36.0,
+    "efg": 52.1,
+    "oefg": 58.6
    },
    {
     "players": [
@@ -3920,25 +4100,6 @@
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Filip Zbránek",
-     "Marek Vyroubal"
-    ],
-    "min": 14.4,
-    "pf": 21,
-    "pa": 39,
-    "pm": -18,
-    "poss": 31.9,
-    "pF": 31.0,
-    "pA": 32.8,
-    "ortg": 67.8,
-    "drtg": 118.8,
-    "net": -50.9,
-    "efg": 35.4,
-    "oefg": 64.0
-   },
-   {
-    "players": [
      "Marek Hranoš",
      "Petr Lazecký",
      "Václav Warisch"
@@ -3958,25 +4119,6 @@
    },
    {
     "players": [
-     "Filip Zbránek",
-     "Jan Švandrlík",
-     "Marek Vyroubal"
-    ],
-    "min": 14.0,
-    "pf": 31,
-    "pa": 25,
-    "pm": 6,
-    "poss": 27.4,
-    "pF": 27.6,
-    "pA": 27.2,
-    "ortg": 112.2,
-    "drtg": 91.9,
-    "net": 20.2,
-    "efg": 50.0,
-    "oefg": 52.6
-   },
-   {
-    "players": [
      "Ethan Maxwell Chargois",
      "Kryštof Kavan",
      "Marek Vyroubal"
@@ -3993,25 +4135,6 @@
     "net": 12.7,
     "efg": 65.8,
     "oefg": 52.5
-   },
-   {
-    "players": [
-     "Jan Švandrlík",
-     "Kryštof Kavan",
-     "Šimon Puršl"
-    ],
-    "min": 13.5,
-    "pf": 25,
-    "pa": 31,
-    "pm": -6,
-    "poss": 28.3,
-    "pF": 27.4,
-    "pA": 29.1,
-    "ortg": 91.1,
-    "drtg": 106.6,
-    "net": -15.5,
-    "efg": 41.7,
-    "oefg": 60.9
    },
    {
     "players": [
@@ -4091,6 +4214,44 @@
    },
    {
     "players": [
+     "Jakub Šiřina",
+     "Jan Švandrlík",
+     "Kryštof Kavan"
+    ],
+    "min": 12.7,
+    "pf": 29,
+    "pa": 41,
+    "pm": -12,
+    "poss": 29.5,
+    "pF": 29.5,
+    "pA": 29.5,
+    "ortg": 98.2,
+    "drtg": 138.9,
+    "net": -40.7,
+    "efg": 47.9,
+    "oefg": 60.7
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
+     "Jakub Slavík",
+     "Kryštof Kavan"
+    ],
+    "min": 12.3,
+    "pf": 25,
+    "pa": 24,
+    "pm": 1,
+    "poss": 27.3,
+    "pF": 26.8,
+    "pA": 27.8,
+    "ortg": 93.1,
+    "drtg": 86.5,
+    "net": 6.7,
+    "efg": 47.5,
+    "oefg": 45.5
+   },
+   {
+    "players": [
      "Jakub Kraval",
      "Jiří Štěpánek",
      "Štěpán Pavelek"
@@ -4126,6 +4287,25 @@
     "net": -50.2,
     "efg": 18.4,
     "oefg": 52.2
+   },
+   {
+    "players": [
+     "Filip Zbránek",
+     "Jakub Slavík",
+     "Kryštof Kavan"
+    ],
+    "min": 12.1,
+    "pf": 35,
+    "pa": 34,
+    "pm": 1,
+    "poss": 25.0,
+    "pF": 24.1,
+    "pA": 25.8,
+    "ortg": 145.3,
+    "drtg": 131.6,
+    "net": 13.8,
+    "efg": 76.2,
+    "oefg": 79.4
    },
    {
     "players": [
@@ -4319,25 +4499,6 @@
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Jan Švandrlík",
-     "Kryštof Kavan"
-    ],
-    "min": 11.0,
-    "pf": 26,
-    "pa": 38,
-    "pm": -12,
-    "poss": 23.5,
-    "pF": 22.4,
-    "pA": 24.6,
-    "ortg": 116.1,
-    "drtg": 154.2,
-    "net": -38.1,
-    "efg": 58.8,
-    "oefg": 63.5
-   },
-   {
-    "players": [
      "Kryštof Kavan",
      "Matěj Svoboda",
      "Radovan Kouřil"
@@ -4395,22 +4556,22 @@
    },
    {
     "players": [
-     "Filip Zbránek",
-     "Jakub Slavík",
+     "Jalen Terence Montgomery",
+     "Jan Švandrlík",
      "Kryštof Kavan"
     ],
-    "min": 10.2,
-    "pf": 27,
-    "pa": 29,
-    "pm": -2,
-    "poss": 20.6,
-    "pF": 20.2,
-    "pA": 21.0,
-    "ortg": 133.7,
-    "drtg": 138.4,
-    "net": -4.7,
-    "efg": 69.4,
-    "oefg": 85.7
+    "min": 10.0,
+    "pf": 24,
+    "pa": 24,
+    "pm": 0,
+    "poss": 19.1,
+    "pF": 17.5,
+    "pA": 20.8,
+    "ortg": 137.0,
+    "drtg": 115.6,
+    "net": 21.4,
+    "efg": 52.8,
+    "oefg": 58.8
    },
    {
     "players": [
@@ -4430,25 +4591,6 @@
     "net": -7.3,
     "efg": 50.0,
     "oefg": 52.8
-   },
-   {
-    "players": [
-     "Jakub Šiřina",
-     "Jan Švandrlík",
-     "Kryštof Kavan"
-    ],
-    "min": 9.9,
-    "pf": 25,
-    "pa": 34,
-    "pm": -9,
-    "poss": 23.1,
-    "pF": 22.6,
-    "pA": 23.5,
-    "ortg": 110.4,
-    "drtg": 144.6,
-    "net": -34.1,
-    "efg": 52.6,
-    "oefg": 64.3
    },
    {
     "players": [
@@ -4566,6 +4708,25 @@
    },
    {
     "players": [
+     "Filip Zbránek",
+     "Jalen Terence Montgomery",
+     "Kryštof Kavan"
+    ],
+    "min": 9.2,
+    "pf": 33,
+    "pa": 21,
+    "pm": 12,
+    "poss": 20.2,
+    "pF": 20.0,
+    "pA": 20.5,
+    "ortg": 165.3,
+    "drtg": 102.3,
+    "net": 63.0,
+    "efg": 88.2,
+    "oefg": 53.3
+   },
+   {
+    "players": [
      "Jalen Terence Montgomery",
      "Marek Vyroubal",
      "Radovan Kouřil"
@@ -4623,6 +4784,25 @@
    },
    {
     "players": [
+     "Jakub Šiřina",
+     "Kryštof Kavan",
+     "Šimon Puršl"
+    ],
+    "min": 8.5,
+    "pf": 20,
+    "pa": 15,
+    "pm": 5,
+    "poss": 16.6,
+    "pF": 18.0,
+    "pA": 15.2,
+    "ortg": 111.4,
+    "drtg": 98.7,
+    "net": 12.7,
+    "efg": 50.0,
+    "oefg": 34.4
+   },
+   {
+    "players": [
      "David Motyčka",
      "Jiří Štěpánek",
      "Štěpán Pavelek"
@@ -4639,6 +4819,25 @@
     "net": 1.7,
     "efg": 66.7,
     "oefg": 69.2
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Filip Zbránek",
+     "Kryštof Kavan"
+    ],
+    "min": 8.4,
+    "pf": 26,
+    "pa": 22,
+    "pm": 4,
+    "poss": 18.7,
+    "pF": 18.5,
+    "pA": 18.8,
+    "ortg": 140.4,
+    "drtg": 116.8,
+    "net": 23.6,
+    "efg": 76.7,
+    "oefg": 62.5
    },
    {
     "players": [
@@ -4718,22 +4917,22 @@
    },
    {
     "players": [
-     "Jakub Slavík",
-     "Jalen Terence Montgomery",
-     "Kryštof Kavan"
+     "Ethan Maxwell Chargois",
+     "Kryštof Kavan",
+     "Šimon Puršl"
     ],
-    "min": 7.6,
-    "pf": 22,
-    "pa": 15,
-    "pm": 7,
-    "poss": 16.6,
-    "pF": 17.2,
-    "pA": 16.1,
-    "ortg": 127.9,
-    "drtg": 93.3,
-    "net": 34.6,
-    "efg": 83.3,
-    "oefg": 50.0
+    "min": 7.5,
+    "pf": 23,
+    "pa": 12,
+    "pm": 11,
+    "poss": 13.0,
+    "pF": 13.6,
+    "pA": 12.3,
+    "ortg": 168.6,
+    "drtg": 97.4,
+    "net": 71.2,
+    "efg": 67.9,
+    "oefg": 38.5
    },
    {
     "players": [
@@ -4756,41 +4955,22 @@
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Jalen Terence Montgomery",
-     "Kryštof Kavan"
-    ],
-    "min": 7.4,
-    "pf": 22,
-    "pa": 17,
-    "pm": 5,
-    "poss": 16.3,
-    "pF": 16.3,
-    "pA": 16.3,
-    "ortg": 134.8,
-    "drtg": 104.2,
-    "net": 30.6,
-    "efg": 70.0,
-    "oefg": 53.6
-   },
-   {
-    "players": [
+     "Elijah Kole Tucker",
      "Filip Zbránek",
-     "Jalen Terence Montgomery",
-     "Kryštof Kavan"
+     "Jan Švandrlík"
     ],
     "min": 7.3,
-    "pf": 25,
-    "pa": 16,
-    "pm": 9,
-    "poss": 15.9,
-    "pF": 16.1,
-    "pA": 15.6,
-    "ortg": 155.5,
-    "drtg": 102.3,
-    "net": 53.2,
-    "efg": 82.1,
-    "oefg": 54.2
+    "pf": 13,
+    "pa": 10,
+    "pm": 3,
+    "poss": 12.8,
+    "pF": 12.2,
+    "pA": 13.3,
+    "ortg": 106.6,
+    "drtg": 75.1,
+    "net": 31.5,
+    "efg": 34.6,
+    "oefg": 44.4
    },
    {
     "players": [
@@ -4832,6 +5012,25 @@
    },
    {
     "players": [
+     "Filip Zbránek",
+     "Kryštof Kavan",
+     "Šimon Puršl"
+    ],
+    "min": 7.1,
+    "pf": 20,
+    "pa": 21,
+    "pm": -1,
+    "poss": 15.4,
+    "pF": 15.3,
+    "pA": 15.4,
+    "ortg": 130.5,
+    "drtg": 136.0,
+    "net": -5.5,
+    "efg": 63.3,
+    "oefg": 83.3
+   },
+   {
+    "players": [
      "Jan Švandrlík",
      "Kryštof Kavan",
      "Marek Vyroubal"
@@ -4870,22 +5069,22 @@
    },
    {
     "players": [
-     "Elijah Kole Tucker",
+     "Ethan Maxwell Chargois",
      "Filip Zbránek",
-     "Jan Švandrlík"
+     "Jakub Slavík"
     ],
-    "min": 6.7,
-    "pf": 13,
-    "pa": 8,
-    "pm": 5,
-    "poss": 10.8,
-    "pF": 10.2,
-    "pA": 11.3,
-    "ortg": 127.5,
-    "drtg": 70.7,
-    "net": 56.8,
-    "efg": 40.9,
-    "oefg": 37.5
+    "min": 6.8,
+    "pf": 15,
+    "pa": 18,
+    "pm": -3,
+    "poss": 12.6,
+    "pF": 12.6,
+    "pA": 12.5,
+    "ortg": 118.7,
+    "drtg": 143.8,
+    "net": -25.1,
+    "efg": 100.0,
+    "oefg": 87.5
    },
    {
     "players": [
@@ -4905,25 +5104,6 @@
     "net": 102.6,
     "efg": 55.0,
     "oefg": 8.3
-   },
-   {
-    "players": [
-     "Jalen Terence Montgomery",
-     "Jan Švandrlík",
-     "Kryštof Kavan"
-    ],
-    "min": 6.7,
-    "pf": 17,
-    "pa": 16,
-    "pm": 1,
-    "poss": 13.0,
-    "pF": 11.6,
-    "pA": 14.4,
-    "ortg": 146.0,
-    "drtg": 110.8,
-    "net": 35.2,
-    "efg": 58.3,
-    "oefg": 62.5
    },
    {
     "players": [
@@ -4981,25 +5161,6 @@
     "net": 40.2,
     "efg": 58.3,
     "oefg": 40.0
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
-     "Filip Zbránek",
-     "Kryštof Kavan"
-    ],
-    "min": 6.5,
-    "pf": 18,
-    "pa": 17,
-    "pm": 1,
-    "poss": 14.3,
-    "pF": 14.6,
-    "pA": 14.0,
-    "ortg": 123.0,
-    "drtg": 121.8,
-    "net": 1.2,
-    "efg": 66.7,
-    "oefg": 66.7
    },
    {
     "players": [
@@ -5098,6 +5259,25 @@
    },
    {
     "players": [
+     "Jalen Terence Montgomery",
+     "Kryštof Kavan",
+     "Šimon Puršl"
+    ],
+    "min": 5.8,
+    "pf": 23,
+    "pa": 12,
+    "pm": 11,
+    "poss": 10.8,
+    "pF": 10.8,
+    "pA": 10.9,
+    "ortg": 213.8,
+    "drtg": 110.3,
+    "net": 103.5,
+    "efg": 78.6,
+    "oefg": 50.0
+   },
+   {
+    "players": [
      "Jakub Kraval",
      "Jiří Štěpánek",
      "Micah Anthony Perkins"
@@ -5117,25 +5297,6 @@
    },
    {
     "players": [
-     "Jakub Šiřina",
-     "Kryštof Kavan",
-     "Šimon Puršl"
-    ],
-    "min": 5.7,
-    "pf": 16,
-    "pa": 8,
-    "pm": 8,
-    "poss": 10.1,
-    "pF": 11.1,
-    "pA": 9.2,
-    "ortg": 144.4,
-    "drtg": 87.0,
-    "net": 57.4,
-    "efg": 60.0,
-    "oefg": 22.2
-   },
-   {
-    "players": [
      "Jakub Slavík",
      "Jalen Terence Montgomery",
      "Marek Vyroubal"
@@ -5152,6 +5313,25 @@
     "net": 30.5,
     "efg": 68.8,
     "oefg": 56.2
+   },
+   {
+    "players": [
+     "Filip Zbránek",
+     "Jakub Slavík",
+     "Marek Vyroubal"
+    ],
+    "min": 5.7,
+    "pf": 10,
+    "pa": 11,
+    "pm": -1,
+    "poss": 9.7,
+    "pF": 9.6,
+    "pA": 9.8,
+    "ortg": 103.7,
+    "drtg": 112.7,
+    "net": -9.0,
+    "efg": 70.0,
+    "oefg": 64.3
    },
    {
     "players": [
@@ -5190,25 +5370,6 @@
     "net": -8.5,
     "efg": 50.0,
     "oefg": 38.9
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Kryštof Kavan",
-     "Šimon Puršl"
-    ],
-    "min": 5.6,
-    "pf": 16,
-    "pa": 17,
-    "pm": -1,
-    "poss": 10.4,
-    "pF": 9.4,
-    "pA": 11.4,
-    "ortg": 169.5,
-    "drtg": 148.6,
-    "net": 20.9,
-    "efg": 72.7,
-    "oefg": 88.9
    },
    {
     "players": [
@@ -5369,72 +5530,108 @@
      "Jalen Terence Montgomery",
      "Jan Švandrlík"
     ],
-    "min": 189.3,
-    "pf": 412,
-    "pa": 421,
-    "pm": -9,
-    "poss": 370.1,
-    "pF": 366.7,
-    "pA": 373.5,
-    "ortg": 112.4,
-    "drtg": 112.7,
-    "net": -0.4,
-    "efg": 50.6,
-    "oefg": 56.2
+    "min": 194.2,
+    "pf": 420,
+    "pa": 436,
+    "pm": -16,
+    "poss": 380.6,
+    "pF": 376.4,
+    "pA": 384.8,
+    "ortg": 111.6,
+    "drtg": 113.3,
+    "net": -1.7,
+    "efg": 49.9,
+    "oefg": 56.5
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Jakub Šiřina"
-    ],
-    "min": 153.7,
-    "pf": 286,
-    "pa": 392,
-    "pm": -106,
-    "poss": 308.1,
-    "pF": 303.3,
-    "pA": 313.0,
-    "ortg": 94.3,
-    "drtg": 125.3,
-    "net": -31.0,
-    "efg": 43.5,
-    "oefg": 62.4
-   },
-   {
-    "players": [
-     "Jalen Terence Montgomery",
+     "Jan Švandrlík",
      "Šimon Puršl"
     ],
-    "min": 150.4,
-    "pf": 313,
-    "pa": 327,
-    "pm": -14,
-    "poss": 292.1,
-    "pF": 291.0,
-    "pA": 293.2,
-    "ortg": 107.6,
-    "drtg": 111.5,
-    "net": -4.0,
-    "efg": 51.1,
-    "oefg": 54.0
+    "min": 166.4,
+    "pf": 350,
+    "pa": 380,
+    "pm": -30,
+    "poss": 331.6,
+    "pF": 329.0,
+    "pA": 334.2,
+    "ortg": 106.4,
+    "drtg": 113.7,
+    "net": -7.3,
+    "efg": 50.7,
+    "oefg": 57.0
+   },
+   {
+    "players": [
+     "Jakub Šiřina",
+     "Jan Švandrlík"
+    ],
+    "min": 160.1,
+    "pf": 344,
+    "pa": 388,
+    "pm": -44,
+    "poss": 327.8,
+    "pF": 326.6,
+    "pA": 328.9,
+    "ortg": 105.3,
+    "drtg": 118.0,
+    "net": -12.6,
+    "efg": 48.7,
+    "oefg": 59.3
    },
    {
     "players": [
      "Ethan Maxwell Chargois",
      "Jalen Terence Montgomery"
     ],
-    "min": 148.0,
-    "pf": 289,
-    "pa": 347,
-    "pm": -58,
-    "poss": 294.3,
-    "pF": 290.3,
-    "pA": 298.3,
-    "ortg": 99.6,
-    "drtg": 116.3,
-    "net": -16.8,
-    "efg": 45.9,
-    "oefg": 58.6
+    "min": 159.6,
+    "pf": 310,
+    "pa": 374,
+    "pm": -64,
+    "poss": 319.0,
+    "pF": 313.7,
+    "pA": 324.4,
+    "ortg": 98.8,
+    "drtg": 115.3,
+    "net": -16.5,
+    "efg": 46.0,
+    "oefg": 57.7
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
+     "Jakub Šiřina"
+    ],
+    "min": 159.6,
+    "pf": 295,
+    "pa": 404,
+    "pm": -109,
+    "poss": 318.2,
+    "pF": 312.6,
+    "pA": 323.7,
+    "ortg": 94.4,
+    "drtg": 124.8,
+    "net": -30.4,
+    "efg": 44.0,
+    "oefg": 61.9
+   },
+   {
+    "players": [
+     "Jalen Terence Montgomery",
+     "Šimon Puršl"
+    ],
+    "min": 153.3,
+    "pf": 319,
+    "pa": 335,
+    "pm": -16,
+    "poss": 297.5,
+    "pF": 295.9,
+    "pA": 299.2,
+    "ortg": 107.8,
+    "drtg": 112.0,
+    "net": -4.2,
+    "efg": 51.1,
+    "oefg": 54.3
    },
    {
     "players": [
@@ -5456,24 +5653,6 @@
    },
    {
     "players": [
-     "Jan Švandrlík",
-     "Šimon Puršl"
-    ],
-    "min": 145.6,
-    "pf": 305,
-    "pa": 320,
-    "pm": -15,
-    "poss": 291.0,
-    "pF": 288.0,
-    "pA": 294.0,
-    "ortg": 105.9,
-    "drtg": 108.9,
-    "net": -2.9,
-    "efg": 50.0,
-    "oefg": 55.0
-   },
-   {
-    "players": [
      "Jalen Terence Montgomery",
      "Radovan Kouřil"
     ],
@@ -5489,24 +5668,6 @@
     "net": -3.4,
     "efg": 52.1,
     "oefg": 55.4
-   },
-   {
-    "players": [
-     "Jakub Šiřina",
-     "Jan Švandrlík"
-    ],
-    "min": 140.2,
-    "pf": 304,
-    "pa": 329,
-    "pm": -25,
-    "poss": 287.1,
-    "pF": 285.6,
-    "pA": 288.7,
-    "ortg": 106.5,
-    "drtg": 114.0,
-    "net": -7.5,
-    "efg": 48.6,
-    "oefg": 57.5
    },
    {
     "players": [
@@ -5531,71 +5692,53 @@
      "Jakub Šiřina",
      "Jalen Terence Montgomery"
     ],
-    "min": 129.8,
-    "pf": 262,
-    "pa": 298,
-    "pm": -36,
-    "poss": 256.9,
-    "pF": 252.2,
-    "pA": 261.5,
-    "ortg": 103.9,
-    "drtg": 113.9,
-    "net": -10.1,
-    "efg": 46.1,
-    "oefg": 55.7
+    "min": 134.7,
+    "pf": 265,
+    "pa": 314,
+    "pm": -49,
+    "poss": 267.2,
+    "pF": 262.0,
+    "pA": 272.4,
+    "ortg": 101.1,
+    "drtg": 115.3,
+    "net": -14.1,
+    "efg": 44.7,
+    "oefg": 56.3
    },
    {
     "players": [
      "Elijah Kole Tucker",
      "Jakub Šiřina"
     ],
-    "min": 125.9,
-    "pf": 268,
-    "pa": 293,
-    "pm": -25,
-    "poss": 251.6,
-    "pF": 251.0,
-    "pA": 252.2,
-    "ortg": 106.8,
-    "drtg": 116.2,
-    "net": -9.4,
-    "efg": 49.1,
-    "oefg": 58.4
+    "min": 129.5,
+    "pf": 270,
+    "pa": 304,
+    "pm": -34,
+    "poss": 258.5,
+    "pF": 257.8,
+    "pA": 259.1,
+    "ortg": 104.7,
+    "drtg": 117.3,
+    "net": -12.6,
+    "efg": 48.0,
+    "oefg": 58.9
    },
    {
     "players": [
      "Jakub Slavík",
      "Jalen Terence Montgomery"
     ],
-    "min": 113.4,
-    "pf": 250,
-    "pa": 256,
-    "pm": -6,
-    "poss": 215.7,
-    "pF": 215.6,
-    "pA": 215.8,
-    "ortg": 115.9,
-    "drtg": 118.6,
-    "net": -2.7,
-    "efg": 55.0,
-    "oefg": 57.8
-   },
-   {
-    "players": [
-     "Ethan Maxwell Chargois",
-     "Jan Švandrlík"
-    ],
-    "min": 112.7,
-    "pf": 236,
-    "pa": 254,
-    "pm": -18,
-    "poss": 227.8,
-    "pF": 230.2,
-    "pA": 225.4,
-    "ortg": 102.5,
-    "drtg": 112.7,
-    "net": -10.2,
-    "efg": 46.5,
+    "min": 127.1,
+    "pf": 275,
+    "pa": 290,
+    "pm": -15,
+    "poss": 245.2,
+    "pF": 243.8,
+    "pA": 246.6,
+    "ortg": 112.8,
+    "drtg": 117.6,
+    "net": -4.8,
+    "efg": 54.3,
     "oefg": 57.5
    },
    {
@@ -5603,18 +5746,126 @@
      "Jakub Šiřina",
      "Marek Vyroubal"
     ],
-    "min": 105.0,
-    "pf": 188,
-    "pa": 262,
-    "pm": -74,
-    "poss": 214.5,
-    "pF": 209.2,
+    "min": 124.4,
+    "pf": 232,
+    "pa": 314,
+    "pm": -82,
+    "poss": 251.4,
+    "pF": 246.8,
+    "pA": 256.0,
+    "ortg": 94.0,
+    "drtg": 122.7,
+    "net": -28.7,
+    "efg": 46.4,
+    "oefg": 61.2
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
+     "Jan Švandrlík"
+    ],
+    "min": 117.3,
+    "pf": 243,
+    "pa": 265,
+    "pm": -22,
+    "poss": 235.4,
+    "pF": 237.1,
+    "pA": 233.7,
+    "ortg": 102.5,
+    "drtg": 113.4,
+    "net": -10.9,
+    "efg": 46.1,
+    "oefg": 56.9
+   },
+   {
+    "players": [
+     "Jakub Šiřina",
+     "Šimon Puršl"
+    ],
+    "min": 112.4,
+    "pf": 228,
+    "pa": 277,
+    "pm": -49,
+    "poss": 227.2,
+    "pF": 224.2,
+    "pA": 230.2,
+    "ortg": 101.7,
+    "drtg": 120.4,
+    "net": -18.7,
+    "efg": 48.4,
+    "oefg": 57.6
+   },
+   {
+    "players": [
+     "Jakub Slavík",
+     "Jakub Šiřina"
+    ],
+    "min": 110.8,
+    "pf": 230,
+    "pa": 264,
+    "pm": -34,
+    "poss": 216.8,
+    "pF": 213.7,
     "pA": 219.9,
-    "ortg": 89.9,
-    "drtg": 119.1,
-    "net": -29.3,
-    "efg": 43.3,
-    "oefg": 59.1
+    "ortg": 107.6,
+    "drtg": 120.0,
+    "net": -12.4,
+    "efg": 51.6,
+    "oefg": 58.7
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Jalen Terence Montgomery"
+    ],
+    "min": 106.7,
+    "pf": 230,
+    "pa": 247,
+    "pm": -17,
+    "poss": 213.7,
+    "pF": 209.3,
+    "pA": 218.1,
+    "ortg": 109.9,
+    "drtg": 113.3,
+    "net": -3.4,
+    "efg": 49.2,
+    "oefg": 56.7
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Ethan Maxwell Chargois"
+    ],
+    "min": 104.3,
+    "pf": 225,
+    "pa": 265,
+    "pm": -40,
+    "poss": 218.1,
+    "pF": 215.9,
+    "pA": 220.3,
+    "ortg": 104.2,
+    "drtg": 120.3,
+    "net": -16.1,
+    "efg": 50.0,
+    "oefg": 62.9
+   },
+   {
+    "players": [
+     "Jakub Slavík",
+     "Šimon Puršl"
+    ],
+    "min": 103.7,
+    "pf": 230,
+    "pa": 213,
+    "pm": 17,
+    "poss": 194.9,
+    "pF": 194.6,
+    "pA": 195.2,
+    "ortg": 118.2,
+    "drtg": 109.1,
+    "net": 9.1,
+    "efg": 53.7,
+    "oefg": 53.0
    },
    {
     "players": [
@@ -5636,111 +5887,57 @@
    },
    {
     "players": [
-     "Jakub Slavík",
-     "Jakub Šiřina"
-    ],
-    "min": 96.5,
-    "pf": 201,
-    "pa": 229,
-    "pm": -28,
-    "poss": 189.7,
-    "pF": 186.7,
-    "pA": 192.6,
-    "ortg": 107.6,
-    "drtg": 118.9,
-    "net": -11.3,
-    "efg": 51.2,
-    "oefg": 57.6
-   },
-   {
-    "players": [
-     "Jakub Slavík",
-     "Šimon Puršl"
-    ],
-    "min": 96.1,
-    "pf": 212,
-    "pa": 192,
-    "pm": 20,
-    "poss": 179.3,
-    "pF": 179.8,
-    "pA": 178.8,
-    "ortg": 117.9,
-    "drtg": 107.4,
-    "net": 10.5,
-    "efg": 53.4,
-    "oefg": 52.0
-   },
-   {
-    "players": [
      "Elijah Kole Tucker",
-     "Ethan Maxwell Chargois"
+     "Jakub Slavík"
     ],
-    "min": 94.8,
-    "pf": 209,
-    "pa": 241,
-    "pm": -32,
-    "poss": 196.3,
-    "pF": 195.5,
-    "pA": 197.2,
-    "ortg": 106.9,
-    "drtg": 122.2,
-    "net": -15.3,
-    "efg": 50.9,
-    "oefg": 64.7
+    "min": 101.5,
+    "pf": 222,
+    "pa": 243,
+    "pm": -21,
+    "poss": 207.0,
+    "pF": 204.6,
+    "pA": 209.3,
+    "ortg": 108.5,
+    "drtg": 116.1,
+    "net": -7.6,
+    "efg": 53.8,
+    "oefg": 58.0
    },
    {
     "players": [
      "Elijah Kole Tucker",
      "Jan Švandrlík"
     ],
-    "min": 94.7,
-    "pf": 219,
-    "pa": 210,
-    "pm": 9,
-    "poss": 189.1,
-    "pF": 188.9,
-    "pA": 189.2,
-    "ortg": 115.9,
+    "min": 97.0,
+    "pf": 221,
+    "pa": 217,
+    "pm": 4,
+    "poss": 195.2,
+    "pF": 194.8,
+    "pA": 195.6,
+    "ortg": 113.4,
     "drtg": 111.0,
-    "net": 5.0,
-    "efg": 49.7,
-    "oefg": 55.0
+    "net": 2.5,
+    "efg": 48.3,
+    "oefg": 54.8
    },
    {
     "players": [
-     "Jakub Šiřina",
-     "Šimon Puršl"
+     "Jakub Slavík",
+     "Jan Švandrlík"
     ],
-    "min": 92.7,
-    "pf": 188,
-    "pa": 220,
-    "pm": -32,
-    "poss": 187.5,
-    "pF": 184.1,
-    "pA": 191.0,
-    "ortg": 102.1,
-    "drtg": 115.2,
-    "net": -13.1,
-    "efg": 47.4,
-    "oefg": 55.1
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
-     "Jalen Terence Montgomery"
-    ],
-    "min": 91.9,
-    "pf": 204,
-    "pa": 209,
-    "pm": -5,
-    "poss": 181.1,
-    "pF": 178.2,
-    "pA": 184.1,
-    "ortg": 114.5,
-    "drtg": 113.5,
-    "net": 1.0,
-    "efg": 50.3,
-    "oefg": 57.3
+    "min": 96.5,
+    "pf": 224,
+    "pa": 212,
+    "pm": 12,
+    "poss": 191.3,
+    "pF": 189.2,
+    "pA": 193.4,
+    "ortg": 118.4,
+    "drtg": 109.6,
+    "net": 8.8,
+    "efg": 52.8,
+    "oefg": 55.7
    },
    {
     "players": [
@@ -5762,75 +5959,147 @@
    },
    {
     "players": [
-     "Jakub Slavík",
-     "Jan Švandrlík"
+     "Jan Švandrlík",
+     "Marek Vyroubal"
     ],
-    "min": 89.4,
-    "pf": 206,
-    "pa": 191,
-    "pm": 15,
-    "poss": 176.7,
-    "pF": 175.5,
-    "pA": 178.0,
-    "ortg": 117.4,
-    "drtg": 107.3,
-    "net": 10.1,
-    "efg": 52.4,
-    "oefg": 54.6
+    "min": 87.7,
+    "pf": 193,
+    "pa": 186,
+    "pm": 7,
+    "poss": 177.3,
+    "pF": 176.4,
+    "pA": 178.3,
+    "ortg": 109.4,
+    "drtg": 104.3,
+    "net": 5.1,
+    "efg": 53.0,
+    "oefg": 52.3
    },
    {
     "players": [
-     "Elijah Kole Tucker",
-     "Jakub Slavík"
+     "Filip Zbránek",
+     "Jakub Šiřina"
     ],
-    "min": 89.2,
-    "pf": 198,
-    "pa": 214,
-    "pm": -16,
-    "poss": 180.9,
-    "pF": 179.3,
-    "pA": 182.6,
-    "ortg": 110.4,
-    "drtg": 117.2,
-    "net": -6.8,
-    "efg": 53.9,
-    "oefg": 58.5
+    "min": 85.9,
+    "pf": 162,
+    "pa": 205,
+    "pm": -43,
+    "poss": 170.0,
+    "pF": 169.6,
+    "pA": 170.3,
+    "ortg": 95.5,
+    "drtg": 120.4,
+    "net": -24.8,
+    "efg": 44.6,
+    "oefg": 57.4
    },
    {
     "players": [
      "Filip Zbránek",
      "Jalen Terence Montgomery"
     ],
-    "min": 78.4,
-    "pf": 178,
-    "pa": 146,
-    "pm": 32,
-    "poss": 151.9,
-    "pF": 151.0,
-    "pA": 152.8,
-    "ortg": 117.9,
-    "drtg": 95.5,
-    "net": 22.4,
-    "efg": 56.2,
-    "oefg": 45.1
+    "min": 83.7,
+    "pf": 188,
+    "pa": 160,
+    "pm": 28,
+    "poss": 162.7,
+    "pF": 161.7,
+    "pA": 163.7,
+    "ortg": 116.3,
+    "drtg": 97.8,
+    "net": 18.5,
+    "efg": 55.4,
+    "oefg": 46.5
+   },
+   {
+    "players": [
+     "Filip Zbránek",
+     "Šimon Puršl"
+    ],
+    "min": 82.2,
+    "pf": 175,
+    "pa": 179,
+    "pm": -4,
+    "poss": 162.3,
+    "pF": 162.7,
+    "pA": 162.0,
+    "ortg": 107.6,
+    "drtg": 110.5,
+    "net": -2.9,
+    "efg": 52.5,
+    "oefg": 55.6
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
+     "Jakub Slavík"
+    ],
+    "min": 81.1,
+    "pf": 162,
+    "pa": 205,
+    "pm": -43,
+    "poss": 162.7,
+    "pF": 159.4,
+    "pA": 166.0,
+    "ortg": 101.6,
+    "drtg": 123.5,
+    "net": -21.9,
+    "efg": 50.0,
+    "oefg": 65.5
+   },
+   {
+    "players": [
+     "Marek Vyroubal",
+     "Šimon Puršl"
+    ],
+    "min": 76.9,
+    "pf": 172,
+    "pa": 161,
+    "pm": 11,
+    "poss": 162.4,
+    "pF": 160.9,
+    "pA": 163.8,
+    "ortg": 106.9,
+    "drtg": 98.3,
+    "net": 8.6,
+    "efg": 52.6,
+    "oefg": 48.9
    },
    {
     "players": [
      "Ethan Maxwell Chargois",
      "Šimon Puršl"
     ],
-    "min": 73.5,
-    "pf": 143,
-    "pa": 163,
-    "pm": -20,
-    "poss": 142.9,
-    "pF": 141.8,
-    "pA": 143.9,
-    "ortg": 100.8,
-    "drtg": 113.3,
-    "net": -12.4,
-    "efg": 44.6,
-    "oefg": 53.3
+    "min": 76.9,
+    "pf": 148,
+    "pa": 169,
+    "pm": -21,
+    "poss": 147.4,
+    "pF": 145.8,
+    "pA": 148.9,
+    "ortg": 101.5,
+    "drtg": 113.5,
+    "net": -12.0,
+    "efg": 45.1,
+    "oefg": 52.8
+   },
+   {
+    "players": [
+     "Ethan Maxwell Chargois",
+     "Marek Vyroubal"
+    ],
+    "min": 74.6,
+    "pf": 135,
+    "pa": 180,
+    "pm": -45,
+    "poss": 152.0,
+    "pF": 149.2,
+    "pA": 154.8,
+    "ortg": 90.5,
+    "drtg": 116.3,
+    "net": -25.9,
+    "efg": 44.8,
+    "oefg": 57.6
    },
    {
     "players": [
@@ -5853,60 +6122,6 @@
    {
     "players": [
      "Jan Švandrlík",
-     "Marek Vyroubal"
-    ],
-    "min": 72.2,
-    "pf": 158,
-    "pa": 141,
-    "pm": 17,
-    "poss": 147.6,
-    "pF": 146.0,
-    "pA": 149.1,
-    "ortg": 108.2,
-    "drtg": 94.6,
-    "net": 13.6,
-    "efg": 51.2,
-    "oefg": 47.6
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Šimon Puršl"
-    ],
-    "min": 71.5,
-    "pf": 153,
-    "pa": 146,
-    "pm": 7,
-    "poss": 139.8,
-    "pF": 138.4,
-    "pA": 141.2,
-    "ortg": 110.6,
-    "drtg": 103.4,
-    "net": 7.2,
-    "efg": 52.5,
-    "oefg": 52.1
-   },
-   {
-    "players": [
-     "Ethan Maxwell Chargois",
-     "Marek Vyroubal"
-    ],
-    "min": 70.7,
-    "pf": 126,
-    "pa": 173,
-    "pm": -47,
-    "poss": 144.9,
-    "pF": 141.9,
-    "pA": 147.9,
-    "ortg": 88.8,
-    "drtg": 117.0,
-    "net": -28.2,
-    "efg": 43.4,
-    "oefg": 57.0
-   },
-   {
-    "players": [
-     "Jan Švandrlík",
      "Matěj Svoboda"
     ],
     "min": 70.0,
@@ -5921,24 +6136,6 @@
     "net": -16.5,
     "efg": 50.4,
     "oefg": 55.0
-   },
-   {
-    "players": [
-     "Ethan Maxwell Chargois",
-     "Jakub Slavík"
-    ],
-    "min": 69.0,
-    "pf": 139,
-    "pa": 181,
-    "pm": -42,
-    "poss": 137.4,
-    "pF": 134.6,
-    "pA": 140.2,
-    "ortg": 103.3,
-    "drtg": 129.1,
-    "net": -25.8,
-    "efg": 48.8,
-    "oefg": 67.9
    },
    {
     "players": [
@@ -5960,24 +6157,6 @@
    },
    {
     "players": [
-     "Filip Zbránek",
-     "Jakub Šiřina"
-    ],
-    "min": 67.8,
-    "pf": 129,
-    "pa": 156,
-    "pm": -27,
-    "poss": 133.9,
-    "pF": 131.1,
-    "pA": 136.7,
-    "ortg": 98.4,
-    "drtg": 114.1,
-    "net": -15.7,
-    "efg": 43.6,
-    "oefg": 52.6
-   },
-   {
-    "players": [
      "Ethan Maxwell Chargois",
      "Matěj Svoboda"
     ],
@@ -5996,21 +6175,21 @@
    },
    {
     "players": [
-     "Marek Vyroubal",
-     "Šimon Puršl"
+     "Filip Zbránek",
+     "Marek Vyroubal"
     ],
-    "min": 61.4,
-    "pf": 137,
-    "pa": 116,
-    "pm": 21,
-    "poss": 132.6,
-    "pF": 130.6,
-    "pA": 134.6,
-    "ortg": 104.9,
-    "drtg": 86.2,
-    "net": 18.7,
-    "efg": 50.5,
-    "oefg": 42.2
+    "min": 61.8,
+    "pf": 116,
+    "pa": 138,
+    "pm": -22,
+    "poss": 121.5,
+    "pF": 121.2,
+    "pA": 121.8,
+    "ortg": 95.7,
+    "drtg": 113.3,
+    "net": -17.6,
+    "efg": 46.0,
+    "oefg": 60.2
    },
    {
     "players": [
@@ -6050,6 +6229,60 @@
    },
    {
     "players": [
+     "Filip Zbránek",
+     "Jan Švandrlík"
+    ],
+    "min": 58.1,
+    "pf": 125,
+    "pa": 124,
+    "pm": 1,
+    "poss": 114.9,
+    "pF": 113.8,
+    "pA": 115.9,
+    "ortg": 109.8,
+    "drtg": 107.0,
+    "net": 2.8,
+    "efg": 52.6,
+    "oefg": 52.0
+   },
+   {
+    "players": [
+     "Elijah Kole Tucker",
+     "Kryštof Kavan"
+    ],
+    "min": 57.0,
+    "pf": 125,
+    "pa": 140,
+    "pm": -15,
+    "poss": 121.4,
+    "pF": 119.7,
+    "pA": 123.1,
+    "ortg": 104.4,
+    "drtg": 113.7,
+    "net": -9.3,
+    "efg": 51.0,
+    "oefg": 56.4
+   },
+   {
+    "players": [
+     "Filip Zbránek",
+     "Jakub Slavík"
+    ],
+    "min": 55.7,
+    "pf": 121,
+    "pa": 122,
+    "pm": -1,
+    "poss": 105.9,
+    "pF": 107.2,
+    "pA": 104.7,
+    "ortg": 112.9,
+    "drtg": 116.5,
+    "net": -3.6,
+    "efg": 61.4,
+    "oefg": 54.4
+   },
+   {
+    "players": [
      "Elijah Kole Tucker",
      "Radovan Kouřil"
     ],
@@ -6086,75 +6319,39 @@
    },
    {
     "players": [
-     "Filip Zbránek",
+     "Jakub Slavík",
      "Marek Vyroubal"
     ],
-    "min": 48.6,
-    "pf": 89,
-    "pa": 102,
-    "pm": -13,
-    "poss": 96.8,
-    "pF": 95.4,
-    "pA": 98.1,
-    "ortg": 93.3,
-    "drtg": 104.0,
-    "net": -10.7,
-    "efg": 41.9,
-    "oefg": 55.3
+    "min": 49.5,
+    "pf": 112,
+    "pa": 101,
+    "pm": 11,
+    "poss": 99.8,
+    "pF": 98.1,
+    "pA": 101.6,
+    "ortg": 114.1,
+    "drtg": 99.4,
+    "net": 14.7,
+    "efg": 56.9,
+    "oefg": 51.9
    },
    {
     "players": [
-     "Filip Zbránek",
-     "Jakub Slavík"
-    ],
-    "min": 47.2,
-    "pf": 102,
-    "pa": 103,
-    "pm": -1,
-    "poss": 90.0,
-    "pF": 91.1,
-    "pA": 89.0,
-    "ortg": 112.0,
-    "drtg": 115.8,
-    "net": -3.8,
-    "efg": 60.3,
-    "oefg": 52.5
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Jan Švandrlík"
-    ],
-    "min": 46.7,
-    "pf": 103,
-    "pa": 89,
-    "pm": 14,
-    "poss": 90.3,
-    "pF": 87.5,
-    "pA": 93.1,
-    "ortg": 117.7,
-    "drtg": 95.6,
-    "net": 22.1,
-    "efg": 53.9,
-    "oefg": 44.9
-   },
-   {
-    "players": [
-     "Elijah Kole Tucker",
+     "Ethan Maxwell Chargois",
      "Kryštof Kavan"
     ],
-    "min": 45.6,
-    "pf": 101,
-    "pa": 111,
-    "pm": -10,
-    "poss": 95.3,
-    "pF": 95.4,
+    "min": 46.9,
+    "pf": 106,
+    "pa": 114,
+    "pm": -8,
+    "poss": 94.9,
+    "pF": 94.6,
     "pA": 95.1,
-    "ortg": 105.9,
-    "drtg": 116.7,
-    "net": -10.8,
-    "efg": 50.6,
-    "oefg": 58.8
+    "ortg": 112.1,
+    "drtg": 119.8,
+    "net": -7.8,
+    "efg": 56.0,
+    "oefg": 55.3
    },
    {
     "players": [
@@ -6173,6 +6370,24 @@
     "net": -14.1,
     "efg": 43.7,
     "oefg": 49.4
+   },
+   {
+    "players": [
+     "Jan Švandrlík",
+     "Kryštof Kavan"
+    ],
+    "min": 43.4,
+    "pf": 85,
+    "pa": 111,
+    "pm": -26,
+    "poss": 91.7,
+    "pF": 90.0,
+    "pA": 93.5,
+    "ortg": 94.4,
+    "drtg": 118.7,
+    "net": -24.3,
+    "efg": 42.7,
+    "oefg": 56.9
    },
    {
     "players": [
@@ -6231,38 +6446,20 @@
    {
     "players": [
      "Jakub Slavík",
-     "Marek Vyroubal"
-    ],
-    "min": 39.4,
-    "pf": 86,
-    "pa": 78,
-    "pm": 8,
-    "poss": 80.6,
-    "pF": 78.9,
-    "pA": 82.2,
-    "ortg": 109.0,
-    "drtg": 94.8,
-    "net": 14.1,
-    "efg": 53.5,
-    "oefg": 48.5
-   },
-   {
-    "players": [
-     "Jan Švandrlík",
      "Kryštof Kavan"
     ],
-    "min": 37.3,
-    "pf": 74,
-    "pa": 96,
-    "pm": -22,
-    "poss": 79.2,
-    "pF": 77.2,
-    "pA": 81.2,
-    "ortg": 95.8,
-    "drtg": 118.3,
-    "net": -22.5,
-    "efg": 43.7,
-    "oefg": 58.0
+    "min": 36.9,
+    "pf": 83,
+    "pa": 81,
+    "pm": 2,
+    "poss": 78.5,
+    "pF": 77.9,
+    "pA": 79.0,
+    "ortg": 106.6,
+    "drtg": 102.5,
+    "net": 4.1,
+    "efg": 52.3,
+    "oefg": 51.5
    },
    {
     "players": [
@@ -6284,21 +6481,21 @@
    },
    {
     "players": [
-     "Ethan Maxwell Chargois",
-     "Kryštof Kavan"
+     "Elijah Kole Tucker",
+     "Filip Zbránek"
     ],
     "min": 34.5,
-    "pf": 85,
-    "pa": 84,
-    "pm": 1,
-    "poss": 69.6,
-    "pF": 71.2,
-    "pA": 68.0,
-    "ortg": 119.4,
-    "drtg": 123.5,
-    "net": -4.1,
-    "efg": 59.6,
-    "oefg": 58.2
+    "pf": 71,
+    "pa": 67,
+    "pm": 4,
+    "poss": 63.9,
+    "pF": 64.2,
+    "pA": 63.7,
+    "ortg": 110.6,
+    "drtg": 105.2,
+    "net": 5.4,
+    "efg": 50.0,
+    "oefg": 48.1
    },
    {
     "players": [
@@ -6320,93 +6517,75 @@
    },
    {
     "players": [
-     "Elijah Kole Tucker",
-     "Filip Zbránek"
+     "Jalen Terence Montgomery",
+     "Kryštof Kavan"
     ],
-    "min": 29.2,
-    "pf": 61,
-    "pa": 53,
-    "pm": 8,
-    "poss": 53.1,
-    "pF": 53.4,
-    "pA": 52.8,
-    "ortg": 114.1,
-    "drtg": 100.4,
-    "net": 13.8,
-    "efg": 51.1,
-    "oefg": 44.3
+    "min": 32.4,
+    "pf": 86,
+    "pa": 76,
+    "pm": 10,
+    "poss": 69.2,
+    "pF": 66.4,
+    "pA": 71.9,
+    "ortg": 129.4,
+    "drtg": 105.7,
+    "net": 23.8,
+    "efg": 66.1,
+    "oefg": 54.4
    },
    {
     "players": [
      "Jakub Šiřina",
      "Kryštof Kavan"
     ],
-    "min": 28.9,
-    "pf": 66,
-    "pa": 75,
-    "pm": -9,
-    "poss": 58.0,
-    "pF": 59.2,
-    "pA": 56.8,
-    "ortg": 111.4,
-    "drtg": 132.0,
-    "net": -20.6,
-    "efg": 50.0,
-    "oefg": 59.0
-   },
-   {
-    "players": [
-     "Jakub Slavík",
-     "Kryštof Kavan"
-    ],
-    "min": 27.4,
-    "pf": 61,
-    "pa": 59,
-    "pm": 2,
-    "poss": 56.9,
-    "pF": 57.5,
-    "pA": 56.3,
-    "ortg": 106.1,
-    "drtg": 104.8,
-    "net": 1.3,
-    "efg": 49.0,
-    "oefg": 52.0
+    "min": 31.9,
+    "pf": 70,
+    "pa": 84,
+    "pm": -14,
+    "poss": 64.9,
+    "pF": 66.1,
+    "pA": 63.7,
+    "ortg": 105.9,
+    "drtg": 131.9,
+    "net": -26.0,
+    "efg": 48.3,
+    "oefg": 57.9
    },
    {
     "players": [
      "Ethan Maxwell Chargois",
      "Filip Zbránek"
     ],
-    "min": 25.3,
-    "pf": 37,
-    "pa": 61,
-    "pm": -24,
-    "poss": 50.5,
-    "pF": 48.7,
-    "pA": 52.4,
-    "ortg": 75.9,
-    "drtg": 116.5,
-    "net": -40.6,
-    "efg": 39.7,
-    "oefg": 55.4
+    "min": 29.2,
+    "pf": 46,
+    "pa": 68,
+    "pm": -22,
+    "poss": 57.6,
+    "pF": 56.0,
+    "pA": 59.2,
+    "ortg": 82.1,
+    "drtg": 114.8,
+    "net": -32.7,
+    "efg": 44.2,
+    "oefg": 57.0
    },
    {
     "players": [
      "Kryštof Kavan",
      "Šimon Puršl"
     ],
-    "min": 23.6,
-    "pf": 56,
-    "pa": 49,
-    "pm": 7,
-    "poss": 46.1,
-    "pF": 46.8,
-    "pA": 45.4,
-    "ortg": 119.6,
-    "drtg": 107.9,
-    "net": 11.6,
-    "efg": 52.1,
-    "oefg": 56.4
+    "min": 28.0,
+    "pf": 65,
+    "pa": 59,
+    "pm": 6,
+    "poss": 54.6,
+    "pF": 55.7,
+    "pA": 53.4,
+    "ortg": 116.7,
+    "drtg": 110.5,
+    "net": 6.2,
+    "efg": 51.8,
+    "oefg": 56.2
    },
    {
     "players": [
@@ -6500,24 +6679,6 @@
    },
    {
     "players": [
-     "Jalen Terence Montgomery",
-     "Kryštof Kavan"
-    ],
-    "min": 19.5,
-    "pf": 57,
-    "pa": 44,
-    "pm": 13,
-    "poss": 41.1,
-    "pF": 40.2,
-    "pA": 42.0,
-    "ortg": 141.9,
-    "drtg": 104.9,
-    "net": 37.1,
-    "efg": 70.8,
-    "oefg": 57.4
-   },
-   {
-    "players": [
      "David Motyčka",
      "Štěpán Pavelek"
     ],
@@ -6587,6 +6748,24 @@
     "net": -1.1,
     "efg": 50.0,
     "oefg": 53.7
+   },
+   {
+    "players": [
+     "Filip Zbránek",
+     "Kryštof Kavan"
+    ],
+    "min": 15.5,
+    "pf": 46,
+    "pa": 43,
+    "pm": 3,
+    "poss": 34.1,
+    "pF": 33.8,
+    "pA": 34.3,
+    "ortg": 135.9,
+    "drtg": 125.4,
+    "net": 10.5,
+    "efg": 70.0,
+    "oefg": 72.9
    },
    {
     "players": [
@@ -6731,24 +6910,6 @@
     "net": -18.4,
     "efg": 45.0,
     "oefg": 54.5
-   },
-   {
-    "players": [
-     "Filip Zbránek",
-     "Kryštof Kavan"
-    ],
-    "min": 12.2,
-    "pf": 34,
-    "pa": 34,
-    "pm": 0,
-    "poss": 24.7,
-    "pF": 24.1,
-    "pA": 25.4,
-    "ortg": 141.2,
-    "drtg": 133.9,
-    "net": 7.3,
-    "efg": 69.6,
-    "oefg": 77.8
    },
    {
     "players": [
@@ -7559,6 +7720,12 @@
   },
   {
    "passer": "Jakub Šiřina",
+   "scorer": "Šimon Puršl",
+   "ast": 6,
+   "pts": 12
+  },
+  {
+   "passer": "Jakub Šiřina",
    "scorer": "Elijah Kole Tucker",
    "ast": 6,
    "pts": 12
@@ -7566,6 +7733,12 @@
   {
    "passer": "Jalen Terence Montgomery",
    "scorer": "Filip Zbránek",
+   "ast": 5,
+   "pts": 15
+  },
+  {
+   "passer": "Jakub Šiřina",
+   "scorer": "Jan Švandrlík",
    "ast": 5,
    "pts": 15
   },
@@ -7582,16 +7755,16 @@
    "pts": 14
   },
   {
-   "passer": "Jakub Šiřina",
+   "passer": "Ethan Maxwell Chargois",
    "scorer": "Šimon Puršl",
    "ast": 5,
    "pts": 10
   },
   {
-   "passer": "Ethan Maxwell Chargois",
-   "scorer": "Šimon Puršl",
-   "ast": 5,
-   "pts": 10
+   "passer": "Marek Vyroubal",
+   "scorer": "Jan Švandrlík",
+   "ast": 4,
+   "pts": 12
   },
   {
    "passer": "Radovan Kouřil",
@@ -7628,18 +7801,6 @@
    "scorer": "Elijah Kole Tucker",
    "ast": 4,
    "pts": 8
-  },
-  {
-   "passer": "Jakub Šiřina",
-   "scorer": "Jakub Slavík",
-   "ast": 4,
-   "pts": 8
-  },
-  {
-   "passer": "Elijah Kole Tucker",
-   "scorer": "Ethan Maxwell Chargois",
-   "ast": 4,
-   "pts": 7
   }
  ],
  "log": [
@@ -8966,6 +9127,108 @@
     "last5": [
      17,
      11
+    ]
+   }
+  },
+  {
+   "fibaId": 2952391,
+   "nblId": 544648,
+   "date": "2026-12-02",
+   "round": "18. kolo",
+   "venue": "away",
+   "opponent": "Sršni Photomate Písek",
+   "opponentSlug": "pisek",
+   "opponentLabel": "Písek",
+   "score": [
+    80,
+    105
+   ],
+   "result": "L",
+   "ot": false,
+   "ortg": 99.3,
+   "drtg": 128.0,
+   "net": -28.7,
+   "pace": 81.3,
+   "efg": 52.4,
+   "tov": 18.8,
+   "orb": 25.0,
+   "ftr": 22.2,
+   "topScorer": "Jan Švandrlík",
+   "oppEfg": 62.8,
+   "oppOrb": 23.7,
+   "tp": [
+    12,
+    36
+   ],
+   "ft": [
+    14,
+    24
+   ],
+   "second": [
+    8,
+    15
+   ],
+   "bench": [
+    34,
+    54
+   ],
+   "paint": [
+    30,
+    42
+   ],
+   "leading": [
+    0.0,
+    39.1
+   ],
+   "leadChanges": 0,
+   "maxLead": [
+    0,
+    32
+   ],
+   "maxRun": [
+    7,
+    9
+   ],
+   "astFg": [
+    [
+     12,
+     27
+    ],
+    [
+     28,
+     39
+    ]
+   ],
+   "quarters": [
+    [
+     13,
+     24
+    ],
+    [
+     21,
+     29
+    ],
+    [
+     26,
+     30
+    ],
+    [
+     20,
+     22
+    ]
+   ],
+   "segments": {
+    "first3": [
+     24,
+     32
+    ],
+    "last3": [
+     29,
+     21
+    ],
+    "last5": [
+     12,
+     9
     ]
    }
   }
@@ -15334,6 +15597,447 @@
     1,
     1,
     6
+   ],
+   [
+    28.7,
+    21.4,
+    0,
+    1,
+    5
+   ],
+   [
+    25.9,
+    80.9,
+    0,
+    1,
+    8
+   ],
+   [
+    5.2,
+    96.4,
+    0,
+    1,
+    4
+   ],
+   [
+    27.6,
+    88.0,
+    0,
+    1,
+    6
+   ],
+   [
+    12.7,
+    60.9,
+    0,
+    0,
+    7
+   ],
+   [
+    27.2,
+    20.0,
+    1,
+    1,
+    5
+   ],
+   [
+    5.0,
+    49.3,
+    1,
+    0,
+    7
+   ],
+   [
+    24.4,
+    86.8,
+    0,
+    1,
+    6
+   ],
+   [
+    4.6,
+    49.6,
+    1,
+    0,
+    7
+   ],
+   [
+    3.3,
+    97.9,
+    0,
+    1,
+    5
+   ],
+   [
+    8.4,
+    62.3,
+    0,
+    0,
+    13
+   ],
+   [
+    15.0,
+    47.6,
+    0,
+    0,
+    13
+   ],
+   [
+    16.2,
+    40.8,
+    0,
+    0,
+    1
+   ],
+   [
+    12.2,
+    97.0,
+    0,
+    1,
+    0
+   ],
+   [
+    30.1,
+    29.3,
+    0,
+    1,
+    13
+   ],
+   [
+    5.0,
+    62.0,
+    1,
+    0,
+    13
+   ],
+   [
+    12.4,
+    96.2,
+    0,
+    1,
+    3
+   ],
+   [
+    24.7,
+    10.6,
+    1,
+    1,
+    0
+   ],
+   [
+    13.6,
+    58.6,
+    1,
+    0,
+    3
+   ],
+   [
+    9.7,
+    43.7,
+    1,
+    0,
+    1
+   ],
+   [
+    10.3,
+    36.0,
+    0,
+    0,
+    1
+   ],
+   [
+    10.2,
+    46.8,
+    1,
+    0,
+    0
+   ],
+   [
+    8.0,
+    38.3,
+    0,
+    0,
+    13
+   ],
+   [
+    26.5,
+    79.2,
+    0,
+    1,
+    0
+   ],
+   [
+    18.3,
+    6.4,
+    0,
+    1,
+    6
+   ],
+   [
+    35.0,
+    24.8,
+    1,
+    1,
+    5
+   ],
+   [
+    8.9,
+    45.9,
+    0,
+    0,
+    7
+   ],
+   [
+    27.3,
+    9.8,
+    0,
+    1,
+    5
+   ],
+   [
+    7.1,
+    96.4,
+    0,
+    1,
+    6
+   ],
+   [
+    31.8,
+    36.6,
+    1,
+    1,
+    8
+   ],
+   [
+    7.4,
+    59.8,
+    1,
+    0,
+    4
+   ],
+   [
+    26.4,
+    85.4,
+    1,
+    1,
+    5
+   ],
+   [
+    8.1,
+    57.5,
+    1,
+    0,
+    4
+   ],
+   [
+    28.7,
+    19.9,
+    0,
+    1,
+    13
+   ],
+   [
+    7.1,
+    51.2,
+    1,
+    0,
+    13
+   ],
+   [
+    10.8,
+    51.2,
+    1,
+    0,
+    7
+   ],
+   [
+    33.4,
+    37.4,
+    1,
+    1,
+    7
+   ],
+   [
+    31.8,
+    31.2,
+    0,
+    1,
+    4
+   ],
+   [
+    34.3,
+    62.2,
+    1,
+    1,
+    6
+   ],
+   [
+    29.0,
+    77.8,
+    1,
+    1,
+    5
+   ],
+   [
+    25.3,
+    11.2,
+    0,
+    1,
+    13
+   ],
+   [
+    18.7,
+    3.8,
+    0,
+    1,
+    6
+   ],
+   [
+    15.6,
+    44.8,
+    0,
+    0,
+    1
+   ],
+   [
+    29.3,
+    21.1,
+    0,
+    1,
+    8
+   ],
+   [
+    35.6,
+    47.0,
+    0,
+    1,
+    0
+   ],
+   [
+    8.8,
+    44.8,
+    1,
+    0,
+    1
+   ],
+   [
+    8.1,
+    46.7,
+    1,
+    0,
+    0
+   ],
+   [
+    20.0,
+    8.3,
+    1,
+    1,
+    8
+   ],
+   [
+    7.1,
+    78.9,
+    0,
+    0,
+    1
+   ],
+   [
+    9.8,
+    54.9,
+    0,
+    0,
+    0
+   ],
+   [
+    13.4,
+    39.7,
+    0,
+    0,
+    3
+   ],
+   [
+    31.2,
+    70.2,
+    0,
+    1,
+    12
+   ],
+   [
+    14.2,
+    42.5,
+    1,
+    0,
+    3
+   ],
+   [
+    28.1,
+    14.8,
+    1,
+    1,
+    5
+   ],
+   [
+    29.5,
+    20.8,
+    0,
+    1,
+    6
+   ],
+   [
+    31.5,
+    69.9,
+    0,
+    1,
+    5
+   ],
+   [
+    29.7,
+    24.7,
+    0,
+    1,
+    6
+   ],
+   [
+    9.8,
+    51.8,
+    0,
+    0,
+    12
+   ],
+   [
+    8.3,
+    3.0,
+    1,
+    1,
+    8
+   ],
+   [
+    38.8,
+    50.7,
+    0,
+    1,
+    4
+   ],
+   [
+    11.4,
+    43.1,
+    1,
+    0,
+    3
+   ],
+   [
+    26.8,
+    17.4,
+    1,
+    1,
+    6
+   ],
+   [
+    3.0,
+    58.3,
+    1,
+    0,
+    13
    ]
   ]
  },
@@ -15342,78 +16046,78 @@
    "name": "Šimon Puršl",
    "bands": [
     8,
-    26,
-    42,
-    27,
-    31
+    28,
+    44,
+    31,
+    35
    ],
-   "pts": 134
+   "pts": 146
   },
   {
    "name": "Jalen Terence Montgomery",
    "bands": [
-    23,
-    42,
-    32,
+    26,
+    44,
+    35,
     16,
     19
    ],
-   "pts": 132
+   "pts": 140
   },
   {
    "name": "Elijah Kole Tucker",
    "bands": [
     15,
-    14,
+    15,
+    35,
     31,
-    27,
     24
    ],
-   "pts": 111
+   "pts": 120
   },
   {
    "name": "Ethan Maxwell Chargois",
    "bands": [
     18,
-    14,
-    23,
-    28,
-    20
+    15,
+    25,
+    30,
+    23
    ],
-   "pts": 103
-  },
-  {
-   "name": "Jakub Slavík",
-   "bands": [
-    18,
-    13,
-    29,
-    20,
-    10
-   ],
-   "pts": 92
+   "pts": 111
   },
   {
    "name": "Jan Švandrlík",
    "bands": [
-    7,
+    10,
     28,
-    34,
-    16,
-    6
+    37,
+    22,
+    9
    ],
-   "pts": 91
+   "pts": 106
+  },
+  {
+   "name": "Jakub Slavík",
+   "bands": [
+    19,
+    13,
+    29,
+    20,
+    18
+   ],
+   "pts": 101
   },
   {
    "name": "Jakub Šiřina",
    "bands": [
     16,
     21,
-    15,
+    18,
     21,
-    13
+    16
    ],
-   "pts": 86
+   "pts": 92
   },
   {
    "name": "Matěj Svoboda",
@@ -15427,6 +16131,17 @@
    "pts": 76
   },
   {
+   "name": "Filip Zbránek",
+   "bands": [
+    2,
+    17,
+    19,
+    7,
+    15
+   ],
+   "pts": 60
+  },
+  {
    "name": "Radovan Kouřil",
    "bands": [
     8,
@@ -15438,26 +16153,15 @@
    "pts": 52
   },
   {
-   "name": "Filip Zbránek",
-   "bands": [
-    2,
-    14,
-    19,
-    4,
-    12
-   ],
-   "pts": 51
-  },
-  {
    "name": "Marek Vyroubal",
    "bands": [
     4,
     8,
-    14,
-    8,
+    16,
+    10,
     6
    ],
-   "pts": 40
+   "pts": 44
   },
   {
    "name": "Kryštof Kavan",
@@ -15594,42 +16298,42 @@
  ],
  "segments": {
   "first3": [
-   285,
-   312
+   309,
+   344
   ],
   "last3": [
-   338,
-   376
+   367,
+   397
   ],
   "last5": [
-   132,
-   133
+   144,
+   142
   ]
  },
  "ranks": {
   "ppg": 9,
-  "oppg": 9,
+  "oppg": 10,
   "diff": 9,
   "ortg": 9,
   "drtg": 9,
   "net": 9,
   "pace": 6,
-  "efg": 9,
+  "efg": 8,
   "ts": 9,
   "tov": 3,
-  "orb": 4,
+  "orb": 5,
   "drb": 7,
-  "ftr": 11,
+  "ftr": 10,
   "three_par": 6,
   "three": 8,
   "two": 7,
   "ft": 12,
-  "ast_pct": 1,
+  "ast_pct": 3,
   "ast_to": 2,
   "stl_pct": 4,
-  "blk_pct": 8,
-  "opp_efg": 10,
-  "opp_tov": 5,
+  "blk_pct": 9,
+  "opp_efg": 11,
+  "opp_tov": 7,
   "opp_ftr": 4,
   "opp_three": 7,
   "of": 12
@@ -15640,21 +16344,21 @@
   "name": "BK Opava",
   "label": "Opava",
   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/1d1218c08ef7c36394cde630381d58f5S1.png",
-  "gp": 13,
+  "gp": 14,
   "w": 4,
-  "l": 9,
-  "pct": 0.308,
-  "pf": 1075,
-  "pa": 1161,
-  "diff": -86,
-  "ppg": 82.7,
-  "oppg": 89.3,
+  "l": 10,
+  "pct": 0.286,
+  "pf": 1155,
+  "pa": 1266,
+  "diff": -111,
+  "ppg": 82.5,
+  "oppg": 90.4,
   "home": "3-4",
-  "away": "1-5",
+  "away": "1-6",
   "close": "0-2",
   "ot": 0,
-  "streak": "L3",
-  "last5": "LWLLL"
+  "streak": "L4",
+  "last5": "WLLLL"
  },
  "players": [
   {
@@ -16035,103 +16739,103 @@
    "teamLabel": "Opava",
    "shirt": "20",
    "pos": "",
-   "gp": 11,
-   "gs": 8,
-   "min": 224.1,
+   "gp": 12,
+   "gs": 9,
+   "min": 245.4,
    "totals": {
-    "pts": 134,
-    "fgm": 62,
-    "fga": 96,
-    "tpm": 2,
-    "tpa": 3,
-    "twopm": 60,
-    "twopa": 93,
-    "ftm": 8,
-    "fta": 19,
-    "oreb": 25,
-    "dreb": 41,
-    "reb": 66,
+    "pts": 146,
+    "fgm": 66,
+    "fga": 102,
+    "tpm": 3,
+    "tpa": 4,
+    "twopm": 63,
+    "twopa": 98,
+    "ftm": 11,
+    "fta": 23,
+    "oreb": 27,
+    "dreb": 51,
+    "reb": 78,
     "ast": 20,
-    "to": 18,
+    "to": 20,
     "stl": 6,
     "blk": 4,
     "blkr": 6,
-    "pf": 31,
-    "foulon": 29,
-    "pm": -9,
-    "paint": 120,
-    "fast": 11,
-    "second": 34
+    "pf": 34,
+    "foulon": 35,
+    "pm": -24,
+    "paint": 126,
+    "fast": 13,
+    "second": 36
    },
    "perGame": {
     "pts": 12.2,
-    "fgm": 5.6,
-    "fga": 8.7,
+    "fgm": 5.5,
+    "fga": 8.5,
     "tpm": 0.2,
     "tpa": 0.3,
-    "twopm": 5.5,
-    "twopa": 8.5,
-    "ftm": 0.7,
-    "fta": 1.7,
-    "oreb": 2.3,
-    "dreb": 3.7,
-    "reb": 6.0,
-    "ast": 1.8,
-    "to": 1.6,
+    "twopm": 5.2,
+    "twopa": 8.2,
+    "ftm": 0.9,
+    "fta": 1.9,
+    "oreb": 2.2,
+    "dreb": 4.2,
+    "reb": 6.5,
+    "ast": 1.7,
+    "to": 1.7,
     "stl": 0.5,
-    "blk": 0.4,
+    "blk": 0.3,
     "blkr": 0.5,
     "pf": 2.8,
-    "foulon": 2.6,
-    "pm": -0.8,
-    "paint": 10.9,
-    "fast": 1.0,
-    "second": 3.1,
+    "foulon": 2.9,
+    "pm": -2.0,
+    "paint": 10.5,
+    "fast": 1.1,
+    "second": 3.0,
     "min": 20.4,
-    "eff": 15.2,
-    "gmsc": 9.9
+    "eff": 15.5,
+    "gmsc": 10.0
    },
    "per40": {
-    "pts": 23.9,
-    "reb": 11.8,
-    "ast": 3.6,
-    "stl": 1.1,
+    "pts": 23.8,
+    "reb": 12.7,
+    "ast": 3.3,
+    "stl": 1.0,
     "blk": 0.7,
-    "to": 3.2
+    "to": 3.3
    },
-   "ts": 64.2,
-   "efg": 65.6,
-   "fg": 64.6,
-   "two": 64.5,
-   "three": 66.7,
-   "ft": 42.1,
-   "usg": 23.4,
-   "astTo": 1.11,
-   "pm": -9,
-   "pm40": -1.6,
+   "ts": 65.1,
+   "efg": 66.2,
+   "fg": 64.7,
+   "two": 64.3,
+   "three": 75.0,
+   "ft": 47.8,
+   "usg": 23.1,
+   "astTo": 1.0,
+   "pm": -24,
+   "pm40": -3.9,
    "on": {
-    "min": 224.0,
-    "pf": 470,
-    "pa": 479,
-    "ortg": 107.2,
-    "drtg": 107.8,
-    "net": -0.6
+    "min": 245.3,
+    "pf": 515,
+    "pa": 539,
+    "ortg": 107.1,
+    "drtg": 111.0,
+    "net": -3.8
    },
    "off": {
-    "min": 216.0,
-    "ortg": 104.0,
-    "drtg": 119.7,
-    "net": -15.7
+    "min": 234.7,
+    "ortg": 102.9,
+    "drtg": 118.9,
+    "net": -16.0
    },
-   "onOff": 15.1,
-   "dd": 1,
+   "onOff": 12.2,
+   "dd": 2,
    "td": 0,
    "high": 23,
    "zones": {
     "paint": {
-     "m": 60,
-     "a": 92,
-     "pct": 65.2
+     "m": 63,
+     "a": 97,
+     "pct": 64.9
     },
     "mid": {
      "m": 0,
@@ -16144,9 +16848,9 @@
      "pct": 100.0
     },
     "above3": {
-     "m": 1,
-     "a": 2,
-     "pct": 50.0
+     "m": 2,
+     "a": 3,
+     "pct": 66.7
     }
    },
    "log": [
@@ -16369,6 +17073,171 @@
      "pm": -17,
      "eff": 13,
      "ts": 87.2
+    },
+    {
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
+     "venue": "away",
+     "result": "L",
+     "min": 21.3,
+     "pts": 12,
+     "reb": 12,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "fg": "4/6",
+     "tp": "1/1",
+     "ft": "3/4",
+     "pm": -15,
+     "eff": 19,
+     "ts": 77.3
+    }
+   ]
+  },
+  {
+   "id": "opava/jiri-stepanek",
+   "name": "Jiří Štěpánek",
+   "team": "opava",
+   "teamName": "BK Opava \"B\"",
+   "teamLabel": "Opava",
+   "shirt": "20",
+   "pos": "",
+   "gp": 1,
+   "gs": 0,
+   "min": 19.4,
+   "totals": {
+    "pts": 12,
+    "fgm": 5,
+    "fga": 7,
+    "tpm": 2,
+    "tpa": 4,
+    "twopm": 3,
+    "twopa": 3,
+    "ftm": 0,
+    "fta": 0,
+    "oreb": 1,
+    "dreb": 3,
+    "reb": 4,
+    "ast": 1,
+    "to": 1,
+    "stl": 1,
+    "blk": 1,
+    "blkr": 0,
+    "pf": 2,
+    "foulon": 1,
+    "pm": -4,
+    "paint": 6,
+    "fast": 2,
+    "second": 5
+   },
+   "perGame": {
+    "pts": 12.0,
+    "fgm": 5.0,
+    "fga": 7.0,
+    "tpm": 2.0,
+    "tpa": 4.0,
+    "twopm": 3.0,
+    "twopa": 3.0,
+    "ftm": 0.0,
+    "fta": 0.0,
+    "oreb": 1.0,
+    "dreb": 3.0,
+    "reb": 4.0,
+    "ast": 1.0,
+    "to": 1.0,
+    "stl": 1.0,
+    "blk": 1.0,
+    "blkr": 0.0,
+    "pf": 2.0,
+    "foulon": 1.0,
+    "pm": -4.0,
+    "paint": 6.0,
+    "fast": 2.0,
+    "second": 5.0,
+    "min": 19.4,
+    "eff": 16.0,
+    "gmsc": 11.3
+   },
+   "per40": {
+    "pts": 24.7,
+    "reb": 8.2,
+    "ast": 2.1,
+    "stl": 2.1,
+    "blk": 2.1,
+    "to": 2.1
+   },
+   "ts": 85.7,
+   "efg": 85.7,
+   "fg": 71.4,
+   "two": 100.0,
+   "three": 50.0,
+   "ft": null,
+   "usg": 17.8,
+   "astTo": 1.0,
+   "pm": -4,
+   "pm40": -8.2,
+   "on": {
+    "min": 19.4,
+    "pf": 40,
+    "pa": 44,
+    "ortg": 103.3,
+    "drtg": 115.5,
+    "net": -12.2
+   },
+   "off": {
+    "min": 20.6,
+    "ortg": 84.5,
+    "drtg": 82.6,
+    "net": 1.9
+   },
+   "onOff": -14.1,
+   "dd": 0,
+   "td": 0,
+   "high": 12,
+   "zones": {
+    "paint": {
+     "m": 3,
+     "a": 3,
+     "pct": 100.0
+    },
+    "mid": {
+     "m": 0,
+     "a": 0,
+     "pct": null
+    },
+    "corner3": {
+     "m": 0,
+     "a": 0,
+     "pct": null
+    },
+    "above3": {
+     "m": 2,
+     "a": 4,
+     "pct": 50.0
+    }
+   },
+   "log": [
+    {
+     "fibaId": 2954537,
+     "date": "2026-11-14",
+     "opponent": "Ostrava",
+     "venue": "away",
+     "result": "L",
+     "min": 19.4,
+     "pts": 12,
+     "reb": 4,
+     "ast": 1,
+     "stl": 1,
+     "blk": 1,
+     "to": 1,
+     "fg": "5/7",
+     "tp": "2/4",
+     "ft": "0/0",
+     "pm": -4,
+     "eff": 16,
+     "ts": 85.7
     }
    ]
   },
@@ -16380,103 +17249,103 @@
    "teamLabel": "Opava",
    "shirt": "0",
    "pos": "",
-   "gp": 11,
+   "gp": 12,
    "gs": 11,
-   "min": 292.1,
+   "min": 309.9,
    "totals": {
-    "pts": 132,
-    "fgm": 45,
-    "fga": 120,
-    "tpm": 17,
-    "tpa": 52,
-    "twopm": 28,
-    "twopa": 68,
-    "ftm": 25,
-    "fta": 36,
-    "oreb": 8,
-    "dreb": 32,
-    "reb": 40,
+    "pts": 140,
+    "fgm": 48,
+    "fga": 127,
+    "tpm": 18,
+    "tpa": 56,
+    "twopm": 30,
+    "twopa": 71,
+    "ftm": 26,
+    "fta": 38,
+    "oreb": 9,
+    "dreb": 36,
+    "reb": 45,
     "ast": 37,
     "to": 9,
     "stl": 12,
     "blk": 1,
     "blkr": 5,
-    "pf": 28,
-    "foulon": 37,
-    "pm": -28,
-    "paint": 42,
-    "fast": 25,
+    "pf": 29,
+    "foulon": 38,
+    "pm": -42,
+    "paint": 46,
+    "fast": 28,
     "second": 25
    },
    "perGame": {
-    "pts": 12.0,
-    "fgm": 4.1,
-    "fga": 10.9,
+    "pts": 11.7,
+    "fgm": 4.0,
+    "fga": 10.6,
     "tpm": 1.5,
     "tpa": 4.7,
     "twopm": 2.5,
-    "twopa": 6.2,
-    "ftm": 2.3,
-    "fta": 3.3,
-    "oreb": 0.7,
-    "dreb": 2.9,
-    "reb": 3.6,
-    "ast": 3.4,
+    "twopa": 5.9,
+    "ftm": 2.2,
+    "fta": 3.2,
+    "oreb": 0.8,
+    "dreb": 3.0,
+    "reb": 3.8,
+    "ast": 3.1,
     "to": 0.8,
-    "stl": 1.1,
+    "stl": 1.0,
     "blk": 0.1,
-    "blkr": 0.5,
-    "pf": 2.5,
-    "foulon": 3.4,
-    "pm": -2.5,
+    "blkr": 0.4,
+    "pf": 2.4,
+    "foulon": 3.2,
+    "pm": -3.5,
     "paint": 3.8,
     "fast": 2.3,
-    "second": 2.3,
-    "min": 26.6,
-    "eff": 11.5,
-    "gmsc": 8.7
+    "second": 2.1,
+    "min": 25.8,
+    "eff": 11.2,
+    "gmsc": 8.4
    },
    "per40": {
     "pts": 18.1,
-    "reb": 5.5,
-    "ast": 5.1,
-    "stl": 1.6,
+    "reb": 5.8,
+    "ast": 4.8,
+    "stl": 1.5,
     "blk": 0.1,
     "to": 1.2
    },
-   "ts": 48.6,
-   "efg": 44.6,
-   "fg": 37.5,
-   "two": 41.2,
-   "three": 32.7,
-   "ft": 69.4,
-   "usg": 21.3,
+   "ts": 48.7,
+   "efg": 44.9,
+   "fg": 37.8,
+   "two": 42.3,
+   "three": 32.1,
+   "ft": 68.4,
+   "usg": 21.2,
    "astTo": 4.11,
-   "pm": -28,
-   "pm40": -3.8,
+   "pm": -42,
+   "pm40": -5.4,
    "on": {
-    "min": 292.1,
-    "pf": 621,
-    "pa": 648,
-    "ortg": 109.7,
-    "drtg": 112.2,
-    "net": -2.5
+    "min": 309.9,
+    "pf": 653,
+    "pa": 694,
+    "ortg": 108.4,
+    "drtg": 112.4,
+    "net": -3.9
    },
    "off": {
-    "min": 147.9,
-    "ortg": 102.0,
-    "drtg": 114.7,
-    "net": -12.7
+    "min": 170.1,
+    "ortg": 102.7,
+    "drtg": 117.8,
+    "net": -15.1
    },
-   "onOff": 10.2,
+   "onOff": 11.2,
    "dd": 0,
    "td": 0,
    "high": 20,
    "zones": {
     "paint": {
-     "m": 21,
-     "a": 52,
-     "pct": 40.4
+     "m": 23,
+     "a": 55,
+     "pct": 41.8
     },
     "mid": {
      "m": 7,
@@ -16485,13 +17354,13 @@
     },
     "corner3": {
      "m": 4,
-     "a": 10,
-     "pct": 40.0
+     "a": 11,
+     "pct": 36.4
     },
     "above3": {
-     "m": 13,
-     "a": 42,
-     "pct": 31.0
+     "m": 14,
+     "a": 45,
+     "pct": 31.1
     }
    },
    "log": [
@@ -16714,129 +17583,149 @@
      "pm": 4,
      "eff": 23,
      "ts": 59.7
+    },
+    {
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
+     "venue": "away",
+     "result": "L",
+     "min": 17.8,
+     "pts": 8,
+     "reb": 5,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "fg": "3/7",
+     "tp": "1/4",
+     "ft": "1/2",
+     "pm": -14,
+     "eff": 8,
+     "ts": 50.8
     }
    ]
   },
   {
-   "id": "opava/jiri-stepanek",
-   "name": "Jiří Štěpánek",
+   "id": "opava/david-motycka",
+   "name": "David Motyčka",
    "team": "opava",
    "teamName": "BK Opava \"B\"",
    "teamLabel": "Opava",
-   "shirt": "20",
+   "shirt": "14",
    "pos": "",
    "gp": 1,
-   "gs": 0,
-   "min": 19.4,
+   "gs": 1,
+   "min": 27.6,
    "totals": {
-    "pts": 12,
-    "fgm": 5,
-    "fga": 7,
+    "pts": 10,
+    "fgm": 4,
+    "fga": 12,
     "tpm": 2,
-    "tpa": 4,
-    "twopm": 3,
-    "twopa": 3,
+    "tpa": 5,
+    "twopm": 2,
+    "twopa": 7,
     "ftm": 0,
     "fta": 0,
     "oreb": 1,
-    "dreb": 3,
-    "reb": 4,
-    "ast": 1,
-    "to": 1,
+    "dreb": 5,
+    "reb": 6,
+    "ast": 2,
+    "to": 0,
     "stl": 1,
-    "blk": 1,
+    "blk": 2,
     "blkr": 0,
-    "pf": 2,
-    "foulon": 1,
-    "pm": -4,
-    "paint": 6,
-    "fast": 2,
-    "second": 5
+    "pf": 3,
+    "foulon": 0,
+    "pm": 0,
+    "paint": 4,
+    "fast": 0,
+    "second": 8
    },
    "perGame": {
-    "pts": 12.0,
-    "fgm": 5.0,
-    "fga": 7.0,
+    "pts": 10.0,
+    "fgm": 4.0,
+    "fga": 12.0,
     "tpm": 2.0,
-    "tpa": 4.0,
-    "twopm": 3.0,
-    "twopa": 3.0,
+    "tpa": 5.0,
+    "twopm": 2.0,
+    "twopa": 7.0,
     "ftm": 0.0,
     "fta": 0.0,
     "oreb": 1.0,
-    "dreb": 3.0,
-    "reb": 4.0,
-    "ast": 1.0,
-    "to": 1.0,
+    "dreb": 5.0,
+    "reb": 6.0,
+    "ast": 2.0,
+    "to": 0.0,
     "stl": 1.0,
-    "blk": 1.0,
+    "blk": 2.0,
     "blkr": 0.0,
-    "pf": 2.0,
-    "foulon": 1.0,
-    "pm": -4.0,
-    "paint": 6.0,
-    "fast": 2.0,
-    "second": 5.0,
-    "min": 19.4,
-    "eff": 16.0,
-    "gmsc": 11.3
+    "pf": 3.0,
+    "foulon": 0.0,
+    "pm": 0.0,
+    "paint": 4.0,
+    "fast": 0.0,
+    "second": 8.0,
+    "min": 27.6,
+    "eff": 13.0,
+    "gmsc": 8.0
    },
    "per40": {
-    "pts": 24.7,
-    "reb": 8.2,
-    "ast": 2.1,
-    "stl": 2.1,
-    "blk": 2.1,
-    "to": 2.1
+    "pts": 14.5,
+    "reb": 8.7,
+    "ast": 2.9,
+    "stl": 1.4,
+    "blk": 2.9,
+    "to": 0.0
    },
-   "ts": 85.7,
-   "efg": 85.7,
-   "fg": 71.4,
-   "two": 100.0,
-   "three": 50.0,
+   "ts": 41.7,
+   "efg": 41.7,
+   "fg": 33.3,
+   "two": 28.6,
+   "three": 40.0,
    "ft": null,
-   "usg": 17.8,
-   "astTo": 1.0,
-   "pm": -4,
-   "pm40": -8.2,
+   "usg": 18.8,
+   "astTo": null,
+   "pm": 0,
+   "pm40": 0.0,
    "on": {
-    "min": 19.4,
-    "pf": 40,
-    "pa": 44,
-    "ortg": 103.3,
-    "drtg": 115.5,
-    "net": -12.2
+    "min": 27.6,
+    "pf": 56,
+    "pa": 56,
+    "ortg": 105.5,
+    "drtg": 101.3,
+    "net": 4.2
    },
    "off": {
-    "min": 20.6,
-    "ortg": 84.5,
-    "drtg": 82.6,
-    "net": 1.9
+    "min": 12.4,
+    "ortg": 68.0,
+    "drtg": 91.8,
+    "net": -23.8
    },
-   "onOff": -14.1,
+   "onOff": 28.0,
    "dd": 0,
    "td": 0,
-   "high": 12,
+   "high": 10,
    "zones": {
     "paint": {
-     "m": 3,
-     "a": 3,
-     "pct": 100.0
+     "m": 2,
+     "a": 6,
+     "pct": 33.3
     },
     "mid": {
      "m": 0,
-     "a": 0,
-     "pct": null
+     "a": 1,
+     "pct": 0.0
     },
     "corner3": {
-     "m": 0,
-     "a": 0,
-     "pct": null
+     "m": 1,
+     "a": 2,
+     "pct": 50.0
     },
     "above3": {
-     "m": 2,
-     "a": 4,
-     "pct": 50.0
+     "m": 1,
+     "a": 3,
+     "pct": 33.3
     }
    },
    "log": [
@@ -16846,19 +17735,19 @@
      "opponent": "Ostrava",
      "venue": "away",
      "result": "L",
-     "min": 19.4,
-     "pts": 12,
-     "reb": 4,
-     "ast": 1,
+     "min": 27.6,
+     "pts": 10,
+     "reb": 6,
+     "ast": 2,
      "stl": 1,
-     "blk": 1,
-     "to": 1,
-     "fg": "5/7",
-     "tp": "2/4",
+     "blk": 2,
+     "to": 0,
+     "fg": "4/12",
+     "tp": "2/5",
      "ft": "0/0",
-     "pm": -4,
-     "eff": 16,
-     "ts": 85.7
+     "pm": 0,
+     "eff": 13,
+     "ts": 41.7
     }
    ]
   },
@@ -16870,108 +17759,108 @@
    "teamLabel": "Opava",
    "shirt": "77",
    "pos": "",
-   "gp": 11,
+   "gp": 12,
    "gs": 1,
-   "min": 184.2,
+   "min": 199.0,
    "totals": {
-    "pts": 111,
-    "fgm": 47,
-    "fga": 81,
+    "pts": 120,
+    "fgm": 49,
+    "fga": 87,
     "tpm": 0,
     "tpa": 4,
-    "twopm": 47,
-    "twopa": 77,
-    "ftm": 17,
-    "fta": 29,
-    "oreb": 14,
-    "dreb": 18,
-    "reb": 32,
+    "twopm": 49,
+    "twopa": 83,
+    "ftm": 22,
+    "fta": 35,
+    "oreb": 15,
+    "dreb": 20,
+    "reb": 35,
     "ast": 12,
-    "to": 11,
-    "stl": 8,
+    "to": 13,
+    "stl": 11,
     "blk": 7,
-    "blkr": 2,
-    "pf": 30,
-    "foulon": 29,
-    "pm": -35,
-    "paint": 90,
+    "blkr": 3,
+    "pf": 34,
+    "foulon": 32,
+    "pm": -47,
+    "paint": 94,
     "fast": 15,
-    "second": 23
+    "second": 25
    },
    "perGame": {
-    "pts": 10.1,
-    "fgm": 4.3,
-    "fga": 7.4,
+    "pts": 10.0,
+    "fgm": 4.1,
+    "fga": 7.2,
     "tpm": 0.0,
-    "tpa": 0.4,
-    "twopm": 4.3,
-    "twopa": 7.0,
-    "ftm": 1.5,
-    "fta": 2.6,
-    "oreb": 1.3,
-    "dreb": 1.6,
+    "tpa": 0.3,
+    "twopm": 4.1,
+    "twopa": 6.9,
+    "ftm": 1.8,
+    "fta": 2.9,
+    "oreb": 1.2,
+    "dreb": 1.7,
     "reb": 2.9,
-    "ast": 1.1,
-    "to": 1.0,
-    "stl": 0.7,
+    "ast": 1.0,
+    "to": 1.1,
+    "stl": 0.9,
     "blk": 0.6,
     "blkr": 0.2,
-    "pf": 2.7,
-    "foulon": 2.6,
-    "pm": -3.2,
-    "paint": 8.2,
-    "fast": 1.4,
+    "pf": 2.8,
+    "foulon": 2.7,
+    "pm": -3.9,
+    "paint": 7.8,
+    "fast": 1.2,
     "second": 2.1,
-    "min": 16.7,
-    "eff": 10.3,
-    "gmsc": 7.4
+    "min": 16.6,
+    "eff": 10.1,
+    "gmsc": 7.3
    },
    "per40": {
     "pts": 24.1,
-    "reb": 6.9,
-    "ast": 2.6,
-    "stl": 1.7,
-    "blk": 1.5,
-    "to": 2.4
+    "reb": 7.0,
+    "ast": 2.4,
+    "stl": 2.2,
+    "blk": 1.4,
+    "to": 2.6
    },
-   "ts": 59.2,
-   "efg": 58.0,
-   "fg": 58.0,
-   "two": 61.0,
+   "ts": 58.6,
+   "efg": 56.3,
+   "fg": 56.3,
+   "two": 59.0,
    "three": 0.0,
-   "ft": 58.6,
-   "usg": 24.4,
-   "astTo": 1.09,
-   "pm": -35,
-   "pm40": -7.6,
+   "ft": 62.9,
+   "usg": 25.0,
+   "astTo": 0.92,
+   "pm": -47,
+   "pm40": -9.4,
    "on": {
-    "min": 184.1,
-    "pf": 397,
-    "pa": 432,
-    "ortg": 109.2,
-    "drtg": 117.1,
-    "net": -7.9
+    "min": 198.8,
+    "pf": 423,
+    "pa": 470,
+    "ortg": 107.2,
+    "drtg": 116.6,
+    "net": -9.5
    },
    "off": {
-    "min": 255.9,
-    "ortg": 105.8,
-    "drtg": 106.9,
-    "net": -1.1
+    "min": 281.1,
+    "ortg": 106.1,
+    "drtg": 109.7,
+    "net": -3.6
    },
-   "onOff": -6.8,
+   "onOff": -5.9,
    "dd": 0,
    "td": 0,
    "high": 21,
    "zones": {
     "paint": {
-     "m": 45,
-     "a": 73,
-     "pct": 61.6
+     "m": 47,
+     "a": 78,
+     "pct": 60.3
     },
     "mid": {
      "m": 2,
-     "a": 4,
-     "pct": 50.0
+     "a": 5,
+     "pct": 40.0
     },
     "corner3": {
      "m": 0,
@@ -17204,151 +18093,26 @@
      "pm": 13,
      "eff": 1,
      "ts": 38.3
-    }
-   ]
-  },
-  {
-   "id": "opava/david-motycka",
-   "name": "David Motyčka",
-   "team": "opava",
-   "teamName": "BK Opava \"B\"",
-   "teamLabel": "Opava",
-   "shirt": "14",
-   "pos": "",
-   "gp": 1,
-   "gs": 1,
-   "min": 27.6,
-   "totals": {
-    "pts": 10,
-    "fgm": 4,
-    "fga": 12,
-    "tpm": 2,
-    "tpa": 5,
-    "twopm": 2,
-    "twopa": 7,
-    "ftm": 0,
-    "fta": 0,
-    "oreb": 1,
-    "dreb": 5,
-    "reb": 6,
-    "ast": 2,
-    "to": 0,
-    "stl": 1,
-    "blk": 2,
-    "blkr": 0,
-    "pf": 3,
-    "foulon": 0,
-    "pm": 0,
-    "paint": 4,
-    "fast": 0,
-    "second": 8
-   },
-   "perGame": {
-    "pts": 10.0,
-    "fgm": 4.0,
-    "fga": 12.0,
-    "tpm": 2.0,
-    "tpa": 5.0,
-    "twopm": 2.0,
-    "twopa": 7.0,
-    "ftm": 0.0,
-    "fta": 0.0,
-    "oreb": 1.0,
-    "dreb": 5.0,
-    "reb": 6.0,
-    "ast": 2.0,
-    "to": 0.0,
-    "stl": 1.0,
-    "blk": 2.0,
-    "blkr": 0.0,
-    "pf": 3.0,
-    "foulon": 0.0,
-    "pm": 0.0,
-    "paint": 4.0,
-    "fast": 0.0,
-    "second": 8.0,
-    "min": 27.6,
-    "eff": 13.0,
-    "gmsc": 8.0
-   },
-   "per40": {
-    "pts": 14.5,
-    "reb": 8.7,
-    "ast": 2.9,
-    "stl": 1.4,
-    "blk": 2.9,
-    "to": 0.0
-   },
-   "ts": 41.7,
-   "efg": 41.7,
-   "fg": 33.3,
-   "two": 28.6,
-   "three": 40.0,
-   "ft": null,
-   "usg": 18.8,
-   "astTo": null,
-   "pm": 0,
-   "pm40": 0.0,
-   "on": {
-    "min": 27.6,
-    "pf": 56,
-    "pa": 56,
-    "ortg": 105.5,
-    "drtg": 101.3,
-    "net": 4.2
-   },
-   "off": {
-    "min": 12.4,
-    "ortg": 68.0,
-    "drtg": 91.8,
-    "net": -23.8
-   },
-   "onOff": 28.0,
-   "dd": 0,
-   "td": 0,
-   "high": 10,
-   "zones": {
-    "paint": {
-     "m": 2,
-     "a": 6,
-     "pct": 33.3
     },
-    "mid": {
-     "m": 0,
-     "a": 1,
-     "pct": 0.0
-    },
-    "corner3": {
-     "m": 1,
-     "a": 2,
-     "pct": 50.0
-    },
-    "above3": {
-     "m": 1,
-     "a": 3,
-     "pct": 33.3
-    }
-   },
-   "log": [
     {
-     "fibaId": 2954537,
-     "date": "2026-11-14",
-     "opponent": "Ostrava",
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
      "venue": "away",
      "result": "L",
-     "min": 27.6,
-     "pts": 10,
-     "reb": 6,
-     "ast": 2,
-     "stl": 1,
-     "blk": 2,
-     "to": 0,
-     "fg": "4/12",
-     "tp": "2/5",
-     "ft": "0/0",
-     "pm": 0,
-     "eff": 13,
-     "ts": 41.7
+     "min": 14.8,
+     "pts": 9,
+     "reb": 3,
+     "ast": 0,
+     "stl": 3,
+     "blk": 0,
+     "to": 2,
+     "fg": "2/6",
+     "tp": "0/0",
+     "ft": "5/6",
+     "pm": -12,
+     "eff": 8,
+     "ts": 52.1
     }
    ]
   },
@@ -17505,103 +18269,103 @@
    "teamLabel": "Opava",
    "shirt": "33",
    "pos": "",
-   "gp": 10,
+   "gp": 11,
    "gs": 5,
-   "min": 194.5,
+   "min": 218.3,
    "totals": {
-    "pts": 92,
-    "fgm": 29,
-    "fga": 61,
+    "pts": 101,
+    "fgm": 32,
+    "fga": 70,
     "tpm": 5,
-    "tpa": 17,
-    "twopm": 24,
-    "twopa": 44,
-    "ftm": 29,
-    "fta": 50,
+    "tpa": 20,
+    "twopm": 27,
+    "twopa": 50,
+    "ftm": 32,
+    "fta": 57,
     "oreb": 17,
-    "dreb": 30,
-    "reb": 47,
+    "dreb": 31,
+    "reb": 48,
     "ast": 11,
-    "to": 8,
-    "stl": 7,
+    "to": 9,
+    "stl": 9,
     "blk": 0,
     "blkr": 6,
-    "pf": 19,
-    "foulon": 39,
-    "pm": -9,
-    "paint": 46,
-    "fast": 13,
-    "second": 15
+    "pf": 21,
+    "foulon": 43,
+    "pm": -15,
+    "paint": 52,
+    "fast": 14,
+    "second": 17
    },
    "perGame": {
     "pts": 9.2,
     "fgm": 2.9,
-    "fga": 6.1,
+    "fga": 6.4,
     "tpm": 0.5,
-    "tpa": 1.7,
-    "twopm": 2.4,
-    "twopa": 4.4,
+    "tpa": 1.8,
+    "twopm": 2.5,
+    "twopa": 4.5,
     "ftm": 2.9,
-    "fta": 5.0,
-    "oreb": 1.7,
-    "dreb": 3.0,
-    "reb": 4.7,
-    "ast": 1.1,
+    "fta": 5.2,
+    "oreb": 1.5,
+    "dreb": 2.8,
+    "reb": 4.4,
+    "ast": 1.0,
     "to": 0.8,
-    "stl": 0.7,
+    "stl": 0.8,
     "blk": 0.0,
-    "blkr": 0.6,
+    "blkr": 0.5,
     "pf": 1.9,
     "foulon": 3.9,
-    "pm": -0.9,
-    "paint": 4.6,
+    "pm": -1.4,
+    "paint": 4.7,
     "fast": 1.3,
     "second": 1.5,
-    "min": 19.5,
-    "eff": 9.6,
-    "gmsc": 7.3
+    "min": 19.8,
+    "eff": 8.8,
+    "gmsc": 6.8
    },
    "per40": {
-    "pts": 18.9,
-    "reb": 9.7,
-    "ast": 2.3,
-    "stl": 1.4,
+    "pts": 18.5,
+    "reb": 8.8,
+    "ast": 2.0,
+    "stl": 1.6,
     "blk": 0.0,
     "to": 1.6
    },
-   "ts": 55.4,
-   "efg": 51.6,
-   "fg": 47.5,
-   "two": 54.5,
-   "three": 29.4,
-   "ft": 58.0,
-   "usg": 20.2,
-   "astTo": 1.38,
-   "pm": -9,
-   "pm40": -1.9,
+   "ts": 53.1,
+   "efg": 49.3,
+   "fg": 45.7,
+   "two": 54.0,
+   "three": 25.0,
+   "ft": 56.1,
+   "usg": 20.6,
+   "astTo": 1.22,
+   "pm": -15,
+   "pm40": -2.7,
    "on": {
-    "min": 194.5,
-    "pf": 427,
-    "pa": 436,
-    "ortg": 113.2,
-    "drtg": 114.5,
-    "net": -1.3
+    "min": 218.3,
+    "pf": 478,
+    "pa": 493,
+    "ortg": 112.6,
+    "drtg": 114.4,
+    "net": -1.8
    },
    "off": {
-    "min": 205.5,
-    "ortg": 100.6,
-    "drtg": 109.7,
-    "net": -9.1
+    "min": 221.7,
+    "ortg": 99.6,
+    "drtg": 112.6,
+    "net": -13.0
    },
-   "onOff": 7.8,
+   "onOff": 11.2,
    "dd": 0,
    "td": 0,
    "high": 21,
    "zones": {
     "paint": {
-     "m": 23,
-     "a": 41,
-     "pct": 56.1
+     "m": 26,
+     "a": 47,
+     "pct": 55.3
     },
     "mid": {
      "m": 1,
@@ -17615,8 +18379,8 @@
     },
     "above3": {
      "m": 5,
-     "a": 14,
-     "pct": 35.7
+     "a": 17,
+     "pct": 29.4
     }
    },
    "log": [
@@ -17819,6 +18583,26 @@
      "pm": 4,
      "eff": 10,
      "ts": 42.3
+    },
+    {
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
+     "venue": "away",
+     "result": "L",
+     "min": 23.8,
+     "pts": 9,
+     "reb": 1,
+     "ast": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "fg": "3/9",
+     "tp": "0/3",
+     "ft": "3/7",
+     "pm": -6,
+     "eff": 1,
+     "ts": 37.3
     }
    ]
   },
@@ -17830,103 +18614,103 @@
    "teamLabel": "Opava",
    "shirt": "5",
    "pos": "",
-   "gp": 12,
+   "gp": 13,
    "gs": 6,
-   "min": 237.2,
+   "min": 254.0,
    "totals": {
-    "pts": 103,
-    "fgm": 35,
-    "fga": 76,
+    "pts": 111,
+    "fgm": 38,
+    "fga": 81,
     "tpm": 4,
-    "tpa": 26,
-    "twopm": 31,
-    "twopa": 50,
-    "ftm": 29,
-    "fta": 51,
-    "oreb": 19,
-    "dreb": 51,
-    "reb": 70,
+    "tpa": 27,
+    "twopm": 34,
+    "twopa": 54,
+    "ftm": 31,
+    "fta": 55,
+    "oreb": 20,
+    "dreb": 52,
+    "reb": 72,
     "ast": 22,
-    "to": 18,
+    "to": 19,
     "stl": 16,
     "blk": 4,
     "blkr": 1,
-    "pf": 22,
-    "foulon": 34,
-    "pm": -98,
-    "paint": 56,
+    "pf": 23,
+    "foulon": 36,
+    "pm": -105,
+    "paint": 62,
     "fast": 10,
-    "second": 32
+    "second": 34
    },
    "perGame": {
-    "pts": 8.6,
+    "pts": 8.5,
     "fgm": 2.9,
-    "fga": 6.3,
+    "fga": 6.2,
     "tpm": 0.3,
-    "tpa": 2.2,
+    "tpa": 2.1,
     "twopm": 2.6,
     "twopa": 4.2,
     "ftm": 2.4,
     "fta": 4.2,
-    "oreb": 1.6,
-    "dreb": 4.2,
-    "reb": 5.8,
-    "ast": 1.8,
+    "oreb": 1.5,
+    "dreb": 4.0,
+    "reb": 5.5,
+    "ast": 1.7,
     "to": 1.5,
-    "stl": 1.3,
+    "stl": 1.2,
     "blk": 0.3,
     "blkr": 0.1,
     "pf": 1.8,
     "foulon": 2.8,
-    "pm": -8.2,
-    "paint": 4.7,
+    "pm": -8.1,
+    "paint": 4.8,
     "fast": 0.8,
-    "second": 2.7,
-    "min": 19.8,
-    "eff": 11.2,
-    "gmsc": 7.6
+    "second": 2.6,
+    "min": 19.5,
+    "eff": 10.7,
+    "gmsc": 7.3
    },
    "per40": {
-    "pts": 17.4,
-    "reb": 11.8,
-    "ast": 3.7,
-    "stl": 2.7,
-    "blk": 0.7,
+    "pts": 17.5,
+    "reb": 11.3,
+    "ast": 3.5,
+    "stl": 2.5,
+    "blk": 0.6,
     "to": 3.0
    },
-   "ts": 52.3,
-   "efg": 48.7,
-   "fg": 46.1,
-   "two": 62.0,
-   "three": 15.4,
-   "ft": 56.9,
-   "usg": 21.0,
-   "astTo": 1.22,
-   "pm": -98,
+   "ts": 52.8,
+   "efg": 49.4,
+   "fg": 46.9,
+   "two": 63.0,
+   "three": 14.8,
+   "ft": 56.4,
+   "usg": 20.9,
+   "astTo": 1.16,
+   "pm": -105,
    "pm40": -16.5,
    "on": {
-    "min": 237.1,
-    "pf": 472,
-    "pa": 569,
-    "ortg": 100.0,
-    "drtg": 118.7,
-    "net": -18.7
+    "min": 253.9,
+    "pf": 502,
+    "pa": 606,
+    "ortg": 99.7,
+    "drtg": 117.8,
+    "net": -18.1
    },
    "off": {
-    "min": 242.9,
-    "ortg": 112.4,
-    "drtg": 107.1,
-    "net": 5.3
+    "min": 266.1,
+    "ortg": 111.4,
+    "drtg": 110.4,
+    "net": 1.0
    },
-   "onOff": -24.0,
+   "onOff": -19.1,
    "dd": 1,
    "td": 0,
    "high": 23,
    "zones": {
     "paint": {
-     "m": 30,
-     "a": 47,
-     "pct": 63.8
+     "m": 33,
+     "a": 51,
+     "pct": 64.7
     },
     "mid": {
      "m": 1,
@@ -17935,8 +18719,8 @@
     },
     "corner3": {
      "m": 1,
-     "a": 6,
-     "pct": 16.7
+     "a": 7,
+     "pct": 14.3
     },
     "above3": {
      "m": 3,
@@ -18184,6 +18968,26 @@
      "pm": -17,
      "eff": 2,
      "ts": 14.5
+    },
+    {
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
+     "venue": "away",
+     "result": "L",
+     "min": 16.8,
+     "pts": 8,
+     "reb": 2,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "fg": "3/5",
+     "tp": "0/1",
+     "ft": "2/4",
+     "pm": -7,
+     "eff": 5,
+     "ts": 59.2
     }
    ]
   },
@@ -18195,95 +18999,95 @@
    "teamLabel": "Opava",
    "shirt": "8",
    "pos": "",
-   "gp": 12,
-   "gs": 9,
-   "min": 287.6,
+   "gp": 13,
+   "gs": 10,
+   "min": 310.7,
    "totals": {
-    "pts": 91,
-    "fgm": 30,
-    "fga": 83,
-    "tpm": 26,
-    "tpa": 75,
+    "pts": 106,
+    "fgm": 35,
+    "fga": 92,
+    "tpm": 31,
+    "tpa": 84,
     "twopm": 4,
     "twopa": 8,
     "ftm": 5,
     "fta": 7,
-    "oreb": 11,
-    "dreb": 24,
-    "reb": 35,
-    "ast": 7,
+    "oreb": 12,
+    "dreb": 25,
+    "reb": 37,
+    "ast": 8,
     "to": 7,
     "stl": 15,
     "blk": 2,
     "blkr": 2,
-    "pf": 29,
-    "foulon": 9,
-    "pm": -14,
+    "pf": 31,
+    "foulon": 10,
+    "pm": -34,
     "paint": 8,
-    "fast": 7,
+    "fast": 10,
     "second": 2
    },
    "perGame": {
-    "pts": 7.6,
-    "fgm": 2.5,
-    "fga": 6.9,
-    "tpm": 2.2,
-    "tpa": 6.2,
+    "pts": 8.2,
+    "fgm": 2.7,
+    "fga": 7.1,
+    "tpm": 2.4,
+    "tpa": 6.5,
     "twopm": 0.3,
-    "twopa": 0.7,
+    "twopa": 0.6,
     "ftm": 0.4,
-    "fta": 0.6,
+    "fta": 0.5,
     "oreb": 0.9,
-    "dreb": 2.0,
-    "reb": 2.9,
+    "dreb": 1.9,
+    "reb": 2.8,
     "ast": 0.6,
-    "to": 0.6,
+    "to": 0.5,
     "stl": 1.2,
     "blk": 0.2,
     "blkr": 0.2,
     "pf": 2.4,
     "foulon": 0.8,
-    "pm": -1.2,
-    "paint": 0.7,
-    "fast": 0.6,
+    "pm": -2.6,
+    "paint": 0.6,
+    "fast": 0.8,
     "second": 0.2,
-    "min": 24.0,
-    "eff": 7.3,
-    "gmsc": 5.1
+    "min": 23.9,
+    "eff": 7.8,
+    "gmsc": 5.6
    },
    "per40": {
-    "pts": 12.7,
-    "reb": 4.9,
+    "pts": 13.6,
+    "reb": 4.8,
     "ast": 1.0,
-    "stl": 2.1,
+    "stl": 1.9,
     "blk": 0.3,
-    "to": 1.0
+    "to": 0.9
    },
-   "ts": 52.9,
-   "efg": 51.8,
-   "fg": 36.1,
+   "ts": 55.7,
+   "efg": 54.9,
+   "fg": 38.0,
    "two": 50.0,
-   "three": 34.7,
+   "three": 36.9,
    "ft": 71.4,
-   "usg": 13.9,
-   "astTo": 1.0,
-   "pm": -14,
-   "pm40": -1.9,
+   "usg": 14.1,
+   "astTo": 1.14,
+   "pm": -34,
+   "pm40": -4.4,
    "on": {
-    "min": 287.6,
-    "pf": 623,
-    "pa": 638,
-    "ortg": 108.8,
-    "drtg": 110.3,
-    "net": -1.5
+    "min": 310.8,
+    "pf": 670,
+    "pa": 705,
+    "ortg": 108.1,
+    "drtg": 112.8,
+    "net": -4.7
    },
    "off": {
-    "min": 192.4,
-    "ortg": 102.3,
-    "drtg": 116.8,
-    "net": -14.5
+    "min": 209.2,
+    "ortg": 101.9,
+    "drtg": 115.9,
+    "net": -14.0
    },
-   "onOff": 13.0,
+   "onOff": 9.3,
    "dd": 0,
    "td": 0,
    "high": 15,
@@ -18300,13 +19104,13 @@
     },
     "corner3": {
      "m": 8,
-     "a": 18,
-     "pct": 44.4
+     "a": 19,
+     "pct": 42.1
     },
     "above3": {
-     "m": 18,
-     "a": 57,
-     "pct": 31.6
+     "m": 23,
+     "a": 65,
+     "pct": 35.4
     }
    },
    "log": [
@@ -18549,6 +19353,26 @@
      "pm": -4,
      "eff": 7,
      "ts": 78.1
+    },
+    {
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
+     "venue": "away",
+     "result": "L",
+     "min": 23.1,
+     "pts": 15,
+     "reb": 2,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "fg": "5/9",
+     "tp": "5/9",
+     "ft": "0/0",
+     "pm": -20,
+     "eff": 14,
+     "ts": 83.3
     }
    ]
   },
@@ -18560,95 +19384,95 @@
    "teamLabel": "Opava",
    "shirt": "24",
    "pos": "",
-   "gp": 12,
-   "gs": 1,
-   "min": 258.5,
+   "gp": 13,
+   "gs": 2,
+   "min": 285.7,
    "totals": {
-    "pts": 86,
-    "fgm": 25,
-    "fga": 90,
-    "tpm": 20,
-    "tpa": 78,
+    "pts": 92,
+    "fgm": 27,
+    "fga": 99,
+    "tpm": 22,
+    "tpa": 87,
     "twopm": 5,
     "twopa": 12,
     "ftm": 16,
     "fta": 24,
-    "oreb": 3,
-    "dreb": 17,
-    "reb": 20,
-    "ast": 47,
-    "to": 19,
+    "oreb": 5,
+    "dreb": 18,
+    "reb": 23,
+    "ast": 51,
+    "to": 25,
     "stl": 8,
     "blk": 0,
     "blkr": 3,
     "pf": 17,
-    "foulon": 13,
-    "pm": -104,
+    "foulon": 14,
+    "pm": -128,
     "paint": 10,
     "fast": 15,
     "second": 3
    },
    "perGame": {
-    "pts": 7.2,
+    "pts": 7.1,
     "fgm": 2.1,
-    "fga": 7.5,
+    "fga": 7.6,
     "tpm": 1.7,
-    "tpa": 6.5,
+    "tpa": 6.7,
     "twopm": 0.4,
-    "twopa": 1.0,
-    "ftm": 1.3,
-    "fta": 2.0,
-    "oreb": 0.2,
+    "twopa": 0.9,
+    "ftm": 1.2,
+    "fta": 1.8,
+    "oreb": 0.4,
     "dreb": 1.4,
-    "reb": 1.7,
+    "reb": 1.8,
     "ast": 3.9,
-    "to": 1.6,
-    "stl": 0.7,
+    "to": 1.9,
+    "stl": 0.6,
     "blk": 0.0,
     "blkr": 0.2,
-    "pf": 1.4,
+    "pf": 1.3,
     "foulon": 1.1,
-    "pm": -8.7,
+    "pm": -9.8,
     "paint": 0.8,
     "fast": 1.2,
     "second": 0.2,
-    "min": 21.5,
-    "eff": 5.8,
-    "gmsc": 4.3
+    "min": 22.0,
+    "eff": 5.3,
+    "gmsc": 3.9
    },
    "per40": {
-    "pts": 13.3,
-    "reb": 3.1,
-    "ast": 7.3,
-    "stl": 1.2,
+    "pts": 12.9,
+    "reb": 3.2,
+    "ast": 7.1,
+    "stl": 1.1,
     "blk": 0.0,
-    "to": 2.9
+    "to": 3.5
    },
-   "ts": 42.8,
-   "efg": 38.9,
-   "fg": 27.8,
+   "ts": 42.0,
+   "efg": 38.4,
+   "fg": 27.3,
    "two": 41.7,
-   "three": 25.6,
+   "three": 25.3,
    "ft": 66.7,
-   "usg": 19.9,
-   "astTo": 2.47,
-   "pm": -104,
-   "pm40": -16.1,
+   "usg": 20.3,
+   "astTo": 2.04,
+   "pm": -128,
+   "pm40": -17.9,
    "on": {
-    "min": 258.6,
-    "pf": 517,
-    "pa": 622,
-    "ortg": 101.2,
-    "drtg": 118.4,
-    "net": -17.2
+    "min": 285.8,
+    "pf": 568,
+    "pa": 697,
+    "ortg": 100.5,
+    "drtg": 120.5,
+    "net": -20.0
    },
    "off": {
-    "min": 221.4,
-    "ortg": 112.1,
-    "drtg": 106.2,
-    "net": 5.9
+    "min": 234.2,
+    "ortg": 112.0,
+    "drtg": 106.0,
+    "net": 6.0
    },
-   "onOff": -23.1,
+   "onOff": -26.0,
    "dd": 0,
    "td": 0,
    "high": 15,
@@ -18665,13 +19489,13 @@
     },
     "corner3": {
      "m": 5,
-     "a": 15,
-     "pct": 33.3
+     "a": 16,
+     "pct": 31.2
     },
     "above3": {
-     "m": 15,
-     "a": 63,
-     "pct": 23.8
+     "m": 17,
+     "a": 71,
+     "pct": 23.9
     }
    },
    "log": [
@@ -18914,6 +19738,26 @@
      "pm": -8,
      "eff": 8,
      "ts": 34.0
+    },
+    {
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
+     "venue": "away",
+     "result": "L",
+     "min": 27.2,
+     "pts": 6,
+     "reb": 3,
+     "ast": 4,
+     "stl": 0,
+     "blk": 0,
+     "to": 6,
+     "fg": "2/9",
+     "tp": "2/9",
+     "ft": "0/0",
+     "pm": -24,
+     "eff": 0,
+     "ts": 33.3
     }
    ]
   },
@@ -18925,95 +19769,95 @@
    "teamLabel": "Opava",
    "shirt": "9",
    "pos": "",
-   "gp": 8,
-   "gs": 2,
-   "min": 129.1,
+   "gp": 9,
+   "gs": 3,
+   "min": 149.0,
    "totals": {
-    "pts": 51,
-    "fgm": 14,
-    "fga": 34,
-    "tpm": 11,
-    "tpa": 28,
+    "pts": 60,
+    "fgm": 17,
+    "fga": 39,
+    "tpm": 14,
+    "tpa": 33,
     "twopm": 3,
     "twopa": 6,
     "ftm": 12,
     "fta": 15,
     "oreb": 10,
-    "dreb": 12,
-    "reb": 22,
+    "dreb": 14,
+    "reb": 24,
     "ast": 4,
     "to": 9,
-    "stl": 5,
+    "stl": 6,
     "blk": 0,
     "blkr": 0,
-    "pf": 16,
+    "pf": 19,
     "foulon": 14,
-    "pm": 0,
+    "pm": -13,
     "paint": 6,
     "fast": 2,
     "second": 11
    },
    "perGame": {
-    "pts": 6.4,
-    "fgm": 1.8,
-    "fga": 4.2,
-    "tpm": 1.4,
-    "tpa": 3.5,
-    "twopm": 0.4,
-    "twopa": 0.8,
-    "ftm": 1.5,
-    "fta": 1.9,
-    "oreb": 1.2,
-    "dreb": 1.5,
-    "reb": 2.8,
-    "ast": 0.5,
-    "to": 1.1,
-    "stl": 0.6,
+    "pts": 6.7,
+    "fgm": 1.9,
+    "fga": 4.3,
+    "tpm": 1.6,
+    "tpa": 3.7,
+    "twopm": 0.3,
+    "twopa": 0.7,
+    "ftm": 1.3,
+    "fta": 1.7,
+    "oreb": 1.1,
+    "dreb": 1.6,
+    "reb": 2.7,
+    "ast": 0.4,
+    "to": 1.0,
+    "stl": 0.7,
     "blk": 0.0,
     "blkr": 0.0,
-    "pf": 2.0,
-    "foulon": 1.8,
-    "pm": 0.0,
-    "paint": 0.8,
+    "pf": 2.1,
+    "foulon": 1.6,
+    "pm": -1.4,
+    "paint": 0.7,
     "fast": 0.2,
-    "second": 1.4,
-    "min": 16.1,
-    "eff": 6.2,
-    "gmsc": 4.3
+    "second": 1.2,
+    "min": 16.6,
+    "eff": 6.7,
+    "gmsc": 4.6
    },
    "per40": {
-    "pts": 15.8,
-    "reb": 6.8,
-    "ast": 1.2,
-    "stl": 1.5,
+    "pts": 16.1,
+    "reb": 6.4,
+    "ast": 1.1,
+    "stl": 1.6,
     "blk": 0.0,
-    "to": 2.8
+    "to": 2.4
    },
-   "ts": 62.8,
-   "efg": 57.4,
-   "fg": 41.2,
+   "ts": 65.8,
+   "efg": 61.5,
+   "fg": 43.6,
    "two": 50.0,
-   "three": 39.3,
+   "three": 42.4,
    "ft": 80.0,
-   "usg": 16.5,
+   "usg": 15.8,
    "astTo": 0.44,
-   "pm": 0,
-   "pm40": 0.0,
+   "pm": -13,
+   "pm40": -3.5,
    "on": {
-    "min": 129.1,
-    "pf": 267,
-    "pa": 267,
-    "ortg": 107.6,
-    "drtg": 105.1,
-    "net": 2.5
+    "min": 149.1,
+    "pf": 308,
+    "pa": 321,
+    "ortg": 106.0,
+    "drtg": 109.7,
+    "net": -3.7
    },
    "off": {
-    "min": 190.9,
-    "ortg": 103.7,
-    "drtg": 120.4,
-    "net": -16.6
+    "min": 210.9,
+    "ortg": 103.6,
+    "drtg": 120.1,
+    "net": -16.5
    },
-   "onOff": 19.1,
+   "onOff": 12.8,
    "dd": 0,
    "td": 0,
    "high": 16,
@@ -19029,14 +19873,14 @@
      "pct": null
     },
     "corner3": {
-     "m": 3,
-     "a": 7,
-     "pct": 42.9
+     "m": 4,
+     "a": 8,
+     "pct": 50.0
     },
     "above3": {
-     "m": 8,
-     "a": 21,
-     "pct": 38.1
+     "m": 10,
+     "a": 25,
+     "pct": 40.0
     }
    },
    "log": [
@@ -19199,6 +20043,26 @@
      "pm": 16,
      "eff": 19,
      "ts": 103.1
+    },
+    {
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
+     "venue": "away",
+     "result": "L",
+     "min": 19.9,
+     "pts": 9,
+     "reb": 2,
+     "ast": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "fg": "3/5",
+     "tp": "3/5",
+     "ft": "0/0",
+     "pm": -13,
+     "eff": 10,
+     "ts": 90.0
     }
    ]
   },
@@ -19493,110 +20357,110 @@
    ]
   },
   {
-   "id": "opava/marek-vyroubal",
-   "name": "Marek Vyroubal",
+   "id": "opava/vojtech-gronsky",
+   "name": "Vojtěch Gronský",
    "team": "opava",
    "teamName": "BK Opava",
    "teamLabel": "Opava",
-   "shirt": "25",
+   "shirt": "12",
    "pos": "",
-   "gp": 8,
+   "gp": 1,
    "gs": 0,
-   "min": 154.1,
+   "min": 11.0,
    "totals": {
-    "pts": 40,
-    "fgm": 13,
-    "fga": 36,
-    "tpm": 3,
-    "tpa": 15,
-    "twopm": 10,
-    "twopa": 21,
-    "ftm": 11,
-    "fta": 17,
-    "oreb": 11,
-    "dreb": 8,
-    "reb": 19,
-    "ast": 11,
-    "to": 13,
-    "stl": 7,
-    "blk": 1,
-    "blkr": 1,
-    "pf": 9,
-    "foulon": 22,
-    "pm": -31,
-    "paint": 20,
-    "fast": 3,
-    "second": 2
+    "pts": 5,
+    "fgm": 1,
+    "fga": 1,
+    "tpm": 0,
+    "tpa": 0,
+    "twopm": 1,
+    "twopa": 1,
+    "ftm": 3,
+    "fta": 5,
+    "oreb": 0,
+    "dreb": 2,
+    "reb": 2,
+    "ast": 0,
+    "to": 0,
+    "stl": 0,
+    "blk": 0,
+    "blkr": 0,
+    "pf": 2,
+    "foulon": 2,
+    "pm": -20,
+    "paint": 2,
+    "fast": 2,
+    "second": 0
    },
    "perGame": {
     "pts": 5.0,
-    "fgm": 1.6,
-    "fga": 4.5,
-    "tpm": 0.4,
-    "tpa": 1.9,
-    "twopm": 1.2,
-    "twopa": 2.6,
-    "ftm": 1.4,
-    "fta": 2.1,
-    "oreb": 1.4,
-    "dreb": 1.0,
-    "reb": 2.4,
-    "ast": 1.4,
-    "to": 1.6,
-    "stl": 0.9,
-    "blk": 0.1,
-    "blkr": 0.1,
-    "pf": 1.1,
-    "foulon": 2.8,
-    "pm": -3.9,
-    "paint": 2.5,
-    "fast": 0.4,
-    "second": 0.2,
-    "min": 19.3,
-    "eff": 4.5,
-    "gmsc": 3.3
+    "fgm": 1.0,
+    "fga": 1.0,
+    "tpm": 0.0,
+    "tpa": 0.0,
+    "twopm": 1.0,
+    "twopa": 1.0,
+    "ftm": 3.0,
+    "fta": 5.0,
+    "oreb": 0.0,
+    "dreb": 2.0,
+    "reb": 2.0,
+    "ast": 0.0,
+    "to": 0.0,
+    "stl": 0.0,
+    "blk": 0.0,
+    "blkr": 0.0,
+    "pf": 2.0,
+    "foulon": 2.0,
+    "pm": -20.0,
+    "paint": 2.0,
+    "fast": 2.0,
+    "second": 0.0,
+    "min": 11.0,
+    "eff": 5.0,
+    "gmsc": 3.7
    },
    "per40": {
-    "pts": 10.4,
-    "reb": 4.9,
-    "ast": 2.9,
-    "stl": 1.8,
-    "blk": 0.3,
-    "to": 3.4
+    "pts": 18.2,
+    "reb": 7.3,
+    "ast": 0.0,
+    "stl": 0.0,
+    "blk": 0.0,
+    "to": 0.0
    },
-   "ts": 46.0,
-   "efg": 40.3,
-   "fg": 36.1,
-   "two": 47.6,
-   "three": 20.0,
-   "ft": 64.7,
-   "usg": 16.0,
-   "astTo": 0.85,
-   "pm": -31,
-   "pm40": -8.0,
+   "ts": 78.1,
+   "efg": 100.0,
+   "fg": 100.0,
+   "two": 100.0,
+   "three": null,
+   "ft": 60.0,
+   "usg": 12.4,
+   "astTo": null,
+   "pm": -20,
+   "pm40": -72.7,
    "on": {
-    "min": 154.1,
-    "pf": 303,
-    "pa": 335,
-    "ortg": 98.9,
-    "drtg": 105.2,
-    "net": -6.3
+    "min": 11.0,
+    "pf": 19,
+    "pa": 39,
+    "ortg": 76.5,
+    "drtg": 145.3,
+    "net": -68.8
    },
    "off": {
-    "min": 165.9,
-    "ortg": 108.9,
-    "drtg": 111.9,
-    "net": -3.0
+    "min": 29.0,
+    "ortg": 103.8,
+    "drtg": 122.8,
+    "net": -19.0
    },
-   "onOff": -3.3,
+   "onOff": -49.8,
    "dd": 0,
    "td": 0,
-   "high": 12,
+   "high": 5,
    "zones": {
     "paint": {
-     "m": 10,
-     "a": 21,
-     "pct": 47.6
+     "m": 1,
+     "a": 1,
+     "pct": 100.0
     },
     "mid": {
      "m": 0,
@@ -19605,13 +20469,158 @@
     },
     "corner3": {
      "m": 0,
-     "a": 4,
+     "a": 0,
+     "pct": null
+    },
+    "above3": {
+     "m": 0,
+     "a": 0,
+     "pct": null
+    }
+   },
+   "log": [
+    {
+     "fibaId": 2890476,
+     "date": "2026-09-23",
+     "opponent": "Slavia",
+     "venue": "away",
+     "result": "L",
+     "min": 11.0,
+     "pts": 5,
+     "reb": 2,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "fg": "1/1",
+     "tp": "0/0",
+     "ft": "3/5",
+     "pm": -20,
+     "eff": 5,
+     "ts": 78.1
+    }
+   ]
+  },
+  {
+   "id": "opava/marek-vyroubal",
+   "name": "Marek Vyroubal",
+   "team": "opava",
+   "teamName": "BK Opava",
+   "teamLabel": "Opava",
+   "shirt": "25",
+   "pos": "",
+   "gp": 9,
+   "gs": 1,
+   "min": 173.5,
+   "totals": {
+    "pts": 44,
+    "fgm": 15,
+    "fga": 41,
+    "tpm": 3,
+    "tpa": 18,
+    "twopm": 12,
+    "twopa": 23,
+    "ftm": 11,
+    "fta": 18,
+    "oreb": 11,
+    "dreb": 8,
+    "reb": 19,
+    "ast": 15,
+    "to": 15,
+    "stl": 7,
+    "blk": 1,
+    "blkr": 1,
+    "pf": 9,
+    "foulon": 25,
+    "pm": -39,
+    "paint": 24,
+    "fast": 3,
+    "second": 2
+   },
+   "perGame": {
+    "pts": 4.9,
+    "fgm": 1.7,
+    "fga": 4.6,
+    "tpm": 0.3,
+    "tpa": 2.0,
+    "twopm": 1.3,
+    "twopa": 2.6,
+    "ftm": 1.2,
+    "fta": 2.0,
+    "oreb": 1.2,
+    "dreb": 0.9,
+    "reb": 2.1,
+    "ast": 1.7,
+    "to": 1.7,
+    "stl": 0.8,
+    "blk": 0.1,
+    "blkr": 0.1,
+    "pf": 1.0,
+    "foulon": 2.8,
+    "pm": -4.3,
+    "paint": 2.7,
+    "fast": 0.3,
+    "second": 0.2,
+    "min": 19.3,
+    "eff": 4.2,
+    "gmsc": 3.1
+   },
+   "per40": {
+    "pts": 10.1,
+    "reb": 4.4,
+    "ast": 3.5,
+    "stl": 1.6,
+    "blk": 0.2,
+    "to": 3.5
+   },
+   "ts": 45.0,
+   "efg": 40.2,
+   "fg": 36.6,
+   "two": 52.2,
+   "three": 16.7,
+   "ft": 61.1,
+   "usg": 16.1,
+   "astTo": 1.0,
+   "pm": -39,
+   "pm40": -9.0,
+   "on": {
+    "min": 173.5,
+    "pf": 347,
+    "pa": 387,
+    "ortg": 100.9,
+    "drtg": 109.2,
+    "net": -8.3
+   },
+   "off": {
+    "min": 186.5,
+    "ortg": 106.0,
+    "drtg": 112.3,
+    "net": -6.3
+   },
+   "onOff": -2.0,
+   "dd": 0,
+   "td": 0,
+   "high": 12,
+   "zones": {
+    "paint": {
+     "m": 12,
+     "a": 23,
+     "pct": 52.2
+    },
+    "mid": {
+     "m": 0,
+     "a": 0,
+     "pct": null
+    },
+    "corner3": {
+     "m": 0,
+     "a": 5,
      "pct": 0.0
     },
     "above3": {
      "m": 3,
-     "a": 11,
-     "pct": 27.3
+     "a": 13,
+     "pct": 23.1
     }
    },
    "log": [
@@ -19774,151 +20783,26 @@
      "pm": -7,
      "eff": 6,
      "ts": 35.7
-    }
-   ]
-  },
-  {
-   "id": "opava/vojtech-gronsky",
-   "name": "Vojtěch Gronský",
-   "team": "opava",
-   "teamName": "BK Opava",
-   "teamLabel": "Opava",
-   "shirt": "12",
-   "pos": "",
-   "gp": 1,
-   "gs": 0,
-   "min": 11.0,
-   "totals": {
-    "pts": 5,
-    "fgm": 1,
-    "fga": 1,
-    "tpm": 0,
-    "tpa": 0,
-    "twopm": 1,
-    "twopa": 1,
-    "ftm": 3,
-    "fta": 5,
-    "oreb": 0,
-    "dreb": 2,
-    "reb": 2,
-    "ast": 0,
-    "to": 0,
-    "stl": 0,
-    "blk": 0,
-    "blkr": 0,
-    "pf": 2,
-    "foulon": 2,
-    "pm": -20,
-    "paint": 2,
-    "fast": 2,
-    "second": 0
-   },
-   "perGame": {
-    "pts": 5.0,
-    "fgm": 1.0,
-    "fga": 1.0,
-    "tpm": 0.0,
-    "tpa": 0.0,
-    "twopm": 1.0,
-    "twopa": 1.0,
-    "ftm": 3.0,
-    "fta": 5.0,
-    "oreb": 0.0,
-    "dreb": 2.0,
-    "reb": 2.0,
-    "ast": 0.0,
-    "to": 0.0,
-    "stl": 0.0,
-    "blk": 0.0,
-    "blkr": 0.0,
-    "pf": 2.0,
-    "foulon": 2.0,
-    "pm": -20.0,
-    "paint": 2.0,
-    "fast": 2.0,
-    "second": 0.0,
-    "min": 11.0,
-    "eff": 5.0,
-    "gmsc": 3.7
-   },
-   "per40": {
-    "pts": 18.2,
-    "reb": 7.3,
-    "ast": 0.0,
-    "stl": 0.0,
-    "blk": 0.0,
-    "to": 0.0
-   },
-   "ts": 78.1,
-   "efg": 100.0,
-   "fg": 100.0,
-   "two": 100.0,
-   "three": null,
-   "ft": 60.0,
-   "usg": 12.4,
-   "astTo": null,
-   "pm": -20,
-   "pm40": -72.7,
-   "on": {
-    "min": 11.0,
-    "pf": 19,
-    "pa": 39,
-    "ortg": 76.5,
-    "drtg": 145.3,
-    "net": -68.8
-   },
-   "off": {
-    "min": 29.0,
-    "ortg": 103.8,
-    "drtg": 122.8,
-    "net": -19.0
-   },
-   "onOff": -49.8,
-   "dd": 0,
-   "td": 0,
-   "high": 5,
-   "zones": {
-    "paint": {
-     "m": 1,
-     "a": 1,
-     "pct": 100.0
     },
-    "mid": {
-     "m": 0,
-     "a": 0,
-     "pct": null
-    },
-    "corner3": {
-     "m": 0,
-     "a": 0,
-     "pct": null
-    },
-    "above3": {
-     "m": 0,
-     "a": 0,
-     "pct": null
-    }
-   },
-   "log": [
     {
-     "fibaId": 2890476,
-     "date": "2026-09-23",
-     "opponent": "Slavia",
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
      "venue": "away",
      "result": "L",
-     "min": 11.0,
-     "pts": 5,
-     "reb": 2,
-     "ast": 0,
+     "min": 19.4,
+     "pts": 4,
+     "reb": 0,
+     "ast": 4,
      "stl": 0,
      "blk": 0,
-     "to": 0,
-     "fg": "1/1",
-     "tp": "0/0",
-     "ft": "3/5",
-     "pm": -20,
-     "eff": 5,
-     "ts": 78.1
+     "to": 2,
+     "fg": "2/5",
+     "tp": "0/3",
+     "ft": "0/1",
+     "pm": -8,
+     "eff": 2,
+     "ts": 36.8
     }
    ]
   },
@@ -20275,103 +21159,103 @@
    "teamLabel": "Opava",
    "shirt": "11",
    "pos": "",
-   "gp": 8,
+   "gp": 9,
    "gs": 1,
-   "min": 72.9,
+   "min": 88.7,
    "totals": {
     "pts": 30,
     "fgm": 11,
-    "fga": 20,
+    "fga": 22,
     "tpm": 1,
-    "tpa": 3,
+    "tpa": 4,
     "twopm": 10,
-    "twopa": 17,
+    "twopa": 18,
     "ftm": 7,
     "fta": 14,
-    "oreb": 7,
-    "dreb": 8,
-    "reb": 15,
-    "ast": 12,
-    "to": 8,
+    "oreb": 8,
+    "dreb": 12,
+    "reb": 20,
+    "ast": 15,
+    "to": 10,
     "stl": 5,
     "blk": 1,
     "blkr": 2,
-    "pf": 13,
-    "foulon": 11,
-    "pm": -7,
+    "pf": 15,
+    "foulon": 12,
+    "pm": -13,
     "paint": 20,
     "fast": 2,
     "second": 7
    },
    "perGame": {
-    "pts": 3.8,
-    "fgm": 1.4,
-    "fga": 2.5,
+    "pts": 3.3,
+    "fgm": 1.2,
+    "fga": 2.4,
     "tpm": 0.1,
     "tpa": 0.4,
-    "twopm": 1.2,
-    "twopa": 2.1,
-    "ftm": 0.9,
-    "fta": 1.8,
+    "twopm": 1.1,
+    "twopa": 2.0,
+    "ftm": 0.8,
+    "fta": 1.6,
     "oreb": 0.9,
-    "dreb": 1.0,
-    "reb": 1.9,
-    "ast": 1.5,
-    "to": 1.0,
+    "dreb": 1.3,
+    "reb": 2.2,
+    "ast": 1.7,
+    "to": 1.1,
     "stl": 0.6,
     "blk": 0.1,
     "blkr": 0.2,
-    "pf": 1.6,
-    "foulon": 1.4,
-    "pm": -0.9,
-    "paint": 2.5,
+    "pf": 1.7,
+    "foulon": 1.3,
+    "pm": -1.4,
+    "paint": 2.2,
     "fast": 0.2,
-    "second": 0.9,
-    "min": 9.1,
-    "eff": 4.9,
-    "gmsc": 3.2
+    "second": 0.8,
+    "min": 9.9,
+    "eff": 4.8,
+    "gmsc": 2.8
    },
    "per40": {
-    "pts": 16.5,
-    "reb": 8.2,
-    "ast": 6.6,
-    "stl": 2.7,
+    "pts": 13.5,
+    "reb": 9.0,
+    "ast": 6.8,
+    "stl": 2.3,
     "blk": 0.5,
-    "to": 4.4
+    "to": 4.5
    },
-   "ts": 57.3,
-   "efg": 57.5,
-   "fg": 55.0,
-   "two": 58.8,
-   "three": 33.3,
+   "ts": 53.3,
+   "efg": 52.3,
+   "fg": 50.0,
+   "two": 55.6,
+   "three": 25.0,
    "ft": 50.0,
-   "usg": 19.9,
+   "usg": 18.4,
    "astTo": 1.5,
-   "pm": -7,
-   "pm40": -3.8,
+   "pm": -13,
+   "pm40": -5.9,
    "on": {
-    "min": 72.9,
-    "pf": 164,
-    "pa": 171,
-    "ortg": 110.1,
-    "drtg": 115.9,
-    "net": -5.8
+    "min": 88.7,
+    "pf": 197,
+    "pa": 210,
+    "ortg": 108.1,
+    "drtg": 114.5,
+    "net": -6.3
    },
    "off": {
-    "min": 247.1,
-    "ortg": 106.7,
-    "drtg": 114.0,
-    "net": -7.3
+    "min": 271.3,
+    "ortg": 106.0,
+    "drtg": 116.5,
+    "net": -10.4
    },
-   "onOff": 1.5,
+   "onOff": 4.1,
    "dd": 0,
    "td": 0,
    "high": 9,
    "zones": {
     "paint": {
      "m": 10,
-     "a": 17,
-     "pct": 58.8
+     "a": 18,
+     "pct": 55.6
     },
     "mid": {
      "m": 0,
@@ -20385,7 +21269,7 @@
     },
     "above3": {
      "m": 0,
-     "a": 2,
+     "a": 3,
      "pct": 0.0
     }
    },
@@ -20549,6 +21433,26 @@
      "pm": 4,
      "eff": 3,
      "ts": 57.9
+    },
+    {
+     "fibaId": 2952391,
+     "date": "2026-12-02",
+     "opponent": "Písek",
+     "venue": "away",
+     "result": "L",
+     "min": 15.8,
+     "pts": 0,
+     "reb": 5,
+     "ast": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "fg": "0/2",
+     "tp": "0/1",
+     "ft": "0/0",
+     "pm": -6,
+     "eff": 4,
+     "ts": 0.0
     }
    ]
   },
@@ -21851,8 +22755,11 @@
    "away": "BK Opava",
    "homeSlug": "pisek",
    "awaySlug": "opava",
-   "status": "scheduled",
-   "score": null,
+   "status": "final",
+   "score": {
+    "home": 105,
+    "away": 80
+   },
    "links": {
     "nbl": "https://nbl.basketball/zapas/544648",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2952391/",
