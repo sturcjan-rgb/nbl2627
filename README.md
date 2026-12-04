@@ -18,6 +18,7 @@ rozpisu; samotné metriky jsou bez závislostí).
 - **Hráči** — všichni hráči ligy (na zápas, pokročilé, součty, na 40 min), hledání a filtry
 - **Žebříčky**
 - **Tým** — celosezónní rozbor po vzoru `rozbory/srsni.html` ze srsni-data, automaticky pro každý tým: zápasy (ratingy, eFG, doskoky, druhá šance, lavička, čas ve vedení), čtvrtiny, four factors vs. liga, mapa střel s filtrem hráče a jemnými zónami, hráči, kdo s kým (nálezy, on/off, matice dvojic, nejlepší/nejhorší trojice, pětky), individuální metriky, čas útoku po hráčích, průběh zápasů, začátky a konce čtvrtin, silné a slabé stránky podle pořadí v lize
+- **Scouting** — automatický herní plán „Jak na <tým>“ pro každý klub ligy (včetně Sršňů): 8 bodů seřazených podle síly signálu (příležitosti, nebezpečí, na co si dát pozor), klíčoví hráči s rolí a tím, jak je bránit, koho faulovat a koho ne, střelci (hlídat / nechat střílet), podkošoví hráči, sestavy (největší dopad, nejlepší a nejslabší dvojice, nejpoužívanější pětka), forma, změny v kádru, čtvrtiny a koncovky, příští zápas. Přepočítává se po každém zápase spolu se sezónou
 - **Zápas** — skóre, průběh (graf rozdílu), four factors, body podle typu, série, clutch, box score s TS/USG/EFF/on-off, střelecká mapa, čas útoku, sestavy, asistence; u běžícího zápasu se každých 5 s obnovuje z větve `live` (kdo je na hřišti, fauly, série)
 
 Zveřejnění: **Settings → Pages → Build and deployment → Deploy from a branch → výchozí větev, složka `/ (root)`**.
@@ -63,6 +64,8 @@ Vše v `data/2026-27/` (čti přes `https://raw.githubusercontent.com/sturcjan-r
 | `leaders.json` | žebříčky hráčů (body, doskoky, asistence, EFF, Game Score, TS%, eFG%, USG%, +/−, on/off, double-double…) |
 | `players.json` | všichni hráči ligy — součty, průměry, na 40 min, pokročilé metriky |
 | `teams/<slug>.json` | sezóna týmu: box + soupeři, ratingy, four factors (útok i obrana), zóny střelby, čas útoku, clutch, čtvrtiny, průběh, pětky/trojice/dvojice, asistenční dvojice, hráči s deníkem zápasů, rozpis týmu |
+| `scouting/<slug>.json` | scouting „Jak na <tým>“: plán (`plan` — `tone` good/bad/warn z pohledu soupeře, `title`, `text` s `<b>`), klíčoví hráči, `foulTargets`/`dontFoul`, `shooters`, `rim`, `lineups`, `form`, `rotation`, `quarters`, `closing`, `next` (`nbl/scouting.py`) |
+| `scouting/index.json` | přehled scoutingu všech týmů (pořadí podle tabulky, 3 hlavní body, příští zápas) |
 | `matches/<fibaId>.json` | rozbor jednoho zápasu (viz níže) |
 | `raw/<fibaId>.json.gz` | archiv surového FIBA `data.json` — zdroj pravdy, všechno se z něj dá kdykoliv přepočítat (FIBA starší zápasy časem maže) |
 
@@ -113,6 +116,11 @@ Tabulka: % výher → vzájemné zápasy týmů se shodou (výhry, pak rozdíl s
 celkový rozdíl skóre → dané body. Je to zjednodušení pravidel NBL.
 
 ## Zdroje a poznámky k datům
+
+- **Rezervy a mládež**: FIBA má ve stejném systému i „BK Opava "B"“, „MS Academy Ostrava“, „Válečníci Děčín“,
+  „Sokol Písek Sršni“ apod. Jejich jméno obsahuje klíčové slovo klubu NBL, proto je `teams.is_reserve()` pozná
+  a FIBA ID jejich zápasů se k zápasům NBL nepřiřadí (othermatches, kandidáti). Už přiřazené ID build z rozpisu
+  odebere i se skóre z něj převzatým (skutečné doplní scraper) a archiv takového zápasu do statistik nepočítá.
 
 - **Rozpis**: týmové stránky `nbl.basketball/tym/<slug>` (jako `season-scraper.mjs` v srsni-data —
   dávají i FIBA ID blízkých zápasů a čtvrtiny) + ligový rozpis `nbl.basketball/zapasy?y=<rok>&c=<tým>`
