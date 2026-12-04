@@ -164,3 +164,23 @@ section[id^="t-"]{scroll-margin-top:120px}
 .next-game{display:grid;gap:4px;margin-bottom:16px;border-left:3px solid var(--accent)}
 .kp{display:grid;gap:6px;align-content:start}
 .kp-h{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+
+/* valuace hráčů po zápasech */
+.val-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:12px;margin-top:10px}
+.val-card{padding:10px 12px 6px}
+.val-h{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-size:.88rem;margin-bottom:2px}
+.val-h b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.val-h span{font-size:.76rem;white-space:nowrap}
+.val-svg{display:block;width:100%;height:auto;outline:none;touch-action:pan-y}
+.val-svg:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.val-bar{fill:var(--home)}
+.val-dnp{fill:var(--muted);opacity:.6}
+.val-gl{stroke:var(--line);stroke-width:1}
+.val-zero{stroke:var(--muted);stroke-width:1}
+.val-avg{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:4 3;opacity:.75}
+.val-ax{fill:var(--muted);font:10px var(--f-mono)}
+.val-hit{fill:transparent;cursor:pointer}
+.val-mark{fill:var(--ink);opacity:.08;pointer-events:none}
+.val-tip{position:fixed;z-index:60;display:none;pointer-events:none;max-width:280px;background:var(--panel-2);border:1px solid var(--line);padding:8px 10px;font-size:.8rem;line-height:1.35;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+.val-tip-v{font:700 1.05rem var(--f-mono);color:var(--ink)}
+@media(max-width:640px){.val-grid{grid-template-columns:1fr}}
