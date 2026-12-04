@@ -69,7 +69,7 @@ async function seasonSwitcher() {
   el.onchange = () => {
     const k = el.value;
     // detail týmu má smysl i v jiné sezóně, ostatní detaily (zápas) ne
-    const h = /^#\/(tym\/[\w-]+|zapasy|liga|hraci|zebricky)$/.test(location.hash) ? location.hash : '#/';
+    const h = /^#\/(tym\/[\w-]+|scouting(\/[\w-]+)?|zapasy|liga|hraci|zebricky)$/.test(location.hash) ? location.hash : '#/';
     location.href = location.pathname + (k === CURRENT_SEASON ? '' : '?s=' + k) + h;
   };
 }
@@ -128,6 +128,8 @@ const routes = [
   [/^#\/hraci$/, viewPlayers, 'hraci'],
   [/^#\/zebricky$/, viewLeaders, 'zebricky'],
   [/^#\/tym\/([\w-]+)$/, viewTeam, 'tym'],
+  [/^#\/scouting$/, viewScoutIndex, 'scouting'],
+  [/^#\/scouting\/([\w-]+)$/, viewScout, 'scouting'],
   [/^#\/zapas\/(\d+)$/, viewMatch, 'zapas'],
 ];
 let liveTimer = null;
@@ -415,7 +417,7 @@ async function viewTeam(app, slug) {
     <div class="team-hero">${t.logo ? `<img src="${esc(t.logo)}" alt="" onerror="this.remove()">` : ''}<div>
       <div class="eyebrow">Maxa NBL ${SEASON_LABEL} · trenér ${esc(t.coach || '—')} · ${t.games} ${t.games === 1 ? 'zápas' : t.games < 5 ? 'zápasy' : 'zápasů'}</div>
       <h1>${esc(t.name)}</h1>
-      <div class="muted">${s.pos ? s.pos + '. místo · ' : ''}${s.w}-${s.l} · skóre ${s.pf}:${s.pa} · doma ${s.home} · venku ${s.away} · série ${s.streak || '—'}</div></div>
+      <div class="muted">${s.pos ? s.pos + '. místo · ' : ''}${s.w}-${s.l} · skóre ${s.pf}:${s.pa} · doma ${s.home} · venku ${s.away} · série ${s.streak || '—'} · <a href="#/scouting/${esc(slug)}">scouting →</a></div></div>
       <div style="margin-left:auto"><select id="teamPick">${Object.keys(TEAMS).sort((a, b) => label(a).localeCompare(label(b), 'cs')).map(x => `<option value="${x}" ${x === slug ? 'selected' : ''}>${esc(TEAMS[x].name)}</option>`).join('')}</select></div></div>
     <nav class="tabs jump">${secs.map(([id, l]) => `<button data-to="${id}">${l}</button>`).join('')}</nav>
     <section><div class="stats">
@@ -659,6 +661,94 @@ async function viewTeam(app, slug) {
   $('#sw').innerHTML = `<div class="panel"><h3 class="pos">Na čem ${esc(L)} stojí</h3><ul>${strong.map(item).join('') || '<li class="muted">Žádná metrika v top 3 ligy.</li>'}</ul></div>
     <div class="panel"><h3 class="neg">Na čem pracovat</h3><ul>${weak.map(item).join('') || '<li class="muted">Žádná metrika mezi posledními třemi.</li>'}</ul></div>
     <div class="panel" style="grid-column:1/-1"><h3>Další čísla</h3><ul>${extra.map(x => `<li>${x}</li>`).join('')}</ul></div>`;
+}
+
+/* ---------------- scouting „Jak na <tým>“ ---------------- */
+// text plánu přichází z dat (nbl/scouting.py) s tučným písmem <b>; vše ostatní se escapuje
+const rich = s => esc(s).replace(/&lt;(\/?)b&gt;/g, '<$1b>');
+const TONE = {good: 'příležitost', bad: 'nebezpečí', warn: 'pozor'};
+const venueTxt = v => v === 'home' ? 'doma' : 'venku';
+const gamesWord = n => n === 1 ? 'zápas' : n >= 2 && n <= 4 ? 'zápasy' : 'zápasů';
+
+async function viewScoutIndex(app) {
+  const idx = await getJSON('scouting/index.json');
+  const nextLine = n => n ? `${venueTxt(n.venue)} proti ${esc(label(n.opponentSlug) || n.opponent)} · ${fmtDay(n.datetime)}` : 'bez dalšího zápasu v rozpisu';
+  app.innerHTML = `<section><h1>Scouting</h1>
+    <p class="muted" style="max-width:72ch">Automatický herní plán na každý klub ligy: na co si dát pozor, co využít, klíčoví hráči, koho faulovat a koho ne, sestavy, forma a změny v kádru. Počítá se ze všech odehraných zápasů sezóny a přepočítává se po každém zápase.</p>
+    <div class="games scout-list">${idx.teams.map(t => `<a class="game scout-card" href="#/scouting/${esc(t.slug)}">
+      <div class="meta"><span>${t.record.pos ? t.record.pos + '. místo' : ''}</span><span>${t.record.w}-${t.record.l} · net ${signed(t.net)}</span></div>
+      <div class="row"><span class="t">${logo(t.slug)}${esc(t.name)}</span></div>
+      <div class="muted" style="font-size:.78rem">Příště: ${nextLine(t.next)}</div>
+      <ul class="tone-list">${t.headline.map(h => `<li class="${h.tone}">${esc(h.title)}</li>`).join('')}</ul></a>`).join('')}</div>
+    <div class="caption">Data ${new Date(idx.generatedAt).toLocaleString('cs-CZ')}. Plán je generovaný automaticky z čísel, ne od trenéra.</div></section>`;
+}
+
+async function viewScout(app, slug) {
+  const s = await getJSON('scouting/' + slug + '.json');
+  const r = s.record, rt = s.ratings, C = s.cases, nx = s.next;
+  const rkS = k => { const v = rt.ranks[k]; if (v == null) return ''; return `<span class="rk ${v <= 3 ? 'top' : v > rt.of - 3 ? 'bot' : ''}">${v}.</span>`; };
+  const stat = (v, cap, c) => `<div class="stat"><b class="${c || ''}">${v}</b><span>${cap}</span></div>`;
+  const pairTxt = p => p ? `${pair(p.pf, p.pa)} <span class="muted">(${signed(p.pm)}, ${f0(p.min)} min)</span>` : '—';
+  const L = s.lineups;
+  const finds = [];
+  const fnd = (lab, tone, big, body) => `<div class="panel find ${tone}"><span class="eyebrow">${lab}</span><b class="big ${tone === 'good' ? 'pos' : tone === 'bad' ? 'neg' : ''}">${big}</b><div style="font-size:.88rem">${body}</div></div>`;
+  if (L.impact) finds.push(fnd('Největší dopad', 'warn', esc(L.impact.short), `S ním ${signed(L.impact.on)} na 100 držení (${f0(L.impact.min)} min), bez něj ${signed(L.impact.off)} (${f0(L.impact.offMin)} min).`));
+  if (L.topFive) finds.push(fnd('Nejpoužívanější pětka', L.topFive.pm >= 0 ? 'bad' : 'good', pair(L.topFive.pf, L.topFive.pa), `${esc(L.topFive.short.join(', '))}: ${f1(L.topFive.min)} min${L.topFive.games ? ' v ' + L.topFive.games + ' ' + gamesWord(L.topFive.games) : ''}.`));
+  if (L.bestPair) finds.push(fnd('Nejlepší dvojice', 'bad', signed(L.bestPair.pm), `${esc(L.bestPair.short.join(' + '))}: ${f0(L.bestPair.min)} min, ${pair(L.bestPair.pf, L.bestPair.pa)}.`));
+  if (L.worstPair) finds.push(fnd('Nejslabší dvojice', 'good', signed(L.worstPair.pm), `${esc(L.worstPair.short.join(' + '))}: ${f0(L.worstPair.min)} min, ${pair(L.worstPair.pf, L.worstPair.pa)}.`));
+  const tbl = (head, rows) => `<div class="tw"><table><thead><tr>${head.map((h, i) => `<th class="${i ? '' : 'l'}">${h}</th>`).join('')}</tr></thead><tbody>${rows.length ? rows.map(c => `<tr>${c.map((v, i) => `<td class="${i ? '' : 'l'}">${v}</td>`).join('')}</tr>`).join('') : `<tr><td class="l muted" colspan="${head.length}">Nikdo nesplňuje podmínky.</td></tr>`}</tbody></table></div>`;
+  const ftRows = l => l.map(x => [`<span class="name">${esc(x.short)}</span>`, `${x.ftm}/${x.fta}`, f0(x.pct) + ' %', f1(x.ftaPer40)]);
+  const tpRows = l => l.map(x => [`<span class="name">${esc(x.short)}</span>`, `${x.tpm}/${x.tpa}`, f0(x.pct) + ' %', x.share == null ? '—' : x.share + ' %', x.corner[1] ? `${x.corner[0]}/${x.corner[1]}` : '—']);
+  const rot = s.rotation;
+  app.innerHTML = `
+    <div class="team-hero">${s.logo ? `<img src="${esc(s.logo)}" alt="" onerror="this.remove()">` : ''}<div>
+      <div class="eyebrow">Scouting soupeře · Maxa NBL ${SEASON_LABEL} · trenér ${esc(s.coach || '—')} · ${s.games} ${gamesWord(s.games)}</div>
+      <h1>Jak na ${esc(C.acc)}</h1>
+      <div class="muted">${esc(s.name)} · ${r.pos ? r.pos + '. místo · ' : ''}${r.w}-${r.l} · doma ${esc(r.home || '—')} · venku ${esc(r.away || '—')} · série ${esc(r.streak || '—')} · <a href="#/tym/${esc(slug)}">kompletní rozbor týmu →</a></div></div>
+      <div style="margin-left:auto"><select id="scoutPick" aria-label="Tým">${Object.keys(TEAMS).sort((a, b) => label(a).localeCompare(label(b), 'cs')).map(x => `<option value="${x}" ${x === slug ? 'selected' : ''}>${esc(TEAMS[x].name)}</option>`).join('')}</select></div></div>
+    ${nx ? `<div class="panel next-game"><span class="eyebrow">Příští zápas</span><div>${esc(fmtDate(nx.datetime))} · ${esc(nx.round || '')} · ${venueTxt(nx.venue)} proti ${nx.opponentSlug && TEAMS[nx.opponentSlug] ? `<a href="#/scouting/${esc(nx.opponentSlug)}">${esc(TEAMS[nx.opponentSlug].name)}</a>` : esc(nx.opponent)}</div></div>` : ''}
+    <section><div class="stats">
+      ${stat(f1(rt.ortg) + rkS('ortg'), 'Útočný rating (ORtg)')}${stat(f1(rt.drtg) + rkS('drtg'), 'Obranný rating (DRtg)')}
+      ${stat(signed(rt.net) + rkS('net'), 'Net rating', cls(rt.net))}${stat(f1(rt.pace) + rkS('pace'), 'Tempo (držení/40 min)')}
+      ${stat(pair(s.form.pf, s.form.pa), `Posledních ${s.form.games.length} zápasů`, cls(s.form.pf - s.form.pa))}
+    </div></section>
+
+    <section><h2>Jak na ${esc(C.acc)}</h2>
+      <div class="grid g3">${s.plan.map((x, i) => `<div class="panel find ${x.tone}"><span class="eyebrow">${i + 1}. ${TONE[x.tone]}</span><b>${esc(x.title)}</b><div style="font-size:.9rem">${rich(x.text)}</div></div>`).join('') || '<div class="muted">Zatím málo dat.</div>'}</div>
+      <div class="caption">Zelená = příležitost pro soupeře, červená = nebezpečí, žlutá = na co si dát pozor. Body jsou seřazené podle síly signálu v datech (pořadí v lize, odchylka od průměru, velikost vzorku).</div></section>
+
+    <section><h2>Klíčoví hráči</h2>
+      <div class="grid g3">${s.keyPlayers.map(p => `<div class="panel kp"><div class="kp-h"><b>${p.shirt ? '#' + esc(p.shirt) + ' ' : ''}${esc(p.name)}</b><span class="badge">${esc(p.role)}</span>${p.active ? '' : '<span class="badge l">poslední zápasy nehrál</span>'}</div>
+        <div class="muted" style="font-size:.8rem">${p.gp} ${gamesWord(p.gp)} (${p.gs}× v základu) · ${f1(p.mpg)} min · ${f1(p.ppg)} b. · ${f1(p.rpg)} dosk. · ${f1(p.apg)} as.</div>
+        <ul>${p.notes.map(n => `<li>${esc(n)}</li>`).join('')}</ul></div>`).join('')}</div></section>
+
+    <section><h2>Fauly, střelba, výmalba</h2><div class="grid g2">
+      <div class="panel"><h3 class="pos">Koho faulovat</h3>${tbl(['Hráč', 'TH', '%', 'TH/40'], ftRows(s.foulTargets))}
+        <h3 class="neg" style="margin-top:14px">Koho nefaulovat</h3>${tbl(['Hráč', 'TH', '%', 'TH/40'], ftRows(s.dontFoul))}</div>
+      <div class="panel"><h3 class="neg">Střelci, které hlídat</h3>${tbl(['Hráč', '3P', '%', 'Podíl trojek', 'Z rohu'], tpRows(s.shooters.guard))}
+        <h3 class="pos" style="margin-top:14px">Nechat střílet z dálky</h3>${tbl(['Hráč', '3P', '%', 'Podíl trojek', 'Z rohu'], tpRows(s.shooters.leave))}
+        <h3 class="neg" style="margin-top:14px">Pod košem</h3>${tbl(['Hráč', 'Výmalba', '%', 'Útoč. dosk.'], s.rim.map(x => [`<span class="name">${esc(x.short)}</span>`, `${x.m}/${x.a}`, f0(x.pct) + ' %', x.oreb]))}</div>
+    </div><div class="caption">Trestné hody: hráči s aspoň 8 pokusy a 40 minutami. Střelci: aspoň 15 trojek a 60 minut. Výmalba: aspoň 15 pokusů a úspěšnost od 55 %.</div></section>
+
+    <section><h2>Sestavy</h2><div class="grid g2">${finds.join('')}</div>
+      <div class="caption">Skutečné skóre, když byl hráč nebo dvojice na hřišti. Dvojice s aspoň 30 minutami. Detail (matice dvojic, trojice, pětky) je v <a href="#/tym/${esc(slug)}">kompletním rozboru týmu</a>.</div></section>
+
+    <section><h2>Forma a kádr</h2><div class="grid g2">
+      <div class="panel"><h3>Posledních ${s.form.games.length} zápasů</h3>${tbl(['Soupeř', 'Skóre', 'Net'], s.form.games.slice().reverse().map(g => [`<a href="#/zapas/${g.fibaId}">${g.venue === 'home' ? 'vs ' : '@ '}${esc(g.opponent)}</a> <span class="muted">${esc(fmtDay(g.date))}</span>`, `<span class="badge ${g.result === 'W' ? 'w' : 'l'}">${g.result === 'W' ? 'V' : 'P'}</span> ${pair(...g.score)}`, `<span class="${cls(g.net)}">${signed(g.net)}</span>`]))}</div>
+      <div class="panel"><h3>Změny v kádru</h3>
+        ${rot.out.length ? `<p style="margin:0 0 6px"><b>Nehráli posledních ${rot.recent.length} zápasy:</b></p><ul>${rot.out.map(x => `<li>${esc(x.short)} <span class="muted">— ${x.gp} ${gamesWord(x.gp)}, ${f1(x.mpg)} min, ${f1(x.ppg)} b., naposledy ${esc(fmtDay(x.last))}</span></li>`).join('')}</ul>` : ''}
+        ${rot.new.length ? `<p style="margin:10px 0 6px"><b>Noví v posledních zápasech:</b></p><ul>${rot.new.map(x => `<li>${esc(x.short)} <span class="muted">— od ${esc(fmtDay(x.first))}, ${f1(x.mpg)} min, ${f1(x.ppg)} b.</span></li>`).join('')}</ul>` : ''}
+        ${!rot.out.length && !rot.new.length ? '<p class="muted" style="margin:0">Bez výrazných změn v posledních zápasech.</p>' : ''}
+        <div class="caption">Hráči s aspoň 10 minutami na zápas. Sestavu před zápasem ověřit, data nezachytí zranění.</div></div>
+    </div></section>
+
+    <section><h2>Čtvrtiny a koncovky</h2><div class="grid g2">
+      <div class="panel">${tbl(['Čtvrtina', 'Skóre', 'Na zápas', 'Vyhrané'], s.quarters.map(q => [q.q + '. čtvrtina', pair(q.pf, q.pa), `<span class="${cls(q.perGame)}">${signed(q.perGame)}</span>`, `${q.won}/${s.games}`]))}</div>
+      <div class="panel">${tbl(['Úsek', 'Skóre'], [['První 3 min čtvrtin', pair(...(s.closing.first3 || [0, 0]))], ['Posledních 3 min čtvrtin', pair(...(s.closing.last3 || [0, 0]))], ['Posledních 5 min zápasu', pair(...s.closing.last5)]]
+        .concat(s.closing.clutch && s.closing.clutch.games ? [['Vyrovnané koncovky (≤ 5 b.)', `${s.closing.clutch.w}-${s.closing.clutch.l}, ${pair(s.closing.clutch.pts, s.closing.clutch.opp)}`]] : []))}</div>
+    </div><div class="caption">Skóre vždy ${esc(C.nom)} : soupeř.</div></section>
+    <div class="caption">Vygenerováno ${new Date(s.generatedAt).toLocaleString('cs-CZ')} z ${s.games} ${gamesWord(s.games)}. Přepočítává se automaticky po každém zápase.</div>`;
+  $('#scoutPick').onchange = e => { location.hash = '#/scouting/' + e.target.value; };
 }
 
 function attackTable(el, bands, rows, note) {

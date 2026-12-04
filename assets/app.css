@@ -150,7 +150,17 @@ table.lead td{border-bottom:none;padding:4px 6px}
 .matrix .cell.empty{color:var(--muted)}
 .find{display:grid;gap:6px;align-content:start}
 .find .big{font:700 1.7rem/1 var(--f-mono)}
-.find.good{border-left:3px solid var(--good)} .find.bad{border-left:3px solid var(--bad)}
+.find.good{border-left:3px solid var(--good)} .find.bad{border-left:3px solid var(--bad)} .find.warn{border-left:3px solid var(--accent)}
 .panel ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:.9rem}
 .jump{position:sticky;top:calc(var(--hdr) + 4px);z-index:30;background:var(--bg);padding:6px 0;margin-bottom:16px}
 section[id^="t-"]{scroll-margin-top:120px}
+
+/* scouting */
+.scout-card{gap:6px}
+.tone-list{list-style:none;margin:2px 0 0;padding:0;display:grid;gap:3px;font-size:.8rem}
+.tone-list li{padding-left:12px;position:relative}
+.tone-list li::before{content:"";position:absolute;left:0;top:.45em;width:7px;height:7px;background:var(--muted)}
+.tone-list li.good::before{background:var(--good)} .tone-list li.bad::before{background:var(--bad)} .tone-list li.warn::before{background:var(--accent)}
+.next-game{display:grid;gap:4px;margin-bottom:16px;border-left:3px solid var(--accent)}
+.kp{display:grid;gap:6px;align-content:start}
+.kp-h{display:flex;flex-wrap:wrap;gap:6px;align-items:center}

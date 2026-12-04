@@ -24,8 +24,8 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
-from . import fiba, metrics, schedule, season
-from .teams import identify
+from . import fiba, metrics, schedule, scouting, season
+from .teams import identify, is_reserve
 from .util import read_json, write_json, write_json_gz
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -106,6 +106,9 @@ def assign_fiba_candidates(sdir: Path, fixtures: list[dict], fetch=None, now: da
             left.append(fid)
             continue
         t1, t2 = (raw.get("tm") or {}).get("1") or {}, (raw.get("tm") or {}).get("2") or {}
+        if raw_is_reserve(raw):
+            print(f"WARN FIBA {fid} ({t1.get('name')} – {t2.get('name')}): rezerva/mládež, ne NBL", file=sys.stderr)
+            continue
         pair = {identify(t1.get("name") or "", t1.get("shortName") or "")[0],
                 identify(t2.get("name") or "", t2.get("shortName") or "")[0]}
         opts = [f for f in fixtures if not f.get("fibaId") and f.get("datetime")
@@ -132,10 +135,39 @@ def raw_path(sdir: Path, fid: int) -> Path:
     return sdir / "raw" / f"{fid}.json.gz"
 
 
+def raw_is_reserve(raw: dict) -> bool:
+    """FIBA záznam zápasu rezerv nebo mládeže (podle jmen obou týmů)."""
+    tm = (raw or {}).get("tm") or {}
+    return any(is_reserve((tm.get(k) or {}).get("name") or "", (tm.get(k) or {}).get("shortName") or "") for k in ("1", "2"))
+
+
+def drop_reserve_ids(sdir: Path, fixtures: list[dict]) -> int:
+    """Zápasům rozpisu odebere FIBA ID, která (podle archivu) patří zápasu rezerv/mládeže."""
+    n = 0
+    for f in fixtures:
+        fid = f.get("fibaId")
+        rp = raw_path(sdir, fid) if fid else None
+        raw = read_json(rp) if rp and rp.exists() else None
+        if raw and raw_is_reserve(raw):
+            print(f"WARN FIBA {fid} u {f.get('home')} – {f.get('away')} je zápas rezerv/mládeže, odebírám", file=sys.stderr)
+            f["fibaId"] = None
+            # skóre převzaté z toho záznamu taky pryč (skutečné doplní scraper rozpisu z nbl.basketball)
+            tm = raw.get("tm") or {}
+            fake = sorted([(tm.get("1") or {}).get("score"), (tm.get("2") or {}).get("score")], key=lambda x: x or 0)
+            sc = f.get("score") or {}
+            if sc and sorted([sc.get("home"), sc.get("away")], key=lambda x: x or 0) == fake:
+                f["score"], f["status"] = None, None
+            schedule.finalize(f)
+            n += 1
+    return n
+
+
 def fill_from_othermatches(fixtures: list[dict], raw: dict, ref_date: str | None) -> int:
     """FIBA ID souběžných zápasů z othermatches -> zápasy rozpisu bez FIBA ID (stejné týmy, ±2 dny)."""
     n = 0
     for om in fiba.other_matches(raw):
+        if is_reserve(om["home"] or "", om["away"] or ""):
+            continue  # rezerva/mládež klubu NBL (např. „BK Opava "B"“) — jiný zápas
         hs, as_ = identify(om["home"] or "")[0], identify(om["away"] or "")[0]
         for f in fixtures:
             if f.get("fibaId") or f.get("homeSlug") != hs or f.get("awaySlug") != as_:
@@ -173,6 +205,11 @@ def fetch_games(sdir: Path, fixtures: list[dict]) -> dict:
         raw = fiba.fetch(fid, session)
         if raw is None:
             stats["missing"] += 1
+            continue
+        if raw_is_reserve(raw):
+            print(f"WARN FIBA {fid}: zápas rezerv/mládeže, ne NBL — ID odebráno", file=sys.stderr)
+            f["fibaId"] = None
+            schedule.finalize(f)
             continue
         stats["fetched"] += 1
         n = fill_from_othermatches(fixtures, raw, f["datetime"])
@@ -225,6 +262,8 @@ def analyze_archive(sdir: Path, fixtures: list[dict]) -> list[dict]:
     for rp in sorted((sdir / "raw").glob("*.json.gz")):
         fid = int(rp.name.split(".")[0])
         raw = read_json(rp)
+        if raw_is_reserve(raw):
+            continue  # omylem archivovaný zápas rezerv/mládeže — do NBL statistik nepatří
         fx = by_fid.get(fid)
         fixture = {"fibaId": fid, **({k: fx.get(k) for k in ("nblId", "round", "roundNum", "phase", "datetime", "date", "time")} if fx else {})}
         try:
@@ -290,6 +329,9 @@ def build(season_label: str, *, scrape: bool = True, fetch: bool = True, debug: 
     n = apply_fiba_overrides(sdir, fixtures)
     if n:
         print(f"ručně zadaná FIBA ID: {n}")
+    n = drop_reserve_ids(sdir, fixtures)
+    if n:
+        print(f"odebraná FIBA ID zápasů rezerv/mládeže: {n}")
     if fetch:
         assign_fiba_candidates(sdir, fixtures)
         st = fetch_games(sdir, fixtures)
@@ -351,15 +393,28 @@ def build(season_label: str, *, scrape: bool = True, fetch: bool = True, debug: 
                                        **season.leaders(pl, team_games)})
     write_json(sdir / "players.json", {"season": season_label, "generatedAt": generated,
                                        "players": season.strip_player_logs(pl)})
+    scout_index = []
     for slug, t in teams.items():
         fx = [f for f in fixtures if slug in (f.get("homeSlug"), f.get("awaySlug"))]
-        write_json(sdir / "teams" / f"{slug}.json", {
+        team_doc = {
             "season": season_label, "generatedAt": generated, **t,
             "standing": next((r for r in table if r["slug"] == slug), None),
             "players": by_team.get(slug, []),
             "fixtures": [{k: f.get(k) for k in ("nblId", "fibaId", "round", "datetime", "home", "away",
                                                  "homeSlug", "awaySlug", "status", "score", "links")} for f in fx],
-        })
+        }
+        write_json(sdir / "teams" / f"{slug}.json", team_doc)
+        # scouting „Jak na <tým>“ — ze stejných dat, takže se přepočítá po každém zápase
+        try:
+            sc = scouting.scout(team_doc, league_avg)
+        except Exception as e:  # scouting nesmí shodit build sezóny
+            print(f"WARN scouting {slug} selhal: {e!r}", file=sys.stderr)
+            continue
+        write_json(sdir / "scouting" / f"{slug}.json", {"generatedAt": generated, **sc})
+        scout_index.append(scouting.index_entry(sc))
+    order = {r["slug"]: i for i, r in enumerate(table)}
+    scout_index.sort(key=lambda s: order.get(s["slug"], 99))
+    write_json(sdir / "scouting" / "index.json", {"season": season_label, "generatedAt": generated, "teams": scout_index})
 
     index = {
         "season": season_label, "generatedAt": generated,
@@ -368,7 +423,8 @@ def build(season_label: str, *, scrape: bool = True, fetch: bool = True, debug: 
                    "file": f"teams/{r['slug']}.json"} for r in table],
         "files": {"schedule": "schedule.json", "standings": "standings.json", "league": "league.json",
                   "leaders": "leaders.json", "players": "players.json",
-                  "team": "teams/{slug}.json", "match": "matches/{fibaId}.json", "raw": "raw/{fibaId}.json.gz"},
+                  "team": "teams/{slug}.json", "scouting": "scouting/{slug}.json", "scoutingIndex": "scouting/index.json",
+                  "match": "matches/{fibaId}.json", "raw": "raw/{fibaId}.json.gz"},
         "games": [{"fibaId": g["fibaId"], "date": (g.get("fixture") or {}).get("date"),
                    "home": g["home"]["slug"], "away": g["away"]["slug"],
                    "score": [g["home"]["score"], g["away"]["score"]], "status": g["status"]}
