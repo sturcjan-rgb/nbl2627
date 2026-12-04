@@ -1,0 +1,614 @@
+{
+ "generatedAt": "2026-12-04T08:03:24+00:00",
+ "season": "2026/27",
+ "slug": "hradec",
+ "name": "BK GAPA Hradec Králové",
+ "label": "Hradec",
+ "logo": "https://images.statsengine.playbyplay.api.geniussports.com/7fd3ce6915f30fdebd069914a3b1d4f2S1.png",
+ "coach": "Peda Stamenkovic",
+ "cases": {
+  "nom": "Hradec",
+  "gen": "Hradce",
+  "acc": "Hradec"
+ },
+ "games": 14,
+ "record": {
+  "pos": 10,
+  "w": 4,
+  "l": 10,
+  "streak": "L2",
+  "home": "2-5",
+  "away": "2-5",
+  "last5": "LLWLL"
+ },
+ "ratings": {
+  "ortg": 106.2,
+  "drtg": 116.2,
+  "net": -10.1,
+  "pace": 77.1,
+  "ranks": {
+   "ortg": 7,
+   "drtg": 11,
+   "net": 10,
+   "pace": 12
+  },
+  "of": 12
+ },
+ "next": {
+  "datetime": "2026-12-05T18:00:00+01:00",
+  "round": "15. kolo",
+  "venue": "home",
+  "opponent": "NH Ostrava",
+  "opponentSlug": "ostrava",
+  "nblId": 544631
+ },
+ "plan": [
+  {
+   "tone": "good",
+   "title": "Minuty, kdy hrají Morgan a Banks",
+   "text": "Spolu 207 minut, skóre <b>406:490</b>, soupeř proti nim eFG 60 %. To jsou minuty na útok.",
+   "weight": 11.4,
+   "key": "bad_pair"
+  },
+  {
+   "tone": "warn",
+   "title": "Zavřít rohy",
+   "text": "Z rohu dává Hradec <b>39/76 (51 %)</b>, mimo roh 130/368 (35 %). Z rohu: Ashby 11/19, Morgan 6/10, Merta 6/11.",
+   "weight": 11.15,
+   "key": "corner"
+  },
+  {
+   "tone": "bad",
+   "title": "Zavřít trojky",
+   "text": "Trojky <b>38 %</b> (1. v lize). Hlídat: Morgan 35/86 (41 %), Ashby 32/80 (40 %), Eduardo 18/41 (44 %).",
+   "weight": 8.8,
+   "key": "three_high"
+  },
+  {
+   "tone": "good",
+   "title": "Tlačit na míč",
+   "text": "Ztráty v <b>18,7 % držení</b> (11. v lize, průměr 16,1 %). Nejvíc ztrát: Brown 47, Morgan 33.",
+   "weight": 8.6,
+   "key": "tov_high"
+  },
+  {
+   "tone": "good",
+   "title": "Jít na útočný doskok",
+   "text": "Hradec sbírá jen <b>65,1 %</b> doskoků pod vlastním košem (11. v lize). Druhé šance soupeřů 214 bodů.",
+   "weight": 6.95,
+   "key": "drb"
+  },
+  {
+   "tone": "good",
+   "title": "Využít 3. čtvrtinu",
+   "text": "Hradec prohrává 3. čtvrtiny <b>260:332</b> (−5,1 na zápas), vyhraných jen 3 z 14.",
+   "weight": 6.69,
+   "key": "q_worst"
+  },
+  {
+   "tone": "good",
+   "title": "Hrát přes výmalbu",
+   "text": "Soupeři Hradce trefují ve výmalbě <b>60 %</b> a Hradec má jen 40 bloků za 14 zápasů (5. v lize).",
+   "weight": 6.69,
+   "key": "rim_d"
+  },
+  {
+   "tone": "bad",
+   "title": "Zavřít koš Banks a Dvořák",
+   "text": "Ve výmalbě <b>Banks 42/67</b>, <b>Dvořák 34/53</b>. Body z výmalby 442:564.",
+   "weight": 5.93,
+   "key": "rim"
+  }
+ ],
+ "keyPlayers": [
+  {
+   "name": "Justin Banks",
+   "short": "Banks",
+   "shirt": "6",
+   "role": "křídlo",
+   "gp": 13,
+   "gs": 11,
+   "mpg": 29.2,
+   "ppg": 12.6,
+   "rpg": 6.0,
+   "apg": 2.2,
+   "ts": 63.1,
+   "usg": 18.9,
+   "active": true,
+   "notes": [
+    "12,6 bodu na zápas, TS 63 %, USG 19 %",
+    "ve výmalbě 42/67",
+    "trojky 16/39 (41 %)",
+    "TH 30/41 (73 %)",
+    "25 útočných doskoků"
+   ]
+  },
+  {
+   "name": "Christian Ashby",
+   "short": "Ashby",
+   "shirt": "11",
+   "role": "střelec",
+   "gp": 13,
+   "gs": 10,
+   "mpg": 27.2,
+   "ppg": 9.1,
+   "rpg": 1.8,
+   "apg": 1.2,
+   "ts": 59.1,
+   "usg": 14.5,
+   "active": true,
+   "notes": [
+    "9,1 bodu na zápas, TS 59 %, USG 14 %",
+    "trojky 32/80 (40 %), z rohu 11/19",
+    "TH 10/11 (91 %)"
+   ]
+  },
+  {
+   "name": "Tomáš Dvořák",
+   "short": "Dvořák",
+   "shirt": "44",
+   "role": "křídlo",
+   "gp": 14,
+   "gs": 12,
+   "mpg": 24.1,
+   "ppg": 9.2,
+   "rpg": 2.9,
+   "apg": 2.6,
+   "ts": 54.3,
+   "usg": 20.5,
+   "active": true,
+   "notes": [
+    "9,2 bodu na zápas, TS 54 %, USG 20 %",
+    "ve výmalbě 34/53",
+    "trojky 14/50 (28 %), z rohu 4/11",
+    "TH 17/29 (59 %)"
+   ]
+  },
+  {
+   "name": "Elijah Morgan",
+   "short": "Morgan",
+   "shirt": "10",
+   "role": "střelec",
+   "gp": 13,
+   "gs": 4,
+   "mpg": 25.4,
+   "ppg": 14.4,
+   "rpg": 2.5,
+   "apg": 2.8,
+   "ts": 61.4,
+   "usg": 26.1,
+   "active": true,
+   "notes": [
+    "14,4 bodu na zápas, TS 61 %, USG 26 %",
+    "ve výmalbě 17/37",
+    "trojky 35/86 (41 %), z rohu 6/10",
+    "TH 40/46 (87 %)",
+    "4,0 ztráty na 40 minut",
+    "tým s ním −19,0, bez něj +5,2 na 100 držení"
+   ]
+  },
+  {
+   "name": "Xavion Brown",
+   "short": "Brown",
+   "shirt": "0",
+   "role": "rozehrávač",
+   "gp": 11,
+   "gs": 11,
+   "mpg": 30.0,
+   "ppg": 10.5,
+   "rpg": 5.3,
+   "apg": 5.2,
+   "ts": 51.7,
+   "usg": 22.6,
+   "active": true,
+   "notes": [
+    "10,5 bodu na zápas, TS 52 %, USG 23 %",
+    "ve výmalbě 46/86",
+    "TH 18/39 (46 %)",
+    "6,9 asistence na 40 minut",
+    "5,7 ztráty na 40 minut",
+    "tým s ním −5,2, bez něj −21,7 na 100 držení"
+   ]
+  },
+  {
+   "name": "Brion Jamar Mclaurin",
+   "short": "McLaurin",
+   "shirt": "5",
+   "role": "křídlo",
+   "gp": 14,
+   "gs": 4,
+   "mpg": 22.2,
+   "ppg": 8.4,
+   "rpg": 4.6,
+   "apg": 1.1,
+   "ts": 52.2,
+   "usg": 18.7,
+   "active": true,
+   "notes": [
+    "8,4 bodu na zápas, TS 52 %, USG 19 %",
+    "ve výmalbě 24/47",
+    "trojky 13/39 (33 %)",
+    "TH 19/32 (59 %)"
+   ]
+  }
+ ],
+ "foulTargets": [
+  {
+   "name": "Xavion Brown",
+   "short": "Brown",
+   "ftm": 18,
+   "fta": 39,
+   "pct": 46.2,
+   "ftaPer40": 4.7
+  },
+  {
+   "name": "Brion Jamar Mclaurin",
+   "short": "McLaurin",
+   "ftm": 19,
+   "fta": 32,
+   "pct": 59.4,
+   "ftaPer40": 4.1
+  },
+  {
+   "name": "Tomáš Dvořák",
+   "short": "Dvořák",
+   "ftm": 17,
+   "fta": 29,
+   "pct": 58.6,
+   "ftaPer40": 3.4
+  },
+  {
+   "name": "Marco Šinik",
+   "short": "Šinik",
+   "ftm": 6,
+   "fta": 12,
+   "pct": 50.0,
+   "ftaPer40": 2.9
+  }
+ ],
+ "dontFoul": [
+  {
+   "name": "Elijah Morgan",
+   "short": "Morgan",
+   "ftm": 40,
+   "fta": 46,
+   "pct": 87.0,
+   "ftaPer40": 5.6
+  },
+  {
+   "name": "Christian Ashby",
+   "short": "Ashby",
+   "ftm": 10,
+   "fta": 11,
+   "pct": 90.9,
+   "ftaPer40": 1.2
+  },
+  {
+   "name": "Tomáš Merta",
+   "short": "Merta",
+   "ftm": 8,
+   "fta": 10,
+   "pct": 80.0,
+   "ftaPer40": 3.0
+  }
+ ],
+ "shooters": {
+  "guard": [
+   {
+    "name": "Elijah Morgan",
+    "short": "Morgan",
+    "tpm": 35,
+    "tpa": 86,
+    "pct": 40.7,
+    "share": 65,
+    "corner": [
+     6,
+     10
+    ]
+   },
+   {
+    "name": "Christian Ashby",
+    "short": "Ashby",
+    "tpm": 32,
+    "tpa": 80,
+    "pct": 40.0,
+    "share": 84,
+    "corner": [
+     11,
+     19
+    ]
+   },
+   {
+    "name": "Cortesao Joao Eduardo",
+    "short": "Eduardo",
+    "tpm": 18,
+    "tpa": 41,
+    "pct": 43.9,
+    "share": 76,
+    "corner": [
+     3,
+     8
+    ]
+   },
+   {
+    "name": "Justin Banks",
+    "short": "Banks",
+    "tpm": 16,
+    "tpa": 39,
+    "pct": 41.0,
+    "share": 35,
+    "corner": [
+     4,
+     6
+    ]
+   }
+  ],
+  "leave": [
+   {
+    "name": "Tomáš Dvořák",
+    "short": "Dvořák",
+    "tpm": 14,
+    "tpa": 50,
+    "pct": 28.0,
+    "share": 47,
+    "corner": [
+     4,
+     11
+    ]
+   }
+  ]
+ },
+ "rim": [
+  {
+   "name": "Justin Banks",
+   "short": "Banks",
+   "m": 42,
+   "a": 67,
+   "pct": 62.7,
+   "oreb": 25
+  },
+  {
+   "name": "Tomáš Dvořák",
+   "short": "Dvořák",
+   "m": 34,
+   "a": 53,
+   "pct": 64.2,
+   "oreb": 10
+  },
+  {
+   "name": "Marco Šinik",
+   "short": "Šinik",
+   "m": 27,
+   "a": 36,
+   "pct": 75.0,
+   "oreb": 2
+  }
+ ],
+ "lineups": {
+  "impact": {
+   "name": "Xavion Brown",
+   "short": "Brown",
+   "on": -5.2,
+   "off": -21.7,
+   "diff": 16.5,
+   "min": 330.0,
+   "offMin": 110.0
+  },
+  "bestPair": {
+   "players": [
+    "Christian Ashby",
+    "Marco Šinik"
+   ],
+   "short": [
+    "Ashby",
+    "Šinik"
+   ],
+   "min": 77.2,
+   "pf": 179,
+   "pa": 156,
+   "pm": 23
+  },
+  "worstPair": {
+   "players": [
+    "Elijah Morgan",
+    "Justin Banks"
+   ],
+   "short": [
+    "Morgan",
+    "Banks"
+   ],
+   "min": 206.8,
+   "pf": 406,
+   "pa": 490,
+   "pm": -84
+  },
+  "topFive": {
+   "players": [
+    "Christian Ashby",
+    "Justin Banks",
+    "Martin Roub",
+    "Tomáš Dvořák",
+    "Xavion Brown"
+   ],
+   "short": [
+    "Ashby",
+    "Banks",
+    "Roub",
+    "Dvořák",
+    "Brown"
+   ],
+   "min": 29.1,
+   "pf": 63,
+   "pa": 65,
+   "pm": -2,
+   "games": 5
+  }
+ },
+ "form": {
+  "games": [
+   {
+    "fibaId": 2932742,
+    "date": "2026-11-01",
+    "opponent": "Opava",
+    "opponentSlug": "opava",
+    "venue": "away",
+    "score": [
+     75,
+     83
+    ],
+    "result": "L",
+    "net": -12.8
+   },
+   {
+    "fibaId": 2938697,
+    "date": "2026-11-07",
+    "opponent": "Brno",
+    "opponentSlug": "brno",
+    "venue": "away",
+    "score": [
+     64,
+     82
+    ],
+    "result": "L",
+    "net": -25.5
+   },
+   {
+    "fibaId": 2943467,
+    "date": "2026-11-14",
+    "opponent": "Olomoucko",
+    "opponentSlug": "olomoucko",
+    "venue": "home",
+    "score": [
+     106,
+     82
+    ],
+    "result": "W",
+    "net": 30.0
+   },
+   {
+    "fibaId": 2945549,
+    "date": "2026-11-18",
+    "opponent": "Písek",
+    "opponentSlug": "pisek",
+    "venue": "home",
+    "score": [
+     53,
+     84
+    ],
+    "result": "L",
+    "net": -36.4
+   },
+   {
+    "fibaId": 2947654,
+    "date": "2026-11-21",
+    "opponent": "Pardubice",
+    "opponentSlug": "pardubice",
+    "venue": "away",
+    "score": [
+     78,
+     93
+    ],
+    "result": "L",
+    "net": -24.6
+   }
+  ],
+  "pf": 376,
+  "pa": 424
+ },
+ "rotation": {
+  "recent": [
+   {
+    "fibaId": 2943467,
+    "date": "2026-11-14",
+    "opponent": "Olomoucko"
+   },
+   {
+    "fibaId": 2945549,
+    "date": "2026-11-18",
+    "opponent": "Písek"
+   },
+   {
+    "fibaId": 2947654,
+    "date": "2026-11-21",
+    "opponent": "Pardubice"
+   }
+  ],
+  "out": [
+   {
+    "name": "Marco Šinik",
+    "short": "Šinik",
+    "gp": 5,
+    "ppg": 20.6,
+    "mpg": 33.3,
+    "last": "2026-11-07"
+   },
+   {
+    "name": "Cortesao Joao Eduardo",
+    "short": "Eduardo",
+    "gp": 10,
+    "ppg": 8.2,
+    "mpg": 22.1,
+    "last": "2026-11-07"
+   }
+  ],
+  "new": []
+ },
+ "quarters": [
+  {
+   "q": 1,
+   "pf": 317,
+   "pa": 299,
+   "won": 9,
+   "perGame": 1.3
+  },
+  {
+   "q": 2,
+   "pf": 290,
+   "pa": 335,
+   "won": 5,
+   "perGame": -3.2
+  },
+  {
+   "q": 3,
+   "pf": 260,
+   "pa": 332,
+   "won": 3,
+   "perGame": -5.1
+  },
+  {
+   "q": 4,
+   "pf": 271,
+   "pa": 292,
+   "won": 7,
+   "perGame": -1.5
+  }
+ ],
+ "closing": {
+  "last5": [
+   152,
+   155
+  ],
+  "last3": [
+   356,
+   403
+  ],
+  "first3": [
+   367,
+   361
+  ],
+  "clutch": {
+   "pts": 30,
+   "opp": 35,
+   "fgm": 11,
+   "fga": 21,
+   "ftm": 5,
+   "fta": 7,
+   "to": 8,
+   "games": 6,
+   "w": 2,
+   "l": 4,
+   "fgPct": 52.4,
+   "net": -5
+  }
+ }
+}

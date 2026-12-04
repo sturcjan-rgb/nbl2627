@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-04T06:50:57+00:00",
+ "generatedAt": "2026-12-04T08:03:24+00:00",
  "counts": {
   "fixtures": 132,
   "final": 84,
   "teams": 12,
-  "players": 198
+  "players": 177
  },
  "teams": [
   {
@@ -100,6 +100,8 @@
   "leaders": "leaders.json",
   "players": "players.json",
   "team": "teams/{slug}.json",
+  "scouting": "scouting/{slug}.json",
+  "scoutingIndex": "scouting/index.json",
   "match": "matches/{fibaId}.json",
   "raw": "raw/{fibaId}.json.gz"
  },
@@ -842,12 +844,12 @@
    "status": "final"
   },
   {
-   "fibaId": 2954537,
+   "fibaId": 2943465,
    "date": "2026-11-14",
    "home": "ostrava",
    "away": "opava",
    "score": [
-    78,
+    77,
     72
    ],
    "status": "final"

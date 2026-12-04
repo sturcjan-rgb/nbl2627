@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-04T06:50:57+00:00",
+ "generatedAt": "2026-12-04T08:03:24+00:00",
  "minGames": 6,
  "pts": {
   "label": "Body na zápas",
@@ -38,6 +38,14 @@
     "value": 18.1
    },
    {
+    "id": "ostrava/andre-screen",
+    "name": "Andre Screen",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 11,
+    "value": 18.0
+   },
+   {
     "id": "brno/jermaine-ballisager-webb",
     "name": "Jermaine Ballisager Webb",
     "team": "brno",
@@ -46,28 +54,20 @@
     "value": 17.9
    },
    {
-    "id": "ostrava/andre-screen",
-    "name": "Andre Screen",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 10,
-    "value": 17.8
-   },
-   {
-    "id": "ostrava/lukas-palyza",
-    "name": "Lukáš Palyza",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 17.4
-   },
-   {
     "id": "pardubice/robert-lee-bonham",
     "name": "Robert Lee Bonham",
     "team": "pardubice",
     "teamLabel": "Pardubice",
     "gp": 15,
     "value": 17.3
+   },
+   {
+    "id": "ostrava/lukas-palyza",
+    "name": "Lukáš Palyza",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 16.9
    },
    {
     "id": "olomoucko/lamb-autrey",
@@ -102,14 +102,6 @@
     "value": 14.4
    },
    {
-    "id": "ostrava/michal-svoboda",
-    "name": "Michal Svoboda",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 14.2
-   },
-   {
     "id": "usti/rhyjon-blackwell",
     "name": "Rhyjon Blackwell",
     "team": "usti",
@@ -124,6 +116,14 @@
     "teamLabel": "Slavia",
     "gp": 14,
     "value": 14.1
+   },
+   {
+    "id": "ostrava/michal-svoboda",
+    "name": "Michal Svoboda",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 13.9
    }
   ]
  },
@@ -135,8 +135,8 @@
     "name": "Andre Screen",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 10,
-    "value": 9.3
+    "gp": 11,
+    "value": 9.2
    },
    {
     "id": "pisek/martin-svoboda",
@@ -276,8 +276,8 @@
     "name": "Radovan Kouřil",
     "team": "opava",
     "teamLabel": "Opava",
-    "gp": 11,
-    "value": 5.8
+    "gp": 12,
+    "value": 6.2
    },
    {
     "id": "plzen/michal-svojanovsky",
@@ -356,8 +356,8 @@
     "name": "Adam Číž",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 4.6
+    "gp": 13,
+    "value": 4.5
    },
    {
     "id": "decin/marek-houska",
@@ -368,12 +368,12 @@
     "value": 4.3
    },
    {
-    "id": "ostrava/alex-lomax",
-    "name": "Alex Lomax",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 10,
-    "value": 4.0
+    "id": "opava/jakub-sirina",
+    "name": "Jakub Šiřina",
+    "team": "opava",
+    "teamLabel": "Opava",
+    "gp": 13,
+    "value": 3.9
    }
   ]
  },
@@ -457,7 +457,7 @@
     "name": "Alex Lomax",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 10,
+    "gp": 11,
     "value": 1.7
    },
    {
@@ -538,20 +538,20 @@
     "value": 1.7
    },
    {
+    "id": "ostrava/andre-screen",
+    "name": "Andre Screen",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 11,
+    "value": 1.5
+   },
+   {
     "id": "olomoucko/immanuel-domonick-bates",
     "name": "Immanuel Domonick Bates",
     "team": "olomoucko",
     "teamLabel": "Olomoucko",
     "gp": 13,
     "value": 1.5
-   },
-   {
-    "id": "ostrava/andre-screen",
-    "name": "Andre Screen",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 10,
-    "value": 1.3
    },
    {
     "id": "usti/chayce-polynice",
@@ -614,15 +614,15 @@
     "name": "Oleksandr Belikov",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 11,
+    "gp": 12,
     "value": 0.6
    },
    {
-    "id": "opava/elijah-kole-tucker",
-    "name": "Elijah Kole Tucker",
-    "team": "opava",
-    "teamLabel": "Opava",
-    "gp": 12,
+    "id": "brno/corey-maurice-thomas",
+    "name": "Corey Maurice Thomas",
+    "team": "brno",
+    "teamLabel": "Brno",
+    "gp": 7,
     "value": 0.6
    }
   ]
@@ -643,8 +643,8 @@
     "name": "Andre Screen",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 10,
-    "value": 20.3
+    "gp": 11,
+    "value": 20.5
    },
    {
     "id": "usti/jaborri-mcghee",
@@ -671,14 +671,6 @@
     "value": 18.4
    },
    {
-    "id": "ostrava/lukas-palyza",
-    "name": "Lukáš Palyza",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 17.1
-   },
-   {
     "id": "olomoucko/lamb-autrey",
     "name": "Lamb Autrey",
     "team": "olomoucko",
@@ -693,6 +685,14 @@
     "teamLabel": "Děčín",
     "gp": 15,
     "value": 17.0
+   },
+   {
+    "id": "ostrava/lukas-palyza",
+    "name": "Lukáš Palyza",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 16.9
    },
    {
     "id": "pardubice/robert-lee-bonham",
@@ -776,8 +776,8 @@
     "name": "Andre Screen",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 10,
-    "value": 14.2
+    "gp": 11,
+    "value": 14.3
    },
    {
     "id": "decin/erik-timko",
@@ -804,14 +804,6 @@
     "value": 13.5
    },
    {
-    "id": "ostrava/lukas-palyza",
-    "name": "Lukáš Palyza",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 13.0
-   },
-   {
     "id": "pardubice/zed-jackson-key",
     "name": "Zed Jackson Key",
     "team": "pardubice",
@@ -826,6 +818,14 @@
     "teamLabel": "USK",
     "gp": 11,
     "value": 12.9
+   },
+   {
+    "id": "ostrava/lukas-palyza",
+    "name": "Lukáš Palyza",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 12.7
    },
    {
     "id": "olomoucko/lamb-autrey",
@@ -885,16 +885,16 @@
     "name": "Lukáš Palyza",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 3.8
+    "gp": 13,
+    "value": 3.6
    },
    {
     "id": "ostrava/michal-svoboda",
     "name": "Michal Svoboda",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 3.4
+    "gp": 13,
+    "value": 3.2
    },
    {
     "id": "usk/tomas-kyzlink",
@@ -949,7 +949,7 @@
     "name": "Jan Švandrlík",
     "team": "opava",
     "teamLabel": "Opava",
-    "gp": 13,
+    "gp": 14,
     "value": 2.4
    },
    {
@@ -1006,14 +1006,6 @@
   "label": "True shooting %",
   "rows": [
    {
-    "id": "ostrava/lukas-palyza",
-    "name": "Lukáš Palyza",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 71.0
-   },
-   {
     "id": "pardubice/zed-jackson-key",
     "name": "Zed Jackson Key",
     "team": "pardubice",
@@ -1027,6 +1019,14 @@
     "team": "pisek",
     "teamLabel": "Písek",
     "gp": 14,
+    "value": 70.1
+   },
+   {
+    "id": "ostrava/lukas-palyza",
+    "name": "Lukáš Palyza",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
     "value": 70.1
    },
    {
@@ -1118,26 +1118,18 @@
     "value": 63.8
    },
    {
-    "id": "usk/kenneth-jamar-doucet",
-    "name": "Kenneth Jamar Doucet",
-    "team": "usk",
-    "teamLabel": "USK",
+    "id": "ostrava/andre-screen",
+    "name": "Andre Screen",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
     "gp": 11,
-    "value": 63.3
+    "value": 63.6
    }
   ]
  },
  "efg": {
   "label": "Effective FG %",
   "rows": [
-   {
-    "id": "ostrava/lukas-palyza",
-    "name": "Lukáš Palyza",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 68.3
-   },
    {
     "id": "pardubice/zed-jackson-key",
     "name": "Zed Jackson Key",
@@ -1153,6 +1145,14 @@
     "teamLabel": "Písek",
     "gp": 14,
     "value": 68.0
+   },
+   {
+    "id": "ostrava/lukas-palyza",
+    "name": "Lukáš Palyza",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 66.8
    },
    {
     "id": "opava/simon-pursl",
@@ -1219,20 +1219,20 @@
     "value": 60.7
    },
    {
+    "id": "ostrava/andre-screen",
+    "name": "Andre Screen",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 11,
+    "value": 60.4
+   },
+   {
     "id": "usti/chayce-polynice",
     "name": "Chayce Polynice",
     "team": "usti",
     "teamLabel": "Ústí",
     "gp": 12,
     "value": 60.2
-   },
-   {
-    "id": "ostrava/andre-screen",
-    "name": "Andre Screen",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 10,
-    "value": 60.1
    },
    {
     "id": "usk/kenneth-jamar-doucet",
@@ -1260,8 +1260,8 @@
     "name": "Lukáš Palyza",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 57.5
+    "gp": 13,
+    "value": 55.3
    },
    {
     "id": "pardubice/nicholas-shyhime-stampley",
@@ -1336,22 +1336,6 @@
     "value": 42.9
    },
    {
-    "id": "opava/filip-zbranek",
-    "name": "Filip Zbránek",
-    "team": "opava",
-    "teamLabel": "Opava",
-    "gp": 9,
-    "value": 42.4
-   },
-   {
-    "id": "ostrava/michal-svoboda",
-    "name": "Michal Svoboda",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 41.4
-   },
-   {
     "id": "hradec/martin-roub",
     "name": "Martin Roub",
     "team": "hradec",
@@ -1374,6 +1358,22 @@
     "teamLabel": "Hradec",
     "gp": 13,
     "value": 40.7
+   },
+   {
+    "id": "usti/ladislav-pecka",
+    "name": "Ladislav Pecka",
+    "team": "usti",
+    "teamLabel": "Ústí",
+    "gp": 14,
+    "value": 40.6
+   },
+   {
+    "id": "opava/filip-zbranek",
+    "name": "Filip Zbránek",
+    "team": "opava",
+    "teamLabel": "Opava",
+    "gp": 10,
+    "value": 40.5
    }
   ]
  },
@@ -1485,20 +1485,20 @@
     "value": 82.1
    },
    {
-    "id": "ostrava/michal-svoboda",
-    "name": "Michal Svoboda",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 80.8
-   },
-   {
     "id": "ostrava/alex-lomax",
     "name": "Alex Lomax",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 10,
-    "value": 80.0
+    "gp": 11,
+    "value": 81.0
+   },
+   {
+    "id": "pisek/josef-svoboda",
+    "name": "Josef Svoboda",
+    "team": "pisek",
+    "teamLabel": "Písek",
+    "gp": 14,
+    "value": 79.2
    }
   ]
  },
@@ -1550,7 +1550,7 @@
     "name": "Andre Screen",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 10,
+    "gp": 11,
     "value": 27.7
    },
    {
@@ -1727,20 +1727,20 @@
     "value": 110
    },
    {
+    "id": "ostrava/lukas-palyza",
+    "name": "Lukáš Palyza",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 106
+   },
+   {
     "id": "pisek/vojtech-sykora",
     "name": "Vojtěch Sýkora",
     "team": "pisek",
     "teamLabel": "Písek",
     "gp": 11,
     "value": 106
-   },
-   {
-    "id": "ostrava/lukas-palyza",
-    "name": "Lukáš Palyza",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 104
    },
    {
     "id": "pardubice/lubos-kovar",
@@ -1788,22 +1788,6 @@
     "value": 23.6
    },
    {
-    "id": "ostrava/lukas-palyza",
-    "name": "Lukáš Palyza",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 21.8
-   },
-   {
-    "id": "ostrava/adam-ciz",
-    "name": "Adam Číž",
-    "team": "ostrava",
-    "teamLabel": "Ostrava",
-    "gp": 12,
-    "value": 21.2
-   },
-   {
     "id": "usti/jaborri-mcghee",
     "name": "Jaborri Mcghee",
     "team": "usti",
@@ -1812,12 +1796,28 @@
     "value": 20.6
    },
    {
+    "id": "ostrava/adam-ciz",
+    "name": "Adam Číž",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 20.1
+   },
+   {
     "id": "usk/xavier-johnson",
     "name": "Xavier Johnson",
     "team": "usk",
     "teamLabel": "USK",
     "gp": 12,
     "value": 19.7
+   },
+   {
+    "id": "ostrava/lukas-palyza",
+    "name": "Lukáš Palyza",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 19.4
    },
    {
     "id": "pardubice/robert-lee-bonham",
@@ -1893,7 +1893,7 @@
     "name": "Andre Screen",
     "team": "ostrava",
     "teamLabel": "Ostrava",
-    "gp": 10,
+    "gp": 11,
     "value": 4
    },
    {
@@ -1969,6 +1969,14 @@
     "value": 1
    },
    {
+    "id": "ostrava/lukas-palyza",
+    "name": "Lukáš Palyza",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 1
+   },
+   {
     "id": "brno/jermaine-ballisager-webb",
     "name": "Jermaine Ballisager Webb",
     "team": "brno",
@@ -1990,14 +1998,6 @@
     "team": "hradec",
     "teamLabel": "Hradec",
     "gp": 13,
-    "value": 1
-   },
-   {
-    "id": "pardubice/robert-lee-bonham",
-    "name": "Robert Lee Bonham",
-    "team": "pardubice",
-    "teamLabel": "Pardubice",
-    "gp": 15,
     "value": 1
    }
   ]

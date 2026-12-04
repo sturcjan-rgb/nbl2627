@@ -1,0 +1,602 @@
+{
+ "generatedAt": "2026-12-04T08:03:24+00:00",
+ "season": "2026/27",
+ "slug": "opava",
+ "name": "BK Opava",
+ "label": "Opava",
+ "logo": "https://images.statsengine.playbyplay.api.geniussports.com/1d1218c08ef7c36394cde630381d58f5S1.png",
+ "coach": "David Zach",
+ "cases": {
+  "nom": "Opava",
+  "gen": "Opavy",
+  "acc": "Opavu"
+ },
+ "games": 14,
+ "record": {
+  "pos": 9,
+  "w": 4,
+  "l": 10,
+  "streak": "L4",
+  "home": "3-4",
+  "away": "1-6",
+  "last5": "WLLLL"
+ },
+ "ratings": {
+  "ortg": 104.5,
+  "drtg": 112.9,
+  "net": -8.4,
+  "pace": 79.5,
+  "ranks": {
+   "ortg": 9,
+   "drtg": 9,
+   "net": 9,
+   "pace": 6
+  },
+  "of": 12
+ },
+ "next": {
+  "datetime": "2026-12-05T18:00:00+01:00",
+  "round": "15. kolo",
+  "venue": "home",
+  "opponent": "SLUNETA Ústí nad Labem",
+  "opponentSlug": "usti",
+  "nblId": 544634
+ },
+ "plan": [
+  {
+   "tone": "good",
+   "title": "Minuty, kdy hrají Chargois a Šiřina",
+   "text": "Spolu 160 minut, skóre <b>295:404</b>, soupeř proti nim eFG 62 %. To jsou minuty na útok.",
+   "weight": 13.9,
+   "key": "bad_pair"
+  },
+  {
+   "tone": "warn",
+   "title": "Když faulovat, tak správné hráče",
+   "text": "Trestné hody <b>60 %</b> (198/329, 12. v lize). Slavík 37/66, Chargois 31/57, Tucker 23/36. Naopak nefaulovat Zbránek (14/17).",
+   "weight": 9.05,
+   "key": "ft_low"
+  },
+  {
+   "tone": "good",
+   "title": "Rozjet zápas",
+   "text": "Opava prohrává 1. čtvrtiny <b>248:336</b> (−6,3 na zápas), vyhraných jen 2 z 14.",
+   "weight": 8.17,
+   "key": "q_worst"
+  },
+  {
+   "tone": "good",
+   "title": "Hrát přes výmalbu",
+   "text": "Soupeři Opavy trefují ve výmalbě <b>63 %</b> a Opava má jen 21 bloků za 14 zápasů (10. v lize).",
+   "weight": 8.09,
+   "key": "rim_d"
+  },
+  {
+   "tone": "good",
+   "title": "Pustit je ke střele z dálky",
+   "text": "Trojky <b>29 %</b> (127/439, 10. v lize). Šiřina 22/87, Kouřil 8/41. Výjimka: <b>Švandrlík</b> (34/90), toho nenechávat volného.",
+   "weight": 7.33,
+   "key": "three_low"
+  },
+  {
+   "tone": "bad",
+   "title": "Zavřít koš Puršl a Tucker",
+   "text": "Ve výmalbě <b>Puršl 63/97</b>, <b>Tucker 51/86</b>. Body z výmalby 538:522.",
+   "weight": 6.48,
+   "key": "rim"
+  },
+  {
+   "tone": "warn",
+   "title": "Klíčový hráč: Puršl",
+   "text": "S ním je Opava <b>−3,8</b> na 100 držení, bez něj −16,0. Minuty bez něj (235 z 560) jsou příležitost.",
+   "weight": 5.03,
+   "key": "impact"
+  },
+  {
+   "tone": "good",
+   "title": "Běžet",
+   "text": "Z rychlého útoku prohrává Opava <b>154:200</b>. Návrat do obrany jim nejde.",
+   "weight": 4.64,
+   "key": "fast_d"
+  }
+ ],
+ "keyPlayers": [
+  {
+   "name": "Jan Švandrlík",
+   "short": "Švandrlík",
+   "shirt": "8",
+   "role": "střelec",
+   "gp": 14,
+   "gs": 11,
+   "mpg": 24.4,
+   "ppg": 8.4,
+   "rpg": 2.9,
+   "apg": 0.6,
+   "ts": 56.8,
+   "usg": 13.8,
+   "active": true,
+   "notes": [
+    "8,4 bodu na zápas, TS 57 %, USG 14 %",
+    "trojky 34/90 (38 %), z rohu 8/19",
+    "tým s ním −4,4, bez něj −14,8 na 100 držení"
+   ]
+  },
+  {
+   "name": "Jalen Terence Montgomery",
+   "short": "Montgomery",
+   "shirt": "0",
+   "role": "křídlo",
+   "gp": 13,
+   "gs": 12,
+   "mpg": 25.8,
+   "ppg": 11.7,
+   "rpg": 4.0,
+   "apg": 2.9,
+   "ts": 48.7,
+   "usg": 21.4,
+   "active": true,
+   "notes": [
+    "11,7 bodu na zápas, TS 49 %, USG 21 %",
+    "ve výmalbě 27/60",
+    "trojky 18/60 (30 %), z rohu 4/12",
+    "TH 28/43 (65 %)"
+   ]
+  },
+  {
+   "name": "Jakub Šiřina",
+   "short": "Šiřina",
+   "shirt": "24",
+   "role": "rozehrávač",
+   "gp": 13,
+   "gs": 2,
+   "mpg": 22.0,
+   "ppg": 7.1,
+   "rpg": 1.8,
+   "apg": 3.9,
+   "ts": 42.0,
+   "usg": 20.3,
+   "active": true,
+   "notes": [
+    "7,1 bodu na zápas, TS 42 %, USG 20 %",
+    "trojky 22/87 (25 %), z rohu 5/16",
+    "TH 16/24 (67 %)",
+    "7,1 asistence na 40 minut",
+    "tým s ním −20,0, bez něj +6,0 na 100 držení"
+   ]
+  },
+  {
+   "name": "Ethan Maxwell Chargois",
+   "short": "Chargois",
+   "shirt": "5",
+   "role": "podkošový hráč",
+   "gp": 14,
+   "gs": 7,
+   "mpg": 20.2,
+   "ppg": 8.4,
+   "rpg": 5.6,
+   "apg": 1.7,
+   "ts": 51.3,
+   "usg": 20.5,
+   "active": true,
+   "notes": [
+    "8,4 bodu na zápas, TS 51 %, USG 20 %",
+    "ve výmalbě 36/55",
+    "trojky 4/31 (13 %), z rohu 1/8",
+    "TH 31/57 (54 %)",
+    "21 útočných doskoků",
+    "tým s ním −16,8, bez něj +0,2 na 100 držení"
+   ]
+  },
+  {
+   "name": "Radovan Kouřil",
+   "short": "Kouřil",
+   "shirt": "21",
+   "role": "rozehrávač",
+   "gp": 12,
+   "gs": 12,
+   "mpg": 21.6,
+   "ppg": 4.8,
+   "rpg": 2.4,
+   "apg": 6.2,
+   "ts": 38.1,
+   "usg": 16.7,
+   "active": true,
+   "notes": [
+    "4,8 bodu na zápas, TS 38 %, USG 17 %",
+    "ve výmalbě 13/24",
+    "trojky 8/41 (20 %), z rohu 2/11",
+    "11,6 asistence na 40 minut",
+    "4,0 ztráty na 40 minut"
+   ]
+  },
+  {
+   "name": "Šimon Puršl",
+   "short": "Puršl",
+   "shirt": "20",
+   "role": "podkošový hráč",
+   "gp": 12,
+   "gs": 9,
+   "mpg": 20.4,
+   "ppg": 12.2,
+   "rpg": 6.5,
+   "apg": 1.7,
+   "ts": 65.1,
+   "usg": 23.1,
+   "active": true,
+   "notes": [
+    "12,2 bodu na zápas, TS 65 %, USG 23 %",
+    "ve výmalbě 63/97",
+    "TH 11/23 (48 %)",
+    "27 útočných doskoků",
+    "tým s ním −3,8, bez něj −16,0 na 100 držení"
+   ]
+  }
+ ],
+ "foulTargets": [
+  {
+   "name": "Jakub Slavík",
+   "short": "Slavík",
+   "ftm": 37,
+   "fta": 66,
+   "pct": 56.1,
+   "ftaPer40": 10.9
+  },
+  {
+   "name": "Ethan Maxwell Chargois",
+   "short": "Chargois",
+   "ftm": 31,
+   "fta": 57,
+   "pct": 54.4,
+   "ftaPer40": 8.1
+  },
+  {
+   "name": "Elijah Kole Tucker",
+   "short": "Tucker",
+   "ftm": 23,
+   "fta": 36,
+   "pct": 63.9,
+   "ftaPer40": 6.6
+  },
+  {
+   "name": "Šimon Puršl",
+   "short": "Puršl",
+   "ftm": 11,
+   "fta": 23,
+   "pct": 47.8,
+   "ftaPer40": 3.7
+  }
+ ],
+ "dontFoul": [
+  {
+   "name": "Filip Zbránek",
+   "short": "Zbránek",
+   "ftm": 14,
+   "fta": 17,
+   "pct": 82.4,
+   "ftaPer40": 4.1
+  }
+ ],
+ "shooters": {
+  "guard": [
+   {
+    "name": "Jan Švandrlík",
+    "short": "Švandrlík",
+    "tpm": 34,
+    "tpa": 90,
+    "pct": 37.8,
+    "share": 90,
+    "corner": [
+     8,
+     19
+    ]
+   },
+   {
+    "name": "Filip Zbránek",
+    "short": "Zbránek",
+    "tpm": 15,
+    "tpa": 37,
+    "pct": 40.5,
+    "share": 84,
+    "corner": [
+     4,
+     8
+    ]
+   }
+  ],
+  "leave": [
+   {
+    "name": "Jakub Šiřina",
+    "short": "Šiřina",
+    "tpm": 22,
+    "tpa": 87,
+    "pct": 25.3,
+    "share": 88,
+    "corner": [
+     5,
+     16
+    ]
+   },
+   {
+    "name": "Radovan Kouřil",
+    "short": "Kouřil",
+    "tpm": 8,
+    "tpa": 41,
+    "pct": 19.5,
+    "share": 55,
+    "corner": [
+     2,
+     11
+    ]
+   },
+   {
+    "name": "Ethan Maxwell Chargois",
+    "short": "Chargois",
+    "tpm": 4,
+    "tpa": 31,
+    "pct": 12.9,
+    "share": 35,
+    "corner": [
+     1,
+     8
+    ]
+   },
+   {
+    "name": "Jakub Slavík",
+    "short": "Slavík",
+    "tpm": 5,
+    "tpa": 22,
+    "pct": 22.7,
+    "share": 28,
+    "corner": [
+     0,
+     3
+    ]
+   }
+  ]
+ },
+ "rim": [
+  {
+   "name": "Šimon Puršl",
+   "short": "Puršl",
+   "m": 63,
+   "a": 97,
+   "pct": 64.9,
+   "oreb": 27
+  },
+  {
+   "name": "Elijah Kole Tucker",
+   "short": "Tucker",
+   "m": 51,
+   "a": 86,
+   "pct": 59.3,
+   "oreb": 15
+  },
+  {
+   "name": "Ethan Maxwell Chargois",
+   "short": "Chargois",
+   "m": 36,
+   "a": 55,
+   "pct": 65.5,
+   "oreb": 21
+  }
+ ],
+ "lineups": {
+  "impact": {
+   "name": "Šimon Puršl",
+   "short": "Puršl",
+   "on": -3.8,
+   "off": -16.0,
+   "diff": 12.2,
+   "min": 245.3,
+   "offMin": 234.7
+  },
+  "bestPair": {
+   "players": [
+    "Filip Zbránek",
+    "Jalen Terence Montgomery"
+   ],
+   "short": [
+    "Zbránek",
+    "Montgomery"
+   ],
+   "min": 92.2,
+   "pf": 200,
+   "pa": 176,
+   "pm": 24
+  },
+  "worstPair": {
+   "players": [
+    "Ethan Maxwell Chargois",
+    "Jakub Šiřina"
+   ],
+   "short": [
+    "Chargois",
+    "Šiřina"
+   ],
+   "min": 159.6,
+   "pf": 295,
+   "pa": 404,
+   "pm": -109
+  },
+  "topFive": {
+   "players": [
+    "Jakub Slavík",
+    "Jalen Terence Montgomery",
+    "Jan Švandrlík",
+    "Radovan Kouřil",
+    "Šimon Puršl"
+   ],
+   "short": [
+    "Slavík",
+    "Montgomery",
+    "Švandrlík",
+    "Kouřil",
+    "Puršl"
+   ],
+   "min": 25.6,
+   "pf": 64,
+   "pa": 54,
+   "pm": 10,
+   "games": 5
+  }
+ },
+ "form": {
+  "games": [
+   {
+    "fibaId": 2932742,
+    "date": "2026-11-01",
+    "opponent": "Hradec",
+    "opponentSlug": "hradec",
+    "venue": "home",
+    "score": [
+     83,
+     75
+    ],
+    "result": "W",
+    "net": 12.8
+   },
+   {
+    "fibaId": 2938698,
+    "date": "2026-11-07",
+    "opponent": "Pardubice",
+    "opponentSlug": "pardubice",
+    "venue": "away",
+    "score": [
+     80,
+     99
+    ],
+    "result": "L",
+    "net": -24.0
+   },
+   {
+    "fibaId": 2943465,
+    "date": "2026-11-14",
+    "opponent": "Ostrava",
+    "opponentSlug": "ostrava",
+    "venue": "away",
+    "score": [
+     72,
+     77
+    ],
+    "result": "L",
+    "net": -8.3
+   },
+   {
+    "fibaId": 2947652,
+    "date": "2026-11-21",
+    "opponent": "Děčín",
+    "opponentSlug": "decin",
+    "venue": "away",
+    "score": [
+     89,
+     90
+    ],
+    "result": "L",
+    "net": -1.7
+   },
+   {
+    "fibaId": 2952391,
+    "date": "2026-12-02",
+    "opponent": "Písek",
+    "opponentSlug": "pisek",
+    "venue": "away",
+    "score": [
+     80,
+     105
+    ],
+    "result": "L",
+    "net": -28.7
+   }
+  ],
+  "pf": 404,
+  "pa": 446
+ },
+ "rotation": {
+  "recent": [
+   {
+    "fibaId": 2943465,
+    "date": "2026-11-14",
+    "opponent": "Ostrava"
+   },
+   {
+    "fibaId": 2947652,
+    "date": "2026-11-21",
+    "opponent": "Děčín"
+   },
+   {
+    "fibaId": 2952391,
+    "date": "2026-12-02",
+    "opponent": "Písek"
+   }
+  ],
+  "out": [
+   {
+    "name": "Matěj Svoboda",
+    "short": "Svoboda",
+    "gp": 5,
+    "ppg": 15.2,
+    "mpg": 25.0,
+    "last": "2026-10-03"
+   }
+  ],
+  "new": []
+ },
+ "quarters": [
+  {
+   "q": 1,
+   "pf": 248,
+   "pa": 336,
+   "won": 2,
+   "perGame": -6.3
+  },
+  {
+   "q": 2,
+   "pf": 306,
+   "pa": 347,
+   "won": 6,
+   "perGame": -2.9
+  },
+  {
+   "q": 3,
+   "pf": 318,
+   "pa": 283,
+   "won": 9,
+   "perGame": 2.5
+  },
+  {
+   "q": 4,
+   "pf": 283,
+   "pa": 299,
+   "won": 3,
+   "perGame": -1.1
+  }
+ ],
+ "closing": {
+  "last5": [
+   146,
+   145
+  ],
+  "last3": [
+   368,
+   395
+  ],
+  "first3": [
+   317,
+   344
+  ],
+  "clutch": {
+   "pts": 29,
+   "opp": 26,
+   "fgm": 9,
+   "fga": 25,
+   "ftm": 7,
+   "fta": 12,
+   "to": 3,
+   "games": 6,
+   "w": 2,
+   "l": 4,
+   "fgPct": 36.0,
+   "net": 3
+  }
+ }
+}

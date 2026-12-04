@@ -1,0 +1,578 @@
+{
+ "generatedAt": "2026-12-04T08:03:24+00:00",
+ "season": "2026/27",
+ "slug": "usk",
+ "name": "USK Praha",
+ "label": "USK",
+ "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
+ "coach": "Teo Hojč",
+ "cases": {
+  "nom": "USK",
+  "gen": "USK",
+  "acc": "USK"
+ },
+ "games": 14,
+ "record": {
+  "pos": 7,
+  "w": 6,
+  "l": 8,
+  "streak": "L1",
+  "home": "3-4",
+  "away": "3-4",
+  "last5": "LWLWL"
+ },
+ "ratings": {
+  "ortg": 105.4,
+  "drtg": 108.7,
+  "net": -3.3,
+  "pace": 79.0,
+  "ranks": {
+   "ortg": 8,
+   "drtg": 8,
+   "net": 8,
+   "pace": 8
+  },
+  "of": 12
+ },
+ "next": {
+  "datetime": "2026-12-05T17:30:00+01:00",
+  "round": "15. kolo",
+  "venue": "home",
+  "opponent": "BK Loko BaliMania Plzeň",
+  "opponentSlug": "plzen",
+  "nblId": 544635
+ },
+ "plan": [
+  {
+   "tone": "good",
+   "title": "Minuty, kdy hrají Švec a Kyzlink",
+   "text": "Spolu 181 minut, skóre <b>334:412</b>, soupeř proti nim eFG 52 %. To jsou minuty na útok.",
+   "weight": 10.8,
+   "key": "bad_pair"
+  },
+  {
+   "tone": "good",
+   "title": "Hrát přes výmalbu",
+   "text": "Soupeři USK trefují ve výmalbě <b>61 %</b> a USK má jen 23 bloků za 14 zápasů (11. v lize).",
+   "weight": 6.93,
+   "key": "rim_d"
+  },
+  {
+   "tone": "warn",
+   "title": "Klíčový hráč: Johnson",
+   "text": "S ním je USK <b>+4,2</b> na 100 držení, bez něj −15,5. Minuty bez něj (125 z 560) jsou příležitost.",
+   "weight": 6.28,
+   "key": "impact"
+  },
+  {
+   "tone": "bad",
+   "title": "Zavřít koš K. Doucet a Auda",
+   "text": "Ve výmalbě <b>K. Doucet 48/75</b>, <b>Auda 48/77</b>. Body z výmalby 550:556.",
+   "weight": 6.25,
+   "key": "rim"
+  },
+  {
+   "tone": "warn",
+   "title": "Když faulovat, tak správné hráče",
+   "text": "Trestné hody <b>66 %</b> (240/363, 10. v lize). Švec 40/62, Auda 39/61, Kyzlink 17/27. Naopak nefaulovat Christmas (16/19).",
+   "weight": 6.1,
+   "key": "ft_low"
+  },
+  {
+   "tone": "warn",
+   "title": "Zavřít rohy",
+   "text": "Z rohu dává USK <b>21/51 (41 %)</b>, mimo roh 94/299 (31 %). Z rohu: Kyzlink 5/7, K. Doucet 5/10, Šafařík 4/10.",
+   "weight": 6.1,
+   "key": "corner"
+  },
+  {
+   "tone": "good",
+   "title": "Využít 4. čtvrtinu",
+   "text": "USK prohrává 4. čtvrtiny <b>280:322</b> (−3,0 na zápas), vyhraných jen 4 z 14.",
+   "weight": 3.9,
+   "key": "q_worst"
+  },
+  {
+   "tone": "warn",
+   "title": "Hlídat střelce",
+   "text": "Kyzlink trefil trojky 44/102 (43 %), K. Doucet 20/50.",
+   "weight": 3.5,
+   "key": "shooter"
+  }
+ ],
+ "keyPlayers": [
+  {
+   "name": "Tomáš Kyzlink",
+   "short": "Kyzlink",
+   "shirt": "77",
+   "role": "střelec",
+   "gp": 14,
+   "gs": 12,
+   "mpg": 29.0,
+   "ppg": 13.8,
+   "rpg": 3.9,
+   "apg": 2.8,
+   "ts": 60.0,
+   "usg": 20.8,
+   "active": true,
+   "notes": [
+    "13,8 bodu na zápas, TS 60 %, USG 21 %",
+    "ve výmalbě 19/37",
+    "trojky 44/102 (43 %)",
+    "TH 17/27 (63 %)",
+    "tým s ním −6,9, bez něj +6,1 na 100 držení"
+   ]
+  },
+  {
+   "name": "Xavier Johnson",
+   "short": "Johnson",
+   "shirt": "17",
+   "role": "rozehrávač",
+   "gp": 12,
+   "gs": 12,
+   "mpg": 29.6,
+   "ppg": 12.4,
+   "rpg": 3.5,
+   "apg": 4.9,
+   "ts": 56.4,
+   "usg": 20.1,
+   "active": true,
+   "notes": [
+    "12,4 bodu na zápas, TS 56 %, USG 20 %",
+    "ve výmalbě 30/45",
+    "trojky 16/51 (31 %)",
+    "TH 31/41 (76 %)",
+    "6,6 asistence na 40 minut",
+    "tým s ním +4,2, bez něj −15,5 na 100 držení"
+   ]
+  },
+  {
+   "name": "Matej Šafařík",
+   "short": "Šafařík",
+   "shirt": "5",
+   "role": "najíždí na koš",
+   "gp": 14,
+   "gs": 6,
+   "mpg": 24.3,
+   "ppg": 10.1,
+   "rpg": 2.8,
+   "apg": 2.3,
+   "ts": 59.5,
+   "usg": 18.5,
+   "active": true,
+   "notes": [
+    "10,1 bodu na zápas, TS 60 %, USG 18 %",
+    "ve výmalbě 39/65",
+    "trojky 9/32 (28 %), z rohu 4/10",
+    "TH 35/46 (76 %)"
+   ]
+  },
+  {
+   "name": "Kenneth Jamar Doucet",
+   "short": "K. Doucet",
+   "shirt": "12",
+   "role": "najíždí na koš",
+   "gp": 11,
+   "gs": 10,
+   "mpg": 29.4,
+   "ppg": 18.4,
+   "rpg": 4.5,
+   "apg": 2.4,
+   "ts": 63.3,
+   "usg": 25.5,
+   "active": true,
+   "notes": [
+    "18,4 bodu na zápas, TS 63 %, USG 26 %",
+    "ve výmalbě 48/75",
+    "trojky 20/50 (40 %), z rohu 5/10",
+    "TH 46/67 (69 %)",
+    "tým s ním +2,4, bez něj −9,8 na 100 držení"
+   ]
+  },
+  {
+   "name": "Patrik Auda",
+   "short": "Auda",
+   "shirt": "2",
+   "role": "najíždí na koš",
+   "gp": 13,
+   "gs": 5,
+   "mpg": 23.2,
+   "ppg": 10.7,
+   "rpg": 4.0,
+   "apg": 1.1,
+   "ts": 65.1,
+   "usg": 19.2,
+   "active": true,
+   "notes": [
+    "10,7 bodu na zápas, TS 65 %, USG 19 %",
+    "ve výmalbě 48/77",
+    "TH 39/61 (64 %)"
+   ]
+  },
+  {
+   "name": "Ondřej Švec",
+   "short": "Švec",
+   "shirt": "16",
+   "role": "najíždí na koš",
+   "gp": 14,
+   "gs": 3,
+   "mpg": 21.1,
+   "ppg": 7.1,
+   "rpg": 2.9,
+   "apg": 2.1,
+   "ts": 50.9,
+   "usg": 18.2,
+   "active": true,
+   "notes": [
+    "7,1 bodu na zápas, TS 51 %, USG 18 %",
+    "ve výmalbě 21/42",
+    "trojky 6/28 (21 %)",
+    "TH 40/62 (65 %)",
+    "tým s ním −9,4, bez něj +3,8 na 100 držení"
+   ]
+  }
+ ],
+ "foulTargets": [
+  {
+   "name": "Ondřej Švec",
+   "short": "Švec",
+   "ftm": 40,
+   "fta": 62,
+   "pct": 64.5,
+   "ftaPer40": 8.4
+  },
+  {
+   "name": "Patrik Auda",
+   "short": "Auda",
+   "ftm": 39,
+   "fta": 61,
+   "pct": 63.9,
+   "ftaPer40": 8.1
+  },
+  {
+   "name": "Tomáš Kyzlink",
+   "short": "Kyzlink",
+   "ftm": 17,
+   "fta": 27,
+   "pct": 63.0,
+   "ftaPer40": 2.7
+  },
+  {
+   "name": "Petr Macháč",
+   "short": "Macháč",
+   "ftm": 4,
+   "fta": 16,
+   "pct": 25.0,
+   "ftaPer40": 3.4
+  }
+ ],
+ "dontFoul": [
+  {
+   "name": "Michael Christmas",
+   "short": "Christmas",
+   "ftm": 16,
+   "fta": 19,
+   "pct": 84.2,
+   "ftaPer40": 2.9
+  }
+ ],
+ "shooters": {
+  "guard": [
+   {
+    "name": "Tomáš Kyzlink",
+    "short": "Kyzlink",
+    "tpm": 44,
+    "tpa": 102,
+    "pct": 43.1,
+    "share": 68,
+    "corner": [
+     5,
+     7
+    ]
+   },
+   {
+    "name": "Kenneth Jamar Doucet",
+    "short": "K. Doucet",
+    "tpm": 20,
+    "tpa": 50,
+    "pct": 40.0,
+    "share": 38,
+    "corner": [
+     5,
+     10
+    ]
+   }
+  ],
+  "leave": [
+   {
+    "name": "Michael Christmas",
+    "short": "Christmas",
+    "tpm": 12,
+    "tpa": 58,
+    "pct": 20.7,
+    "share": 47,
+    "corner": [
+     1,
+     8
+    ]
+   },
+   {
+    "name": "Ondřej Švec",
+    "short": "Švec",
+    "tpm": 6,
+    "tpa": 28,
+    "pct": 21.4,
+    "share": 39,
+    "corner": [
+     3,
+     6
+    ]
+   }
+  ]
+ },
+ "rim": [
+  {
+   "name": "Kenneth Jamar Doucet",
+   "short": "K. Doucet",
+   "m": 48,
+   "a": 75,
+   "pct": 64.0,
+   "oreb": 7
+  },
+  {
+   "name": "Patrik Auda",
+   "short": "Auda",
+   "m": 48,
+   "a": 77,
+   "pct": 62.3,
+   "oreb": 11
+  },
+  {
+   "name": "Matej Šafařík",
+   "short": "Šafařík",
+   "m": 39,
+   "a": 65,
+   "pct": 60.0,
+   "oreb": 13
+  }
+ ],
+ "lineups": {
+  "impact": {
+   "name": "Xavier Johnson",
+   "short": "Johnson",
+   "on": 4.2,
+   "off": -15.5,
+   "diff": 19.7,
+   "min": 355.0,
+   "offMin": 125.0
+  },
+  "bestPair": {
+   "players": [
+    "Michael Christmas",
+    "Petr Macháč"
+   ],
+   "short": [
+    "Christmas",
+    "Macháč"
+   ],
+   "min": 97.3,
+   "pf": 232,
+   "pa": 173,
+   "pm": 59
+  },
+  "worstPair": {
+   "players": [
+    "Ondřej Švec",
+    "Tomáš Kyzlink"
+   ],
+   "short": [
+    "Švec",
+    "Kyzlink"
+   ],
+   "min": 180.9,
+   "pf": 334,
+   "pa": 412,
+   "pm": -78
+  },
+  "topFive": {
+   "players": [
+    "Kenneth Jamar Doucet",
+    "Michael Christmas",
+    "Patrik Auda",
+    "Tomáš Kyzlink",
+    "Xavier Johnson"
+   ],
+   "short": [
+    "K. Doucet",
+    "Christmas",
+    "Auda",
+    "Kyzlink",
+    "Johnson"
+   ],
+   "min": 40.9,
+   "pf": 98,
+   "pa": 107,
+   "pm": -9,
+   "games": 6
+  }
+ },
+ "form": {
+  "games": [
+   {
+    "fibaId": 2931566,
+    "date": "2026-10-31",
+    "opponent": "Pardubice",
+    "opponentSlug": "pardubice",
+    "venue": "home",
+    "score": [
+     85,
+     102
+    ],
+    "result": "L",
+    "net": -20.7
+   },
+   {
+    "fibaId": 2938699,
+    "date": "2026-11-07",
+    "opponent": "Ostrava",
+    "opponentSlug": "ostrava",
+    "venue": "away",
+    "score": [
+     85,
+     82
+    ],
+    "result": "W",
+    "net": 7.3
+   },
+   {
+    "fibaId": 2943551,
+    "date": "2026-11-15",
+    "opponent": "Slavia",
+    "opponentSlug": "slavia",
+    "venue": "away",
+    "score": [
+     71,
+     97
+    ],
+    "result": "L",
+    "net": -31.7
+   },
+   {
+    "fibaId": 2945551,
+    "date": "2026-11-18",
+    "opponent": "Děčín",
+    "opponentSlug": "decin",
+    "venue": "home",
+    "score": [
+     98,
+     84
+    ],
+    "result": "W",
+    "net": 15.9
+   },
+   {
+    "fibaId": 2947895,
+    "date": "2026-11-22",
+    "opponent": "Ústí",
+    "opponentSlug": "usti",
+    "venue": "away",
+    "score": [
+     76,
+     82
+    ],
+    "result": "L",
+    "net": -10.9
+   }
+  ],
+  "pf": 415,
+  "pa": 447
+ },
+ "rotation": {
+  "recent": [
+   {
+    "fibaId": 2943551,
+    "date": "2026-11-15",
+    "opponent": "Slavia"
+   },
+   {
+    "fibaId": 2945551,
+    "date": "2026-11-18",
+    "opponent": "Děčín"
+   },
+   {
+    "fibaId": 2947895,
+    "date": "2026-11-22",
+    "opponent": "Ústí"
+   }
+  ],
+  "out": [
+   {
+    "name": "Sidney Wilson",
+    "short": "Wilson",
+    "gp": 3,
+    "ppg": 5.7,
+    "mpg": 26.3,
+    "last": "2026-09-26"
+   }
+  ],
+  "new": []
+ },
+ "quarters": [
+  {
+   "q": 1,
+   "pf": 300,
+   "pa": 289,
+   "won": 7,
+   "perGame": 0.8
+  },
+  {
+   "q": 2,
+   "pf": 303,
+   "pa": 289,
+   "won": 9,
+   "perGame": 1.0
+  },
+  {
+   "q": 3,
+   "pf": 284,
+   "pa": 302,
+   "won": 5,
+   "perGame": -1.3
+  },
+  {
+   "q": 4,
+   "pf": 280,
+   "pa": 322,
+   "won": 4,
+   "perGame": -3.0
+  }
+ ],
+ "closing": {
+  "last5": [
+   170,
+   173
+  ],
+  "last3": [
+   388,
+   364
+  ],
+  "first3": [
+   315,
+   325
+  ],
+  "clutch": {
+   "pts": 40,
+   "opp": 36,
+   "fgm": 12,
+   "fga": 18,
+   "ftm": 12,
+   "fta": 20,
+   "to": 7,
+   "games": 6,
+   "w": 4,
+   "l": 2,
+   "fgPct": 66.7,
+   "net": 4
+  }
+ }
+}

@@ -1,0 +1,582 @@
+{
+ "generatedAt": "2026-12-04T08:03:24+00:00",
+ "season": "2026/27",
+ "slug": "decin",
+ "name": "BK ARMEX ENERGY Děčín",
+ "label": "Děčín",
+ "logo": "https://images.statsengine.playbyplay.api.geniussports.com/11f2fc2d4d35d0cbc7ffe466f7651ff4S1.png",
+ "coach": "Tomáš Grepl",
+ "cases": {
+  "nom": "Děčín",
+  "gen": "Děčína",
+  "acc": "Děčín"
+ },
+ "games": 15,
+ "record": {
+  "pos": 5,
+  "w": 9,
+  "l": 6,
+  "streak": "W1",
+  "home": "6-1",
+  "away": "3-5",
+  "last5": "WLWLW"
+ },
+ "ratings": {
+  "ortg": 109.1,
+  "drtg": 102.2,
+  "net": 6.9,
+  "pace": 77.9,
+  "ranks": {
+   "ortg": 5,
+   "drtg": 5,
+   "net": 5,
+   "pace": 10
+  },
+  "of": 12
+ },
+ "next": {
+  "datetime": "2026-12-05T18:00:00+01:00",
+  "round": "15. kolo",
+  "venue": "away",
+  "opponent": "PUMPA Basket Brno",
+  "opponentSlug": "brno",
+  "nblId": 544633
+ },
+ "plan": [
+  {
+   "tone": "bad",
+   "title": "Zavřít koš Timko a Grazulis",
+   "text": "Ve výmalbě <b>Timko 59/83</b>, <b>Grazulis 47/83</b>. Body z výmalby 570:430.",
+   "weight": 8.02,
+   "key": "rim"
+  },
+  {
+   "tone": "bad",
+   "title": "Blokovat doskok",
+   "text": "Útočný doskok <b>35,7 %</b> (1. v lize), druhé šance 198:175. Útočné doskoky: Grazulis 42, Timko 24, Pomikálek 24.",
+   "weight": 7.35,
+   "key": "orb"
+  },
+  {
+   "tone": "good",
+   "title": "Minuty, kdy hrají Křišťan a Mortant",
+   "text": "Spolu 66 minut, skóre <b>110:139</b>, soupeř proti nim eFG 49 %. To jsou minuty na útok.",
+   "weight": 5.9,
+   "key": "bad_pair"
+  },
+  {
+   "tone": "warn",
+   "title": "Klíčový hráč: Timko",
+   "text": "S ním je Děčín <b>+11,3</b> na 100 držení, bez něj −4,0. Minuty bez něj (176 z 605) jsou příležitost.",
+   "weight": 5.55,
+   "key": "impact"
+  },
+  {
+   "tone": "bad",
+   "title": "Pozor na 4. čtvrtinu",
+   "text": "4. čtvrtiny vyhrává Děčín <b>343:278</b> (+4,3 na zápas).",
+   "weight": 4.77,
+   "key": "q_best"
+  },
+  {
+   "tone": "warn",
+   "title": "Nefaulovat",
+   "text": "Trestné hody <b>71 %</b> (3. v lize). Timko 69/82, Vyoral 35/38.",
+   "weight": 4.5,
+   "key": "ft_high"
+  },
+  {
+   "tone": "warn",
+   "title": "Hlídat střelce",
+   "text": "Pomikálek trefil trojky 18/50 (36 %), Štěrba 13/33.",
+   "weight": 3.5,
+   "key": "shooter"
+  }
+ ],
+ "keyPlayers": [
+  {
+   "name": "Erik Timko",
+   "short": "Timko",
+   "shirt": "20",
+   "role": "najíždí na koš",
+   "gp": 15,
+   "gs": 14,
+   "mpg": 28.6,
+   "ppg": 18.1,
+   "rpg": 3.7,
+   "apg": 2.5,
+   "ts": 64.4,
+   "usg": 24.5,
+   "active": true,
+   "notes": [
+    "18,1 bodu na zápas, TS 64 %, USG 24 %",
+    "ve výmalbě 59/83",
+    "trojky 25/78 (32 %), z rohu 3/11",
+    "TH 69/82 (84 %)",
+    "24 útočných doskoků",
+    "tým s ním +11,3, bez něj −4,0 na 100 držení"
+   ]
+  },
+  {
+   "name": "Marek Houška",
+   "short": "Houška",
+   "shirt": "15",
+   "role": "rozehrávač",
+   "gp": 15,
+   "gs": 6,
+   "mpg": 25.6,
+   "ppg": 13.3,
+   "rpg": 5.7,
+   "apg": 4.3,
+   "ts": 57.1,
+   "usg": 23.9,
+   "active": true,
+   "notes": [
+    "13,3 bodu na zápas, TS 57 %, USG 24 %",
+    "ve výmalbě 45/73",
+    "trojky 19/66 (29 %)",
+    "TH 53/80 (66 %)",
+    "6,7 asistence na 40 minut"
+   ]
+  },
+  {
+   "name": "Tomáš Pomikálek",
+   "short": "Pomikálek",
+   "shirt": "5",
+   "role": "křídlo",
+   "gp": 15,
+   "gs": 6,
+   "mpg": 20.6,
+   "ppg": 9.1,
+   "rpg": 4.6,
+   "apg": 1.5,
+   "ts": 59.5,
+   "usg": 17.4,
+   "active": true,
+   "notes": [
+    "9,1 bodu na zápas, TS 60 %, USG 17 %",
+    "ve výmalbě 29/49",
+    "trojky 18/50 (36 %)",
+    "TH 22/30 (73 %)",
+    "24 útočných doskoků"
+   ]
+  },
+  {
+   "name": "Marius Grazulis",
+   "short": "Grazulis",
+   "shirt": "7",
+   "role": "podkošový hráč",
+   "gp": 15,
+   "gs": 3,
+   "mpg": 18.8,
+   "ppg": 8.5,
+   "rpg": 6.4,
+   "apg": 1.7,
+   "ts": 53.1,
+   "usg": 21.8,
+   "active": true,
+   "notes": [
+    "8,5 bodu na zápas, TS 53 %, USG 22 %",
+    "ve výmalbě 47/83",
+    "trojky 5/18 (28 %)",
+    "TH 17/33 (52 %)",
+    "6,1 faulu na 40 minut",
+    "42 útočných doskoků"
+   ]
+  },
+  {
+   "name": "Jan Štěrba",
+   "short": "Štěrba",
+   "shirt": "16",
+   "role": "doskakovač",
+   "gp": 12,
+   "gs": 10,
+   "mpg": 22.9,
+   "ppg": 8.8,
+   "rpg": 6.2,
+   "apg": 2.1,
+   "ts": 63.1,
+   "usg": 15.6,
+   "active": true,
+   "notes": [
+    "8,8 bodu na zápas, TS 63 %, USG 16 %",
+    "ve výmalbě 24/38",
+    "trojky 13/33 (39 %)",
+    "TH 19/25 (76 %)"
+   ]
+  },
+  {
+   "name": "Zaccharie Mortant",
+   "short": "Mortant",
+   "shirt": "1",
+   "role": "najíždí na koš",
+   "gp": 10,
+   "gs": 9,
+   "mpg": 26.2,
+   "ppg": 11.5,
+   "rpg": 2.0,
+   "apg": 2.5,
+   "ts": 54.2,
+   "usg": 22.9,
+   "active": true,
+   "notes": [
+    "11,5 bodu na zápas, TS 54 %, USG 23 %",
+    "ve výmalbě 21/43",
+    "trojky 10/30 (33 %)",
+    "TH 31/41 (76 %)",
+    "4,7 ztráty na 40 minut"
+   ]
+  }
+ ],
+ "foulTargets": [
+  {
+   "name": "Marius Grazulis",
+   "short": "Grazulis",
+   "ftm": 17,
+   "fta": 33,
+   "pct": 51.5,
+   "ftaPer40": 4.7
+  },
+  {
+   "name": "Jakub Křišťan",
+   "short": "Křišťan",
+   "ftm": 11,
+   "fta": 20,
+   "pct": 55.0,
+   "ftaPer40": 4.0
+  },
+  {
+   "name": "Oliver Žižka",
+   "short": "Žižka",
+   "ftm": 6,
+   "fta": 19,
+   "pct": 31.6,
+   "ftaPer40": 7.8
+  },
+  {
+   "name": "Martin Kučírek",
+   "short": "Kučírek",
+   "ftm": 4,
+   "fta": 9,
+   "pct": 44.4,
+   "ftaPer40": 4.0
+  }
+ ],
+ "dontFoul": [
+  {
+   "name": "Erik Timko",
+   "short": "Timko",
+   "ftm": 69,
+   "fta": 82,
+   "pct": 84.1,
+   "ftaPer40": 7.6
+  },
+  {
+   "name": "Tomáš Vyoral",
+   "short": "Vyoral",
+   "ftm": 35,
+   "fta": 38,
+   "pct": 92.1,
+   "ftaPer40": 6.0
+  }
+ ],
+ "shooters": {
+  "guard": [
+   {
+    "name": "Tomáš Pomikálek",
+    "short": "Pomikálek",
+    "tpm": 18,
+    "tpa": 50,
+    "pct": 36.0,
+    "share": 50,
+    "corner": [
+     1,
+     3
+    ]
+   },
+   {
+    "name": "Jan Štěrba",
+    "short": "Štěrba",
+    "tpm": 13,
+    "tpa": 33,
+    "pct": 39.4,
+    "share": 45,
+    "corner": [
+     3,
+     4
+    ]
+   }
+  ],
+  "leave": [
+   {
+    "name": "Tomáš Vyoral",
+    "short": "Vyoral",
+    "tpm": 16,
+    "tpa": 66,
+    "pct": 24.2,
+    "share": 71,
+    "corner": [
+     0,
+     3
+    ]
+   },
+   {
+    "name": "Josef Gabriel",
+    "short": "Gabriel",
+    "tpm": 8,
+    "tpa": 39,
+    "pct": 20.5,
+    "share": 48,
+    "corner": [
+     3,
+     8
+    ]
+   }
+  ]
+ },
+ "rim": [
+  {
+   "name": "Erik Timko",
+   "short": "Timko",
+   "m": 59,
+   "a": 83,
+   "pct": 71.1,
+   "oreb": 24
+  },
+  {
+   "name": "Marius Grazulis",
+   "short": "Grazulis",
+   "m": 47,
+   "a": 83,
+   "pct": 56.6,
+   "oreb": 42
+  },
+  {
+   "name": "Marek Houška",
+   "short": "Houška",
+   "m": 45,
+   "a": 73,
+   "pct": 61.6,
+   "oreb": 16
+  }
+ ],
+ "lineups": {
+  "impact": {
+   "name": "Erik Timko",
+   "short": "Timko",
+   "on": 11.3,
+   "off": -4.0,
+   "diff": 15.3,
+   "min": 429.3,
+   "offMin": 175.7
+  },
+  "bestPair": {
+   "players": [
+    "Erik Timko",
+    "Marek Houška"
+   ],
+   "short": [
+    "Timko",
+    "Houška"
+   ],
+   "min": 252.3,
+   "pf": 571,
+   "pa": 480,
+   "pm": 91
+  },
+  "worstPair": {
+   "players": [
+    "Jakub Křišťan",
+    "Zaccharie Mortant"
+   ],
+   "short": [
+    "Křišťan",
+    "Mortant"
+   ],
+   "min": 65.7,
+   "pf": 110,
+   "pa": 139,
+   "pm": -29
+  },
+  "topFive": {
+   "players": [
+    "Erik Timko",
+    "Jan Štěrba",
+    "Tomáš Pomikálek",
+    "Tomáš Vyoral",
+    "Zaccharie Mortant"
+   ],
+   "short": [
+    "Timko",
+    "Štěrba",
+    "Pomikálek",
+    "Vyoral",
+    "Mortant"
+   ],
+   "min": 39.5,
+   "pf": 93,
+   "pa": 93,
+   "pm": 0,
+   "games": 9
+  }
+ },
+ "form": {
+  "games": [
+   {
+    "fibaId": 2938700,
+    "date": "2026-11-07",
+    "opponent": "Ústí",
+    "opponentSlug": "usti",
+    "venue": "home",
+    "score": [
+     92,
+     66
+    ],
+    "result": "W",
+    "net": 31.8
+   },
+   {
+    "fibaId": 2941615,
+    "date": "2026-11-11",
+    "opponent": "Pardubice",
+    "opponentSlug": "pardubice",
+    "venue": "home",
+    "score": [
+     75,
+     81
+    ],
+    "result": "L",
+    "net": -8.4
+   },
+   {
+    "fibaId": 2943464,
+    "date": "2026-11-14",
+    "opponent": "Plzeň",
+    "opponentSlug": "plzen",
+    "venue": "home",
+    "score": [
+     100,
+     79
+    ],
+    "result": "W",
+    "net": 23.4
+   },
+   {
+    "fibaId": 2945551,
+    "date": "2026-11-18",
+    "opponent": "USK",
+    "opponentSlug": "usk",
+    "venue": "away",
+    "score": [
+     84,
+     98
+    ],
+    "result": "L",
+    "net": -15.9
+   },
+   {
+    "fibaId": 2947652,
+    "date": "2026-11-21",
+    "opponent": "Opava",
+    "opponentSlug": "opava",
+    "venue": "home",
+    "score": [
+     90,
+     89
+    ],
+    "result": "W",
+    "net": 1.7
+   }
+  ],
+  "pf": 441,
+  "pa": 413
+ },
+ "rotation": {
+  "recent": [
+   {
+    "fibaId": 2943464,
+    "date": "2026-11-14",
+    "opponent": "Plzeň"
+   },
+   {
+    "fibaId": 2945551,
+    "date": "2026-11-18",
+    "opponent": "USK"
+   },
+   {
+    "fibaId": 2947652,
+    "date": "2026-11-21",
+    "opponent": "Opava"
+   }
+  ],
+  "out": [
+   {
+    "name": "Jan Kopecký",
+    "short": "Kopecký",
+    "gp": 3,
+    "ppg": 3.0,
+    "mpg": 10.7,
+    "last": "2026-11-07"
+   }
+  ],
+  "new": []
+ },
+ "quarters": [
+  {
+   "q": 1,
+   "pf": 311,
+   "pa": 294,
+   "won": 8,
+   "perGame": 1.1
+  },
+  {
+   "q": 2,
+   "pf": 339,
+   "pa": 332,
+   "won": 9,
+   "perGame": 0.5
+  },
+  {
+   "q": 3,
+   "pf": 283,
+   "pa": 283,
+   "won": 8,
+   "perGame": 0.0
+  },
+  {
+   "q": 4,
+   "pf": 343,
+   "pa": 278,
+   "won": 9,
+   "perGame": 4.3
+  }
+ ],
+ "closing": {
+  "last5": [
+   177,
+   158
+  ],
+  "last3": [
+   410,
+   366
+  ],
+  "first3": [
+   371,
+   357
+  ],
+  "clutch": {
+   "pts": 47,
+   "opp": 51,
+   "fgm": 14,
+   "fga": 37,
+   "ftm": 15,
+   "fta": 18,
+   "to": 4,
+   "games": 5,
+   "w": 3,
+   "l": 2,
+   "fgPct": 37.8,
+   "net": -4
+  }
+ }
+}

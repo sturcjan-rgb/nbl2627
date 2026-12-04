@@ -1,0 +1,610 @@
+{
+ "generatedAt": "2026-12-04T08:03:24+00:00",
+ "season": "2026/27",
+ "slug": "plzen",
+ "name": "BK Loko BaliMania Plzeň",
+ "label": "Plzeň",
+ "logo": "https://images.statsengine.playbyplay.api.geniussports.com/d233c2d1aeacd8ab47255b298e89fabbS1.png",
+ "coach": "Jaroslav Lejsek",
+ "cases": {
+  "nom": "Plzeň",
+  "gen": "Plzně",
+  "acc": "Plzeň"
+ },
+ "games": 14,
+ "record": {
+  "pos": 12,
+  "w": 1,
+  "l": 13,
+  "streak": "L7",
+  "home": "0-6",
+  "away": "1-7",
+  "last5": "LLLLL"
+ },
+ "ratings": {
+  "ortg": 98.4,
+  "drtg": 117.5,
+  "net": -19.1,
+  "pace": 79.2,
+  "ranks": {
+   "ortg": 11,
+   "drtg": 12,
+   "net": 11,
+   "pace": 7
+  },
+  "of": 12
+ },
+ "next": {
+  "datetime": "2026-12-05T17:30:00+01:00",
+  "round": "15. kolo",
+  "venue": "away",
+  "opponent": "USK Praha",
+  "opponentSlug": "usk",
+  "nblId": 544635
+ },
+ "plan": [
+  {
+   "tone": "good",
+   "title": "Minuty, kdy hrají Palenik a Dˇamico",
+   "text": "Spolu 226 minut, skóre <b>434:544</b>, soupeř proti nim eFG 56 %. To jsou minuty na útok.",
+   "weight": 14.0,
+   "key": "bad_pair"
+  },
+  {
+   "tone": "good",
+   "title": "Rozjet zápas",
+   "text": "Plzeň prohrává 1. čtvrtiny <b>245:350</b> (−7,5 na zápas), vyhraných jen 3 z 14.",
+   "weight": 9.75,
+   "key": "q_worst"
+  },
+  {
+   "tone": "warn",
+   "title": "Klíčový hráč: Muhammad",
+   "text": "S ním je Plzeň <b>−6,1</b> na 100 držení, bez něj −42,1. Minuty bez něj (121 z 560) jsou příležitost.",
+   "weight": 9.0,
+   "key": "impact"
+  },
+  {
+   "tone": "good",
+   "title": "Tlačit na míč",
+   "text": "Ztráty v <b>17,8 % držení</b> (10. v lize, průměr 16,1 %). Nejvíc ztrát: Nicholas Jr. 34, Váňa 26.",
+   "weight": 7.7,
+   "key": "tov_high"
+  },
+  {
+   "tone": "warn",
+   "title": "Zavřít rohy",
+   "text": "Z rohu dává Plzeň <b>45/103 (44 %)</b>, mimo roh 103/358 (29 %). Z rohu: Palenik 15/26, Dˇamico 6/13, Nicholas Jr. 6/14.",
+   "weight": 7.35,
+   "key": "corner"
+  },
+  {
+   "tone": "good",
+   "title": "Běžet",
+   "text": "Z rychlého útoku prohrává Plzeň <b>126:230</b>. Návrat do obrany jim nejde.",
+   "weight": 6.71,
+   "key": "fast_d"
+  },
+  {
+   "tone": "good",
+   "title": "Hrát přes výmalbu",
+   "text": "Soupeři Plzně trefují ve výmalbě <b>60 %</b> a Plzeň má jen 33 bloků za 14 zápasů (8. v lize).",
+   "weight": 6.54,
+   "key": "rim_d"
+  },
+  {
+   "tone": "bad",
+   "title": "Zavřít koš Palenik a Muhammad",
+   "text": "Ve výmalbě <b>Palenik 38/60</b>, <b>Muhammad 24/38</b>. Body z výmalby 376:628.",
+   "weight": 6.07,
+   "key": "rim"
+  }
+ ],
+ "keyPlayers": [
+  {
+   "name": "Juraj Palenik",
+   "short": "Palenik",
+   "shirt": "26",
+   "role": "křídlo",
+   "gp": 14,
+   "gs": 4,
+   "mpg": 27.8,
+   "ppg": 14.4,
+   "rpg": 3.8,
+   "apg": 1.6,
+   "ts": 60.3,
+   "usg": 21.5,
+   "active": true,
+   "notes": [
+    "14,4 bodu na zápas, TS 60 %, USG 22 %",
+    "ve výmalbě 38/60",
+    "trojky 31/83 (37 %), z rohu 15/26",
+    "TH 27/42 (64 %)"
+   ]
+  },
+  {
+   "name": "Troy Thomas Dˇamico",
+   "short": "Dˇamico",
+   "shirt": "8",
+   "role": "střelec",
+   "gp": 12,
+   "gs": 12,
+   "mpg": 30.2,
+   "ppg": 13.8,
+   "rpg": 4.7,
+   "apg": 2.5,
+   "ts": 64.5,
+   "usg": 16.6,
+   "active": true,
+   "notes": [
+    "13,8 bodu na zápas, TS 64 %, USG 17 %",
+    "ve výmalbě 18/30",
+    "trojky 33/77 (43 %), z rohu 6/13",
+    "TH 24/27 (89 %)",
+    "tým s ním −22,7, bez něj −3,4 na 100 držení"
+   ]
+  },
+  {
+   "name": "Damon Edward Nicholas Jr",
+   "short": "Nicholas Jr.",
+   "shirt": "25",
+   "role": "podkošový hráč",
+   "gp": 12,
+   "gs": 11,
+   "mpg": 29.6,
+   "ppg": 13.0,
+   "rpg": 6.3,
+   "apg": 3.6,
+   "ts": 48.4,
+   "usg": 24.0,
+   "active": true,
+   "notes": [
+    "13,0 bodu na zápas, TS 48 %, USG 24 %",
+    "ve výmalbě 36/91",
+    "trojky 13/34 (38 %), z rohu 6/14",
+    "TH 33/53 (62 %)",
+    "31 útočných doskoků"
+   ]
+  },
+  {
+   "name": "Jakub Kojzar",
+   "short": "Kojzar",
+   "shirt": "30",
+   "role": "doskakovač",
+   "gp": 14,
+   "gs": 9,
+   "mpg": 20.9,
+   "ppg": 4.5,
+   "rpg": 6.4,
+   "apg": 1.0,
+   "ts": 40.6,
+   "usg": 14.6,
+   "active": true,
+   "notes": [
+    "4,5 bodu na zápas, TS 41 %, USG 15 %",
+    "ve výmalbě 15/38",
+    "trojky 4/25 (16 %)",
+    "TH 15/24 (62 %)",
+    "6,7 faulu na 40 minut",
+    "31 útočných doskoků"
+   ]
+  },
+  {
+   "name": "František Váňa",
+   "short": "Váňa",
+   "shirt": "3",
+   "role": "střelec",
+   "gp": 11,
+   "gs": 10,
+   "mpg": 25.9,
+   "ppg": 11.8,
+   "rpg": 4.0,
+   "apg": 2.6,
+   "ts": 44.4,
+   "usg": 26.1,
+   "active": true,
+   "notes": [
+    "11,8 bodu na zápas, TS 44 %, USG 26 %",
+    "ve výmalbě 16/31",
+    "trojky 28/100 (28 %), z rohu 3/15",
+    "TH 12/17 (71 %)"
+   ]
+  },
+  {
+   "name": "Jiří Paidar",
+   "short": "Paidar",
+   "shirt": "6",
+   "role": "střelec",
+   "gp": 12,
+   "gs": 7,
+   "mpg": 21.0,
+   "ppg": 7.6,
+   "rpg": 1.1,
+   "apg": 2.3,
+   "ts": 51.5,
+   "usg": 19.1,
+   "active": true,
+   "notes": [
+    "7,6 bodu na zápas, TS 52 %, USG 19 %",
+    "ve výmalbě 11/25",
+    "trojky 14/46 (30 %)",
+    "TH 25/35 (71 %)"
+   ]
+  }
+ ],
+ "foulTargets": [
+  {
+   "name": "Damon Edward Nicholas Jr",
+   "short": "Nicholas Jr.",
+   "ftm": 33,
+   "fta": 53,
+   "pct": 62.3,
+   "ftaPer40": 6.0
+  },
+  {
+   "name": "Juraj Palenik",
+   "short": "Palenik",
+   "ftm": 27,
+   "fta": 42,
+   "pct": 64.3,
+   "ftaPer40": 4.3
+  },
+  {
+   "name": "Jakub Kojzar",
+   "short": "Kojzar",
+   "ftm": 15,
+   "fta": 24,
+   "pct": 62.5,
+   "ftaPer40": 3.3
+  },
+  {
+   "name": "Dominik Thurnwald",
+   "short": "Thurnwald",
+   "ftm": 5,
+   "fta": 13,
+   "pct": 38.5,
+   "ftaPer40": 4.0
+  }
+ ],
+ "dontFoul": [
+  {
+   "name": "Elijah S Muhammad",
+   "short": "Muhammad",
+   "ftm": 24,
+   "fta": 29,
+   "pct": 82.8,
+   "ftaPer40": 7.3
+  },
+  {
+   "name": "Troy Thomas Dˇamico",
+   "short": "Dˇamico",
+   "ftm": 24,
+   "fta": 27,
+   "pct": 88.9,
+   "ftaPer40": 3.0
+  }
+ ],
+ "shooters": {
+  "guard": [
+   {
+    "name": "Troy Thomas Dˇamico",
+    "short": "Dˇamico",
+    "tpm": 33,
+    "tpa": 77,
+    "pct": 42.9,
+    "share": 66,
+    "corner": [
+     6,
+     13
+    ]
+   },
+   {
+    "name": "Juraj Palenik",
+    "short": "Palenik",
+    "tpm": 31,
+    "tpa": 83,
+    "pct": 37.3,
+    "share": 56,
+    "corner": [
+     15,
+     26
+    ]
+   },
+   {
+    "name": "Damon Edward Nicholas Jr",
+    "short": "Nicholas Jr.",
+    "tpm": 13,
+    "tpa": 34,
+    "pct": 38.2,
+    "share": 25,
+    "corner": [
+     6,
+     14
+    ]
+   }
+  ],
+  "leave": [
+   {
+    "name": "František Váňa",
+    "short": "Váňa",
+    "tpm": 28,
+    "tpa": 100,
+    "pct": 28.0,
+    "share": 72,
+    "corner": [
+     3,
+     15
+    ]
+   },
+   {
+    "name": "Jakub Kojzar",
+    "short": "Kojzar",
+    "tpm": 4,
+    "tpa": 25,
+    "pct": 16.0,
+    "share": 37,
+    "corner": [
+     2,
+     4
+    ]
+   },
+   {
+    "name": "Dominik Thurnwald",
+    "short": "Thurnwald",
+    "tpm": 7,
+    "tpa": 25,
+    "pct": 28.0,
+    "share": 81,
+    "corner": [
+     6,
+     14
+    ]
+   }
+  ]
+ },
+ "rim": [
+  {
+   "name": "Juraj Palenik",
+   "short": "Palenik",
+   "m": 38,
+   "a": 60,
+   "pct": 63.3,
+   "oreb": 17
+  },
+  {
+   "name": "Elijah S Muhammad",
+   "short": "Muhammad",
+   "m": 24,
+   "a": 38,
+   "pct": 63.2,
+   "oreb": 15
+  },
+  {
+   "name": "Troy Thomas Dˇamico",
+   "short": "Dˇamico",
+   "m": 18,
+   "a": 30,
+   "pct": 60.0,
+   "oreb": 12
+  }
+ ],
+ "lineups": {
+  "impact": {
+   "name": "Elijah S Muhammad",
+   "short": "Muhammad",
+   "on": -6.1,
+   "off": -42.1,
+   "diff": 36.0,
+   "min": 159.3,
+   "offMin": 120.7
+  },
+  "bestPair": {
+   "players": [
+    "Dominik Thurnwald",
+    "Elijah S Muhammad"
+   ],
+   "short": [
+    "Thurnwald",
+    "Muhammad"
+   ],
+   "min": 49.9,
+   "pf": 111,
+   "pa": 104,
+   "pm": 7
+  },
+  "worstPair": {
+   "players": [
+    "Juraj Palenik",
+    "Troy Thomas Dˇamico"
+   ],
+   "short": [
+    "Palenik",
+    "Dˇamico"
+   ],
+   "min": 226.5,
+   "pf": 434,
+   "pa": 544,
+   "pm": -110
+  },
+  "topFive": {
+   "players": [
+    "Damon Edward Nicholas Jr",
+    "František Váňa",
+    "Jakub Kojzar",
+    "Jiří Paidar",
+    "Troy Thomas Dˇamico"
+   ],
+   "short": [
+    "Nicholas Jr.",
+    "Váňa",
+    "Kojzar",
+    "Paidar",
+    "Dˇamico"
+   ],
+   "min": 27.7,
+   "pf": 49,
+   "pa": 51,
+   "pm": -2,
+   "games": 6
+  }
+ },
+ "form": {
+  "games": [
+   {
+    "fibaId": 2931565,
+    "date": "2026-10-31",
+    "opponent": "Ostrava",
+    "opponentSlug": "ostrava",
+    "venue": "away",
+    "score": [
+     64,
+     82
+    ],
+    "result": "L",
+    "net": -22.9
+   },
+   {
+    "fibaId": 2938852,
+    "date": "2026-11-08",
+    "opponent": "Slavia",
+    "opponentSlug": "slavia",
+    "venue": "away",
+    "score": [
+     82,
+     114
+    ],
+    "result": "L",
+    "net": -35.7
+   },
+   {
+    "fibaId": 2943464,
+    "date": "2026-11-14",
+    "opponent": "Děčín",
+    "opponentSlug": "decin",
+    "venue": "away",
+    "score": [
+     79,
+     100
+    ],
+    "result": "L",
+    "net": -23.4
+   },
+   {
+    "fibaId": 2945552,
+    "date": "2026-11-18",
+    "opponent": "Ústí",
+    "opponentSlug": "usti",
+    "venue": "home",
+    "score": [
+     79,
+     82
+    ],
+    "result": "L",
+    "net": -1.7
+   },
+   {
+    "fibaId": 2947894,
+    "date": "2026-11-22",
+    "opponent": "Písek",
+    "opponentSlug": "pisek",
+    "venue": "away",
+    "score": [
+     83,
+     105
+    ],
+    "result": "L",
+    "net": -24.9
+   }
+  ],
+  "pf": 387,
+  "pa": 483
+ },
+ "rotation": {
+  "recent": [
+   {
+    "fibaId": 2943464,
+    "date": "2026-11-14",
+    "opponent": "Děčín"
+   },
+   {
+    "fibaId": 2945552,
+    "date": "2026-11-18",
+    "opponent": "Ústí"
+   },
+   {
+    "fibaId": 2947894,
+    "date": "2026-11-22",
+    "opponent": "Písek"
+   }
+  ],
+  "out": [
+   {
+    "name": "Eyisi Onyinyechi Brown",
+    "short": "Brown",
+    "gp": 7,
+    "ppg": 5.4,
+    "mpg": 13.2,
+    "last": "2026-10-16"
+   }
+  ],
+  "new": []
+ },
+ "quarters": [
+  {
+   "q": 1,
+   "pf": 245,
+   "pa": 350,
+   "won": 3,
+   "perGame": -7.5
+  },
+  {
+   "q": 2,
+   "pf": 296,
+   "pa": 330,
+   "won": 5,
+   "perGame": -2.4
+  },
+  {
+   "q": 3,
+   "pf": 248,
+   "pa": 329,
+   "won": 4,
+   "perGame": -5.8
+  },
+  {
+   "q": 4,
+   "pf": 296,
+   "pa": 299,
+   "won": 9,
+   "perGame": -0.2
+  }
+ ],
+ "closing": {
+  "last5": [
+   141,
+   157
+  ],
+  "last3": [
+   315,
+   401
+  ],
+  "first3": [
+   320,
+   397
+  ],
+  "clutch": {
+   "pts": 24,
+   "opp": 34,
+   "fgm": 6,
+   "fga": 18,
+   "ftm": 9,
+   "fta": 12,
+   "to": 5,
+   "games": 4,
+   "w": 0,
+   "l": 4,
+   "fgPct": 33.3,
+   "net": -10
+  }
+ }
+}

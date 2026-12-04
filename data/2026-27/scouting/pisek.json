@@ -1,0 +1,602 @@
+{
+ "generatedAt": "2026-12-04T08:03:24+00:00",
+ "season": "2026/27",
+ "slug": "pisek",
+ "name": "Sršni Photomate Písek",
+ "label": "Písek",
+ "logo": "https://images.statsengine.playbyplay.api.geniussports.com/bd87c5d17b95173283244bbd063bd7c0S1.png",
+ "coach": "Jan Čech",
+ "cases": {
+  "nom": "Sršni",
+  "gen": "Sršňů",
+  "acc": "Sršně"
+ },
+ "games": 14,
+ "record": {
+  "pos": 3,
+  "w": 11,
+  "l": 3,
+  "streak": "W7",
+  "home": "5-2",
+  "away": "6-1",
+  "last5": "WWWWW"
+ },
+ "ratings": {
+  "ortg": 113.9,
+  "drtg": 101.3,
+  "net": 12.5,
+  "pace": 81.6,
+  "ranks": {
+   "ortg": 2,
+   "drtg": 3,
+   "net": 3,
+   "pace": 1
+  },
+  "of": 12
+ },
+ "next": {
+  "datetime": "2026-12-05T18:30:00+01:00",
+  "round": "15. kolo",
+  "venue": "away",
+  "opponent": "BK KVIS Pardubice",
+  "opponentSlug": "pardubice",
+  "nblId": 544630
+ },
+ "plan": [
+  {
+   "tone": "bad",
+   "title": "Zavřít koš M. Svoboda a J. Svoboda",
+   "text": "Ve výmalbě <b>M. Svoboda 100/137</b>, <b>J. Svoboda 22/32</b>. Body z výmalby 564:426.",
+   "weight": 8.5,
+   "key": "rim"
+  },
+  {
+   "tone": "warn",
+   "title": "Zavřít rohy",
+   "text": "Z rohu dávají Sršni <b>36/86 (42 %)</b>, mimo roh 108/340 (32 %). Z rohu: Šlechta 7/20, Čank 6/17, M. Svoboda 5/12.",
+   "weight": 6.45,
+   "key": "corner"
+  },
+  {
+   "tone": "good",
+   "title": "Minuty, kdy hrají Karlovský a Ježek",
+   "text": "Spolu 94 minut, skóre <b>214:232</b>, soupeř proti nim eFG 55 %. To jsou minuty na útok.",
+   "weight": 4.8,
+   "key": "bad_pair"
+  },
+  {
+   "tone": "bad",
+   "title": "Pozor na 2. čtvrtinu",
+   "text": "2. čtvrtiny vyhrávají Sršni <b>327:273</b> (+3,9 na zápas).",
+   "weight": 4.24,
+   "key": "q_best"
+  },
+  {
+   "tone": "good",
+   "title": "Hrát přes výmalbu",
+   "text": "Soupeři Sršňů trefují ve výmalbě <b>52 %</b> a Sršni mají jen 20 bloků za 14 zápasů (12. v lize).",
+   "weight": 4.0,
+   "key": "rim_d"
+  },
+  {
+   "tone": "warn",
+   "title": "Hlídat střelce",
+   "text": "Čank trefil trojky 30/68 (44 %), J. Svoboda 28/73.",
+   "weight": 3.5,
+   "key": "shooter"
+  },
+  {
+   "tone": "warn",
+   "title": "Nenechat je běhat",
+   "text": "Tempo 81,6 držení na 40 minut (1. v lize), z rychlého útoku 245:180.",
+   "weight": 3.5,
+   "key": "pace_hi"
+  }
+ ],
+ "keyPlayers": [
+  {
+   "name": "Martin Svoboda",
+   "short": "M. Svoboda",
+   "shirt": "71",
+   "role": "podkošový hráč",
+   "gp": 14,
+   "gs": 14,
+   "mpg": 28.3,
+   "ppg": 22.3,
+   "rpg": 8.4,
+   "apg": 1.5,
+   "ts": 70.1,
+   "usg": 27.2,
+   "active": true,
+   "notes": [
+    "22,3 bodu na zápas, TS 70 %, USG 27 %",
+    "ve výmalbě 100/137",
+    "trojky 10/31 (32 %), z rohu 5/12",
+    "TH 82/122 (67 %)",
+    "34 útočných doskoků"
+   ]
+  },
+  {
+   "name": "Jan Karlovský",
+   "short": "Karlovský",
+   "shirt": "41",
+   "role": "podkošový hráč",
+   "gp": 14,
+   "gs": 1,
+   "mpg": 22.3,
+   "ppg": 13.3,
+   "rpg": 6.6,
+   "apg": 2.9,
+   "ts": 54.0,
+   "usg": 29.6,
+   "active": true,
+   "notes": [
+    "13,3 bodu na zápas, TS 54 %, USG 30 %",
+    "ve výmalbě 50/95",
+    "trojky 9/37 (24 %)",
+    "TH 49/64 (77 %)",
+    "5,1 asistence na 40 minut",
+    "5,9 ztráty na 40 minut",
+    "25 útočných doskoků",
+    "tým s ním +7,9, bez něj +18,4 na 100 držení"
+   ]
+  },
+  {
+   "name": "Josef Svoboda",
+   "short": "J. Svoboda",
+   "shirt": "77",
+   "role": "střelec",
+   "gp": 14,
+   "gs": 0,
+   "mpg": 22.2,
+   "ppg": 12.3,
+   "rpg": 3.3,
+   "apg": 2.3,
+   "ts": 65.0,
+   "usg": 19.9,
+   "active": true,
+   "notes": [
+    "12,3 bodu na zápas, TS 65 %, USG 20 %",
+    "ve výmalbě 22/32",
+    "trojky 28/73 (38 %)",
+    "TH 42/53 (79 %)"
+   ]
+  },
+  {
+   "name": "Mikuláš Čank",
+   "short": "Čank",
+   "shirt": "19",
+   "role": "střelec",
+   "gp": 14,
+   "gs": 14,
+   "mpg": 22.2,
+   "ppg": 10.6,
+   "rpg": 3.2,
+   "apg": 1.6,
+   "ts": 66.9,
+   "usg": 17.3,
+   "active": true,
+   "notes": [
+    "10,6 bodu na zápas, TS 67 %, USG 17 %",
+    "ve výmalbě 17/28",
+    "trojky 30/68 (44 %), z rohu 6/17",
+    "TH 23/28 (82 %)"
+   ]
+  },
+  {
+   "name": "Vojtěch Sýkora",
+   "short": "Sýkora",
+   "shirt": "10",
+   "role": "rozehrávač",
+   "gp": 11,
+   "gs": 10,
+   "mpg": 24.9,
+   "ppg": 6.7,
+   "rpg": 7.5,
+   "apg": 6.5,
+   "ts": 49.0,
+   "usg": 14.7,
+   "active": true,
+   "notes": [
+    "6,7 bodu na zápas, TS 49 %, USG 15 %",
+    "ve výmalbě 14/24",
+    "trojky 9/37 (24 %)",
+    "TH 15/26 (58 %)",
+    "10,5 asistence na 40 minut",
+    "tým s ním +17,0, bez něj +5,8 na 100 držení"
+   ]
+  },
+  {
+   "name": "Matyáš Ježek",
+   "short": "Ježek",
+   "shirt": "22",
+   "role": "křídlo",
+   "gp": 14,
+   "gs": 13,
+   "mpg": 19.0,
+   "ppg": 7.6,
+   "rpg": 2.6,
+   "apg": 1.4,
+   "ts": 54.8,
+   "usg": 17.8,
+   "active": true,
+   "notes": [
+    "7,6 bodu na zápas, TS 55 %, USG 18 %",
+    "ve výmalbě 27/52",
+    "trojky 12/30 (40 %)",
+    "TH 16/31 (52 %)"
+   ]
+  }
+ ],
+ "foulTargets": [
+  {
+   "name": "Matyáš Ježek",
+   "short": "Ježek",
+   "ftm": 16,
+   "fta": 31,
+   "pct": 51.6,
+   "ftaPer40": 4.7
+  },
+  {
+   "name": "Vojtěch Sýkora",
+   "short": "Sýkora",
+   "ftm": 15,
+   "fta": 26,
+   "pct": 57.7,
+   "ftaPer40": 3.8
+  },
+  {
+   "name": "Matěj Burda",
+   "short": "Burda",
+   "ftm": 8,
+   "fta": 15,
+   "pct": 53.3,
+   "ftaPer40": 3.9
+  },
+  {
+   "name": "Tadeáš Slowiak",
+   "short": "Slowiak",
+   "ftm": 4,
+   "fta": 12,
+   "pct": 33.3,
+   "ftaPer40": 2.1
+  }
+ ],
+ "dontFoul": [
+  {
+   "name": "Josef Svoboda",
+   "short": "J. Svoboda",
+   "ftm": 42,
+   "fta": 53,
+   "pct": 79.2,
+   "ftaPer40": 6.8
+  },
+  {
+   "name": "Mikuláš Čank",
+   "short": "Čank",
+   "ftm": 23,
+   "fta": 28,
+   "pct": 82.1,
+   "ftaPer40": 3.6
+  },
+  {
+   "name": "Petr Šlechta",
+   "short": "Šlechta",
+   "ftm": 15,
+   "fta": 15,
+   "pct": 100.0,
+   "ftaPer40": 2.6
+  }
+ ],
+ "shooters": {
+  "guard": [
+   {
+    "name": "Mikuláš Čank",
+    "short": "Čank",
+    "tpm": 30,
+    "tpa": 68,
+    "pct": 44.1,
+    "share": 69,
+    "corner": [
+     6,
+     17
+    ]
+   },
+   {
+    "name": "Josef Svoboda",
+    "short": "J. Svoboda",
+    "tpm": 28,
+    "tpa": 73,
+    "pct": 38.4,
+    "share": 67,
+    "corner": [
+     2,
+     3
+    ]
+   },
+   {
+    "name": "Matyáš Ježek",
+    "short": "Ježek",
+    "tpm": 12,
+    "tpa": 30,
+    "pct": 40.0,
+    "share": 36,
+    "corner": [
+     4,
+     7
+    ]
+   }
+  ],
+  "leave": [
+   {
+    "name": "Jan Karlovský",
+    "short": "Karlovský",
+    "tpm": 9,
+    "tpa": 37,
+    "pct": 24.3,
+    "share": 26,
+    "corner": [
+     0,
+     1
+    ]
+   },
+   {
+    "name": "Vojtěch Sýkora",
+    "short": "Sýkora",
+    "tpm": 9,
+    "tpa": 37,
+    "pct": 24.3,
+    "share": 58,
+    "corner": [
+     1,
+     1
+    ]
+   }
+  ]
+ },
+ "rim": [
+  {
+   "name": "Martin Svoboda",
+   "short": "M. Svoboda",
+   "m": 100,
+   "a": 137,
+   "pct": 73.0,
+   "oreb": 34
+  },
+  {
+   "name": "Josef Svoboda",
+   "short": "J. Svoboda",
+   "m": 22,
+   "a": 32,
+   "pct": 68.8,
+   "oreb": 11
+  },
+  {
+   "name": "Mikuláš Čank",
+   "short": "Čank",
+   "m": 17,
+   "a": 28,
+   "pct": 60.7,
+   "oreb": 9
+  }
+ ],
+ "lineups": {
+  "impact": {
+   "name": "Vojtěch Sýkora",
+   "short": "Sýkora",
+   "on": 17.0,
+   "off": 5.8,
+   "diff": 11.2,
+   "min": 274.1,
+   "offMin": 165.9
+  },
+  "bestPair": {
+   "players": [
+    "Martin Svoboda",
+    "Vojtěch Sýkora"
+   ],
+   "short": [
+    "M. Svoboda",
+    "Sýkora"
+   ],
+   "min": 224.7,
+   "pf": 535,
+   "pa": 436,
+   "pm": 99
+  },
+  "worstPair": {
+   "players": [
+    "Jan Karlovský",
+    "Matyáš Ježek"
+   ],
+   "short": [
+    "Karlovský",
+    "Ježek"
+   ],
+   "min": 93.5,
+   "pf": 214,
+   "pa": 232,
+   "pm": -18
+  },
+  "topFive": {
+   "players": [
+    "Martin Svoboda",
+    "Matyáš Ježek",
+    "Mikuláš Čank",
+    "Petr Šlechta",
+    "Vojtěch Sýkora"
+   ],
+   "short": [
+    "M. Svoboda",
+    "Ježek",
+    "Čank",
+    "Šlechta",
+    "Sýkora"
+   ],
+   "min": 42.6,
+   "pf": 97,
+   "pa": 66,
+   "pm": 31,
+   "games": 10
+  }
+ },
+ "form": {
+  "games": [
+   {
+    "fibaId": 2938921,
+    "date": "2026-11-08",
+    "opponent": "Olomoucko",
+    "opponentSlug": "olomoucko",
+    "venue": "away",
+    "score": [
+     92,
+     65
+    ],
+    "result": "W",
+    "net": 30.6
+   },
+   {
+    "fibaId": 2943577,
+    "date": "2026-11-15",
+    "opponent": "Ústí",
+    "opponentSlug": "usti",
+    "venue": "home",
+    "score": [
+     107,
+     98
+    ],
+    "result": "W",
+    "net": 17.4
+   },
+   {
+    "fibaId": 2945549,
+    "date": "2026-11-18",
+    "opponent": "Hradec",
+    "opponentSlug": "hradec",
+    "venue": "away",
+    "score": [
+     84,
+     53
+    ],
+    "result": "W",
+    "net": 36.4
+   },
+   {
+    "fibaId": 2947894,
+    "date": "2026-11-22",
+    "opponent": "Plzeň",
+    "opponentSlug": "plzen",
+    "venue": "home",
+    "score": [
+     105,
+     83
+    ],
+    "result": "W",
+    "net": 24.9
+   },
+   {
+    "fibaId": 2952391,
+    "date": "2026-12-02",
+    "opponent": "Opava",
+    "opponentSlug": "opava",
+    "venue": "home",
+    "score": [
+     105,
+     80
+    ],
+    "result": "W",
+    "net": 28.7
+   }
+  ],
+  "pf": 493,
+  "pa": 379
+ },
+ "rotation": {
+  "recent": [
+   {
+    "fibaId": 2945549,
+    "date": "2026-11-18",
+    "opponent": "Hradec"
+   },
+   {
+    "fibaId": 2947894,
+    "date": "2026-11-22",
+    "opponent": "Plzeň"
+   },
+   {
+    "fibaId": 2952391,
+    "date": "2026-12-02",
+    "opponent": "Opava"
+   }
+  ],
+  "out": [
+   {
+    "name": "Matěj Burda",
+    "short": "Burda",
+    "gp": 7,
+    "ppg": 7.7,
+    "mpg": 22.2,
+    "last": "2026-11-01"
+   }
+  ],
+  "new": []
+ },
+ "quarters": [
+  {
+   "q": 1,
+   "pf": 337,
+   "pa": 285,
+   "won": 7,
+   "perGame": 3.7
+  },
+  {
+   "q": 2,
+   "pf": 327,
+   "pa": 273,
+   "won": 9,
+   "perGame": 3.9
+  },
+  {
+   "q": 3,
+   "pf": 327,
+   "pa": 291,
+   "won": 8,
+   "perGame": 2.6
+  },
+  {
+   "q": 4,
+   "pf": 315,
+   "pa": 305,
+   "won": 9,
+   "perGame": 0.7
+  }
+ ],
+ "closing": {
+  "last5": [
+   177,
+   189
+  ],
+  "last3": [
+   378,
+   391
+  ],
+  "first3": [
+   346,
+   295
+  ],
+  "clutch": {
+   "pts": 18,
+   "opp": 27,
+   "fgm": 5,
+   "fga": 9,
+   "ftm": 6,
+   "fta": 8,
+   "to": 1,
+   "games": 4,
+   "w": 2,
+   "l": 2,
+   "fgPct": 55.6,
+   "net": -9
+  }
+ }
+}
