@@ -405,6 +405,110 @@ function zoneFine(x, y, three) {
 }
 const ZF = [['rim', 'U koše (do 1,8 m)'], ['short', 'Krátká (do 4,5 m)'], ['mid', 'Střední dvojka'], ['corner', 'Trojka z rohu'], ['arc', 'Trojka mimo roh']];
 
+// grafy valuace: malé násobky, jeden sloupcový graf na hráče, jeden sloupec na zápas týmu
+const VAL_METRICS = [
+  ['eff', 'EFF', 'EFF = body + doskoky + asistence + zisky + bloky − neproměněné střely − ztráty.'],
+  ['pts', 'Body', ''],
+  ['min', 'Minuty', ''],
+  ['pm', '+/−', '+/− = rozdíl skóre za dobu, kdy byl hráč na hřišti.'],
+  ['ts', 'TS %', 'TS % = body / (2·(FGA + 0,44·FTA)); jen zápasy s alespoň 3 střeleckými pokusy.']];
+const splitMA = v => { const [m, a] = String(v || '0/0').split('/').map(Number); return [m || 0, a || 0]; };
+function valOf(g, m) {
+  if (m === 'ts') { const fga = splitMA(g.fg)[1], fta = splitMA(g.ft)[1]; return fga + 0.44 * fta >= 3 && g.ts != null ? g.ts : null; }
+  return g[m] == null ? null : +g[m];
+}
+let valTip;
+function valTooltip() {
+  if (valTip && document.body.contains(valTip)) return valTip;
+  valTip = document.createElement('div'); valTip.className = 'val-tip'; valTip.setAttribute('role', 'status'); document.body.appendChild(valTip);
+  return valTip;
+}
+function playerCharts(box, t, m) {
+  const games = [...t.log].sort((a, b) => (a.date || '').localeCompare(b.date || ''));
+  const idx = new Map(games.map((g, i) => [g.fibaId, i]));
+  const lab = VAL_METRICS.find(x => x[0] === m)[1];
+  const fmt = v => m === 'min' || m === 'ts' ? f1(v) : (m === 'pm' ? signed(Math.round(v)) : f0(v));
+  const pls = t.players.filter(p => p.gp >= 2 && p.min >= 20).sort((a, b) => b.min - a.min).map(p => {
+    const slots = games.map(() => null);
+    (p.log || []).forEach(g => { if (idx.has(g.fibaId)) slots[idx.get(g.fibaId)] = g; });
+    const vals = slots.map(g => g && valOf(g, m));
+    const got = vals.filter(v => v != null);
+    return {p, slots, vals, avg: got.length ? got.reduce((a, b) => a + b, 0) / got.length : null};
+  });
+  const all = pls.flatMap(x => x.vals.filter(v => v != null));
+  if (!pls.length || !all.length) { box.innerHTML = '<p class="muted">Zatím žádná data.</p>'; return; }
+  // společná osa, hezké kroky
+  let lo = Math.min(0, ...all), hi = Math.max(0, ...all);
+  const span = hi - lo || 1, raw = span / 4, mag = 10 ** Math.floor(Math.log10(raw)), step = [1, 2, 2.5, 5, 10].map(k => k * mag).find(k => k >= raw);
+  lo = Math.floor(lo / step) * step; hi = Math.ceil(hi / step) * step;
+  const ticks = []; for (let v = lo; v <= hi + 1e-9; v += step) ticks.push(Math.round(v * 100) / 100);
+  const W = 360, H = 120, PL = 30, PR = 4, PT = 6, PB = 18, iw = W - PL - PR, ih = H - PT - PB;
+  const y = v => PT + ih * (hi - v) / (hi - lo), n = games.length, bw = iw / n;
+  const barW = Math.max(2, Math.min(24, bw - 2));
+  const d = s => (s || '').slice(8, 10).replace(/^0/, '') + '.' + (s || '').slice(5, 7).replace(/^0/, '') + '.';
+  box.innerHTML = '';
+  pls.forEach(({p, slots, vals, avg}) => {
+    const card = document.createElement('div'); card.className = 'panel val-card';
+    const head = document.createElement('div'); head.className = 'val-h';
+    const nm = document.createElement('b'); nm.textContent = (p.shirt ? '#' + p.shirt + ' ' : '') + p.name;
+    const av = document.createElement('span'); av.className = 'num muted'; av.textContent = `Ø ${avg == null ? '—' : fmt(avg)} · ${p.gp} z.`;
+    head.append(nm, av);
+    const bars = vals.map((v, i) => {
+      const x = PL + i * bw + (bw - barW) / 2, z = y(0);
+      if (slots[i] == null) return `<circle cx="${PL + i * bw + bw / 2}" cy="${z}" r="1.6" class="val-dnp"/>`;
+      if (v == null || v === 0) return `<rect x="${x}" y="${z - 1}" width="${barW}" height="2" class="val-bar"/>`;
+      const top = y(Math.max(v, 0)), h = Math.abs(y(v) - z), r = Math.min(4, barW / 2, h);
+      // zaoblený konec u hodnoty, rovný u nulové osy
+      return v > 0
+        ? `<path class="val-bar" d="M${x},${z}V${top + r}Q${x},${top} ${x + r},${top}H${x + barW - r}Q${x + barW},${top} ${x + barW},${top + r}V${z}Z"/>`
+        : `<path class="val-bar" d="M${x},${z}V${z + h - r}Q${x},${z + h} ${x + r},${z + h}H${x + barW - r}Q${x + barW},${z + h} ${x + barW},${z + h - r}V${z}Z"/>`;
+    }).join('');
+    const grid = ticks.map(v => `<line x1="${PL}" x2="${W - PR}" y1="${y(v)}" y2="${y(v)}" class="${v === 0 ? 'val-zero' : 'val-gl'}"/><text x="${PL - 5}" y="${y(v) + 3.5}" class="val-ax" text-anchor="end">${v}</text>`).join('');
+    const avgL = avg == null ? '' : `<line x1="${PL}" x2="${W - PR}" y1="${y(avg)}" y2="${y(avg)}" class="val-avg"/>`;
+    const xl = `<text x="${PL}" y="${H - 4}" class="val-ax">${d(games[0].date)}</text><text x="${W - PR}" y="${H - 4}" class="val-ax" text-anchor="end">${d(games[n - 1].date)}</text>`;
+    const hits = games.map((g, i) => `<rect x="${PL + i * bw}" y="${PT}" width="${bw}" height="${ih}" class="val-hit" data-i="${i}"/>`).join('');
+    const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+    svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('class', 'val-svg'); svg.setAttribute('tabindex', '0');
+    svg.setAttribute('aria-label', `${p.name}: ${lab} po zápasech, průměr ${avg == null ? '—' : fmt(avg)}. Šipkami vlevo a vpravo projdeš zápasy.`);
+    svg.innerHTML = grid + avgL + bars + xl + `<rect class="val-mark" x="0" y="${PT}" width="${bw}" height="${ih}" visibility="hidden"/>` + hits;
+    const mark = svg.querySelector('.val-mark');
+    let cur = -1;
+    const show = (i, ev) => {
+      cur = i; const g = games[i], s = slots[i], tip = valTooltip();
+      mark.setAttribute('x', PL + i * bw); mark.setAttribute('visibility', 'visible');
+      tip.replaceChildren();
+      const v = document.createElement('div'); v.className = 'val-tip-v';
+      const unit = {eff: ' EFF', pts: ' bodů', min: ' min', pm: ' +/−', ts: ' % TS'}[m];
+      v.textContent = s == null ? 'nehrál' : (vals[i] == null ? '— (málo střel)' : fmt(vals[i]) + unit);
+      const o = document.createElement('div');
+      o.textContent = `${g.venue === 'home' ? 'vs' : '@'} ${g.opponentLabel || g.opponent} · ${d(g.date)} · ${g.result === 'W' ? 'V' : 'P'} ${g.score[0]}:${g.score[1]}`;
+      tip.append(v, o);
+      if (s) {
+        const st = document.createElement('div'); st.className = 'muted';
+        st.textContent = `${f1(s.min)} min · ${s.pts} b · ${s.reb} dos · ${s.ast} as · EFF ${s.eff} · +/− ${signed(s.pm)} · ${s.fg} ze hry, 3b ${s.tp}, TH ${s.ft}`;
+        tip.append(st);
+      }
+      tip.style.display = 'block';
+      const r = svg.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight;
+      const px = ev && ev.clientX != null ? ev.clientX : r.left + r.width * (PL + (i + .5) * bw) / W;
+      const py = ev && ev.clientY != null ? ev.clientY : r.top;
+      tip.style.left = Math.max(8, Math.min(innerWidth - tw - 8, px - tw / 2)) + 'px';
+      tip.style.top = (py - th - 14 < 8 ? py + 18 : py - th - 14) + 'px';
+    };
+    const hide = () => { cur = -1; mark.setAttribute('visibility', 'hidden'); if (valTip) valTip.style.display = 'none'; };
+    svg.addEventListener('pointermove', e => { const h = e.target.closest('.val-hit'); if (h) show(+h.dataset.i, e); });
+    svg.addEventListener('pointerleave', hide);
+    svg.addEventListener('blur', hide);
+    svg.addEventListener('focus', () => show(cur < 0 ? n - 1 : cur));
+    svg.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); show(Math.max(0, Math.min(n - 1, (cur < 0 ? n - 1 : cur) + (e.key === 'ArrowRight' ? 1 : -1)))); }
+      else if (e.key === 'Escape') hide();
+    });
+    svg.addEventListener('click', e => { const h = e.target.closest('.val-hit'); if (h && e.pointerType !== 'touch' && e.pointerType !== 'pen') location.hash = '#/zapas/' + games[+h.dataset.i].fibaId; else if (h) show(+h.dataset.i, e); });
+    card.append(head, svg); box.appendChild(card);
+  });
+}
+
 async function viewTeam(app, slug) {
   const [t, lg] = await Promise.all([getJSON('teams/' + slug + '.json'), getJSON('league.json')]);
   const avg = (lg.averages || {}).adv || {};
@@ -412,7 +516,7 @@ async function viewTeam(app, slug) {
   const R = t.ranks || {};
   const L = t.label;
   const stat = (v, cap, k, c) => `<div class="stat"><b class="${c || ''}">${v}${k ? rk(R, k) : ''}</b><span>${cap}</span></div>`;
-  const secs = [['t-zap', 'Zápasy'], ['t-str', 'Mapa střel'], ['t-hr', 'Hráči'], ['t-ses', 'Kdo s kým'], ['t-met', 'Metriky'], ['t-utok', 'Čas útoku'], ['t-pr', 'Průběh'], ['t-sil', 'Silné a slabé stránky']];
+  const secs = [['t-zap', 'Zápasy'], ['t-str', 'Mapa střel'], ['t-hr', 'Hráči'], ['t-val', 'Valuace'], ['t-ses', 'Kdo s kým'], ['t-met', 'Metriky'], ['t-utok', 'Čas útoku'], ['t-pr', 'Průběh'], ['t-sil', 'Silné a slabé stránky']];
   app.innerHTML = `
     <div class="team-hero">${t.logo ? `<img src="${esc(t.logo)}" alt="" onerror="this.remove()">` : ''}<div>
       <div class="eyebrow">Maxa NBL ${SEASON_LABEL} · trenér ${esc(t.coach || '—')} · ${t.games} ${t.games === 1 ? 'zápas' : t.games < 5 ? 'zápasy' : 'zápasů'}</div>
@@ -444,6 +548,11 @@ async function viewTeam(app, slug) {
 
     <section id="t-hr"><h2>Hráči</h2><div id="pl"></div>
       <div class="caption">Součty za sezónu. Z = odehrané zápasy (v závorce v základní sestavě). Ø = body na zápas. EFF = body + doskoky + asistence + zisky + bloky − neproměněné střely − ztráty.</div></section>
+
+    <section id="t-val"><h2>Valuace hráčů po zápasech</h2>
+      <div class="tabs" id="valMode">${VAL_METRICS.map(([k, l], i) => `<button data-m="${k}" class="${i ? '' : 'on'}">${l}</button>`).join('')}</div>
+      <div class="val-grid" id="val"></div>
+      <div class="caption" id="valNote"></div></section>
 
     <section id="t-ses"><h2>Kdo s kým</h2>
       <p class="muted">Z play-by-play je zrekonstruováno, kdo byl kdy na hřišti. Hodnoty jsou skutečný rozdíl skóre (+/−) za dobu, kdy byl hráč nebo sestava na hřišti, bez přepočtu. Malé vzorky berte orientačně.</p>
@@ -539,6 +648,16 @@ async function viewTeam(app, slug) {
     {k: 'ast', t: 'As.', get: r => r.totals.ast}, {k: 'to', t: 'Ztr.', get: r => r.totals.to, asc: true}, {k: 'stl', t: 'Zisky', get: r => r.totals.stl},
     {k: 'blk', t: 'Bloky', get: r => r.totals.blk}, {k: 'pm', t: '+/−', get: r => r.pm, fmt: signed, cls: cls},
     {k: 'eff', t: 'Efekt.', get: r => Math.round(r.perGame.eff * r.gp)}], P, {sort: 'pts', stickyFirst: false});
+
+  // valuace po zápasech
+  const drawVal = m => {
+    app.querySelectorAll('#valMode button').forEach(b => b.classList.toggle('on', b.dataset.m === m));
+    playerCharts($('#val'), t, m);
+    const [, lab, note] = VAL_METRICS.find(x => x[0] === m);
+    $('#valNote').textContent = `${lab} v každém zápase týmu (sloupce podle data, prázdné místo s tečkou = hráč nehrál). Všichni hráči mají stejnou osu, aby šli porovnat. Přerušovaná čára = průměr ze zápasů, které hráč odehrál. ${note} Hráči s alespoň 2 zápasy a 20 minutami, seřazeni podle odehraných minut.`;
+  };
+  $('#valMode').onclick = e => { const b = e.target.closest('button'); if (b) drawVal(b.dataset.m); };
+  drawVal('eff');
 
   // kdo s kým — nálezy
   const sh = n => tShort(n);
