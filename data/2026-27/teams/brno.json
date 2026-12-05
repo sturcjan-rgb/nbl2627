@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-05T10:48:04+00:00",
+ "generatedAt": "2026-12-05T20:16:52+00:00",
  "slug": "brno",
  "name": "PUMPA Basket Brno",
  "label": "Brno",
@@ -8,209 +8,209 @@
  "code": "BRN",
  "logo": "https://images.statsengine.playbyplay.api.geniussports.com/6815a88c3e48a5f5ccf3ab08d26cd924S1.png",
  "coach": "Jan Pavlík",
- "games": 14,
- "minutes": 575.0,
+ "games": 15,
+ "minutes": 615.0,
  "totals": {
-  "pts": 1172,
-  "fgm": 406,
-  "fga": 966,
-  "tpm": 106,
-  "tpa": 368,
-  "twopm": 300,
-  "twopa": 598,
-  "ftm": 254,
-  "fta": 379,
-  "oreb": 202,
-  "dreb": 427,
-  "reb": 629,
-  "ast": 276,
-  "to": 234,
-  "stl": 101,
-  "blk": 47,
+  "pts": 1248,
+  "fgm": 433,
+  "fga": 1030,
+  "tpm": 114,
+  "tpa": 394,
+  "twopm": 319,
+  "twopa": 636,
+  "ftm": 268,
+  "fta": 398,
+  "oreb": 213,
+  "dreb": 460,
+  "reb": 673,
+  "ast": 296,
+  "to": 250,
+  "stl": 109,
+  "blk": 51,
   "blkr": 41,
-  "pf": 349,
-  "foulon": 333,
-  "paint": 544,
-  "fast": 188,
-  "second": 197,
-  "bench": 434,
-  "offto": 208
+  "pf": 376,
+  "foulon": 354,
+  "paint": 576,
+  "fast": 194,
+  "second": 206,
+  "bench": 460,
+  "offto": 224
  },
  "oppTotals": {
-  "pts": 1197,
-  "fgm": 396,
-  "fga": 955,
-  "tpm": 144,
-  "tpa": 417,
-  "twopm": 252,
-  "twopa": 538,
-  "ftm": 261,
-  "fta": 368,
-  "oreb": 175,
-  "dreb": 391,
-  "reb": 566,
-  "ast": 254,
-  "to": 213,
-  "stl": 136,
+  "pts": 1271,
+  "fgm": 418,
+  "fga": 1012,
+  "tpm": 151,
+  "tpa": 448,
+  "twopm": 267,
+  "twopa": 564,
+  "ftm": 284,
+  "fta": 397,
+  "oreb": 182,
+  "dreb": 421,
+  "reb": 603,
+  "ast": 270,
+  "to": 228,
+  "stl": 143,
   "blk": 41,
-  "blkr": 47,
-  "pf": 346,
-  "foulon": 337,
-  "paint": 438,
-  "fast": 203,
-  "second": 164,
-  "bench": 399,
-  "offto": 246
+  "blkr": 51,
+  "pf": 367,
+  "foulon": 364,
+  "paint": 462,
+  "fast": 219,
+  "second": 169,
+  "bench": 433,
+  "offto": 262
  },
  "perGame": {
-  "pts": 83.7,
-  "fgm": 29.0,
-  "fga": 69.0,
+  "pts": 83.2,
+  "fgm": 28.9,
+  "fga": 68.7,
   "tpm": 7.6,
   "tpa": 26.3,
-  "twopm": 21.4,
-  "twopa": 42.7,
-  "ftm": 18.1,
-  "fta": 27.1,
-  "oreb": 14.4,
-  "dreb": 30.5,
+  "twopm": 21.3,
+  "twopa": 42.4,
+  "ftm": 17.9,
+  "fta": 26.5,
+  "oreb": 14.2,
+  "dreb": 30.7,
   "reb": 44.9,
   "ast": 19.7,
   "to": 16.7,
-  "stl": 7.2,
+  "stl": 7.3,
   "blk": 3.4,
-  "blkr": 2.9,
-  "pf": 24.9,
-  "foulon": 23.8,
-  "paint": 38.9,
-  "fast": 13.4,
-  "second": 14.1,
-  "bench": 31.0,
+  "blkr": 2.7,
+  "pf": 25.1,
+  "foulon": 23.6,
+  "paint": 38.4,
+  "fast": 12.9,
+  "second": 13.7,
+  "bench": 30.7,
   "offto": 14.9,
-  "ppg": 83.7,
-  "oppg": 85.5,
-  "diff": -1.8
+  "ppg": 83.2,
+  "oppg": 84.7,
+  "diff": -1.5
  },
  "oppPerGame": {
-  "pts": 85.5,
-  "fgm": 28.3,
-  "fga": 68.2,
-  "tpm": 10.3,
-  "tpa": 29.8,
-  "twopm": 18.0,
-  "twopa": 38.4,
-  "ftm": 18.6,
-  "fta": 26.3,
-  "oreb": 12.5,
-  "dreb": 27.9,
-  "reb": 40.4,
-  "ast": 18.1,
+  "pts": 84.7,
+  "fgm": 27.9,
+  "fga": 67.5,
+  "tpm": 10.1,
+  "tpa": 29.9,
+  "twopm": 17.8,
+  "twopa": 37.6,
+  "ftm": 18.9,
+  "fta": 26.5,
+  "oreb": 12.1,
+  "dreb": 28.1,
+  "reb": 40.2,
+  "ast": 18.0,
   "to": 15.2,
-  "stl": 9.7,
-  "blk": 2.9,
+  "stl": 9.5,
+  "blk": 2.7,
   "blkr": 3.4,
-  "pf": 24.7,
-  "foulon": 24.1,
-  "paint": 31.3,
-  "fast": 14.5,
-  "second": 11.7,
-  "bench": 28.5,
-  "offto": 17.6
+  "pf": 24.5,
+  "foulon": 24.3,
+  "paint": 30.8,
+  "fast": 14.6,
+  "second": 11.3,
+  "bench": 28.9,
+  "offto": 17.5
  },
  "adv": {
-  "poss": 1164.8,
-  "pace": 80.7,
-  "ortg": 100.6,
-  "drtg": 103.6,
-  "net": -3.0,
-  "efg": 47.5,
-  "ts": 51.7,
-  "tov": 17.1,
-  "orb": 34.1,
-  "drb": 70.9,
-  "ftr": 26.3,
-  "fta_rate": 39.2,
-  "three_par": 38.1,
+  "poss": 1242.1,
+  "pace": 80.5,
+  "ortg": 100.5,
+  "drtg": 103.1,
+  "net": -2.6,
+  "efg": 47.6,
+  "ts": 51.8,
+  "tov": 17.2,
+  "orb": 33.6,
+  "drb": 71.7,
+  "ftr": 26.0,
+  "fta_rate": 38.6,
+  "three_par": 38.3,
   "fg": 42.0,
   "two": 50.2,
-  "three": 28.8,
-  "ft": 67.0,
-  "ast_pct": 68.0,
+  "three": 28.9,
+  "ft": 67.3,
+  "ast_pct": 68.4,
   "ast_to": 1.18,
-  "stl_pct": 8.7,
-  "blk_pct": 8.7,
-  "pts_per_shot": 1.03
+  "stl_pct": 8.8,
+  "blk_pct": 9.0,
+  "pts_per_shot": 1.04
  },
  "oppAdv": {
-  "opp_efg": 49.0,
+  "opp_efg": 48.8,
   "opp_ts": 53.6,
-  "opp_tov": 16.0,
-  "opp_ftr": 27.3,
-  "opp_three_par": 43.7,
-  "opp_fg": 41.5,
-  "opp_two": 46.8,
-  "opp_three": 34.5,
-  "opp_ft": 70.9
+  "opp_tov": 16.1,
+  "opp_ftr": 28.1,
+  "opp_three_par": 44.3,
+  "opp_fg": 41.3,
+  "opp_two": 47.3,
+  "opp_three": 33.7,
+  "opp_ft": 71.5
  },
  "factors": {
-  "efg": 47.5,
-  "tov": 17.1,
-  "orb": 34.1,
-  "ftr": 26.3,
-  "opp_efg": 49.0,
-  "opp_tov": 16.0,
-  "drb": 70.9,
-  "opp_ftr": 27.3
+  "efg": 47.6,
+  "tov": 17.2,
+  "orb": 33.6,
+  "ftr": 26.0,
+  "opp_efg": 48.8,
+  "opp_tov": 16.1,
+  "drb": 71.7,
+  "opp_ftr": 28.1
  },
  "zones": {
   "paint": {
-   "m": 279,
-   "a": 525,
-   "pct": 53.1,
-   "share": 54.3
+   "m": 295,
+   "a": 558,
+   "pct": 52.9,
+   "share": 54.2
   },
   "mid": {
-   "m": 21,
-   "a": 73,
-   "pct": 28.8,
+   "m": 24,
+   "a": 78,
+   "pct": 30.8,
    "share": 7.6
   },
   "corner3": {
-   "m": 23,
-   "a": 69,
-   "pct": 33.3,
-   "share": 7.1
+   "m": 25,
+   "a": 78,
+   "pct": 32.1,
+   "share": 7.6
   },
   "above3": {
-   "m": 83,
-   "a": 299,
-   "pct": 27.8,
-   "share": 31.0
+   "m": 89,
+   "a": 316,
+   "pct": 28.2,
+   "share": 30.7
   }
  },
  "oppZones": {
   "paint": {
-   "m": 218,
-   "a": 447,
-   "pct": 48.8,
+   "m": 230,
+   "a": 467,
+   "pct": 49.3,
    "share": null
   },
   "mid": {
-   "m": 34,
-   "a": 91,
-   "pct": 37.4,
+   "m": 37,
+   "a": 97,
+   "pct": 38.1,
    "share": null
   },
   "corner3": {
-   "m": 32,
-   "a": 82,
-   "pct": 39.0,
+   "m": 34,
+   "a": 88,
+   "pct": 38.6,
    "share": null
   },
   "above3": {
-   "m": 112,
-   "a": 335,
-   "pct": 33.4,
+   "m": 117,
+   "a": 360,
+   "pct": 32.5,
    "share": null
   }
  },
@@ -223,63 +223,63 @@
    "20+"
   ],
   "pts": [
-   207,
-   239,
-   269,
-   222,
-   225
+   218,
+   255,
+   294,
+   241,
+   230
   ],
   "unassigned": 10,
-  "possessions": 1187,
+  "possessions": 1267,
   "ptsPerPoss": 0.99,
   "avgSec": 13.5
  },
  "clutch": {
-  "pts": 68,
-  "opp": 89,
-  "fgm": 21,
-  "fga": 54,
+  "pts": 75,
+  "opp": 92,
+  "fgm": 24,
+  "fga": 58,
   "ftm": 23,
   "fta": 36,
-  "to": 10,
-  "games": 8,
-  "w": 2,
+  "to": 12,
+  "games": 9,
+  "w": 3,
   "l": 6,
-  "fgPct": 38.9,
-  "net": -21
+  "fgPct": 41.4,
+  "net": -17
  },
  "quarters": [
   {
    "period": 1,
    "label": "Q1",
-   "ppg": 19.8,
-   "oppg": 21.5,
-   "diff": -1.7,
-   "n": 14
+   "ppg": 19.5,
+   "oppg": 21.7,
+   "diff": -2.3,
+   "n": 15
   },
   {
    "period": 2,
    "label": "Q2",
-   "ppg": 20.0,
+   "ppg": 20.2,
    "oppg": 17.1,
-   "diff": 2.9,
-   "n": 14
+   "diff": 3.1,
+   "n": 15
   },
   {
    "period": 3,
    "label": "Q3",
-   "ppg": 21.6,
-   "oppg": 21.3,
-   "diff": 0.3,
-   "n": 14
+   "ppg": 21.5,
+   "oppg": 20.7,
+   "diff": 0.9,
+   "n": 15
   },
   {
    "period": 4,
    "label": "Q4",
-   "ppg": 20.1,
-   "oppg": 23.2,
+   "ppg": 19.9,
+   "oppg": 23.0,
    "diff": -3.1,
-   "n": 14
+   "n": 15
   },
   {
    "period": 5,
@@ -295,7 +295,7 @@
   "biggestDeficit": 20,
   "biggestRun": 12,
   "biggestRunAllowed": 20,
-  "leadChangesPerGame": 5.9
+  "leadChangesPerGame": 5.7
  },
  "lineups": {
   "fives": [
@@ -307,19 +307,19 @@
      "Viktor Půlpán",
      "Šimon Svoboda"
     ],
-    "min": 28.7,
-    "pf": 65,
-    "pa": 38,
-    "pm": 27,
-    "poss": 55.7,
-    "pF": 56.2,
-    "pA": 55.2,
-    "ortg": 115.7,
-    "drtg": 68.8,
-    "net": 46.9,
+    "min": 37.8,
+    "pf": 85,
+    "pa": 62,
+    "pm": 23,
+    "poss": 73.3,
+    "pF": 74.2,
+    "pA": 72.4,
+    "ortg": 114.5,
+    "drtg": 85.6,
+    "net": 28.9,
     "efg": 50.0,
-    "oefg": 40.9,
-    "games": 4
+    "oefg": 45.9,
+    "games": 5
    },
    {
     "players": [
@@ -389,6 +389,28 @@
    },
    {
     "players": [
+     "Jermaine Ballisager Webb",
+     "Matěj Rychtecký",
+     "Petr Křivánek",
+     "Viktor Půlpán",
+     "Šimon Svoboda"
+    ],
+    "min": 15.6,
+    "pf": 24,
+    "pa": 20,
+    "pm": 4,
+    "poss": 30.6,
+    "pF": 30.0,
+    "pA": 31.2,
+    "ortg": 80.1,
+    "drtg": 64.1,
+    "net": 16.0,
+    "efg": 38.5,
+    "oefg": 35.4,
+    "games": 5
+   },
+   {
+    "players": [
      "Jaden Dewar Edwards",
      "Jermaine Ballisager Webb",
      "Matěj Rychtecký",
@@ -413,45 +435,45 @@
     "players": [
      "Jermaine Ballisager Webb",
      "Matěj Rychtecký",
-     "Petr Křivánek",
-     "Viktor Půlpán",
-     "Šimon Svoboda"
-    ],
-    "min": 13.9,
-    "pf": 22,
-    "pa": 18,
-    "pm": 4,
-    "poss": 27.6,
-    "pF": 27.1,
-    "pA": 28.2,
-    "ortg": 81.2,
-    "drtg": 63.8,
-    "net": 17.4,
-    "efg": 41.7,
-    "oefg": 37.5,
-    "games": 4
-   },
-   {
-    "players": [
-     "Jermaine Ballisager Webb",
-     "Matěj Rychtecký",
      "Milan Tomáš Stráněl",
      "Viktor Půlpán",
      "Vojtěch Synáček"
     ],
-    "min": 13.2,
+    "min": 13.5,
     "pf": 35,
     "pa": 28,
     "pm": 7,
-    "poss": 26.2,
+    "poss": 26.7,
     "pF": 28.5,
-    "pA": 23.9,
+    "pA": 24.9,
     "ortg": 122.9,
-    "drtg": 117.3,
-    "net": 5.6,
+    "drtg": 112.5,
+    "net": 10.4,
     "efg": 62.5,
     "oefg": 59.1,
-    "games": 5
+    "games": 6
+   },
+   {
+    "players": [
+     "Jermaine Ballisager Webb",
+     "Petr Křivánek",
+     "Viktor Půlpán",
+     "Vojtěch Synáček",
+     "Šimon Svoboda"
+    ],
+    "min": 12.2,
+    "pf": 28,
+    "pa": 24,
+    "pm": 4,
+    "poss": 26.7,
+    "pF": 26.5,
+    "pA": 26.8,
+    "ortg": 105.6,
+    "drtg": 89.4,
+    "net": 16.2,
+    "efg": 52.2,
+    "oefg": 30.0,
+    "games": 6
    },
    {
     "players": [
@@ -521,24 +543,46 @@
    },
    {
     "players": [
+     "Jaden Dewar Edwards",
      "Jermaine Ballisager Webb",
-     "Petr Křivánek",
+     "Matěj Rychtecký",
      "Viktor Půlpán",
-     "Vojtěch Synáček",
      "Šimon Svoboda"
     ],
-    "min": 10.3,
-    "pf": 25,
-    "pa": 15,
-    "pm": 10,
+    "min": 10.0,
+    "pf": 20,
+    "pa": 25,
+    "pm": -5,
     "poss": 20.9,
-    "pF": 21.1,
-    "pA": 20.6,
-    "ortg": 118.6,
-    "drtg": 72.7,
-    "net": 45.9,
-    "efg": 55.0,
-    "oefg": 26.2,
+    "pF": 22.0,
+    "pA": 19.9,
+    "ortg": 91.1,
+    "drtg": 125.8,
+    "net": -34.7,
+    "efg": 53.6,
+    "oefg": 76.7,
+    "games": 7
+   },
+   {
+    "players": [
+     "Jaden Dewar Edwards",
+     "Jermaine Ballisager Webb",
+     "Milan Tomáš Stráněl",
+     "Viktor Půlpán",
+     "Vojtěch Synáček"
+    ],
+    "min": 9.9,
+    "pf": 17,
+    "pa": 21,
+    "pm": -4,
+    "poss": 18.9,
+    "pF": 19.3,
+    "pA": 18.5,
+    "ortg": 88.0,
+    "drtg": 113.4,
+    "net": -25.4,
+    "efg": 46.7,
+    "oefg": 53.1,
     "games": 5
    },
    {
@@ -611,28 +655,6 @@
     "players": [
      "Jaden Dewar Edwards",
      "Jermaine Ballisager Webb",
-     "Milan Tomáš Stráněl",
-     "Viktor Půlpán",
-     "Vojtěch Synáček"
-    ],
-    "min": 8.4,
-    "pf": 13,
-    "pa": 18,
-    "pm": -5,
-    "poss": 16.5,
-    "pF": 16.3,
-    "pA": 16.6,
-    "ortg": 79.7,
-    "drtg": 108.2,
-    "net": -28.5,
-    "efg": 41.7,
-    "oefg": 50.0,
-    "games": 4
-   },
-   {
-    "players": [
-     "Jaden Dewar Edwards",
-     "Jermaine Ballisager Webb",
      "Petr Křivánek",
      "Viktor Ivánek",
      "Viktor Půlpán"
@@ -699,23 +721,23 @@
     "players": [
      "Jaden Dewar Edwards",
      "Jermaine Ballisager Webb",
-     "Matěj Rychtecký",
-     "Viktor Půlpán",
-     "Šimon Svoboda"
+     "Milan Tomáš Stráněl",
+     "Petr Křivánek",
+     "Vojtěch Synáček"
     ],
-    "min": 7.0,
-    "pf": 14,
-    "pa": 17,
+    "min": 7.5,
+    "pf": 17,
+    "pa": 20,
     "pm": -3,
-    "poss": 13.4,
-    "pF": 13.8,
-    "pA": 13.0,
-    "ortg": 101.7,
-    "drtg": 130.8,
-    "net": -29.0,
-    "efg": 59.1,
-    "oefg": 77.3,
-    "games": 6
+    "poss": 19.0,
+    "pF": 18.8,
+    "pA": 19.3,
+    "ortg": 90.6,
+    "drtg": 103.5,
+    "net": -12.9,
+    "efg": 50.0,
+    "oefg": 50.0,
+    "games": 4
    },
    {
     "players": [
@@ -760,28 +782,6 @@
     "efg": 42.9,
     "oefg": 56.2,
     "games": 1
-   },
-   {
-    "players": [
-     "Jaden Dewar Edwards",
-     "Jermaine Ballisager Webb",
-     "Milan Tomáš Stráněl",
-     "Petr Křivánek",
-     "Vojtěch Synáček"
-    ],
-    "min": 6.7,
-    "pf": 17,
-    "pa": 18,
-    "pm": -1,
-    "poss": 17.1,
-    "pF": 16.8,
-    "pA": 17.4,
-    "ortg": 101.4,
-    "drtg": 103.2,
-    "net": -1.8,
-    "efg": 53.6,
-    "oefg": 53.1,
-    "games": 3
    },
    {
     "players": [
@@ -1156,6 +1156,72 @@
     "efg": 40.0,
     "oefg": 100.0,
     "games": 2
+   },
+   {
+    "players": [
+     "Jermaine Ballisager Webb",
+     "Viktor Ivánek",
+     "Viktor Půlpán",
+     "Vojtěch Synáček",
+     "Šimon Svoboda"
+    ],
+    "min": 4.7,
+    "pf": 6,
+    "pa": 11,
+    "pm": -5,
+    "poss": 10.1,
+    "pF": 10.0,
+    "pA": 10.2,
+    "ortg": 60.0,
+    "drtg": 107.8,
+    "net": -47.8,
+    "efg": 27.3,
+    "oefg": 57.1,
+    "games": 2
+   },
+   {
+    "players": [
+     "Jermaine Ballisager Webb",
+     "Milan Tomáš Stráněl",
+     "Petr Křivánek",
+     "Viktor Půlpán",
+     "Vojtěch Synáček"
+    ],
+    "min": 4.5,
+    "pf": 12,
+    "pa": 10,
+    "pm": 2,
+    "poss": 8.3,
+    "pF": 8.3,
+    "pA": 8.3,
+    "ortg": 144.2,
+    "drtg": 120.2,
+    "net": 24.0,
+    "efg": 50.0,
+    "oefg": 50.0,
+    "games": 3
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Jaden Dewar Edwards",
+     "Petr Křivánek",
+     "Viktor Půlpán",
+     "Šimon Svoboda"
+    ],
+    "min": 4.5,
+    "pf": 14,
+    "pa": 4,
+    "pm": 10,
+    "poss": 7.4,
+    "pF": 7.0,
+    "pA": 7.9,
+    "ortg": 200.0,
+    "drtg": 50.8,
+    "net": 149.2,
+    "efg": 116.7,
+    "oefg": 16.7,
+    "games": 1
    },
    {
     "players": [
@@ -1622,28 +1688,6 @@
    {
     "players": [
      "Jermaine Ballisager Webb",
-     "Viktor Ivánek",
-     "Viktor Půlpán",
-     "Vojtěch Synáček",
-     "Šimon Svoboda"
-    ],
-    "min": 3.1,
-    "pf": 3,
-    "pa": 11,
-    "pm": -8,
-    "poss": 7.1,
-    "pF": 7.0,
-    "pA": 7.2,
-    "ortg": 42.9,
-    "drtg": 152.8,
-    "net": -109.9,
-    "efg": 18.8,
-    "oefg": 80.0,
-    "games": 1
-   },
-   {
-    "players": [
-     "Jermaine Ballisager Webb",
      "Petr Křivánek",
      "Radek Farský",
      "Vojtěch Synáček",
@@ -1684,28 +1728,6 @@
     "efg": 50.0,
     "oefg": 133.3,
     "games": 1
-   },
-   {
-    "players": [
-     "Jermaine Ballisager Webb",
-     "Milan Tomáš Stráněl",
-     "Petr Křivánek",
-     "Viktor Půlpán",
-     "Vojtěch Synáček"
-    ],
-    "min": 3.0,
-    "pf": 8,
-    "pa": 8,
-    "pm": 0,
-    "poss": 5.4,
-    "pF": 5.3,
-    "pA": 5.4,
-    "ortg": 150.4,
-    "drtg": 147.1,
-    "net": 3.3,
-    "efg": 83.3,
-    "oefg": 87.5,
-    "games": 2
    },
    {
     "players": [
@@ -1819,6 +1841,28 @@
    },
    {
     "players": [
+     "Jermaine Ballisager Webb",
+     "Milan Tomáš Stráněl",
+     "Petr Křivánek",
+     "Viktor Ivánek",
+     "Vojtěch Synáček"
+    ],
+    "min": 2.6,
+    "pf": 2,
+    "pa": 5,
+    "pm": -3,
+    "poss": 4.9,
+    "pF": 5.0,
+    "pA": 4.9,
+    "ortg": 40.0,
+    "drtg": 102.5,
+    "net": -62.5,
+    "efg": 20.0,
+    "oefg": 66.7,
+    "games": 2
+   },
+   {
+    "players": [
      "Matěj Rychtecký",
      "Petr Křivánek",
      "Viktor Ivánek",
@@ -1847,17 +1891,17 @@
      "Petr Křivánek",
      "Viktor Půlpán"
     ],
-    "min": 170.3,
-    "pf": 363,
-    "pa": 311,
-    "pm": 52,
-    "poss": 326.5,
-    "pF": 332.8,
-    "pA": 320.2,
-    "ortg": 109.1,
-    "drtg": 97.1,
-    "net": 11.9,
-    "efg": 49.7,
+    "min": 184.6,
+    "pf": 392,
+    "pa": 348,
+    "pm": 44,
+    "poss": 355.8,
+    "pF": 362.2,
+    "pA": 349.4,
+    "ortg": 108.2,
+    "drtg": 99.6,
+    "net": 8.6,
+    "efg": 49.0,
     "oefg": 46.0
    },
    {
@@ -1866,37 +1910,18 @@
      "Jermaine Ballisager Webb",
      "Viktor Půlpán"
     ],
-    "min": 118.8,
-    "pf": 246,
-    "pa": 222,
-    "pm": 24,
-    "poss": 229.4,
-    "pF": 236.5,
-    "pA": 222.2,
-    "ortg": 104.0,
-    "drtg": 99.9,
-    "net": 4.1,
+    "min": 134.4,
+    "pf": 279,
+    "pa": 259,
+    "pm": 20,
+    "poss": 260.5,
+    "pF": 269.8,
+    "pA": 251.2,
+    "ortg": 103.4,
+    "drtg": 103.1,
+    "net": 0.3,
     "efg": 50.7,
-    "oefg": 50.8
-   },
-   {
-    "players": [
-     "Jermaine Ballisager Webb",
-     "Milan Tomáš Stráněl",
-     "Viktor Půlpán"
-    ],
-    "min": 113.8,
-    "pf": 238,
-    "pa": 253,
-    "pm": -15,
-    "poss": 221.5,
-    "pF": 226.4,
-    "pA": 216.6,
-    "ortg": 105.1,
-    "drtg": 116.8,
-    "net": -11.6,
-    "efg": 51.1,
-    "oefg": 53.3
+    "oefg": 52.4
    },
    {
     "players": [
@@ -1904,18 +1929,37 @@
      "Jermaine Ballisager Webb",
      "Petr Křivánek"
     ],
-    "min": 112.4,
-    "pf": 245,
-    "pa": 212,
-    "pm": 33,
-    "poss": 225.2,
-    "pF": 226.4,
-    "pA": 224.1,
-    "ortg": 108.2,
-    "drtg": 94.6,
-    "net": 13.6,
-    "efg": 50.0,
-    "oefg": 49.2
+    "min": 122.9,
+    "pf": 265,
+    "pa": 240,
+    "pm": 25,
+    "poss": 245.3,
+    "pF": 246.4,
+    "pA": 244.2,
+    "ortg": 107.5,
+    "drtg": 98.3,
+    "net": 9.3,
+    "efg": 49.8,
+    "oefg": 50.0
+   },
+   {
+    "players": [
+     "Jermaine Ballisager Webb",
+     "Milan Tomáš Stráněl",
+     "Viktor Půlpán"
+    ],
+    "min": 119.2,
+    "pf": 249,
+    "pa": 260,
+    "pm": -11,
+    "poss": 230.9,
+    "pF": 236.4,
+    "pA": 225.4,
+    "ortg": 105.3,
+    "drtg": 115.4,
+    "net": -10.0,
+    "efg": 50.8,
+    "oefg": 53.0
    },
    {
     "players": [
@@ -1923,56 +1967,94 @@
      "Matěj Rychtecký",
      "Viktor Půlpán"
     ],
-    "min": 110.3,
-    "pf": 221,
-    "pa": 221,
-    "pm": 0,
-    "poss": 214.0,
-    "pF": 219.5,
-    "pA": 208.6,
-    "ortg": 100.7,
-    "drtg": 105.9,
-    "net": -5.3,
-    "efg": 50.9,
+    "min": 115.5,
+    "pf": 229,
+    "pa": 231,
+    "pm": -2,
+    "poss": 225.0,
+    "pF": 230.6,
+    "pA": 219.5,
+    "ortg": 99.3,
+    "drtg": 105.2,
+    "net": -5.9,
+    "efg": 50.0,
     "oefg": 51.3
    },
    {
     "players": [
      "Jermaine Ballisager Webb",
-     "Petr Křivánek",
+     "Viktor Půlpán",
      "Šimon Svoboda"
     ],
-    "min": 99.4,
-    "pf": 206,
-    "pa": 180,
-    "pm": 26,
-    "poss": 199.6,
-    "pF": 199.9,
-    "pA": 199.3,
-    "ortg": 103.0,
-    "drtg": 90.3,
-    "net": 12.7,
-    "efg": 48.2,
-    "oefg": 45.5
+    "min": 114.4,
+    "pf": 235,
+    "pa": 215,
+    "pm": 20,
+    "poss": 231.3,
+    "pF": 233.0,
+    "pA": 229.5,
+    "ortg": 100.9,
+    "drtg": 93.7,
+    "net": 7.2,
+    "efg": 47.2,
+    "oefg": 48.3
    },
    {
     "players": [
      "Jermaine Ballisager Webb",
+     "Petr Křivánek",
+     "Šimon Svoboda"
+    ],
+    "min": 112.1,
+    "pf": 231,
+    "pa": 215,
+    "pm": 16,
+    "poss": 226.0,
+    "pF": 226.3,
+    "pA": 225.7,
+    "ortg": 102.1,
+    "drtg": 95.3,
+    "net": 6.8,
+    "efg": 47.6,
+    "oefg": 46.4
+   },
+   {
+    "players": [
+     "Jaden Dewar Edwards",
      "Viktor Půlpán",
      "Šimon Svoboda"
     ],
-    "min": 97.0,
-    "pf": 201,
-    "pa": 172,
-    "pm": 29,
-    "poss": 194.3,
-    "pF": 195.4,
-    "pA": 193.2,
-    "ortg": 102.9,
-    "drtg": 89.0,
-    "net": 13.9,
-    "efg": 48.0,
-    "oefg": 47.7
+    "min": 105.4,
+    "pf": 235,
+    "pa": 207,
+    "pm": 28,
+    "poss": 216.9,
+    "pF": 219.3,
+    "pA": 214.4,
+    "ortg": 107.2,
+    "drtg": 96.5,
+    "net": 10.6,
+    "efg": 53.9,
+    "oefg": 50.9
+   },
+   {
+    "players": [
+     "Jaden Dewar Edwards",
+     "Petr Křivánek",
+     "Šimon Svoboda"
+    ],
+    "min": 101.1,
+    "pf": 226,
+    "pa": 191,
+    "pm": 35,
+    "poss": 195.4,
+    "pF": 197.4,
+    "pA": 193.4,
+    "ortg": 114.5,
+    "drtg": 98.8,
+    "net": 15.7,
+    "efg": 52.0,
+    "oefg": 47.0
    },
    {
     "players": [
@@ -1980,18 +2062,18 @@
      "Milan Tomáš Stráněl",
      "Viktor Půlpán"
     ],
-    "min": 95.8,
-    "pf": 179,
-    "pa": 189,
-    "pm": -10,
-    "poss": 186.7,
-    "pF": 187.5,
-    "pA": 185.9,
-    "ortg": 95.5,
+    "min": 99.3,
+    "pf": 186,
+    "pa": 194,
+    "pm": -8,
+    "poss": 192.6,
+    "pF": 194.5,
+    "pA": 190.8,
+    "ortg": 95.6,
     "drtg": 101.7,
-    "net": -6.2,
-    "efg": 47.8,
-    "oefg": 52.3
+    "net": -6.1,
+    "efg": 48.2,
+    "oefg": 53.0
    },
    {
     "players": [
@@ -1999,18 +2081,18 @@
      "Viktor Půlpán",
      "Vojtěch Synáček"
     ],
-    "min": 90.7,
-    "pf": 193,
-    "pa": 213,
+    "min": 97.6,
+    "pf": 207,
+    "pa": 227,
     "pm": -20,
-    "poss": 185.6,
-    "pF": 190.1,
-    "pA": 181.2,
-    "ortg": 101.5,
-    "drtg": 117.6,
-    "net": -16.1,
-    "efg": 48.0,
-    "oefg": 54.9
+    "poss": 200.3,
+    "pF": 204.6,
+    "pA": 196.1,
+    "ortg": 101.2,
+    "drtg": 115.7,
+    "net": -14.6,
+    "efg": 47.6,
+    "oefg": 53.4
    },
    {
     "players": [
@@ -2018,75 +2100,132 @@
      "Petr Křivánek",
      "Viktor Půlpán"
     ],
-    "min": 88.7,
-    "pf": 180,
-    "pa": 177,
+    "min": 91.8,
+    "pf": 187,
+    "pa": 184,
     "pm": 3,
-    "poss": 167.5,
-    "pF": 169.6,
-    "pA": 165.4,
-    "ortg": 106.2,
-    "drtg": 107.0,
-    "net": -0.9,
-    "efg": 49.7,
-    "oefg": 50.3
-   },
-   {
-    "players": [
-     "Jaden Dewar Edwards",
-     "Viktor Půlpán",
-     "Šimon Svoboda"
-    ],
-    "min": 88.7,
-    "pf": 195,
-    "pa": 171,
-    "pm": 24,
-    "poss": 184.2,
-    "pF": 186.0,
-    "pA": 182.5,
-    "ortg": 104.8,
-    "drtg": 93.7,
-    "net": 11.1,
-    "efg": 52.3,
-    "oefg": 50.7
+    "poss": 173.4,
+    "pF": 175.6,
+    "pA": 171.2,
+    "ortg": 106.5,
+    "drtg": 107.5,
+    "net": -1.0,
+    "efg": 49.3,
+    "oefg": 50.0
    },
    {
     "players": [
      "Jaden Dewar Edwards",
      "Petr Křivánek",
-     "Šimon Svoboda"
+     "Viktor Půlpán"
     ],
-    "min": 86.4,
-    "pf": 188,
-    "pa": 160,
-    "pm": 28,
-    "poss": 167.8,
-    "pF": 169.4,
-    "pA": 166.3,
-    "ortg": 111.0,
-    "drtg": 96.2,
-    "net": 14.8,
-    "efg": 49.3,
+    "min": 91.1,
+    "pf": 197,
+    "pa": 154,
+    "pm": 43,
+    "poss": 170.6,
+    "pF": 171.8,
+    "pA": 169.3,
+    "ortg": 114.7,
+    "drtg": 91.0,
+    "net": 23.7,
+    "efg": 53.5,
     "oefg": 46.5
    },
    {
     "players": [
+     "Petr Křivánek",
+     "Viktor Půlpán",
+     "Šimon Svoboda"
+    ],
+    "min": 90.7,
+    "pf": 191,
+    "pa": 134,
+    "pm": 57,
+    "poss": 176.8,
+    "pF": 177.0,
+    "pA": 176.7,
+    "ortg": 107.9,
+    "drtg": 75.8,
+    "net": 32.1,
+    "efg": 49.7,
+    "oefg": 36.7
+   },
+   {
+    "players": [
      "Milan Tomáš Stráněl",
      "Viktor Půlpán",
      "Vojtěch Synáček"
     ],
-    "min": 83.2,
+    "min": 88.2,
+    "pf": 183,
+    "pa": 182,
+    "pm": 1,
+    "poss": 178.3,
+    "pF": 178.5,
+    "pA": 178.2,
+    "ortg": 102.5,
+    "drtg": 102.2,
+    "net": 0.4,
+    "efg": 48.9,
+    "oefg": 49.0
+   },
+   {
+    "players": [
+     "Jaden Dewar Edwards",
+     "Jermaine Ballisager Webb",
+     "Šimon Svoboda"
+    ],
+    "min": 88.0,
+    "pf": 190,
+    "pa": 177,
+    "pm": 13,
+    "poss": 177.5,
+    "pF": 183.3,
+    "pA": 171.8,
+    "ortg": 103.7,
+    "drtg": 103.0,
+    "net": 0.6,
+    "efg": 49.3,
+    "oefg": 53.7
+   },
+   {
+    "players": [
+     "Viktor Půlpán",
+     "Vojtěch Synáček",
+     "Šimon Svoboda"
+    ],
+    "min": 84.6,
+    "pf": 176,
+    "pa": 182,
+    "pm": -6,
+    "poss": 177.7,
+    "pF": 175.6,
+    "pA": 179.7,
+    "ortg": 100.2,
+    "drtg": 101.3,
+    "net": -1.1,
+    "efg": 48.2,
+    "oefg": 49.6
+   },
+   {
+    "players": [
+     "Jermaine Ballisager Webb",
+     "Milan Tomáš Stráněl",
+     "Petr Křivánek"
+    ],
+    "min": 84.4,
     "pf": 172,
-    "pa": 172,
-    "pm": 0,
-    "poss": 169.5,
-    "pF": 169.5,
-    "pA": 169.5,
-    "ortg": 101.5,
-    "drtg": 101.5,
-    "net": 0.0,
-    "efg": 48.8,
-    "oefg": 48.9
+    "pa": 199,
+    "pm": -27,
+    "poss": 167.6,
+    "pF": 167.2,
+    "pA": 168.0,
+    "ortg": 102.9,
+    "drtg": 118.4,
+    "net": -15.6,
+    "efg": 47.8,
+    "oefg": 56.6
    },
    {
     "players": [
@@ -2094,16 +2233,16 @@
      "Milan Tomáš Stráněl",
      "Viktor Půlpán"
     ],
-    "min": 83.0,
+    "min": 83.3,
     "pf": 152,
     "pa": 185,
     "pm": -33,
-    "poss": 165.4,
+    "poss": 165.9,
     "pF": 163.2,
-    "pA": 167.5,
+    "pA": 168.5,
     "ortg": 93.1,
-    "drtg": 110.5,
-    "net": -17.3,
+    "drtg": 109.8,
+    "net": -16.7,
     "efg": 48.8,
     "oefg": 51.7
    },
@@ -2113,94 +2252,18 @@
      "Matěj Rychtecký",
      "Petr Křivánek"
     ],
-    "min": 80.6,
-    "pf": 142,
-    "pa": 169,
+    "min": 82.3,
+    "pf": 144,
+    "pa": 171,
     "pm": -27,
-    "poss": 161.5,
-    "pF": 159.0,
-    "pA": 163.9,
-    "ortg": 89.3,
-    "drtg": 103.1,
-    "net": -13.8,
-    "efg": 42.0,
-    "oefg": 51.9
-   },
-   {
-    "players": [
-     "Jermaine Ballisager Webb",
-     "Milan Tomáš Stráněl",
-     "Petr Křivánek"
-    ],
-    "min": 79.2,
-    "pf": 166,
-    "pa": 191,
-    "pm": -25,
-    "poss": 158.2,
-    "pF": 158.2,
-    "pA": 158.3,
-    "ortg": 104.9,
-    "drtg": 120.7,
-    "net": -15.7,
-    "efg": 49.6,
-    "oefg": 58.0
-   },
-   {
-    "players": [
-     "Viktor Půlpán",
-     "Vojtěch Synáček",
-     "Šimon Svoboda"
-    ],
-    "min": 78.3,
-    "pf": 162,
-    "pa": 170,
-    "pm": -8,
-    "poss": 163.0,
-    "pF": 161.3,
-    "pA": 164.6,
-    "ortg": 100.4,
-    "drtg": 103.3,
-    "net": -2.8,
-    "efg": 47.7,
-    "oefg": 50.8
-   },
-   {
-    "players": [
-     "Jaden Dewar Edwards",
-     "Petr Křivánek",
-     "Viktor Půlpán"
-    ],
-    "min": 77.5,
-    "pf": 163,
-    "pa": 126,
-    "pm": 37,
-    "poss": 145.5,
-    "pF": 146.7,
-    "pA": 144.2,
-    "ortg": 111.1,
-    "drtg": 87.4,
-    "net": 23.7,
-    "efg": 51.1,
-    "oefg": 46.2
-   },
-   {
-    "players": [
-     "Jaden Dewar Edwards",
-     "Jermaine Ballisager Webb",
-     "Šimon Svoboda"
-    ],
-    "min": 75.9,
-    "pf": 164,
-    "pa": 145,
-    "pm": 19,
-    "poss": 152.4,
-    "pF": 157.0,
-    "pA": 147.7,
-    "ortg": 104.5,
-    "drtg": 98.2,
-    "net": 6.3,
-    "efg": 49.6,
-    "oefg": 52.2
+    "poss": 164.4,
+    "pF": 161.9,
+    "pA": 166.9,
+    "ortg": 89.0,
+    "drtg": 102.4,
+    "net": -13.5,
+    "efg": 41.4,
+    "oefg": 51.1
    },
    {
     "players": [
@@ -2208,37 +2271,18 @@
      "Petr Křivánek",
      "Vojtěch Synáček"
     ],
-    "min": 73.2,
-    "pf": 174,
-    "pa": 180,
-    "pm": -6,
-    "poss": 167.0,
-    "pF": 166.9,
-    "pA": 167.0,
-    "ortg": 104.2,
-    "drtg": 107.8,
-    "net": -3.5,
-    "efg": 47.7,
-    "oefg": 50.8
-   },
-   {
-    "players": [
-     "Petr Křivánek",
-     "Viktor Půlpán",
-     "Šimon Svoboda"
-    ],
-    "min": 72.9,
-    "pf": 152,
-    "pa": 94,
-    "pm": 58,
-    "poss": 141.1,
-    "pF": 141.6,
-    "pA": 140.6,
-    "ortg": 107.4,
-    "drtg": 66.9,
-    "net": 40.5,
-    "efg": 48.1,
-    "oefg": 34.8
+    "min": 79.7,
+    "pf": 183,
+    "pa": 195,
+    "pm": -12,
+    "poss": 181.7,
+    "pF": 181.4,
+    "pA": 182.0,
+    "ortg": 100.9,
+    "drtg": 107.1,
+    "net": -6.2,
+    "efg": 45.9,
+    "oefg": 49.3
    },
    {
     "players": [
@@ -2246,18 +2290,18 @@
      "Vojtěch Synáček",
      "Šimon Svoboda"
     ],
-    "min": 70.1,
-    "pf": 166,
-    "pa": 142,
-    "pm": 24,
-    "poss": 142.0,
-    "pF": 144.6,
-    "pA": 139.4,
-    "ortg": 114.8,
-    "drtg": 101.8,
-    "net": 13.0,
-    "efg": 49.2,
-    "oefg": 46.3
+    "min": 74.2,
+    "pf": 173,
+    "pa": 155,
+    "pm": 18,
+    "poss": 152.7,
+    "pF": 154.9,
+    "pA": 150.5,
+    "ortg": 111.7,
+    "drtg": 103.0,
+    "net": 8.7,
+    "efg": 48.8,
+    "oefg": 46.1
    },
    {
     "players": [
@@ -2265,18 +2309,18 @@
      "Jermaine Ballisager Webb",
      "Milan Tomáš Stráněl"
     ],
-    "min": 67.6,
-    "pf": 141,
-    "pa": 151,
-    "pm": -10,
-    "poss": 138.9,
-    "pF": 139.1,
-    "pA": 138.8,
-    "ortg": 101.4,
-    "drtg": 108.8,
-    "net": -7.5,
+    "min": 72.5,
+    "pf": 148,
+    "pa": 160,
+    "pm": -12,
+    "poss": 147.3,
+    "pF": 148.1,
+    "pA": 146.5,
+    "ortg": 99.9,
+    "drtg": 109.2,
+    "net": -9.3,
     "efg": 50.9,
-    "oefg": 55.2
+    "oefg": 55.8
    },
    {
     "players": [
@@ -2303,16 +2347,16 @@
      "Matěj Rychtecký",
      "Milan Tomáš Stráněl"
     ],
-    "min": 64.6,
+    "min": 65.0,
     "pf": 132,
     "pa": 155,
     "pm": -23,
-    "poss": 129.5,
+    "poss": 130.0,
     "pF": 129.4,
-    "pA": 129.6,
+    "pA": 130.6,
     "ortg": 102.0,
-    "drtg": 119.6,
-    "net": -17.7,
+    "drtg": 118.7,
+    "net": -16.7,
     "efg": 50.0,
     "oefg": 54.8
    },
@@ -2322,18 +2366,37 @@
      "Vojtěch Synáček",
      "Šimon Svoboda"
     ],
-    "min": 63.0,
-    "pf": 142,
-    "pa": 166,
-    "pm": -24,
-    "poss": 134.0,
-    "pF": 136.9,
-    "pA": 131.1,
-    "ortg": 103.7,
-    "drtg": 126.6,
-    "net": -22.9,
-    "efg": 48.2,
-    "oefg": 59.7
+    "min": 64.1,
+    "pf": 146,
+    "pa": 169,
+    "pm": -23,
+    "poss": 136.5,
+    "pF": 139.8,
+    "pA": 133.1,
+    "ortg": 104.4,
+    "drtg": 127.0,
+    "net": -22.5,
+    "efg": 48.7,
+    "oefg": 60.0
+   },
+   {
+    "players": [
+     "Jermaine Ballisager Webb",
+     "Petr Křivánek",
+     "Viktor Ivánek"
+    ],
+    "min": 62.7,
+    "pf": 120,
+    "pa": 102,
+    "pm": 18,
+    "poss": 126.1,
+    "pF": 126.6,
+    "pA": 125.6,
+    "ortg": 94.8,
+    "drtg": 81.2,
+    "net": 13.5,
+    "efg": 43.0,
+    "oefg": 40.8
    },
    {
     "players": [
@@ -2357,21 +2420,21 @@
    {
     "players": [
      "Jermaine Ballisager Webb",
-     "Petr Křivánek",
-     "Viktor Ivánek"
+     "Matěj Rychtecký",
+     "Šimon Svoboda"
     ],
-    "min": 59.8,
-    "pf": 118,
-    "pa": 98,
-    "pm": 20,
-    "poss": 121.6,
-    "pF": 122.6,
-    "pA": 120.6,
-    "ortg": 96.2,
-    "drtg": 81.3,
-    "net": 14.9,
-    "efg": 43.6,
-    "oefg": 40.0
+    "min": 61.3,
+    "pf": 119,
+    "pa": 120,
+    "pm": -1,
+    "poss": 119.7,
+    "pF": 120.9,
+    "pA": 118.4,
+    "ortg": 98.4,
+    "drtg": 101.3,
+    "net": -2.9,
+    "efg": 47.8,
+    "oefg": 56.8
    },
    {
     "players": [
@@ -2379,37 +2442,18 @@
      "Petr Křivánek",
      "Viktor Půlpán"
     ],
-    "min": 59.2,
-    "pf": 100,
-    "pa": 109,
+    "min": 61.0,
+    "pf": 102,
+    "pa": 111,
     "pm": -9,
-    "poss": 115.6,
-    "pF": 115.4,
-    "pA": 115.7,
-    "ortg": 86.6,
-    "drtg": 94.2,
-    "net": -7.6,
-    "efg": 42.9,
-    "oefg": 46.0
-   },
-   {
-    "players": [
-     "Jermaine Ballisager Webb",
-     "Matěj Rychtecký",
-     "Šimon Svoboda"
-    ],
-    "min": 56.5,
-    "pf": 111,
-    "pa": 110,
-    "pm": 1,
-    "poss": 109.2,
-    "pF": 109.8,
-    "pA": 108.6,
-    "ortg": 101.1,
-    "drtg": 101.3,
-    "net": -0.2,
-    "efg": 49.4,
-    "oefg": 57.5
+    "poss": 118.5,
+    "pF": 118.3,
+    "pA": 118.7,
+    "ortg": 86.2,
+    "drtg": 93.5,
+    "net": -7.3,
+    "efg": 42.0,
+    "oefg": 45.2
    },
    {
     "players": [
@@ -2417,18 +2461,18 @@
      "Viktor Půlpán",
      "Šimon Svoboda"
     ],
-    "min": 55.9,
-    "pf": 108,
-    "pa": 111,
-    "pm": -3,
-    "poss": 114.1,
-    "pF": 111.8,
-    "pA": 116.4,
-    "ortg": 96.6,
-    "drtg": 95.3,
-    "net": 1.2,
-    "efg": 50.0,
-    "oefg": 51.7
+    "min": 60.7,
+    "pf": 116,
+    "pa": 121,
+    "pm": -5,
+    "poss": 124.6,
+    "pF": 122.9,
+    "pA": 126.3,
+    "ortg": 94.4,
+    "drtg": 95.8,
+    "net": -1.4,
+    "efg": 48.4,
+    "oefg": 51.5
    },
    {
     "players": [
@@ -2436,37 +2480,18 @@
      "Jermaine Ballisager Webb",
      "Matěj Rychtecký"
     ],
-    "min": 55.9,
-    "pf": 108,
-    "pa": 112,
-    "pm": -4,
-    "poss": 110.4,
-    "pF": 110.7,
-    "pA": 110.0,
-    "ortg": 97.5,
-    "drtg": 101.8,
-    "net": -4.3,
-    "efg": 46.1,
-    "oefg": 50.5
-   },
-   {
-    "players": [
-     "Jaden Dewar Edwards",
-     "Milan Tomáš Stráněl",
-     "Petr Křivánek"
-    ],
-    "min": 55.0,
-    "pf": 110,
-    "pa": 115,
-    "pm": -5,
-    "poss": 107.7,
-    "pF": 110.8,
-    "pA": 104.6,
-    "ortg": 99.2,
-    "drtg": 110.0,
-    "net": -10.7,
-    "efg": 50.0,
-    "oefg": 57.1
+    "min": 59.0,
+    "pf": 114,
+    "pa": 120,
+    "pm": -6,
+    "poss": 117.9,
+    "pF": 118.9,
+    "pA": 116.9,
+    "ortg": 95.9,
+    "drtg": 102.7,
+    "net": -6.8,
+    "efg": 45.7,
+    "oefg": 51.5
    },
    {
     "players": [
@@ -2474,17 +2499,74 @@
      "Viktor Ivánek",
      "Viktor Půlpán"
     ],
-    "min": 54.0,
-    "pf": 113,
-    "pa": 115,
-    "pm": -2,
-    "poss": 105.0,
-    "pF": 108.4,
-    "pA": 101.6,
-    "ortg": 104.2,
-    "drtg": 113.1,
-    "net": -8.9,
-    "efg": 47.4,
+    "min": 57.5,
+    "pf": 119,
+    "pa": 117,
+    "pm": 2,
+    "poss": 111.5,
+    "pF": 115.4,
+    "pA": 107.6,
+    "ortg": 103.1,
+    "drtg": 108.7,
+    "net": -5.6,
+    "efg": 47.5,
+    "oefg": 48.5
+   },
+   {
+    "players": [
+     "Jaden Dewar Edwards",
+     "Milan Tomáš Stráněl",
+     "Petr Křivánek"
+    ],
+    "min": 56.5,
+    "pf": 110,
+    "pa": 119,
+    "pm": -9,
+    "poss": 110.1,
+    "pF": 112.8,
+    "pA": 107.4,
+    "ortg": 97.5,
+    "drtg": 110.8,
+    "net": -13.3,
+    "efg": 49.4,
+    "oefg": 57.0
+   },
+   {
+    "players": [
+     "Jermaine Ballisager Webb",
+     "Milan Tomáš Stráněl",
+     "Vojtěch Synáček"
+    ],
+    "min": 55.6,
+    "pf": 127,
+    "pa": 127,
+    "pm": 0,
+    "poss": 119.8,
+    "pF": 120.1,
+    "pA": 119.4,
+    "ortg": 105.7,
+    "drtg": 106.4,
+    "net": -0.6,
+    "efg": 48.9,
+    "oefg": 49.5
+   },
+   {
+    "players": [
+     "Jaden Dewar Edwards",
+     "Matěj Rychtecký",
+     "Viktor Půlpán"
+    ],
+    "min": 54.2,
+    "pf": 104,
+    "pa": 109,
+    "pm": -5,
+    "poss": 108.8,
+    "pF": 110.8,
+    "pA": 106.8,
+    "ortg": 93.8,
+    "drtg": 102.1,
+    "net": -8.2,
+    "efg": 47.0,
     "oefg": 49.0
    },
    {
@@ -2493,37 +2575,18 @@
      "Viktor Půlpán",
      "Vojtěch Synáček"
     ],
-    "min": 52.3,
-    "pf": 108,
-    "pa": 131,
-    "pm": -23,
-    "poss": 109.1,
-    "pF": 109.4,
-    "pA": 108.7,
-    "ortg": 98.7,
-    "drtg": 120.5,
-    "net": -21.8,
-    "efg": 47.3,
-    "oefg": 61.2
-   },
-   {
-    "players": [
-     "Jaden Dewar Edwards",
-     "Matěj Rychtecký",
-     "Viktor Půlpán"
-    ],
-    "min": 51.1,
-    "pf": 98,
-    "pa": 101,
-    "pm": -3,
-    "poss": 101.3,
-    "pF": 102.6,
-    "pA": 99.9,
-    "ortg": 95.5,
-    "drtg": 101.1,
-    "net": -5.6,
-    "efg": 47.5,
-    "oefg": 47.9
+    "min": 53.8,
+    "pf": 112,
+    "pa": 134,
+    "pm": -22,
+    "poss": 111.5,
+    "pF": 112.4,
+    "pA": 110.6,
+    "ortg": 99.6,
+    "drtg": 121.2,
+    "net": -21.5,
+    "efg": 47.9,
+    "oefg": 61.7
    },
    {
     "players": [
@@ -2531,37 +2594,18 @@
      "Vojtěch Synáček",
      "Šimon Svoboda"
     ],
-    "min": 49.8,
-    "pf": 117,
-    "pa": 123,
-    "pm": -6,
-    "poss": 109.2,
-    "pF": 109.2,
-    "pA": 109.1,
-    "ortg": 107.1,
-    "drtg": 112.7,
-    "net": -5.6,
-    "efg": 48.8,
-    "oefg": 54.4
-   },
-   {
-    "players": [
-     "Jermaine Ballisager Webb",
-     "Milan Tomáš Stráněl",
-     "Vojtěch Synáček"
-    ],
-    "min": 49.2,
-    "pf": 117,
-    "pa": 118,
-    "pm": -1,
-    "poss": 107.9,
-    "pF": 108.1,
-    "pA": 107.8,
-    "ortg": 108.2,
-    "drtg": 109.5,
-    "net": -1.3,
-    "efg": 51.2,
-    "oefg": 51.1
+    "min": 53.3,
+    "pf": 123,
+    "pa": 132,
+    "pm": -9,
+    "poss": 118.0,
+    "pF": 117.7,
+    "pA": 118.3,
+    "ortg": 104.5,
+    "drtg": 111.6,
+    "net": -7.0,
+    "efg": 48.4,
+    "oefg": 52.9
    },
    {
     "players": [
@@ -2569,17 +2613,17 @@
      "Milan Tomáš Stráněl",
      "Vojtěch Synáček"
     ],
-    "min": 48.5,
-    "pf": 79,
-    "pa": 100,
-    "pm": -21,
-    "poss": 100.3,
-    "pF": 98.7,
-    "pA": 101.8,
+    "min": 50.7,
+    "pf": 83,
+    "pa": 105,
+    "pm": -22,
+    "poss": 104.6,
+    "pF": 103.7,
+    "pA": 105.6,
     "ortg": 80.1,
-    "drtg": 98.2,
-    "net": -18.1,
-    "efg": 41.1,
+    "drtg": 99.4,
+    "net": -19.4,
+    "efg": 41.6,
     "oefg": 48.2
    },
    {
@@ -2588,18 +2632,75 @@
      "Jermaine Ballisager Webb",
      "Vojtěch Synáček"
     ],
+    "min": 50.0,
+    "pf": 108,
+    "pa": 136,
+    "pm": -28,
+    "poss": 111.4,
+    "pF": 112.2,
+    "pA": 110.6,
+    "ortg": 96.3,
+    "drtg": 123.0,
+    "net": -26.7,
+    "efg": 46.6,
+    "oefg": 58.2
+   },
+   {
+    "players": [
+     "Milan Tomáš Stráněl",
+     "Petr Křivánek",
+     "Vojtěch Synáček"
+    ],
+    "min": 49.7,
+    "pf": 98,
+    "pa": 107,
+    "pm": -9,
+    "poss": 102.6,
+    "pF": 103.5,
+    "pA": 101.7,
+    "ortg": 94.7,
+    "drtg": 105.2,
+    "net": -10.6,
+    "efg": 40.9,
+    "oefg": 52.2
+   },
+   {
+    "players": [
+     "Matěj Rychtecký",
+     "Petr Křivánek",
+     "Šimon Svoboda"
+    ],
     "min": 47.8,
-    "pf": 104,
-    "pa": 131,
-    "pm": -27,
-    "poss": 107.0,
-    "pF": 107.2,
-    "pA": 106.8,
-    "ortg": 97.0,
-    "drtg": 122.6,
-    "net": -25.6,
-    "efg": 46.5,
-    "oefg": 58.3
+    "pf": 85,
+    "pa": 82,
+    "pm": 3,
+    "poss": 93.3,
+    "pF": 92.8,
+    "pA": 93.9,
+    "ortg": 91.6,
+    "drtg": 87.3,
+    "net": 4.2,
+    "efg": 39.0,
+    "oefg": 49.2
+   },
+   {
+    "players": [
+     "Petr Křivánek",
+     "Viktor Ivánek",
+     "Vojtěch Synáček"
+    ],
+    "min": 47.6,
+    "pf": 99,
+    "pa": 92,
+    "pm": 7,
+    "poss": 101.7,
+    "pF": 99.6,
+    "pA": 103.8,
+    "ortg": 99.4,
+    "drtg": 88.7,
+    "net": 10.7,
+    "efg": 44.2,
+    "oefg": 39.8
    },
    {
     "players": [
@@ -2618,6 +2719,25 @@
     "drtg": 97.8,
     "net": -18.8,
     "efg": 37.9,
+    "oefg": 50.0
+   },
+   {
+    "players": [
+     "Matěj Rychtecký",
+     "Milan Tomáš Stráněl",
+     "Petr Křivánek"
+    ],
+    "min": 47.2,
+    "pf": 84,
+    "pa": 101,
+    "pm": -17,
+    "poss": 95.9,
+    "pF": 95.1,
+    "pA": 96.7,
+    "ortg": 88.3,
+    "drtg": 104.5,
+    "net": -16.1,
+    "efg": 40.5,
     "oefg": 50.0
    },
    {
@@ -2642,40 +2762,21 @@
    {
     "players": [
      "Matěj Rychtecký",
-     "Milan Tomáš Stráněl",
-     "Petr Křivánek"
+     "Viktor Půlpán",
+     "Vojtěch Synáček"
     ],
-    "min": 45.8,
-    "pf": 84,
-    "pa": 100,
-    "pm": -16,
-    "poss": 93.9,
-    "pF": 93.1,
-    "pA": 94.8,
-    "ortg": 90.2,
-    "drtg": 105.5,
-    "net": -15.2,
-    "efg": 42.9,
-    "oefg": 50.6
-   },
-   {
-    "players": [
-     "Matěj Rychtecký",
-     "Petr Křivánek",
-     "Šimon Svoboda"
-    ],
-    "min": 45.5,
-    "pf": 83,
-    "pa": 80,
-    "pm": 3,
-    "poss": 89.9,
-    "pF": 89.9,
-    "pA": 89.9,
-    "ortg": 92.3,
-    "drtg": 89.0,
-    "net": 3.3,
-    "efg": 40.0,
-    "oefg": 51.6
+    "min": 44.5,
+    "pf": 91,
+    "pa": 102,
+    "pm": -11,
+    "poss": 87.3,
+    "pF": 85.1,
+    "pA": 89.6,
+    "ortg": 107.0,
+    "drtg": 113.9,
+    "net": -6.9,
+    "efg": 57.1,
+    "oefg": 58.6
    },
    {
     "players": [
@@ -2698,41 +2799,22 @@
    },
    {
     "players": [
-     "Matěj Rychtecký",
+     "Petr Křivánek",
      "Viktor Půlpán",
      "Vojtěch Synáček"
     ],
-    "min": 44.2,
-    "pf": 91,
-    "pa": 102,
-    "pm": -11,
-    "poss": 86.8,
-    "pF": 85.1,
-    "pA": 88.6,
-    "ortg": 107.0,
-    "drtg": 115.2,
-    "net": -8.2,
-    "efg": 57.1,
-    "oefg": 58.6
-   },
-   {
-    "players": [
-     "Petr Křivánek",
-     "Viktor Ivánek",
-     "Vojtěch Synáček"
-    ],
-    "min": 43.9,
+    "min": 43.7,
     "pf": 97,
-    "pa": 88,
-    "pm": 9,
-    "poss": 94.0,
-    "pF": 92.6,
-    "pA": 95.4,
-    "ortg": 104.7,
-    "drtg": 92.2,
-    "net": 12.5,
-    "efg": 46.2,
-    "oefg": 40.8
+    "pa": 93,
+    "pm": 4,
+    "poss": 90.6,
+    "pF": 93.0,
+    "pA": 88.2,
+    "ortg": 104.3,
+    "drtg": 105.5,
+    "net": -1.2,
+    "efg": 45.6,
+    "oefg": 44.4
    },
    {
     "players": [
@@ -2740,18 +2822,18 @@
      "Petr Křivánek",
      "Vojtěch Synáček"
     ],
-    "min": 41.4,
-    "pf": 101,
-    "pa": 106,
-    "pm": -5,
-    "poss": 90.8,
-    "pF": 91.3,
-    "pA": 90.2,
-    "ortg": 110.6,
-    "drtg": 117.5,
-    "net": -6.9,
-    "efg": 51.3,
-    "oefg": 52.3
+    "min": 43.2,
+    "pf": 105,
+    "pa": 111,
+    "pm": -6,
+    "poss": 95.1,
+    "pF": 96.2,
+    "pA": 94.1,
+    "ortg": 109.1,
+    "drtg": 118.0,
+    "net": -8.8,
+    "efg": 51.2,
+    "oefg": 52.2
    },
    {
     "players": [
@@ -2774,41 +2856,60 @@
    },
    {
     "players": [
-     "Milan Tomáš Stráněl",
-     "Petr Křivánek",
-     "Vojtěch Synáček"
-    ],
-    "min": 40.7,
-    "pf": 89,
-    "pa": 93,
-    "pm": -4,
-    "poss": 85.2,
-    "pF": 86.5,
-    "pA": 83.8,
-    "ortg": 102.9,
-    "drtg": 110.9,
-    "net": -8.1,
-    "efg": 45.3,
-    "oefg": 56.9
-   },
-   {
-    "players": [
      "Jermaine Ballisager Webb",
      "Matěj Rychtecký",
      "Vojtěch Synáček"
     ],
-    "min": 40.0,
+    "min": 40.3,
     "pf": 88,
     "pa": 87,
     "pm": 1,
-    "poss": 81.3,
+    "poss": 81.8,
     "pF": 80.2,
-    "pA": 82.4,
+    "pA": 83.4,
     "ortg": 109.7,
-    "drtg": 105.6,
-    "net": 4.1,
+    "drtg": 104.4,
+    "net": 5.4,
     "efg": 58.1,
     "oefg": 55.5
+   },
+   {
+    "players": [
+     "Jaden Dewar Edwards",
+     "Jermaine Ballisager Webb",
+     "Viktor Ivánek"
+    ],
+    "min": 39.9,
+    "pf": 85,
+    "pa": 75,
+    "pm": 10,
+    "poss": 79.0,
+    "pF": 80.0,
+    "pA": 77.9,
+    "ortg": 106.2,
+    "drtg": 96.3,
+    "net": 9.9,
+    "efg": 49.3,
+    "oefg": 40.9
+   },
+   {
+    "players": [
+     "Viktor Ivánek",
+     "Viktor Půlpán",
+     "Vojtěch Synáček"
+    ],
+    "min": 39.7,
+    "pf": 81,
+    "pa": 89,
+    "pm": -8,
+    "poss": 81.6,
+    "pF": 82.2,
+    "pA": 81.0,
+    "ortg": 98.5,
+    "drtg": 109.9,
+    "net": -11.4,
+    "efg": 45.4,
+    "oefg": 54.0
    },
    {
     "players": [
@@ -2831,6 +2932,25 @@
    },
    {
     "players": [
+     "Jermaine Ballisager Webb",
+     "Viktor Ivánek",
+     "Vojtěch Synáček"
+    ],
+    "min": 39.1,
+    "pf": 72,
+    "pa": 107,
+    "pm": -35,
+    "poss": 87.6,
+    "pF": 87.7,
+    "pA": 87.6,
+    "ortg": 82.1,
+    "drtg": 122.1,
+    "net": -40.0,
+    "efg": 38.2,
+    "oefg": 61.1
+   },
+   {
+    "players": [
      "Petr Křivánek",
      "Viktor Ivánek",
      "Šimon Svoboda"
@@ -2850,22 +2970,41 @@
    },
    {
     "players": [
-     "Petr Křivánek",
-     "Viktor Půlpán",
+     "Matěj Rychtecký",
+     "Milan Tomáš Stráněl",
      "Vojtěch Synáček"
     ],
     "min": 38.1,
-    "pf": 87,
-    "pa": 76,
-    "pm": 11,
-    "poss": 77.0,
-    "pF": 79.6,
-    "pA": 74.3,
-    "ortg": 109.3,
-    "drtg": 102.3,
-    "net": 7.0,
-    "efg": 47.1,
-    "oefg": 45.1
+    "pf": 67,
+    "pa": 88,
+    "pm": -21,
+    "poss": 78.7,
+    "pF": 74.8,
+    "pA": 82.6,
+    "ortg": 89.6,
+    "drtg": 106.5,
+    "net": -16.9,
+    "efg": 43.8,
+    "oefg": 54.2
+   },
+   {
+    "players": [
+     "Viktor Ivánek",
+     "Vojtěch Synáček",
+     "Šimon Svoboda"
+    ],
+    "min": 37.5,
+    "pf": 74,
+    "pa": 97,
+    "pm": -23,
+    "poss": 84.7,
+    "pF": 81.4,
+    "pA": 88.0,
+    "ortg": 90.9,
+    "drtg": 110.2,
+    "net": -19.3,
+    "efg": 38.9,
+    "oefg": 51.9
    },
    {
     "players": [
@@ -2889,25 +3028,6 @@
    {
     "players": [
      "Jaden Dewar Edwards",
-     "Jermaine Ballisager Webb",
-     "Viktor Ivánek"
-    ],
-    "min": 37.3,
-    "pf": 82,
-    "pa": 71,
-    "pm": 11,
-    "poss": 75.0,
-    "pF": 76.0,
-    "pA": 73.9,
-    "ortg": 107.8,
-    "drtg": 96.1,
-    "net": 11.7,
-    "efg": 49.3,
-    "oefg": 39.1
-   },
-   {
-    "players": [
-     "Jaden Dewar Edwards",
      "Milan Tomáš Stráněl",
      "Šimon Svoboda"
     ],
@@ -2923,6 +3043,25 @@
     "net": -20.1,
     "efg": 46.4,
     "oefg": 50.0
+   },
+   {
+    "players": [
+     "Matěj Rychtecký",
+     "Petr Křivánek",
+     "Vojtěch Synáček"
+    ],
+    "min": 36.4,
+    "pf": 64,
+    "pa": 71,
+    "pm": -7,
+    "poss": 73.4,
+    "pF": 71.5,
+    "pA": 75.4,
+    "ortg": 89.5,
+    "drtg": 94.2,
+    "net": -4.6,
+    "efg": 40.3,
+    "oefg": 48.0
    },
    {
     "players": [
@@ -2942,44 +3081,6 @@
     "net": -19.2,
     "efg": 53.1,
     "oefg": 53.9
-   },
-   {
-    "players": [
-     "Matěj Rychtecký",
-     "Milan Tomáš Stráněl",
-     "Vojtěch Synáček"
-    ],
-    "min": 36.3,
-    "pf": 67,
-    "pa": 87,
-    "pm": -20,
-    "poss": 76.3,
-    "pF": 72.8,
-    "pA": 79.8,
-    "ortg": 92.1,
-    "drtg": 109.1,
-    "net": -17.0,
-    "efg": 47.1,
-    "oefg": 55.1
-   },
-   {
-    "players": [
-     "Viktor Ivánek",
-     "Viktor Půlpán",
-     "Vojtěch Synáček"
-    ],
-    "min": 35.9,
-    "pf": 70,
-    "pa": 87,
-    "pm": -17,
-    "poss": 74.6,
-    "pF": 75.3,
-    "pA": 74.0,
-    "ortg": 92.9,
-    "drtg": 117.6,
-    "net": -24.7,
-    "efg": 42.2,
-    "oefg": 55.9
    },
    {
     "players": [
@@ -3021,79 +3122,41 @@
    },
    {
     "players": [
-     "Jermaine Ballisager Webb",
-     "Viktor Ivánek",
-     "Vojtěch Synáček"
-    ],
-    "min": 35.4,
-    "pf": 67,
-    "pa": 105,
-    "pm": -38,
-    "poss": 80.6,
-    "pF": 80.7,
-    "pA": 80.6,
-    "ortg": 83.0,
-    "drtg": 130.3,
-    "net": -47.2,
-    "efg": 38.4,
-    "oefg": 63.6
-   },
-   {
-    "players": [
-     "Matěj Rychtecký",
-     "Petr Křivánek",
-     "Vojtěch Synáček"
-    ],
-    "min": 34.3,
-    "pf": 64,
-    "pa": 70,
-    "pm": -6,
-    "poss": 71.0,
-    "pF": 69.5,
-    "pA": 72.5,
-    "ortg": 92.1,
-    "drtg": 96.5,
-    "net": -4.4,
-    "efg": 42.9,
-    "oefg": 50.0
-   },
-   {
-    "players": [
-     "Viktor Ivánek",
-     "Vojtěch Synáček",
-     "Šimon Svoboda"
-    ],
-    "min": 33.6,
-    "pf": 63,
-    "pa": 95,
-    "pm": -32,
-    "poss": 77.8,
-    "pF": 74.5,
-    "pA": 81.0,
-    "ortg": 84.5,
-    "drtg": 117.3,
-    "net": -32.7,
-    "efg": 34.8,
-    "oefg": 54.0
-   },
-   {
-    "players": [
      "Matěj Rychtecký",
      "Vojtěch Synáček",
      "Šimon Svoboda"
     ],
-    "min": 33.5,
+    "min": 34.1,
     "pf": 73,
     "pa": 69,
     "pm": 4,
-    "poss": 69.7,
+    "poss": 70.2,
     "pF": 67.3,
-    "pA": 72.1,
+    "pA": 73.1,
     "ortg": 108.4,
-    "drtg": 95.7,
-    "net": 12.8,
+    "drtg": 94.4,
+    "net": 14.1,
     "efg": 54.9,
-    "oefg": 52.0
+    "oefg": 51.0
+   },
+   {
+    "players": [
+     "Jaden Dewar Edwards",
+     "Matěj Rychtecký",
+     "Šimon Svoboda"
+    ],
+    "min": 33.6,
+    "pf": 68,
+    "pa": 76,
+    "pm": -8,
+    "poss": 70.5,
+    "pF": 70.5,
+    "pA": 70.5,
+    "ortg": 96.4,
+    "drtg": 107.8,
+    "net": -11.4,
+    "efg": 45.3,
+    "oefg": 57.0
    },
    {
     "players": [
@@ -3135,6 +3198,25 @@
    },
    {
     "players": [
+     "Viktor Ivánek",
+     "Viktor Půlpán",
+     "Šimon Svoboda"
+    ],
+    "min": 32.5,
+    "pf": 58,
+    "pa": 65,
+    "pm": -7,
+    "poss": 67.4,
+    "pF": 66.3,
+    "pA": 68.6,
+    "ortg": 87.5,
+    "drtg": 94.8,
+    "net": -7.4,
+    "efg": 36.1,
+    "oefg": 49.0
+   },
+   {
+    "players": [
      "Corey Maurice Thomas",
      "Petr Křivánek",
      "Vojtěch Synáček"
@@ -3158,18 +3240,18 @@
      "Petr Křivánek",
      "Viktor Ivánek"
     ],
-    "min": 31.7,
+    "min": 32.4,
     "pf": 74,
-    "pa": 54,
-    "pm": 20,
-    "poss": 64.9,
+    "pa": 56,
+    "pm": 18,
+    "poss": 65.4,
     "pF": 63.7,
-    "pA": 66.1,
+    "pA": 67.1,
     "ortg": 116.1,
-    "drtg": 81.7,
-    "net": 34.5,
+    "drtg": 83.4,
+    "net": 32.7,
     "efg": 53.4,
-    "oefg": 34.9
+    "oefg": 36.1
    },
    {
     "players": [
@@ -3192,22 +3274,22 @@
    },
    {
     "players": [
-     "Jaden Dewar Edwards",
-     "Matěj Rychtecký",
+     "Jermaine Ballisager Webb",
+     "Viktor Ivánek",
      "Šimon Svoboda"
     ],
     "min": 30.6,
-    "pf": 62,
-    "pa": 68,
-    "pm": -6,
-    "poss": 63.0,
-    "pF": 62.3,
-    "pA": 63.6,
-    "ortg": 99.5,
-    "drtg": 106.9,
-    "net": -7.4,
-    "efg": 46.0,
-    "oefg": 55.7
+    "pf": 47,
+    "pa": 84,
+    "pm": -37,
+    "poss": 65.6,
+    "pF": 64.8,
+    "pA": 66.4,
+    "ortg": 72.5,
+    "drtg": 126.4,
+    "net": -53.9,
+    "efg": 34.0,
+    "oefg": 60.8
    },
    {
     "players": [
@@ -3268,41 +3350,22 @@
    },
    {
     "players": [
-     "Jermaine Ballisager Webb",
+     "Jaden Dewar Edwards",
      "Viktor Ivánek",
-     "Šimon Svoboda"
+     "Viktor Půlpán"
     ],
-    "min": 29.1,
-    "pf": 44,
-    "pa": 84,
-    "pm": -40,
-    "poss": 62.6,
-    "pF": 61.8,
-    "pA": 63.4,
-    "ortg": 71.2,
-    "drtg": 132.4,
-    "net": -61.2,
-    "efg": 33.0,
-    "oefg": 63.3
-   },
-   {
-    "players": [
-     "Viktor Ivánek",
-     "Viktor Půlpán",
-     "Šimon Svoboda"
-    ],
-    "min": 28.6,
-    "pf": 47,
-    "pa": 63,
-    "pm": -16,
-    "poss": 60.5,
-    "pF": 59.4,
-    "pA": 61.6,
-    "ortg": 79.1,
-    "drtg": 102.3,
-    "net": -23.3,
-    "efg": 30.9,
-    "oefg": 51.0
+    "min": 29.4,
+    "pf": 69,
+    "pa": 43,
+    "pm": 26,
+    "poss": 59.7,
+    "pF": 63.2,
+    "pA": 56.2,
+    "ortg": 109.1,
+    "drtg": 76.5,
+    "net": 32.7,
+    "efg": 52.8,
+    "oefg": 34.1
    },
    {
     "players": [
@@ -3325,22 +3388,22 @@
    },
    {
     "players": [
-     "Jaden Dewar Edwards",
+     "Milan Tomáš Stráněl",
      "Viktor Ivánek",
-     "Viktor Půlpán"
+     "Vojtěch Synáček"
     ],
-    "min": 27.5,
-    "pf": 66,
-    "pa": 41,
-    "pm": 25,
-    "poss": 56.2,
-    "pF": 59.2,
-    "pA": 53.2,
-    "ortg": 111.4,
-    "drtg": 77.0,
-    "net": 34.4,
-    "efg": 53.0,
-    "oefg": 32.6
+    "min": 26.8,
+    "pf": 41,
+    "pa": 55,
+    "pm": -14,
+    "poss": 54.4,
+    "pF": 51.9,
+    "pA": 56.9,
+    "ortg": 79.0,
+    "drtg": 96.7,
+    "net": -17.7,
+    "efg": 33.7,
+    "oefg": 43.8
    },
    {
     "players": [
@@ -3458,6 +3521,25 @@
    },
    {
     "players": [
+     "Milan Tomáš Stráněl",
+     "Viktor Ivánek",
+     "Viktor Půlpán"
+    ],
+    "min": 25.2,
+    "pf": 50,
+    "pa": 39,
+    "pm": 11,
+    "poss": 50.6,
+    "pF": 52.4,
+    "pA": 48.9,
+    "ortg": 95.5,
+    "drtg": 79.7,
+    "net": 15.8,
+    "efg": 43.0,
+    "oefg": 38.2
+   },
+   {
+    "players": [
      "Petr Křivánek",
      "Radek Farský",
      "Vojtěch Synáček"
@@ -3515,25 +3597,6 @@
    },
    {
     "players": [
-     "Milan Tomáš Stráněl",
-     "Viktor Ivánek",
-     "Viktor Půlpán"
-    ],
-    "min": 23.3,
-    "pf": 47,
-    "pa": 37,
-    "pm": 10,
-    "poss": 47.1,
-    "pF": 48.4,
-    "pA": 45.9,
-    "ortg": 97.2,
-    "drtg": 80.6,
-    "net": 16.6,
-    "efg": 42.5,
-    "oefg": 36.5
-   },
-   {
-    "players": [
      "Corey Maurice Thomas",
      "Viktor Ivánek",
      "Viktor Půlpán"
@@ -3550,25 +3613,6 @@
     "net": -17.6,
     "efg": 39.4,
     "oefg": 50.0
-   },
-   {
-    "players": [
-     "Milan Tomáš Stráněl",
-     "Viktor Ivánek",
-     "Vojtěch Synáček"
-    ],
-    "min": 23.0,
-    "pf": 39,
-    "pa": 51,
-    "pm": -12,
-    "poss": 46.7,
-    "pF": 44.9,
-    "pA": 48.6,
-    "ortg": 86.8,
-    "drtg": 105.0,
-    "net": -18.2,
-    "efg": 36.5,
-    "oefg": 45.8
    },
    {
     "players": [
@@ -3781,6 +3825,25 @@
    },
    {
     "players": [
+     "Milan Tomáš Stráněl",
+     "Petr Křivánek",
+     "Viktor Ivánek"
+    ],
+    "min": 17.7,
+    "pf": 23,
+    "pa": 39,
+    "pm": -16,
+    "poss": 34.2,
+    "pF": 31.5,
+    "pA": 36.8,
+    "ortg": 73.0,
+    "drtg": 106.0,
+    "net": -33.0,
+    "efg": 29.3,
+    "oefg": 41.4
+   },
+   {
+    "players": [
      "Matěj Rychtecký",
      "Viktor Ivánek",
      "Viktor Půlpán"
@@ -3990,6 +4053,25 @@
    },
    {
     "players": [
+     "Jaden Dewar Edwards",
+     "Milan Tomáš Stráněl",
+     "Viktor Ivánek"
+    ],
+    "min": 13.9,
+    "pf": 17,
+    "pa": 22,
+    "pm": -5,
+    "poss": 27.2,
+    "pF": 28.1,
+    "pA": 26.4,
+    "ortg": 60.5,
+    "drtg": 83.3,
+    "net": -22.8,
+    "efg": 30.4,
+    "oefg": 47.1
+   },
+   {
+    "players": [
      "Corey Maurice Thomas",
      "Radek Farský",
      "Viktor Ivánek"
@@ -4063,25 +4145,6 @@
     "net": -57.9,
     "efg": 20.0,
     "oefg": 35.7
-   },
-   {
-    "players": [
-     "Milan Tomáš Stráněl",
-     "Petr Křivánek",
-     "Viktor Ivánek"
-    ],
-    "min": 13.2,
-    "pf": 21,
-    "pa": 33,
-    "pm": -12,
-    "poss": 26.0,
-    "pF": 24.5,
-    "pA": 27.5,
-    "ortg": 85.6,
-    "drtg": 120.1,
-    "net": -34.4,
-    "efg": 32.6,
-    "oefg": 41.7
    },
    {
     "players": [
@@ -4180,25 +4243,6 @@
    },
    {
     "players": [
-     "Jaden Dewar Edwards",
-     "Milan Tomáš Stráněl",
-     "Viktor Ivánek"
-    ],
-    "min": 11.3,
-    "pf": 14,
-    "pa": 18,
-    "pm": -4,
-    "poss": 23.2,
-    "pF": 24.1,
-    "pA": 22.4,
-    "ortg": 58.1,
-    "drtg": 80.4,
-    "net": -22.2,
-    "efg": 27.5,
-    "oefg": 40.0
-   },
-   {
-    "players": [
      "Corey Maurice Thomas",
      "Jaden Dewar Edwards",
      "Petr Křivánek"
@@ -4253,6 +4297,25 @@
     "net": 66.0,
     "efg": 75.0,
     "oefg": 30.0
+   },
+   {
+    "players": [
+     "Jermaine Ballisager Webb",
+     "Milan Tomáš Stráněl",
+     "Viktor Ivánek"
+    ],
+    "min": 9.4,
+    "pf": 18,
+    "pa": 20,
+    "pm": -2,
+    "poss": 18.6,
+    "pF": 18.8,
+    "pA": 18.4,
+    "ortg": 95.9,
+    "drtg": 108.7,
+    "net": -12.7,
+    "efg": 46.9,
+    "oefg": 54.2
    },
    {
     "players": [
@@ -4389,6 +4452,25 @@
    },
    {
     "players": [
+     "David Ayotominwa Dixon",
+     "Viktor Půlpán",
+     "Šimon Svoboda"
+    ],
+    "min": 7.3,
+    "pf": 22,
+    "pa": 7,
+    "pm": 15,
+    "poss": 13.3,
+    "pF": 12.9,
+    "pA": 13.8,
+    "ortg": 170.8,
+    "drtg": 50.9,
+    "net": 119.9,
+    "efg": 95.5,
+    "oefg": 22.2
+   },
+   {
+    "players": [
      "Jakub Urda",
      "Jermaine Ballisager Webb",
      "Viktor Ivánek"
@@ -4405,6 +4487,44 @@
     "net": -7.7,
     "efg": 50.0,
     "oefg": 59.1
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Petr Křivánek",
+     "Vojtěch Synáček"
+    ],
+    "min": 6.8,
+    "pf": 7,
+    "pa": 12,
+    "pm": -5,
+    "poss": 13.4,
+    "pF": 12.9,
+    "pA": 14.0,
+    "ortg": 54.3,
+    "drtg": 86.0,
+    "net": -31.6,
+    "efg": 25.0,
+    "oefg": 38.9
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Petr Křivánek",
+     "Šimon Svoboda"
+    ],
+    "min": 6.8,
+    "pf": 18,
+    "pa": 8,
+    "pm": 10,
+    "poss": 12.3,
+    "pF": 11.9,
+    "pA": 12.8,
+    "ortg": 151.5,
+    "drtg": 62.7,
+    "net": 88.8,
+    "efg": 100.0,
+    "oefg": 25.0
    },
    {
     "players": [
@@ -4443,6 +4563,25 @@
     "net": -0.5,
     "efg": 45.5,
     "oefg": 54.2
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Petr Křivánek",
+     "Viktor Půlpán"
+    ],
+    "min": 6.6,
+    "pf": 17,
+    "pa": 10,
+    "pm": 7,
+    "poss": 12.3,
+    "pF": 12.0,
+    "pA": 12.6,
+    "ortg": 141.7,
+    "drtg": 79.1,
+    "net": 62.6,
+    "efg": 94.4,
+    "oefg": 33.3
    },
    {
     "players": [
@@ -4636,6 +4775,44 @@
    },
    {
     "players": [
+     "David Ayotominwa Dixon",
+     "Jaden Dewar Edwards",
+     "Petr Křivánek"
+    ],
+    "min": 5.6,
+    "pf": 18,
+    "pa": 7,
+    "pm": 11,
+    "poss": 9.9,
+    "pF": 9.9,
+    "pA": 9.9,
+    "ortg": 182.2,
+    "drtg": 70.9,
+    "net": 111.3,
+    "efg": 114.3,
+    "oefg": 31.2
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Jaden Dewar Edwards",
+     "Šimon Svoboda"
+    ],
+    "min": 5.6,
+    "pf": 18,
+    "pa": 7,
+    "pm": 11,
+    "poss": 9.9,
+    "pF": 9.9,
+    "pA": 9.9,
+    "ortg": 182.2,
+    "drtg": 70.9,
+    "net": 111.3,
+    "efg": 114.3,
+    "oefg": 31.2
+   },
+   {
+    "players": [
      "Corey Maurice Thomas",
      "Matěj Rychtecký",
      "Milan Tomáš Stráněl"
@@ -4660,17 +4837,17 @@
      "Jermaine Ballisager Webb",
      "Viktor Půlpán"
     ],
-    "min": 291.9,
-    "pf": 611,
-    "pa": 588,
-    "pm": 23,
-    "poss": 570.7,
-    "pF": 583.1,
-    "pA": 558.3,
-    "ortg": 104.8,
-    "drtg": 105.3,
-    "net": -0.5,
-    "efg": 49.5,
+    "min": 314.7,
+    "pf": 656,
+    "pa": 638,
+    "pm": 18,
+    "poss": 617.0,
+    "pF": 630.7,
+    "pA": 603.3,
+    "ortg": 104.0,
+    "drtg": 105.7,
+    "net": -1.7,
+    "efg": 49.1,
     "oefg": 49.4
    },
    {
@@ -4678,197 +4855,233 @@
      "Jermaine Ballisager Webb",
      "Petr Křivánek"
     ],
-    "min": 261.8,
-    "pf": 558,
-    "pa": 528,
-    "pm": 30,
-    "poss": 528.6,
-    "pF": 532.6,
-    "pA": 524.5,
-    "ortg": 104.8,
-    "drtg": 100.7,
-    "net": 4.1,
-    "efg": 48.3,
-    "oefg": 48.4
+    "min": 279.7,
+    "pf": 589,
+    "pa": 571,
+    "pm": 18,
+    "poss": 564.3,
+    "pF": 568.0,
+    "pA": 560.7,
+    "ortg": 103.7,
+    "drtg": 101.8,
+    "net": 1.9,
+    "efg": 47.6,
+    "oefg": 48.3
    },
    {
     "players": [
      "Petr Křivánek",
      "Viktor Půlpán"
     ],
-    "min": 206.3,
-    "pf": 431,
-    "pa": 364,
-    "pm": 67,
-    "poss": 396.6,
-    "pF": 402.5,
-    "pA": 390.8,
-    "ortg": 107.1,
-    "drtg": 93.2,
-    "net": 13.9,
-    "efg": 48.6,
-    "oefg": 44.3
+    "min": 227.3,
+    "pf": 477,
+    "pa": 411,
+    "pm": 66,
+    "poss": 438.3,
+    "pF": 443.9,
+    "pA": 432.7,
+    "ortg": 107.5,
+    "drtg": 95.0,
+    "net": 12.5,
+    "efg": 49.1,
+    "oefg": 44.2
    },
    {
     "players": [
      "Milan Tomáš Stráněl",
      "Viktor Půlpán"
     ],
-    "min": 195.3,
-    "pf": 381,
-    "pa": 402,
-    "pm": -21,
-    "poss": 382.9,
-    "pF": 384.2,
-    "pA": 381.6,
-    "ortg": 99.2,
+    "min": 202.2,
+    "pf": 395,
+    "pa": 414,
+    "pm": -19,
+    "poss": 395.2,
+    "pF": 397.2,
+    "pA": 393.3,
+    "ortg": 99.5,
     "drtg": 105.3,
-    "net": -6.2,
-    "efg": 48.7,
-    "oefg": 50.0
+    "net": -5.8,
+    "efg": 48.8,
+    "oefg": 50.1
    },
    {
     "players": [
      "Jaden Dewar Edwards",
      "Viktor Půlpán"
     ],
-    "min": 179.4,
-    "pf": 371,
-    "pa": 342,
-    "pm": 29,
-    "poss": 354.7,
-    "pF": 360.5,
-    "pA": 349.0,
-    "ortg": 102.9,
-    "drtg": 98.0,
-    "net": 4.9,
-    "efg": 50.2,
-    "oefg": 50.0
+    "min": 199.6,
+    "pf": 418,
+    "pa": 383,
+    "pm": 35,
+    "poss": 393.3,
+    "pF": 400.8,
+    "pA": 385.8,
+    "ortg": 104.3,
+    "drtg": 99.3,
+    "net": 5.0,
+    "efg": 51.3,
+    "oefg": 50.5
    },
    {
     "players": [
      "Jaden Dewar Edwards",
      "Jermaine Ballisager Webb"
     ],
-    "min": 176.6,
-    "pf": 372,
-    "pa": 355,
-    "pm": 17,
-    "poss": 356.2,
-    "pF": 361.1,
-    "pA": 351.4,
-    "ortg": 103.0,
-    "drtg": 101.0,
-    "net": 2.0,
-    "efg": 49.3,
-    "oefg": 50.5
+    "min": 193.7,
+    "pf": 405,
+    "pa": 396,
+    "pm": 9,
+    "poss": 389.8,
+    "pF": 396.4,
+    "pA": 383.2,
+    "ortg": 102.2,
+    "drtg": 103.3,
+    "net": -1.1,
+    "efg": 49.2,
+    "oefg": 51.6
    },
    {
     "players": [
      "Viktor Půlpán",
      "Šimon Svoboda"
     ],
-    "min": 167.8,
-    "pf": 337,
-    "pa": 317,
-    "pm": 20,
-    "poss": 340.5,
-    "pF": 338.8,
-    "pA": 342.2,
-    "ortg": 99.5,
-    "drtg": 92.6,
-    "net": 6.9,
-    "efg": 47.9,
-    "oefg": 47.4
-   },
-   {
-    "players": [
-     "Viktor Půlpán",
-     "Vojtěch Synáček"
-    ],
-    "min": 163.7,
-    "pf": 343,
-    "pa": 369,
-    "pm": -26,
-    "poss": 333.0,
-    "pF": 335.6,
-    "pA": 330.5,
-    "ortg": 102.2,
-    "drtg": 111.7,
-    "net": -9.4,
-    "efg": 48.9,
-    "oefg": 53.1
+    "min": 192.5,
+    "pf": 393,
+    "pa": 367,
+    "pm": 26,
+    "poss": 390.8,
+    "pF": 389.2,
+    "pA": 392.3,
+    "ortg": 101.0,
+    "drtg": 93.6,
+    "net": 7.4,
+    "efg": 49.1,
+    "oefg": 47.1
    },
    {
     "players": [
      "Petr Křivánek",
      "Šimon Svoboda"
     ],
-    "min": 159.8,
-    "pf": 333,
-    "pa": 288,
+    "min": 179.3,
+    "pf": 376,
+    "pa": 331,
     "pm": 45,
-    "poss": 315.4,
-    "pF": 316.1,
-    "pA": 314.7,
-    "ortg": 105.3,
-    "drtg": 91.5,
-    "net": 13.8,
-    "efg": 47.0,
+    "poss": 354.1,
+    "pF": 354.4,
+    "pA": 353.9,
+    "ortg": 106.1,
+    "drtg": 93.5,
+    "net": 12.6,
+    "efg": 48.2,
     "oefg": 44.3
+   },
+   {
+    "players": [
+     "Viktor Půlpán",
+     "Vojtěch Synáček"
+    ],
+    "min": 175.0,
+    "pf": 368,
+    "pa": 391,
+    "pm": -23,
+    "poss": 356.5,
+    "pF": 358.9,
+    "pA": 354.2,
+    "ortg": 102.5,
+    "drtg": 110.4,
+    "net": -7.8,
+    "efg": 49.1,
+    "oefg": 52.4
    },
    {
     "players": [
      "Jaden Dewar Edwards",
      "Petr Křivánek"
     ],
-    "min": 151.6,
-    "pf": 325,
-    "pa": 294,
-    "pm": 31,
-    "poss": 301.9,
-    "pF": 303.2,
-    "pA": 300.6,
-    "ortg": 107.2,
-    "drtg": 97.8,
+    "min": 167.8,
+    "pf": 363,
+    "pa": 329,
+    "pm": 34,
+    "poss": 331.9,
+    "pF": 333.2,
+    "pA": 330.6,
+    "ortg": 108.9,
+    "drtg": 99.5,
     "net": 9.4,
-    "efg": 49.4,
-    "oefg": 48.9
+    "efg": 50.9,
+    "oefg": 49.1
+   },
+   {
+    "players": [
+     "Jermaine Ballisager Webb",
+     "Šimon Svoboda"
+    ],
+    "min": 163.2,
+    "pf": 335,
+    "pa": 336,
+    "pm": -1,
+    "poss": 334.8,
+    "pF": 337.4,
+    "pA": 332.3,
+    "ortg": 99.3,
+    "drtg": 101.1,
+    "net": -1.8,
+    "efg": 46.9,
+    "oefg": 50.8
+   },
+   {
+    "players": [
+     "Jaden Dewar Edwards",
+     "Šimon Svoboda"
+    ],
+    "min": 160.4,
+    "pf": 350,
+    "pa": 335,
+    "pm": 15,
+    "poss": 326.6,
+    "pF": 332.1,
+    "pA": 321.2,
+    "ortg": 105.4,
+    "drtg": 104.3,
+    "net": 1.1,
+    "efg": 50.9,
+    "oefg": 51.8
    },
    {
     "players": [
      "Jermaine Ballisager Webb",
      "Vojtěch Synáček"
     ],
-    "min": 148.8,
-    "pf": 331,
-    "pa": 369,
-    "pm": -38,
-    "poss": 325.6,
-    "pF": 327.3,
-    "pA": 323.8,
-    "ortg": 101.1,
-    "drtg": 114.0,
-    "net": -12.8,
-    "efg": 47.1,
-    "oefg": 53.7
+    "min": 158.7,
+    "pf": 347,
+    "pa": 387,
+    "pm": -40,
+    "poss": 346.2,
+    "pF": 347.8,
+    "pA": 344.6,
+    "ortg": 99.8,
+    "drtg": 112.3,
+    "net": -12.5,
+    "efg": 46.4,
+    "oefg": 52.6
    },
    {
     "players": [
      "Jermaine Ballisager Webb",
      "Matěj Rychtecký"
     ],
-    "min": 148.1,
-    "pf": 291,
-    "pa": 307,
-    "pm": -16,
-    "poss": 293.0,
-    "pF": 294.9,
-    "pA": 291.2,
-    "ortg": 98.7,
-    "drtg": 105.4,
-    "net": -6.8,
-    "efg": 48.5,
+    "min": 153.2,
+    "pf": 299,
+    "pa": 317,
+    "pm": -18,
+    "poss": 304.0,
+    "pF": 306.0,
+    "pA": 302.0,
+    "ortg": 97.7,
+    "drtg": 105.0,
+    "net": -7.2,
+    "efg": 47.9,
     "oefg": 52.4
    },
    {
@@ -4876,215 +5089,179 @@
      "Matěj Rychtecký",
      "Viktor Půlpán"
     ],
-    "min": 146.9,
-    "pf": 280,
-    "pa": 294,
-    "pm": -14,
-    "poss": 289.7,
-    "pF": 290.3,
-    "pA": 289.2,
-    "ortg": 96.5,
-    "drtg": 101.7,
-    "net": -5.2,
-    "efg": 49.1,
+    "min": 152.0,
+    "pf": 288,
+    "pa": 304,
+    "pm": -16,
+    "poss": 300.7,
+    "pF": 301.4,
+    "pA": 300.0,
+    "ortg": 95.6,
+    "drtg": 101.3,
+    "net": -5.8,
+    "efg": 48.5,
     "oefg": 49.6
    },
    {
     "players": [
-     "Jermaine Ballisager Webb",
-     "Šimon Svoboda"
+     "Petr Křivánek",
+     "Vojtěch Synáček"
     ],
-    "min": 145.8,
-    "pf": 301,
-    "pa": 293,
-    "pm": 8,
-    "poss": 297.9,
-    "pF": 299.8,
-    "pA": 296.0,
-    "ortg": 100.4,
-    "drtg": 99.0,
-    "net": 1.4,
-    "efg": 47.4,
-    "oefg": 50.7
-   },
-   {
-    "players": [
-     "Jaden Dewar Edwards",
-     "Šimon Svoboda"
-    ],
-    "min": 142.7,
-    "pf": 306,
-    "pa": 296,
-    "pm": 10,
-    "poss": 291.6,
-    "pF": 295.9,
-    "pA": 287.2,
-    "ortg": 103.4,
-    "drtg": 103.1,
-    "net": 0.3,
-    "efg": 49.4,
-    "oefg": 51.6
+    "min": 149.5,
+    "pf": 324,
+    "pa": 323,
+    "pm": 1,
+    "poss": 315.9,
+    "pF": 316.5,
+    "pA": 315.3,
+    "ortg": 102.4,
+    "drtg": 102.4,
+    "net": -0.1,
+    "efg": 45.1,
+    "oefg": 47.1
    },
    {
     "players": [
      "Vojtěch Synáček",
      "Šimon Svoboda"
     ],
-    "min": 138.2,
-    "pf": 296,
-    "pa": 314,
-    "pm": -18,
-    "poss": 288.4,
-    "pF": 287.4,
-    "pA": 289.4,
-    "ortg": 103.0,
-    "drtg": 108.5,
-    "net": -5.5,
-    "efg": 46.5,
-    "oefg": 52.4
-   },
-   {
-    "players": [
-     "Petr Křivánek",
-     "Vojtěch Synáček"
-    ],
-    "min": 136.2,
-    "pf": 308,
-    "pa": 296,
-    "pm": 12,
-    "poss": 287.8,
-    "pF": 289.2,
-    "pA": 286.4,
-    "ortg": 106.5,
-    "drtg": 103.4,
-    "net": 3.2,
-    "efg": 46.9,
-    "oefg": 48.3
+    "min": 146.2,
+    "pf": 314,
+    "pa": 329,
+    "pm": -15,
+    "poss": 306.0,
+    "pF": 304.6,
+    "pA": 307.5,
+    "ortg": 103.1,
+    "drtg": 107.0,
+    "net": -3.9,
+    "efg": 47.1,
+    "oefg": 51.6
    },
    {
     "players": [
      "Jermaine Ballisager Webb",
      "Milan Tomáš Stráněl"
     ],
-    "min": 135.8,
-    "pf": 290,
-    "pa": 315,
+    "min": 144.8,
+    "pf": 303,
+    "pa": 328,
     "pm": -25,
-    "poss": 274.9,
-    "pF": 276.9,
-    "pA": 272.9,
-    "ortg": 104.7,
-    "drtg": 115.4,
-    "net": -10.7,
-    "efg": 50.5,
-    "oefg": 53.7
+    "poss": 290.7,
+    "pF": 292.9,
+    "pA": 288.6,
+    "ortg": 103.5,
+    "drtg": 113.7,
+    "net": -10.2,
+    "efg": 49.6,
+    "oefg": 53.4
    },
    {
     "players": [
      "Milan Tomáš Stráněl",
      "Petr Křivánek"
     ],
-    "min": 126.6,
-    "pf": 253,
-    "pa": 273,
-    "pm": -20,
-    "poss": 249.1,
-    "pF": 251.4,
-    "pA": 246.8,
-    "ortg": 100.6,
-    "drtg": 110.6,
-    "net": -10.0,
-    "efg": 47.1,
-    "oefg": 52.2
+    "min": 136.3,
+    "pf": 262,
+    "pa": 289,
+    "pm": -27,
+    "poss": 267.0,
+    "pF": 268.4,
+    "pA": 265.6,
+    "ortg": 97.6,
+    "drtg": 108.8,
+    "net": -11.2,
+    "efg": 45.1,
+    "oefg": 51.1
+   },
+   {
+    "players": [
+     "Milan Tomáš Stráněl",
+     "Vojtěch Synáček"
+    ],
+    "min": 131.9,
+    "pf": 250,
+    "pa": 284,
+    "pm": -34,
+    "poss": 271.6,
+    "pF": 269.0,
+    "pA": 274.2,
+    "ortg": 92.9,
+    "drtg": 103.6,
+    "net": -10.7,
+    "efg": 43.7,
+    "oefg": 50.2
    },
    {
     "players": [
      "Jaden Dewar Edwards",
      "Milan Tomáš Stráněl"
     ],
-    "min": 123.7,
-    "pf": 229,
-    "pa": 254,
-    "pm": -25,
-    "poss": 247.8,
-    "pF": 248.8,
-    "pA": 246.8,
-    "ortg": 92.0,
-    "drtg": 102.9,
-    "net": -10.9,
-    "efg": 46.2,
-    "oefg": 52.2
-   },
-   {
-    "players": [
-     "Milan Tomáš Stráněl",
-     "Vojtěch Synáček"
-    ],
-    "min": 121.0,
-    "pf": 237,
-    "pa": 267,
-    "pm": -30,
-    "poss": 251.3,
-    "pF": 249.0,
-    "pA": 253.5,
-    "ortg": 95.2,
-    "drtg": 105.3,
-    "net": -10.2,
-    "efg": 45.3,
-    "oefg": 51.3
+    "min": 128.7,
+    "pf": 236,
+    "pa": 263,
+    "pm": -27,
+    "poss": 256.2,
+    "pF": 257.8,
+    "pA": 254.6,
+    "ortg": 91.5,
+    "drtg": 103.3,
+    "net": -11.8,
+    "efg": 46.4,
+    "oefg": 52.7
    },
    {
     "players": [
      "Matěj Rychtecký",
      "Petr Křivánek"
     ],
-    "min": 115.2,
-    "pf": 208,
-    "pa": 225,
-    "pm": -17,
-    "poss": 232.1,
-    "pF": 230.0,
-    "pA": 234.2,
-    "ortg": 90.4,
-    "drtg": 96.1,
-    "net": -5.7,
-    "efg": 42.0,
-    "oefg": 49.2
+    "min": 118.9,
+    "pf": 210,
+    "pa": 228,
+    "pm": -18,
+    "poss": 237.5,
+    "pF": 234.9,
+    "pA": 240.0,
+    "ortg": 89.4,
+    "drtg": 95.0,
+    "net": -5.6,
+    "efg": 40.7,
+    "oefg": 48.2
    },
    {
     "players": [
      "Jaden Dewar Edwards",
      "Vojtěch Synáček"
     ],
-    "min": 104.8,
-    "pf": 223,
-    "pa": 266,
+    "min": 108.1,
+    "pf": 231,
+    "pa": 274,
     "pm": -43,
-    "poss": 224.5,
-    "pF": 224.3,
-    "pA": 224.8,
-    "ortg": 99.4,
-    "drtg": 118.3,
-    "net": -18.9,
-    "efg": 46.6,
-    "oefg": 56.0
+    "poss": 231.3,
+    "pF": 232.2,
+    "pA": 230.5,
+    "ortg": 99.5,
+    "drtg": 118.9,
+    "net": -19.4,
+    "efg": 46.9,
+    "oefg": 56.1
    },
    {
     "players": [
      "Petr Křivánek",
      "Viktor Ivánek"
     ],
-    "min": 103.4,
-    "pf": 212,
-    "pa": 184,
-    "pm": 28,
-    "poss": 213.1,
-    "pF": 211.3,
-    "pA": 215.0,
-    "ortg": 100.3,
-    "drtg": 85.6,
-    "net": 14.8,
-    "efg": 45.9,
+    "min": 107.9,
+    "pf": 214,
+    "pa": 190,
+    "pm": 24,
+    "poss": 221.3,
+    "pF": 218.3,
+    "pA": 224.3,
+    "ortg": 98.0,
+    "drtg": 84.7,
+    "net": 13.3,
+    "efg": 45.0,
     "oefg": 37.9
    },
    {
@@ -5092,35 +5269,35 @@
      "Matěj Rychtecký",
      "Milan Tomáš Stráněl"
     ],
-    "min": 101.2,
+    "min": 103.0,
     "pf": 185,
-    "pa": 232,
-    "pm": -47,
-    "poss": 206.0,
-    "pF": 201.5,
-    "pA": 210.5,
-    "ortg": 91.8,
-    "drtg": 110.2,
-    "net": -18.4,
-    "efg": 46.0,
-    "oefg": 52.5
+    "pa": 233,
+    "pm": -48,
+    "poss": 208.4,
+    "pF": 203.5,
+    "pA": 213.4,
+    "ortg": 90.9,
+    "drtg": 109.2,
+    "net": -18.3,
+    "efg": 44.8,
+    "oefg": 52.2
    },
    {
     "players": [
      "Jermaine Ballisager Webb",
      "Viktor Ivánek"
     ],
-    "min": 96.4,
-    "pf": 188,
-    "pa": 213,
-    "pm": -25,
-    "poss": 198.7,
-    "pF": 201.1,
-    "pA": 196.3,
-    "ortg": 93.5,
-    "drtg": 108.5,
-    "net": -15.0,
-    "efg": 43.6,
+    "min": 102.8,
+    "pf": 196,
+    "pa": 219,
+    "pm": -23,
+    "poss": 209.7,
+    "pF": 212.1,
+    "pA": 207.3,
+    "ortg": 92.4,
+    "drtg": 105.7,
+    "net": -13.2,
+    "efg": 43.4,
     "oefg": 50.0
    },
    {
@@ -5128,18 +5305,54 @@
      "Viktor Ivánek",
      "Viktor Půlpán"
     ],
-    "min": 90.8,
-    "pf": 177,
-    "pa": 173,
-    "pm": 4,
-    "poss": 178.6,
-    "pF": 181.5,
-    "pA": 175.6,
-    "ortg": 97.5,
-    "drtg": 98.5,
-    "net": -1.0,
-    "efg": 43.7,
-    "oefg": 44.8
+    "min": 96.6,
+    "pf": 191,
+    "pa": 177,
+    "pm": 14,
+    "poss": 189.0,
+    "pF": 192.4,
+    "pA": 185.6,
+    "ortg": 99.3,
+    "drtg": 95.3,
+    "net": 3.9,
+    "efg": 45.0,
+    "oefg": 44.7
+   },
+   {
+    "players": [
+     "Viktor Ivánek",
+     "Vojtěch Synáček"
+    ],
+    "min": 94.8,
+    "pf": 187,
+    "pa": 212,
+    "pm": -25,
+    "poss": 201.4,
+    "pF": 198.9,
+    "pA": 203.8,
+    "ortg": 94.0,
+    "drtg": 104.0,
+    "net": -10.0,
+    "efg": 43.2,
+    "oefg": 49.3
+   },
+   {
+    "players": [
+     "Matěj Rychtecký",
+     "Šimon Svoboda"
+    ],
+    "min": 92.1,
+    "pf": 176,
+    "pa": 188,
+    "pm": -12,
+    "poss": 187.4,
+    "pF": 185.3,
+    "pA": 189.4,
+    "ortg": 95.0,
+    "drtg": 99.2,
+    "net": -4.3,
+    "efg": 45.7,
+    "oefg": 54.7
    },
    {
     "players": [
@@ -5161,57 +5374,21 @@
    },
    {
     "players": [
-     "Viktor Ivánek",
-     "Vojtěch Synáček"
-    ],
-    "min": 87.2,
-    "pf": 174,
-    "pa": 206,
-    "pm": -32,
-    "poss": 186.8,
-    "pF": 185.0,
-    "pA": 188.5,
-    "ortg": 94.0,
-    "drtg": 109.3,
-    "net": -15.3,
-    "efg": 43.0,
-    "oefg": 50.7
-   },
-   {
-    "players": [
-     "Matěj Rychtecký",
-     "Šimon Svoboda"
-    ],
-    "min": 86.8,
-    "pf": 168,
-    "pa": 178,
-    "pm": -10,
-    "poss": 176.4,
-    "pF": 174.2,
-    "pA": 178.6,
-    "ortg": 96.4,
-    "drtg": 99.7,
-    "net": -3.3,
-    "efg": 46.7,
-    "oefg": 55.4
-   },
-   {
-    "players": [
      "Jaden Dewar Edwards",
      "Matěj Rychtecký"
     ],
-    "min": 85.0,
-    "pf": 160,
-    "pa": 175,
-    "pm": -15,
-    "poss": 173.5,
-    "pF": 171.3,
-    "pA": 175.7,
-    "ortg": 93.4,
-    "drtg": 99.6,
-    "net": -6.2,
-    "efg": 44.2,
-    "oefg": 49.0
+    "min": 88.1,
+    "pf": 166,
+    "pa": 183,
+    "pm": -17,
+    "poss": 181.0,
+    "pF": 179.5,
+    "pA": 182.6,
+    "ortg": 92.5,
+    "drtg": 100.2,
+    "net": -7.8,
+    "efg": 43.9,
+    "oefg": 49.7
    },
    {
     "players": [
@@ -5236,18 +5413,18 @@
      "Matěj Rychtecký",
      "Vojtěch Synáček"
     ],
-    "min": 78.1,
+    "min": 80.5,
     "pf": 155,
-    "pa": 170,
-    "pm": -15,
-    "poss": 158.7,
-    "pF": 153.8,
-    "pA": 163.6,
-    "ortg": 100.8,
-    "drtg": 103.9,
-    "net": -3.1,
-    "efg": 50.4,
-    "oefg": 52.0
+    "pa": 171,
+    "pm": -16,
+    "poss": 161.6,
+    "pF": 155.8,
+    "pA": 167.5,
+    "ortg": 99.5,
+    "drtg": 102.1,
+    "net": -2.6,
+    "efg": 48.8,
+    "oefg": 51.2
    },
    {
     "players": [
@@ -5269,6 +5446,24 @@
    },
    {
     "players": [
+     "Viktor Ivánek",
+     "Šimon Svoboda"
+    ],
+    "min": 73.0,
+    "pf": 131,
+    "pa": 165,
+    "pm": -34,
+    "poss": 155.3,
+    "pF": 151.0,
+    "pA": 159.6,
+    "ortg": 86.8,
+    "drtg": 103.4,
+    "net": -16.6,
+    "efg": 38.7,
+    "oefg": 47.4
+   },
+   {
+    "players": [
      "Corey Maurice Thomas",
      "Viktor Půlpán"
     ],
@@ -5284,24 +5479,6 @@
     "net": -3.3,
     "efg": 52.4,
     "oefg": 51.2
-   },
-   {
-    "players": [
-     "Viktor Ivánek",
-     "Šimon Svoboda"
-    ],
-    "min": 69.1,
-    "pf": 120,
-    "pa": 163,
-    "pm": -43,
-    "poss": 148.3,
-    "pF": 144.1,
-    "pA": 152.6,
-    "ortg": 83.3,
-    "drtg": 106.8,
-    "net": -23.6,
-    "efg": 36.6,
-    "oefg": 48.2
    },
    {
     "players": [
@@ -5362,18 +5539,18 @@
      "Jaden Dewar Edwards",
      "Viktor Ivánek"
     ],
-    "min": 57.5,
-    "pf": 124,
-    "pa": 113,
-    "pm": 11,
-    "poss": 121.6,
-    "pF": 123.0,
-    "pA": 120.2,
-    "ortg": 100.8,
-    "drtg": 94.0,
-    "net": 6.8,
+    "min": 60.2,
+    "pf": 127,
+    "pa": 117,
+    "pm": 10,
+    "poss": 125.6,
+    "pF": 127.0,
+    "pA": 124.2,
+    "ortg": 100.0,
+    "drtg": 94.2,
+    "net": 5.8,
     "efg": 46.8,
-    "oefg": 39.1
+    "oefg": 40.4
    },
    {
     "players": [
@@ -5410,6 +5587,24 @@
     "net": -8.4,
     "efg": 53.6,
     "oefg": 51.1
+   },
+   {
+    "players": [
+     "Milan Tomáš Stráněl",
+     "Viktor Ivánek"
+    ],
+    "min": 43.3,
+    "pf": 65,
+    "pa": 81,
+    "pm": -16,
+    "poss": 85.3,
+    "pF": 83.4,
+    "pA": 87.2,
+    "ortg": 77.9,
+    "drtg": 92.9,
+    "net": -15.0,
+    "efg": 34.8,
+    "oefg": 41.0
    },
    {
     "players": [
@@ -5482,24 +5677,6 @@
     "net": 15.0,
     "efg": 47.1,
     "oefg": 42.1
-   },
-   {
-    "players": [
-     "Milan Tomáš Stráněl",
-     "Viktor Ivánek"
-    ],
-    "min": 36.8,
-    "pf": 60,
-    "pa": 73,
-    "pm": -13,
-    "poss": 73.6,
-    "pF": 72.4,
-    "pA": 74.8,
-    "ortg": 82.8,
-    "drtg": 97.5,
-    "net": -14.7,
-    "efg": 35.8,
-    "oefg": 40.2
    },
    {
     "players": [
@@ -5683,6 +5860,24 @@
    },
    {
     "players": [
+     "David Ayotominwa Dixon",
+     "Petr Křivánek"
+    ],
+    "min": 11.3,
+    "pf": 21,
+    "pa": 16,
+    "pm": 5,
+    "poss": 20.9,
+    "pF": 19.9,
+    "pA": 21.8,
+    "ortg": 105.6,
+    "drtg": 73.3,
+    "net": 32.4,
+    "efg": 59.4,
+    "oefg": 30.0
+   },
+   {
+    "players": [
      "Jakub Urda",
      "Viktor Půlpán"
     ],
@@ -5698,6 +5893,24 @@
     "net": 67.8,
     "efg": 75.0,
     "oefg": 30.0
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Vojtěch Synáček"
+    ],
+    "min": 9.1,
+    "pf": 15,
+    "pa": 14,
+    "pm": 1,
+    "poss": 17.4,
+    "pF": 16.8,
+    "pA": 18.0,
+    "ortg": 89.5,
+    "drtg": 78.0,
+    "net": 11.5,
+    "efg": 42.9,
+    "oefg": 40.9
    },
    {
     "players": [
@@ -5734,6 +5947,42 @@
     "net": -19.7,
     "efg": 34.6,
     "oefg": 36.1
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Šimon Svoboda"
+    ],
+    "min": 9.0,
+    "pf": 26,
+    "pa": 10,
+    "pm": 16,
+    "poss": 16.3,
+    "pF": 15.8,
+    "pA": 16.8,
+    "ortg": 165.0,
+    "drtg": 59.7,
+    "net": 105.3,
+    "efg": 95.8,
+    "oefg": 29.2
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Viktor Půlpán"
+    ],
+    "min": 8.9,
+    "pf": 25,
+    "pa": 12,
+    "pm": 13,
+    "poss": 16.3,
+    "pF": 15.9,
+    "pA": 16.6,
+    "ortg": 157.4,
+    "drtg": 72.1,
+    "net": 85.3,
+    "efg": 92.3,
+    "oefg": 36.4
    },
    {
     "players": [
@@ -5842,6 +6091,24 @@
     "net": 14.4,
     "efg": 27.8,
     "oefg": 22.2
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Jaden Dewar Edwards"
+    ],
+    "min": 5.6,
+    "pf": 18,
+    "pa": 7,
+    "pm": 11,
+    "poss": 9.9,
+    "pF": 9.9,
+    "pA": 9.9,
+    "ortg": 182.2,
+    "drtg": 70.9,
+    "net": 111.3,
+    "efg": 114.3,
+    "oefg": 31.2
    },
    {
     "players": [
@@ -5989,6 +6256,24 @@
    },
    {
     "players": [
+     "David Ayotominwa Dixon",
+     "Milan Tomáš Stráněl"
+    ],
+    "min": 4.5,
+    "pf": 3,
+    "pa": 8,
+    "pm": -5,
+    "poss": 8.5,
+    "pF": 8.0,
+    "pA": 9.1,
+    "ortg": 37.5,
+    "drtg": 88.1,
+    "net": -50.6,
+    "efg": 18.8,
+    "oefg": 40.0
+   },
+   {
+    "players": [
      "Martin Čech",
      "Milan Tomáš Stráněl"
     ],
@@ -6022,6 +6307,24 @@
     "net": 16.3,
     "efg": 57.1,
     "oefg": 30.0
+   },
+   {
+    "players": [
+     "David Ayotominwa Dixon",
+     "Viktor Ivánek"
+    ],
+    "min": 3.9,
+    "pf": 8,
+    "pa": 4,
+    "pm": 4,
+    "poss": 7.6,
+    "pF": 6.9,
+    "pA": 8.3,
+    "ortg": 116.3,
+    "drtg": 48.1,
+    "net": 68.2,
+    "efg": 58.3,
+    "oefg": 25.0
    },
    {
     "players": [
@@ -6083,14 +6386,26 @@
   {
    "passer": "Viktor Půlpán",
    "scorer": "Jermaine Ballisager Webb",
-   "ast": 28,
-   "pts": 58
+   "ast": 30,
+   "pts": 60
   },
   {
    "passer": "Petr Křivánek",
    "scorer": "Jermaine Ballisager Webb",
-   "ast": 16,
-   "pts": 34
+   "ast": 18,
+   "pts": 39
+  },
+  {
+   "passer": "Viktor Půlpán",
+   "scorer": "Jaden Dewar Edwards",
+   "ast": 15,
+   "pts": 39
+  },
+  {
+   "passer": "Viktor Půlpán",
+   "scorer": "Petr Křivánek",
+   "ast": 15,
+   "pts": 33
   },
   {
    "passer": "Viktor Půlpán",
@@ -6100,33 +6415,27 @@
   },
   {
    "passer": "Viktor Půlpán",
-   "scorer": "Jaden Dewar Edwards",
-   "ast": 13,
-   "pts": 34
-  },
-  {
-   "passer": "Viktor Půlpán",
-   "scorer": "Petr Křivánek",
-   "ast": 13,
-   "pts": 29
-  },
-  {
-   "passer": "Viktor Půlpán",
    "scorer": "Šimon Svoboda",
-   "ast": 8,
-   "pts": 18
+   "ast": 10,
+   "pts": 22
   },
   {
    "passer": "Vojtěch Synáček",
    "scorer": "Jermaine Ballisager Webb",
-   "ast": 8,
-   "pts": 16
+   "ast": 9,
+   "pts": 19
   },
   {
    "passer": "Petr Křivánek",
    "scorer": "Viktor Ivánek",
    "ast": 7,
    "pts": 19
+  },
+  {
+   "passer": "Petr Křivánek",
+   "scorer": "Viktor Půlpán",
+   "ast": 7,
+   "pts": 15
   },
   {
    "passer": "Petr Křivánek",
@@ -6147,14 +6456,20 @@
    "pts": 14
   },
   {
-   "passer": "Petr Křivánek",
-   "scorer": "Viktor Půlpán",
+   "passer": "Jermaine Ballisager Webb",
+   "scorer": "Petr Křivánek",
    "ast": 6,
-   "pts": 12
+   "pts": 14
   },
   {
    "passer": "Radek Farský",
    "scorer": "Jermaine Ballisager Webb",
+   "ast": 6,
+   "pts": 10
+  },
+  {
+   "passer": "Vojtěch Synáček",
+   "scorer": "Šimon Svoboda",
    "ast": 6,
    "pts": 10
   },
@@ -6171,12 +6486,6 @@
    "pts": 13
   },
   {
-   "passer": "Jermaine Ballisager Webb",
-   "scorer": "Petr Křivánek",
-   "ast": 5,
-   "pts": 12
-  },
-  {
    "passer": "Viktor Půlpán",
    "scorer": "Vojtěch Synáček",
    "ast": 5,
@@ -6184,15 +6493,15 @@
   },
   {
    "passer": "Vojtěch Synáček",
-   "scorer": "Šimon Svoboda",
-   "ast": 5,
-   "pts": 7
-  },
-  {
-   "passer": "Vojtěch Synáček",
    "scorer": "Viktor Ivánek",
    "ast": 4,
    "pts": 11
+  },
+  {
+   "passer": "Milan Tomáš Stráněl",
+   "scorer": "Viktor Půlpán",
+   "ast": 4,
+   "pts": 10
   },
   {
    "passer": "Matěj Rychtecký",
@@ -6219,16 +6528,10 @@
    "pts": 7
   },
   {
-   "passer": "Jermaine Ballisager Webb",
-   "scorer": "Jaden Dewar Edwards",
-   "ast": 3,
-   "pts": 9
-  },
-  {
-   "passer": "Corey Maurice Thomas",
-   "scorer": "Vojtěch Synáček",
-   "ast": 3,
-   "pts": 8
+   "passer": "Viktor Půlpán",
+   "scorer": "Matěj Rychtecký",
+   "ast": 4,
+   "pts": 7
   }
  ],
  "log": [
@@ -7671,6 +7974,108 @@
      8
     ]
    }
+  },
+  {
+   "fibaId": 2953276,
+   "nblId": 544633,
+   "date": "2026-12-05",
+   "round": "15. kolo",
+   "venue": "home",
+   "opponent": "BK ARMEX ENERGY Děčín",
+   "opponentSlug": "decin",
+   "opponentLabel": "Děčín",
+   "score": [
+    76,
+    74
+   ],
+   "result": "W",
+   "ot": false,
+   "ortg": 98.2,
+   "drtg": 95.2,
+   "net": 3.1,
+   "pace": 77.6,
+   "efg": 48.4,
+   "tov": 18.1,
+   "orb": 26.8,
+   "ftr": 21.9,
+   "topScorer": "Jermaine Ballisager Webb",
+   "oppEfg": 44.7,
+   "oppOrb": 17.5,
+   "tp": [
+    8,
+    26
+   ],
+   "ft": [
+    14,
+    19
+   ],
+   "second": [
+    9,
+    5
+   ],
+   "bench": [
+    26,
+    34
+   ],
+   "paint": [
+    32,
+    24
+   ],
+   "leading": [
+    17.6,
+    22.0
+   ],
+   "leadChanges": 4,
+   "maxLead": [
+    9,
+    14
+   ],
+   "maxRun": [
+    12,
+    6
+   ],
+   "astFg": [
+    [
+     20,
+     27
+    ],
+    [
+     16,
+     22
+    ]
+   ],
+   "quarters": [
+    [
+     15,
+     25
+    ],
+    [
+     23,
+     17
+    ],
+    [
+     21,
+     12
+    ],
+    [
+     17,
+     20
+    ]
+   ],
+   "segments": {
+    "first3": [
+     22,
+     23
+    ],
+    "last3": [
+     19,
+     20
+    ],
+    "last5": [
+     11,
+     14
+    ]
+   }
   }
  ],
  "shots": {
@@ -7688,7 +8093,8 @@
    "Milan Tomáš Stráněl",
    "Matěj Rychtecký",
    "Martin Čech",
-   "Jaden Dewar Edwards"
+   "Jaden Dewar Edwards",
+   "David Ayotominwa Dixon"
   ],
   "list": [
    [
@@ -14452,6 +14858,454 @@
     0,
     1,
     5
+   ],
+   [
+    9.0,
+    4.9,
+    0,
+    1,
+    13
+   ],
+   [
+    6.3,
+    52.6,
+    0,
+    0,
+    1
+   ],
+   [
+    6.0,
+    43.9,
+    1,
+    0,
+    13
+   ],
+   [
+    7.2,
+    49.0,
+    0,
+    0,
+    7
+   ],
+   [
+    6.0,
+    45.0,
+    1,
+    0,
+    0
+   ],
+   [
+    7.1,
+    56.3,
+    1,
+    0,
+    9
+   ],
+   [
+    6.9,
+    60.8,
+    0,
+    0,
+    9
+   ],
+   [
+    6.3,
+    3.5,
+    0,
+    1,
+    14
+   ],
+   [
+    23.1,
+    14.8,
+    1,
+    1,
+    7
+   ],
+   [
+    9.7,
+    3.0,
+    0,
+    1,
+    7
+   ],
+   [
+    23.6,
+    82.0,
+    0,
+    1,
+    4
+   ],
+   [
+    13.8,
+    50.9,
+    1,
+    0,
+    1
+   ],
+   [
+    4.8,
+    67.6,
+    0,
+    0,
+    1
+   ],
+   [
+    6.5,
+    4.4,
+    0,
+    1,
+    4
+   ],
+   [
+    7.9,
+    3.8,
+    0,
+    1,
+    4
+   ],
+   [
+    31.1,
+    54.0,
+    0,
+    1,
+    13
+   ],
+   [
+    31.6,
+    54.0,
+    0,
+    1,
+    13
+   ],
+   [
+    4.0,
+    95.5,
+    1,
+    1,
+    13
+   ],
+   [
+    5.2,
+    51.2,
+    1,
+    0,
+    11
+   ],
+   [
+    6.2,
+    49.2,
+    1,
+    0,
+    0
+   ],
+   [
+    6.9,
+    51.5,
+    1,
+    0,
+    14
+   ],
+   [
+    24.2,
+    87.6,
+    1,
+    1,
+    9
+   ],
+   [
+    29.4,
+    73.2,
+    1,
+    1,
+    14
+   ],
+   [
+    7.2,
+    53.5,
+    1,
+    0,
+    13
+   ],
+   [
+    25.8,
+    58.0,
+    1,
+    0,
+    0
+   ],
+   [
+    23.9,
+    18.2,
+    1,
+    1,
+    1
+   ],
+   [
+    5.2,
+    31.5,
+    0,
+    0,
+    1
+   ],
+   [
+    6.9,
+    45.6,
+    0,
+    0,
+    13
+   ],
+   [
+    9.0,
+    30.6,
+    0,
+    0,
+    0
+   ],
+   [
+    4.4,
+    96.5,
+    0,
+    1,
+    0
+   ],
+   [
+    12.2,
+    95.1,
+    0,
+    1,
+    1
+   ],
+   [
+    10.2,
+    47.4,
+    1,
+    0,
+    0
+   ],
+   [
+    23.2,
+    13.8,
+    0,
+    1,
+    13
+   ],
+   [
+    9.8,
+    51.0,
+    0,
+    0,
+    9
+   ],
+   [
+    10.5,
+    37.2,
+    1,
+    0,
+    1
+   ],
+   [
+    7.3,
+    38.6,
+    0,
+    0,
+    1
+   ],
+   [
+    29.5,
+    28.5,
+    1,
+    1,
+    1
+   ],
+   [
+    31.0,
+    35.5,
+    0,
+    1,
+    5
+   ],
+   [
+    18.6,
+    9.6,
+    0,
+    1,
+    5
+   ],
+   [
+    5.0,
+    3.9,
+    1,
+    1,
+    9
+   ],
+   [
+    13.9,
+    42.9,
+    1,
+    0,
+    7
+   ],
+   [
+    31.0,
+    32.4,
+    0,
+    1,
+    9
+   ],
+   [
+    7.3,
+    18.6,
+    1,
+    0,
+    4
+   ],
+   [
+    18.2,
+    89.4,
+    0,
+    1,
+    10
+   ],
+   [
+    11.4,
+    31.3,
+    0,
+    0,
+    4
+   ],
+   [
+    8.7,
+    46.0,
+    1,
+    0,
+    4
+   ],
+   [
+    10.6,
+    17.5,
+    0,
+    0,
+    13
+   ],
+   [
+    10.6,
+    48.8,
+    1,
+    0,
+    4
+   ],
+   [
+    22.2,
+    31.3,
+    0,
+    0,
+    4
+   ],
+   [
+    6.6,
+    67.7,
+    0,
+    0,
+    4
+   ],
+   [
+    6.0,
+    50.0,
+    0,
+    0,
+    1
+   ],
+   [
+    5.8,
+    64.6,
+    1,
+    0,
+    1
+   ],
+   [
+    6.7,
+    53.0,
+    0,
+    0,
+    4
+   ],
+   [
+    6.0,
+    50.0,
+    1,
+    0,
+    7
+   ],
+   [
+    6.6,
+    51.9,
+    0,
+    0,
+    14
+   ],
+   [
+    23.7,
+    84.9,
+    0,
+    1,
+    4
+   ],
+   [
+    4.4,
+    72.2,
+    0,
+    0,
+    4
+   ],
+   [
+    18.9,
+    49.4,
+    0,
+    0,
+    0
+   ],
+   [
+    21.2,
+    27.9,
+    1,
+    0,
+    0
+   ],
+   [
+    28.4,
+    69.7,
+    0,
+    1,
+    1
+   ],
+   [
+    7.8,
+    46.8,
+    1,
+    0,
+    0
+   ],
+   [
+    22.6,
+    13.8,
+    1,
+    1,
+    7
+   ],
+   [
+    18.6,
+    51.9,
+    0,
+    0,
+    7
+   ],
+   [
+    27.8,
+    73.9,
+    0,
+    1,
+    1
    ]
   ]
  },
@@ -14459,57 +15313,57 @@
   {
    "name": "Jermaine Ballisager Webb",
    "bands": [
-    31,
-    39,
-    62,
-    51,
-    65
+    33,
+    42,
+    68,
+    56,
+    67
    ],
-   "pts": 250
+   "pts": 268
   },
   {
    "name": "Vojtěch Synáček",
    "bands": [
-    35,
-    46,
+    37,
+    48,
     34,
-    26,
-    18
+    28,
+    20
    ],
-   "pts": 165
+   "pts": 173
   },
   {
    "name": "Petr Křivánek",
    "bands": [
     21,
-    42,
-    35,
-    15,
+    48,
+    39,
+    17,
     27
    ],
-   "pts": 140
+   "pts": 152
   },
   {
    "name": "Jaden Dewar Edwards",
    "bands": [
-    16,
+    18,
     14,
+    42,
     37,
-    36,
     27
    ],
-   "pts": 131
+   "pts": 139
   },
   {
    "name": "Viktor Půlpán",
    "bands": [
-    29,
-    25,
-    29,
-    24,
+    31,
+    27,
+    32,
+    27,
     12
    ],
-   "pts": 119
+   "pts": 129
   },
   {
    "name": "Milan Tomáš Stráněl",
@@ -14526,12 +15380,12 @@
    "name": "Šimon Svoboda",
    "bands": [
     11,
-    15,
     18,
-    19,
-    18
+    24,
+    21,
+    19
    ],
-   "pts": 81
+   "pts": 93
   },
   {
    "name": "Viktor Ivánek",
@@ -14550,10 +15404,10 @@
     10,
     5,
     5,
-    15,
+    17,
     11
    ],
-   "pts": 46
+   "pts": 48
   },
   {
    "name": "Corey Maurice Thomas",
@@ -14589,6 +15443,17 @@
    "pts": 6
   },
   {
+   "name": "David Ayotominwa Dixon",
+   "bands": [
+    3,
+    0,
+    1,
+    2,
+    0
+   ],
+   "pts": 6
+  },
+  {
    "name": "Adam Plaček",
    "bands": [
     0,
@@ -14613,43 +15478,43 @@
  ],
  "segments": {
   "first3": [
-   347,
-   333
+   369,
+   356
   ],
   "last3": [
-   367,
-   389
+   386,
+   409
   ],
   "last5": [
-   155,
-   176
+   166,
+   190
   ]
  },
  "ranks": {
-  "ppg": 7,
+  "ppg": 8,
   "oppg": 7,
-  "diff": 7,
+  "diff": 8,
   "ortg": 10,
-  "drtg": 6,
-  "net": 7,
+  "drtg": 5,
+  "net": 8,
   "pace": 3,
   "efg": 10,
   "ts": 10,
   "tov": 9,
   "orb": 3,
-  "drb": 4,
+  "drb": 3,
   "ftr": 5,
   "three_par": 12,
   "three": 11,
   "two": 10,
-  "ft": 9,
+  "ft": 8,
   "ast_pct": 3,
-  "ast_to": 8,
-  "stl_pct": 10,
+  "ast_to": 9,
+  "stl_pct": 9,
   "blk_pct": 2,
   "opp_efg": 4,
   "opp_tov": 5,
-  "opp_ftr": 10,
+  "opp_ftr": 11,
   "opp_three": 8,
   "of": 12
  },
@@ -14659,21 +15524,21 @@
   "name": "PUMPA Basket Brno",
   "label": "Brno",
   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/6815a88c3e48a5f5ccf3ab08d26cd924S1.png",
-  "gp": 14,
-  "w": 5,
+  "gp": 15,
+  "w": 6,
   "l": 9,
-  "pct": 0.357,
-  "pf": 1172,
-  "pa": 1197,
-  "diff": -25,
-  "ppg": 83.7,
-  "oppg": 85.5,
-  "home": "3-4",
+  "pct": 0.4,
+  "pf": 1248,
+  "pa": 1271,
+  "diff": -23,
+  "ppg": 83.2,
+  "oppg": 84.7,
+  "home": "4-4",
   "away": "2-5",
-  "close": "2-2",
+  "close": "3-2",
   "ot": 1,
-  "streak": "L3",
-  "last5": "WWLLL"
+  "streak": "W1",
+  "last5": "WLLLW"
  },
  "players": [
   {
@@ -14684,103 +15549,103 @@
    "teamLabel": "Brno",
    "shirt": "22",
    "pos": "",
-   "gp": 14,
-   "gs": 14,
-   "min": 393.0,
+   "gp": 15,
+   "gs": 15,
+   "min": 419.4,
    "totals": {
-    "pts": 250,
-    "fgm": 86,
-    "fga": 159,
-    "tpm": 16,
-    "tpa": 50,
-    "twopm": 70,
-    "twopa": 109,
-    "ftm": 62,
-    "fta": 84,
-    "oreb": 27,
-    "dreb": 66,
-    "reb": 93,
-    "ast": 21,
-    "to": 29,
+    "pts": 268,
+    "fgm": 91,
+    "fga": 172,
+    "tpm": 18,
+    "tpa": 55,
+    "twopm": 73,
+    "twopa": 117,
+    "ftm": 68,
+    "fta": 90,
+    "oreb": 28,
+    "dreb": 71,
+    "reb": 99,
+    "ast": 22,
+    "to": 30,
     "stl": 9,
     "blk": 8,
     "blkr": 4,
-    "pf": 34,
-    "foulon": 70,
-    "pm": -11,
-    "paint": 130,
+    "pf": 35,
+    "foulon": 76,
+    "pm": -20,
+    "paint": 136,
     "fast": 24,
-    "second": 46
+    "second": 48
    },
    "perGame": {
     "pts": 17.9,
     "fgm": 6.1,
-    "fga": 11.4,
-    "tpm": 1.1,
-    "tpa": 3.6,
-    "twopm": 5.0,
+    "fga": 11.5,
+    "tpm": 1.2,
+    "tpa": 3.7,
+    "twopm": 4.9,
     "twopa": 7.8,
-    "ftm": 4.4,
+    "ftm": 4.5,
     "fta": 6.0,
     "oreb": 1.9,
     "dreb": 4.7,
     "reb": 6.6,
     "ast": 1.5,
-    "to": 2.1,
+    "to": 2.0,
     "stl": 0.6,
-    "blk": 0.6,
+    "blk": 0.5,
     "blkr": 0.3,
-    "pf": 2.4,
-    "foulon": 5.0,
-    "pm": -0.8,
-    "paint": 9.3,
-    "fast": 1.7,
-    "second": 3.3,
-    "min": 28.1,
-    "eff": 18.4,
+    "pf": 2.3,
+    "foulon": 5.1,
+    "pm": -1.3,
+    "paint": 9.1,
+    "fast": 1.6,
+    "second": 3.2,
+    "min": 28.0,
+    "eff": 18.2,
     "gmsc": 13.5
    },
    "per40": {
-    "pts": 25.4,
-    "reb": 9.5,
+    "pts": 25.6,
+    "reb": 9.4,
     "ast": 2.1,
     "stl": 0.9,
     "blk": 0.8,
-    "to": 3.0
+    "to": 2.9
    },
-   "ts": 63.8,
-   "efg": 59.1,
-   "fg": 54.1,
-   "two": 64.2,
-   "three": 32.0,
-   "ft": 73.8,
-   "usg": 24.2,
-   "astTo": 0.72,
-   "pm": -11,
-   "pm40": -1.1,
+   "ts": 63.3,
+   "efg": 58.1,
+   "fg": 52.9,
+   "two": 62.4,
+   "three": 32.7,
+   "ft": 75.6,
+   "usg": 24.5,
+   "astTo": 0.73,
+   "pm": -20,
+   "pm40": -1.9,
    "on": {
-    "min": 393.1,
-    "pf": 826,
-    "pa": 837,
-    "ortg": 102.4,
-    "drtg": 106.2,
-    "net": -3.7
+    "min": 419.5,
+    "pf": 873,
+    "pa": 893,
+    "ortg": 101.5,
+    "drtg": 106.3,
+    "net": -4.7
    },
    "off": {
-    "min": 181.9,
-    "ortg": 96.5,
-    "drtg": 98.2,
-    "net": -1.7
+    "min": 195.5,
+    "ortg": 98.1,
+    "drtg": 96.4,
+    "net": 1.7
    },
-   "onOff": -2.0,
+   "onOff": -6.4,
    "dd": 1,
    "td": 0,
    "high": 32,
    "zones": {
     "paint": {
-     "m": 69,
-     "a": 104,
-     "pct": 66.3
+     "m": 72,
+     "a": 112,
+     "pct": 64.3
     },
     "mid": {
      "m": 1,
@@ -14789,13 +15654,13 @@
     },
     "corner3": {
      "m": 0,
-     "a": 2,
+     "a": 3,
      "pct": 0.0
     },
     "above3": {
-     "m": 16,
-     "a": 48,
-     "pct": 33.3
+     "m": 18,
+     "a": 52,
+     "pct": 34.6
     }
    },
    "log": [
@@ -15078,6 +15943,26 @@
      "pm": 3,
      "eff": 16,
      "ts": 56.0
+    },
+    {
+     "fibaId": 2953276,
+     "date": "2026-12-05",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 26.4,
+     "pts": 18,
+     "reb": 6,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "fg": "5/13",
+     "tp": "2/5",
+     "ft": "6/6",
+     "pm": -9,
+     "eff": 16,
+     "ts": 57.5
     }
    ]
   },
@@ -15089,118 +15974,118 @@
    "teamLabel": "Brno",
    "shirt": "20",
    "pos": "",
-   "gp": 9,
-   "gs": 5,
-   "min": 265.8,
+   "gp": 10,
+   "gs": 6,
+   "min": 288.5,
    "totals": {
-    "pts": 131,
-    "fgm": 53,
-    "fga": 127,
-    "tpm": 21,
-    "tpa": 53,
-    "twopm": 32,
-    "twopa": 74,
-    "ftm": 4,
-    "fta": 14,
-    "oreb": 14,
+    "pts": 139,
+    "fgm": 56,
+    "fga": 136,
+    "tpm": 22,
+    "tpa": 58,
+    "twopm": 34,
+    "twopa": 78,
+    "ftm": 5,
+    "fta": 16,
+    "oreb": 16,
     "dreb": 54,
-    "reb": 68,
-    "ast": 5,
-    "to": 15,
+    "reb": 70,
+    "ast": 7,
+    "to": 17,
     "stl": 5,
-    "blk": 4,
+    "blk": 5,
     "blkr": 8,
-    "pf": 15,
-    "foulon": 8,
-    "pm": 4,
-    "paint": 50,
-    "fast": 14,
-    "second": 29
+    "pf": 20,
+    "foulon": 10,
+    "pm": 7,
+    "paint": 54,
+    "fast": 16,
+    "second": 30
    },
    "perGame": {
-    "pts": 14.6,
-    "fgm": 5.9,
-    "fga": 14.1,
-    "tpm": 2.3,
-    "tpa": 5.9,
-    "twopm": 3.6,
-    "twopa": 8.2,
-    "ftm": 0.4,
+    "pts": 13.9,
+    "fgm": 5.6,
+    "fga": 13.6,
+    "tpm": 2.2,
+    "tpa": 5.8,
+    "twopm": 3.4,
+    "twopa": 7.8,
+    "ftm": 0.5,
     "fta": 1.6,
     "oreb": 1.6,
-    "dreb": 6.0,
-    "reb": 7.6,
-    "ast": 0.6,
+    "dreb": 5.4,
+    "reb": 7.0,
+    "ast": 0.7,
     "to": 1.7,
-    "stl": 0.6,
-    "blk": 0.4,
-    "blkr": 0.9,
-    "pf": 1.7,
-    "foulon": 0.9,
-    "pm": 0.4,
-    "paint": 5.6,
+    "stl": 0.5,
+    "blk": 0.5,
+    "blkr": 0.8,
+    "pf": 2.0,
+    "foulon": 1.0,
+    "pm": 0.7,
+    "paint": 5.4,
     "fast": 1.6,
-    "second": 3.2,
-    "min": 29.5,
-    "eff": 12.7,
-    "gmsc": 8.4
+    "second": 3.0,
+    "min": 28.8,
+    "eff": 11.8,
+    "gmsc": 7.8
    },
    "per40": {
-    "pts": 19.7,
-    "reb": 10.2,
-    "ast": 0.8,
-    "stl": 0.8,
-    "blk": 0.6,
-    "to": 2.3
+    "pts": 19.3,
+    "reb": 9.7,
+    "ast": 1.0,
+    "stl": 0.7,
+    "blk": 0.7,
+    "to": 2.4
    },
-   "ts": 49.2,
-   "efg": 50.0,
-   "fg": 41.7,
-   "two": 43.2,
-   "three": 39.6,
-   "ft": 28.6,
+   "ts": 48.6,
+   "efg": 49.3,
+   "fg": 41.2,
+   "two": 43.6,
+   "three": 37.9,
+   "ft": 31.2,
    "usg": 23.0,
-   "astTo": 0.33,
-   "pm": 4,
-   "pm40": 0.6,
+   "astTo": 0.41,
+   "pm": 7,
+   "pm40": 1.0,
    "on": {
-    "min": 265.9,
-    "pf": 550,
-    "pa": 546,
-    "ortg": 101.2,
-    "drtg": 102.2,
-    "net": -0.9
+    "min": 288.5,
+    "pf": 601,
+    "pa": 594,
+    "ortg": 102.1,
+    "drtg": 103.1,
+    "net": -1.0
    },
    "off": {
-    "min": 109.2,
-    "ortg": 104.9,
-    "drtg": 95.5,
-    "net": 9.4
+    "min": 126.5,
+    "ortg": 101.3,
+    "drtg": 92.1,
+    "net": 9.2
    },
-   "onOff": -10.3,
+   "onOff": -10.2,
    "dd": 2,
    "td": 0,
    "high": 24,
    "zones": {
     "paint": {
-     "m": 26,
-     "a": 54,
-     "pct": 48.1
+     "m": 28,
+     "a": 57,
+     "pct": 49.1
     },
     "mid": {
      "m": 6,
-     "a": 20,
-     "pct": 30.0
+     "a": 21,
+     "pct": 28.6
     },
     "corner3": {
-     "m": 7,
-     "a": 12,
-     "pct": 58.3
+     "m": 8,
+     "a": 14,
+     "pct": 57.1
     },
     "above3": {
      "m": 14,
-     "a": 41,
-     "pct": 34.1
+     "a": 44,
+     "pct": 31.8
     }
    },
    "log": [
@@ -15383,6 +16268,26 @@
      "pm": -11,
      "eff": 22,
      "ts": 63.6
+    },
+    {
+     "fibaId": 2953276,
+     "date": "2026-12-05",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 22.7,
+     "pts": 8,
+     "reb": 2,
+     "ast": 2,
+     "stl": 0,
+     "blk": 1,
+     "to": 2,
+     "fg": "3/9",
+     "tp": "1/5",
+     "ft": "1/2",
+     "pm": 3,
+     "eff": 4,
+     "ts": 40.5
     }
    ]
   },
@@ -15394,118 +16299,118 @@
    "teamLabel": "Brno",
    "shirt": "27",
    "pos": "",
-   "gp": 14,
+   "gp": 15,
    "gs": 0,
-   "min": 280.6,
+   "min": 299.5,
    "totals": {
-    "pts": 165,
-    "fgm": 45,
-    "fga": 133,
+    "pts": 173,
+    "fgm": 48,
+    "fga": 145,
     "tpm": 16,
-    "tpa": 56,
-    "twopm": 29,
-    "twopa": 77,
-    "ftm": 59,
-    "fta": 71,
-    "oreb": 9,
-    "dreb": 23,
-    "reb": 32,
-    "ast": 30,
-    "to": 35,
-    "stl": 14,
+    "tpa": 60,
+    "twopm": 32,
+    "twopa": 85,
+    "ftm": 61,
+    "fta": 73,
+    "oreb": 11,
+    "dreb": 24,
+    "reb": 35,
+    "ast": 32,
+    "to": 36,
+    "stl": 15,
     "blk": 0,
     "blkr": 12,
-    "pf": 36,
-    "foulon": 54,
-    "pm": -44,
-    "paint": 50,
-    "fast": 44,
-    "second": 16
+    "pf": 37,
+    "foulon": 56,
+    "pm": -45,
+    "paint": 54,
+    "fast": 46,
+    "second": 18
    },
    "perGame": {
-    "pts": 11.8,
+    "pts": 11.5,
     "fgm": 3.2,
-    "fga": 9.5,
+    "fga": 9.7,
     "tpm": 1.1,
     "tpa": 4.0,
     "twopm": 2.1,
-    "twopa": 5.5,
-    "ftm": 4.2,
-    "fta": 5.1,
-    "oreb": 0.6,
+    "twopa": 5.7,
+    "ftm": 4.1,
+    "fta": 4.9,
+    "oreb": 0.7,
     "dreb": 1.6,
     "reb": 2.3,
     "ast": 2.1,
-    "to": 2.5,
+    "to": 2.4,
     "stl": 1.0,
     "blk": 0.0,
-    "blkr": 0.9,
-    "pf": 2.6,
-    "foulon": 3.9,
-    "pm": -3.1,
+    "blkr": 0.8,
+    "pf": 2.5,
+    "foulon": 3.7,
+    "pm": -3.0,
     "paint": 3.6,
     "fast": 3.1,
-    "second": 1.1,
+    "second": 1.2,
     "min": 20.0,
-    "eff": 7.6,
-    "gmsc": 6.0
+    "eff": 7.3,
+    "gmsc": 5.8
    },
    "per40": {
-    "pts": 23.5,
-    "reb": 4.6,
+    "pts": 23.1,
+    "reb": 4.7,
     "ast": 4.3,
     "stl": 2.0,
     "blk": 0.0,
-    "to": 5.0
+    "to": 4.8
    },
-   "ts": 50.2,
-   "efg": 39.8,
-   "fg": 33.8,
-   "two": 37.7,
-   "three": 28.6,
-   "ft": 83.1,
-   "usg": 29.8,
-   "astTo": 0.86,
-   "pm": -44,
-   "pm40": -6.3,
+   "ts": 48.8,
+   "efg": 38.6,
+   "fg": 33.1,
+   "two": 37.6,
+   "three": 26.7,
+   "ft": 83.6,
+   "usg": 30.0,
+   "astTo": 0.89,
+   "pm": -45,
+   "pm40": -6.0,
    "on": {
-    "min": 280.5,
-    "pf": 596,
-    "pa": 640,
-    "ortg": 101.6,
-    "drtg": 109.1,
-    "net": -7.5
+    "min": 299.4,
+    "pf": 627,
+    "pa": 672,
+    "ortg": 100.5,
+    "drtg": 107.5,
+    "net": -6.9
    },
    "off": {
-    "min": 294.5,
-    "ortg": 99.6,
-    "drtg": 98.0,
-    "net": 1.6
+    "min": 315.6,
+    "ortg": 100.4,
+    "drtg": 98.6,
+    "net": 1.8
    },
-   "onOff": -9.1,
+   "onOff": -8.7,
    "dd": 0,
    "td": 0,
    "high": 23,
    "zones": {
     "paint": {
-     "m": 25,
-     "a": 57,
-     "pct": 43.9
+     "m": 27,
+     "a": 63,
+     "pct": 42.9
     },
     "mid": {
-     "m": 4,
-     "a": 20,
-     "pct": 20.0
+     "m": 5,
+     "a": 22,
+     "pct": 22.7
     },
     "corner3": {
      "m": 4,
-     "a": 14,
-     "pct": 28.6
+     "a": 16,
+     "pct": 25.0
     },
     "above3": {
      "m": 12,
-     "a": 42,
-     "pct": 28.6
+     "a": 44,
+     "pct": 27.3
     }
    },
    "log": [
@@ -15788,6 +16693,26 @@
      "pm": -15,
      "eff": -1,
      "ts": 20.5
+    },
+    {
+     "fibaId": 2953276,
+     "date": "2026-12-05",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 18.9,
+     "pts": 8,
+     "reb": 3,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "fg": "3/12",
+     "tp": "0/4",
+     "ft": "2/2",
+     "pm": -1,
+     "eff": 4,
+     "ts": 31.1
     }
    ]
   },
@@ -15799,113 +16724,113 @@
    "teamLabel": "Brno",
    "shirt": "12",
    "pos": "",
-   "gp": 13,
+   "gp": 14,
    "gs": 12,
-   "min": 357.2,
+   "min": 386.5,
    "totals": {
-    "pts": 140,
-    "fgm": 57,
-    "fga": 134,
+    "pts": 152,
+    "fgm": 63,
+    "fga": 143,
     "tpm": 11,
-    "tpa": 45,
-    "twopm": 46,
-    "twopa": 89,
+    "tpa": 46,
+    "twopm": 52,
+    "twopa": 97,
     "ftm": 15,
-    "fta": 31,
+    "fta": 32,
     "oreb": 22,
-    "dreb": 46,
-    "reb": 68,
-    "ast": 63,
-    "to": 39,
-    "stl": 19,
-    "blk": 2,
+    "dreb": 55,
+    "reb": 77,
+    "ast": 67,
+    "to": 40,
+    "stl": 22,
+    "blk": 3,
     "blkr": 2,
-    "pf": 29,
-    "foulon": 26,
-    "pm": 46,
-    "paint": 84,
+    "pf": 32,
+    "foulon": 28,
+    "pm": 39,
+    "paint": 92,
     "fast": 15,
-    "second": 23
+    "second": 25
    },
    "perGame": {
-    "pts": 10.8,
-    "fgm": 4.4,
-    "fga": 10.3,
+    "pts": 10.9,
+    "fgm": 4.5,
+    "fga": 10.2,
     "tpm": 0.8,
-    "tpa": 3.5,
-    "twopm": 3.5,
-    "twopa": 6.8,
-    "ftm": 1.2,
-    "fta": 2.4,
-    "oreb": 1.7,
-    "dreb": 3.5,
-    "reb": 5.2,
+    "tpa": 3.3,
+    "twopm": 3.7,
+    "twopa": 6.9,
+    "ftm": 1.1,
+    "fta": 2.3,
+    "oreb": 1.6,
+    "dreb": 3.9,
+    "reb": 5.5,
     "ast": 4.8,
-    "to": 3.0,
-    "stl": 1.5,
+    "to": 2.9,
+    "stl": 1.6,
     "blk": 0.2,
-    "blkr": 0.2,
-    "pf": 2.2,
+    "blkr": 0.1,
+    "pf": 2.3,
     "foulon": 2.0,
-    "pm": 3.5,
-    "paint": 6.5,
-    "fast": 1.2,
+    "pm": 2.8,
+    "paint": 6.6,
+    "fast": 1.1,
     "second": 1.8,
-    "min": 27.5,
-    "eff": 12.3,
-    "gmsc": 8.1
+    "min": 27.6,
+    "eff": 13.1,
+    "gmsc": 8.6
    },
    "per40": {
     "pts": 15.7,
-    "reb": 7.6,
-    "ast": 7.1,
-    "stl": 2.1,
-    "blk": 0.2,
-    "to": 4.4
+    "reb": 8.0,
+    "ast": 6.9,
+    "stl": 2.3,
+    "blk": 0.3,
+    "to": 4.1
    },
-   "ts": 47.4,
-   "efg": 46.6,
-   "fg": 42.5,
-   "two": 51.7,
-   "three": 24.4,
-   "ft": 48.4,
-   "usg": 22.2,
-   "astTo": 1.62,
-   "pm": 46,
-   "pm40": 5.2,
+   "ts": 48.4,
+   "efg": 47.9,
+   "fg": 44.1,
+   "two": 53.6,
+   "three": 23.9,
+   "ft": 46.9,
+   "usg": 21.8,
+   "astTo": 1.68,
+   "pm": 39,
+   "pm40": 4.0,
    "on": {
-    "min": 357.2,
-    "pf": 748,
-    "pa": 702,
-    "ortg": 103.9,
-    "drtg": 98.5,
-    "net": 5.3
+    "min": 386.5,
+    "pf": 800,
+    "pa": 761,
+    "ortg": 103.2,
+    "drtg": 98.8,
+    "net": 4.4
    },
    "off": {
-    "min": 177.8,
-    "ortg": 95.2,
-    "drtg": 113.5,
-    "net": -18.3
+    "min": 188.5,
+    "ortg": 96.0,
+    "drtg": 111.6,
+    "net": -15.5
    },
-   "onOff": 23.6,
+   "onOff": 19.9,
    "dd": 0,
    "td": 0,
    "high": 21,
    "zones": {
     "paint": {
-     "m": 42,
-     "a": 75,
-     "pct": 56.0
+     "m": 46,
+     "a": 81,
+     "pct": 56.8
     },
     "mid": {
-     "m": 4,
-     "a": 14,
-     "pct": 28.6
+     "m": 6,
+     "a": 16,
+     "pct": 37.5
     },
     "corner3": {
      "m": 1,
-     "a": 7,
-     "pct": 14.3
+     "a": 8,
+     "pct": 12.5
     },
     "above3": {
      "m": 10,
@@ -16173,6 +17098,26 @@
      "pm": -3,
      "eff": 15,
      "ts": 56.0
+    },
+    {
+     "fibaId": 2953276,
+     "date": "2026-12-05",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 29.3,
+     "pts": 12,
+     "reb": 9,
+     "ast": 4,
+     "stl": 3,
+     "blk": 1,
+     "to": 1,
+     "fg": "6/9",
+     "tp": "0/1",
+     "ft": "0/1",
+     "pm": -7,
+     "eff": 24,
+     "ts": 63.6
     }
    ]
   },
@@ -16184,103 +17129,103 @@
    "teamLabel": "Brno",
    "shirt": "18",
    "pos": "",
-   "gp": 14,
-   "gs": 14,
-   "min": 405.1,
+   "gp": 15,
+   "gs": 15,
+   "min": 436.7,
    "totals": {
-    "pts": 119,
-    "fgm": 44,
-    "fga": 100,
-    "tpm": 5,
-    "tpa": 27,
-    "twopm": 39,
-    "twopa": 73,
+    "pts": 129,
+    "fgm": 48,
+    "fga": 107,
+    "tpm": 7,
+    "tpa": 30,
+    "twopm": 41,
+    "twopa": 77,
     "ftm": 26,
     "fta": 42,
-    "oreb": 15,
-    "dreb": 48,
-    "reb": 63,
-    "ast": 96,
-    "to": 35,
-    "stl": 19,
+    "oreb": 16,
+    "dreb": 53,
+    "reb": 69,
+    "ast": 106,
+    "to": 36,
+    "stl": 20,
     "blk": 1,
     "blkr": 2,
-    "pf": 51,
-    "foulon": 44,
-    "pm": 16,
-    "paint": 76,
-    "fast": 22,
-    "second": 23
+    "pf": 54,
+    "foulon": 45,
+    "pm": 24,
+    "paint": 80,
+    "fast": 24,
+    "second": 25
    },
    "perGame": {
-    "pts": 8.5,
-    "fgm": 3.1,
+    "pts": 8.6,
+    "fgm": 3.2,
     "fga": 7.1,
-    "tpm": 0.4,
-    "tpa": 1.9,
-    "twopm": 2.8,
-    "twopa": 5.2,
-    "ftm": 1.9,
-    "fta": 3.0,
+    "tpm": 0.5,
+    "tpa": 2.0,
+    "twopm": 2.7,
+    "twopa": 5.1,
+    "ftm": 1.7,
+    "fta": 2.8,
     "oreb": 1.1,
-    "dreb": 3.4,
-    "reb": 4.5,
-    "ast": 6.9,
-    "to": 2.5,
-    "stl": 1.4,
+    "dreb": 3.5,
+    "reb": 4.6,
+    "ast": 7.1,
+    "to": 2.4,
+    "stl": 1.3,
     "blk": 0.1,
     "blkr": 0.1,
     "pf": 3.6,
-    "foulon": 3.1,
-    "pm": 1.1,
-    "paint": 5.4,
+    "foulon": 3.0,
+    "pm": 1.6,
+    "paint": 5.3,
     "fast": 1.6,
-    "second": 1.6,
-    "min": 28.9,
-    "eff": 13.6,
-    "gmsc": 8.3
+    "second": 1.7,
+    "min": 29.1,
+    "eff": 14.3,
+    "gmsc": 8.8
    },
    "per40": {
     "pts": 11.8,
-    "reb": 6.2,
-    "ast": 9.5,
-    "stl": 1.9,
+    "reb": 6.3,
+    "ast": 9.7,
+    "stl": 1.8,
     "blk": 0.1,
-    "to": 3.5
+    "to": 3.3
    },
-   "ts": 50.2,
-   "efg": 46.5,
-   "fg": 44.0,
-   "two": 53.4,
-   "three": 18.5,
+   "ts": 51.4,
+   "efg": 48.1,
+   "fg": 44.9,
+   "two": 53.2,
+   "three": 23.3,
    "ft": 61.9,
-   "usg": 16.1,
-   "astTo": 2.74,
-   "pm": 16,
-   "pm40": 1.6,
+   "usg": 15.8,
+   "astTo": 2.94,
+   "pm": 24,
+   "pm40": 2.2,
    "on": {
-    "min": 405.2,
-    "pf": 823,
-    "pa": 807,
-    "ortg": 102.2,
-    "drtg": 102.4,
-    "net": -0.1
+    "min": 436.8,
+    "pf": 893,
+    "pa": 869,
+    "ortg": 102.8,
+    "drtg": 102.2,
+    "net": 0.6
    },
    "off": {
-    "min": 169.8,
-    "ortg": 97.0,
-    "drtg": 106.4,
-    "net": -9.4
+    "min": 178.2,
+    "ortg": 95.0,
+    "drtg": 105.1,
+    "net": -10.1
    },
-   "onOff": 9.3,
-   "dd": 1,
+   "onOff": 10.7,
+   "dd": 2,
    "td": 0,
    "high": 18,
    "zones": {
     "paint": {
-     "m": 37,
-     "a": 69,
-     "pct": 53.6
+     "m": 39,
+     "a": 73,
+     "pct": 53.4
     },
     "mid": {
      "m": 2,
@@ -16289,13 +17234,13 @@
     },
     "corner3": {
      "m": 0,
-     "a": 5,
+     "a": 6,
      "pct": 0.0
     },
     "above3": {
-     "m": 5,
-     "a": 22,
-     "pct": 22.7
+     "m": 7,
+     "a": 24,
+     "pct": 29.2
     }
    },
    "log": [
@@ -16578,6 +17523,26 @@
      "pm": 11,
      "eff": 20,
      "ts": 34.0
+    },
+    {
+     "fibaId": 2953276,
+     "date": "2026-12-05",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 31.6,
+     "pts": 10,
+     "reb": 6,
+     "ast": 10,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "fg": "4/7",
+     "tp": "2/3",
+     "ft": "0/0",
+     "pm": 8,
+     "eff": 23,
+     "ts": 71.4
     }
    ]
   },
@@ -16589,95 +17554,95 @@
    "teamLabel": "Brno",
    "shirt": "7",
    "pos": "",
-   "gp": 12,
+   "gp": 13,
    "gs": 8,
-   "min": 244.7,
+   "min": 258.3,
    "totals": {
     "pts": 101,
     "fgm": 36,
-    "fga": 81,
+    "fga": 82,
     "tpm": 8,
-    "tpa": 21,
+    "tpa": 22,
     "twopm": 28,
     "twopa": 60,
     "ftm": 21,
     "fta": 23,
-    "oreb": 30,
+    "oreb": 32,
     "dreb": 41,
-    "reb": 71,
-    "ast": 16,
-    "to": 20,
-    "stl": 13,
-    "blk": 14,
+    "reb": 73,
+    "ast": 17,
+    "to": 22,
+    "stl": 14,
+    "blk": 15,
     "blkr": 4,
-    "pf": 38,
-    "foulon": 25,
-    "pm": -57,
+    "pf": 41,
+    "foulon": 26,
+    "pm": -62,
     "paint": 54,
     "fast": 16,
     "second": 27
    },
    "perGame": {
-    "pts": 8.4,
-    "fgm": 3.0,
-    "fga": 6.8,
-    "tpm": 0.7,
-    "tpa": 1.8,
-    "twopm": 2.3,
-    "twopa": 5.0,
-    "ftm": 1.8,
-    "fta": 1.9,
+    "pts": 7.8,
+    "fgm": 2.8,
+    "fga": 6.3,
+    "tpm": 0.6,
+    "tpa": 1.7,
+    "twopm": 2.2,
+    "twopa": 4.6,
+    "ftm": 1.6,
+    "fta": 1.8,
     "oreb": 2.5,
-    "dreb": 3.4,
-    "reb": 5.9,
+    "dreb": 3.2,
+    "reb": 5.6,
     "ast": 1.3,
     "to": 1.7,
     "stl": 1.1,
     "blk": 1.2,
     "blkr": 0.3,
     "pf": 3.2,
-    "foulon": 2.1,
+    "foulon": 2.0,
     "pm": -4.8,
-    "paint": 4.5,
-    "fast": 1.3,
-    "second": 2.2,
-    "min": 20.4,
-    "eff": 12.3,
-    "gmsc": 7.5
+    "paint": 4.2,
+    "fast": 1.2,
+    "second": 2.1,
+    "min": 19.9,
+    "eff": 11.5,
+    "gmsc": 6.9
    },
    "per40": {
-    "pts": 16.5,
-    "reb": 11.6,
+    "pts": 15.6,
+    "reb": 11.3,
     "ast": 2.6,
-    "stl": 2.1,
+    "stl": 2.2,
     "blk": 2.3,
-    "to": 3.3
+    "to": 3.4
    },
-   "ts": 55.4,
-   "efg": 49.4,
-   "fg": 44.4,
+   "ts": 54.8,
+   "efg": 48.8,
+   "fg": 43.9,
    "two": 46.7,
-   "three": 38.1,
+   "three": 36.4,
    "ft": 91.3,
-   "usg": 19.1,
-   "astTo": 0.8,
-   "pm": -57,
-   "pm40": -9.3,
+   "usg": 18.7,
+   "astTo": 0.77,
+   "pm": -62,
+   "pm40": -9.6,
    "on": {
-    "min": 244.7,
-    "pf": 468,
-    "pa": 525,
-    "ortg": 95.7,
-    "drtg": 107.0,
-    "net": -11.3
+    "min": 258.2,
+    "pf": 484,
+    "pa": 546,
+    "ortg": 94.4,
+    "drtg": 106.0,
+    "net": -11.6
    },
    "off": {
-    "min": 250.3,
-    "ortg": 107.0,
+    "min": 276.8,
+    "ortg": 107.5,
     "drtg": 99.6,
-    "net": 7.4
+    "net": 7.9
    },
-   "onOff": -18.7,
+   "onOff": -19.5,
    "dd": 2,
    "td": 0,
    "high": 21,
@@ -16699,8 +17664,8 @@
     },
     "above3": {
      "m": 7,
-     "a": 20,
-     "pct": 35.0
+     "a": 21,
+     "pct": 33.3
     }
    },
    "log": [
@@ -16943,6 +17908,26 @@
      "pm": -6,
      "eff": 17,
      "ts": 54.9
+    },
+    {
+     "fibaId": 2953276,
+     "date": "2026-12-05",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 13.6,
+     "pts": 0,
+     "reb": 2,
+     "ast": 1,
+     "stl": 1,
+     "blk": 1,
+     "to": 2,
+     "fg": "0/1",
+     "tp": "0/1",
+     "ft": "0/0",
+     "pm": -5,
+     "eff": 2,
+     "ts": 0.0
     }
    ]
   },
@@ -17179,103 +18164,103 @@
    "teamLabel": "Brno",
    "shirt": "11",
    "pos": "",
-   "gp": 13,
-   "gs": 3,
-   "min": 263.2,
+   "gp": 14,
+   "gs": 4,
+   "min": 289.6,
    "totals": {
-    "pts": 81,
-    "fgm": 23,
-    "fga": 60,
-    "tpm": 7,
-    "tpa": 24,
-    "twopm": 16,
-    "twopa": 36,
-    "ftm": 28,
-    "fta": 41,
+    "pts": 93,
+    "fgm": 26,
+    "fga": 66,
+    "tpm": 9,
+    "tpa": 27,
+    "twopm": 17,
+    "twopa": 39,
+    "ftm": 32,
+    "fta": 47,
     "oreb": 18,
-    "dreb": 16,
-    "reb": 34,
+    "dreb": 21,
+    "reb": 39,
     "ast": 4,
-    "to": 22,
+    "to": 24,
     "stl": 7,
     "blk": 7,
     "blkr": 5,
     "pf": 44,
-    "foulon": 50,
-    "pm": -8,
-    "paint": 30,
+    "foulon": 55,
+    "pm": -1,
+    "paint": 32,
     "fast": 12,
     "second": 12
    },
    "perGame": {
-    "pts": 6.2,
-    "fgm": 1.8,
-    "fga": 4.6,
-    "tpm": 0.5,
-    "tpa": 1.8,
+    "pts": 6.6,
+    "fgm": 1.9,
+    "fga": 4.7,
+    "tpm": 0.6,
+    "tpa": 1.9,
     "twopm": 1.2,
     "twopa": 2.8,
-    "ftm": 2.2,
-    "fta": 3.2,
-    "oreb": 1.4,
-    "dreb": 1.2,
-    "reb": 2.6,
+    "ftm": 2.3,
+    "fta": 3.4,
+    "oreb": 1.3,
+    "dreb": 1.5,
+    "reb": 2.8,
     "ast": 0.3,
     "to": 1.7,
     "stl": 0.5,
     "blk": 0.5,
     "blkr": 0.4,
-    "pf": 3.4,
-    "foulon": 3.8,
-    "pm": -0.6,
+    "pf": 3.1,
+    "foulon": 3.9,
+    "pm": -0.1,
     "paint": 2.3,
     "fast": 0.9,
     "second": 0.9,
-    "min": 20.2,
-    "eff": 4.7,
-    "gmsc": 2.7
+    "min": 20.7,
+    "eff": 5.1,
+    "gmsc": 3.1
    },
    "per40": {
-    "pts": 12.3,
-    "reb": 5.2,
+    "pts": 12.8,
+    "reb": 5.4,
     "ast": 0.6,
-    "stl": 1.1,
-    "blk": 1.1,
+    "stl": 1.0,
+    "blk": 1.0,
     "to": 3.3
    },
-   "ts": 51.9,
-   "efg": 44.2,
-   "fg": 38.3,
-   "two": 44.4,
-   "three": 29.2,
-   "ft": 68.3,
-   "usg": 16.2,
-   "astTo": 0.18,
-   "pm": -8,
-   "pm40": -1.2,
+   "ts": 53.6,
+   "efg": 46.2,
+   "fg": 39.4,
+   "two": 43.6,
+   "three": 33.3,
+   "ft": 68.1,
+   "usg": 16.3,
+   "astTo": 0.17,
+   "pm": -1,
+   "pm40": -0.1,
    "on": {
-    "min": 263.2,
-    "pf": 529,
-    "pa": 537,
-    "ortg": 99.2,
-    "drtg": 100.2,
-    "net": -1.0
+    "min": 289.6,
+    "pf": 589,
+    "pa": 590,
+    "ortg": 100.4,
+    "drtg": 100.1,
+    "net": 0.3
    },
    "off": {
-    "min": 271.8,
-    "ortg": 103.2,
-    "drtg": 107.0,
-    "net": -3.8
+    "min": 285.4,
+    "ortg": 101.6,
+    "drtg": 106.0,
+    "net": -4.4
    },
-   "onOff": 2.8,
+   "onOff": 4.7,
    "dd": 0,
    "td": 0,
-   "high": 11,
+   "high": 12,
    "zones": {
     "paint": {
-     "m": 16,
-     "a": 35,
-     "pct": 45.7
+     "m": 17,
+     "a": 38,
+     "pct": 44.7
     },
     "mid": {
      "m": 0,
@@ -17283,14 +18268,14 @@
      "pct": 0.0
     },
     "corner3": {
-     "m": 3,
-     "a": 5,
-     "pct": 60.0
+     "m": 4,
+     "a": 6,
+     "pct": 66.7
     },
     "above3": {
-     "m": 4,
-     "a": 19,
-     "pct": 21.1
+     "m": 5,
+     "a": 21,
+     "pct": 23.8
     }
    },
    "log": [
@@ -17553,6 +18538,171 @@
      "pm": 0,
      "eff": 1,
      "ts": 48.8
+    },
+    {
+     "fibaId": 2953276,
+     "date": "2026-12-05",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 26.4,
+     "pts": 12,
+     "reb": 5,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "fg": "3/6",
+     "tp": "2/3",
+     "ft": "4/6",
+     "pm": 7,
+     "eff": 10,
+     "ts": 69.4
+    }
+   ]
+  },
+  {
+   "id": "brno/david-ayotominwa-dixon",
+   "name": "David Ayotominwa Dixon",
+   "team": "brno",
+   "teamName": "PUMPA Basket Brno",
+   "teamLabel": "Brno",
+   "shirt": "32",
+   "pos": "",
+   "gp": 1,
+   "gs": 0,
+   "min": 13.6,
+   "totals": {
+    "pts": 6,
+    "fgm": 2,
+    "fga": 4,
+    "tpm": 1,
+    "tpa": 2,
+    "twopm": 1,
+    "twopa": 2,
+    "ftm": 1,
+    "fta": 2,
+    "oreb": 0,
+    "dreb": 4,
+    "reb": 4,
+    "ast": 0,
+    "to": 2,
+    "stl": 1,
+    "blk": 1,
+    "blkr": 0,
+    "pf": 5,
+    "foulon": 2,
+    "pm": 11,
+    "paint": 2,
+    "fast": 0,
+    "second": 0
+   },
+   "perGame": {
+    "pts": 6.0,
+    "fgm": 2.0,
+    "fga": 4.0,
+    "tpm": 1.0,
+    "tpa": 2.0,
+    "twopm": 1.0,
+    "twopa": 2.0,
+    "ftm": 1.0,
+    "fta": 2.0,
+    "oreb": 0.0,
+    "dreb": 4.0,
+    "reb": 4.0,
+    "ast": 0.0,
+    "to": 2.0,
+    "stl": 1.0,
+    "blk": 1.0,
+    "blkr": 0.0,
+    "pf": 5.0,
+    "foulon": 2.0,
+    "pm": 11.0,
+    "paint": 2.0,
+    "fast": 0.0,
+    "second": 0.0,
+    "min": 13.6,
+    "eff": 7.0,
+    "gmsc": 2.5
+   },
+   "per40": {
+    "pts": 17.6,
+    "reb": 11.8,
+    "ast": 0.0,
+    "stl": 2.9,
+    "blk": 2.9,
+    "to": 5.9
+   },
+   "ts": 61.5,
+   "efg": 62.5,
+   "fg": 50.0,
+   "two": 50.0,
+   "three": 50.0,
+   "ft": 50.0,
+   "usg": 22.9,
+   "astTo": 0.0,
+   "pm": 11,
+   "pm40": 32.4,
+   "on": {
+    "min": 13.6,
+    "pf": 29,
+    "pa": 18,
+    "ortg": 122.1,
+    "drtg": 69.7,
+    "net": 52.4
+   },
+   "off": {
+    "min": 26.4,
+    "ortg": 87.7,
+    "drtg": 107.9,
+    "net": -20.2
+   },
+   "onOff": 72.6,
+   "dd": 0,
+   "td": 0,
+   "high": 6,
+   "zones": {
+    "paint": {
+     "m": 1,
+     "a": 2,
+     "pct": 50.0
+    },
+    "mid": {
+     "m": 0,
+     "a": 0,
+     "pct": null
+    },
+    "corner3": {
+     "m": 0,
+     "a": 1,
+     "pct": 0.0
+    },
+    "above3": {
+     "m": 1,
+     "a": 1,
+     "pct": 100.0
+    }
+   },
+   "log": [
+    {
+     "fibaId": 2953276,
+     "date": "2026-12-05",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 13.6,
+     "pts": 6,
+     "reb": 4,
+     "ast": 0,
+     "stl": 1,
+     "blk": 1,
+     "to": 2,
+     "fg": "2/4",
+     "tp": "1/2",
+     "ft": "1/2",
+     "pm": 11,
+     "eff": 7,
+     "ts": 61.5
     }
    ]
   },
@@ -17822,6 +18972,371 @@
    ]
   },
   {
+   "id": "brno/matej-rychtecky",
+   "name": "Matěj Rychtecký",
+   "team": "brno",
+   "teamName": "PUMPA Basket Brno",
+   "teamLabel": "Brno",
+   "shirt": "4",
+   "pos": "",
+   "gp": 12,
+   "gs": 6,
+   "min": 216.3,
+   "totals": {
+    "pts": 48,
+    "fgm": 18,
+    "fga": 44,
+    "tpm": 1,
+    "tpa": 16,
+    "twopm": 17,
+    "twopa": 28,
+    "ftm": 11,
+    "fta": 29,
+    "oreb": 13,
+    "dreb": 32,
+    "reb": 45,
+    "ast": 13,
+    "to": 14,
+    "stl": 9,
+    "blk": 2,
+    "blkr": 0,
+    "pf": 42,
+    "foulon": 20,
+    "pm": -34,
+    "paint": 34,
+    "fast": 8,
+    "second": 4
+   },
+   "perGame": {
+    "pts": 4.0,
+    "fgm": 1.5,
+    "fga": 3.7,
+    "tpm": 0.1,
+    "tpa": 1.3,
+    "twopm": 1.4,
+    "twopa": 2.3,
+    "ftm": 0.9,
+    "fta": 2.4,
+    "oreb": 1.1,
+    "dreb": 2.7,
+    "reb": 3.8,
+    "ast": 1.1,
+    "to": 1.2,
+    "stl": 0.8,
+    "blk": 0.2,
+    "blkr": 0.0,
+    "pf": 3.5,
+    "foulon": 1.7,
+    "pm": -2.8,
+    "paint": 2.8,
+    "fast": 0.7,
+    "second": 0.3,
+    "min": 18.0,
+    "eff": 4.9,
+    "gmsc": 2.1
+   },
+   "per40": {
+    "pts": 8.9,
+    "reb": 8.3,
+    "ast": 2.4,
+    "stl": 1.7,
+    "blk": 0.4,
+    "to": 2.6
+   },
+   "ts": 42.3,
+   "efg": 42.0,
+   "fg": 40.9,
+   "two": 60.7,
+   "three": 6.2,
+   "ft": 37.9,
+   "usg": 13.6,
+   "astTo": 0.93,
+   "pm": -34,
+   "pm40": -6.3,
+   "on": {
+    "min": 216.5,
+    "pf": 406,
+    "pa": 440,
+    "ortg": 94.4,
+    "drtg": 100.7,
+    "net": -6.3
+   },
+   "off": {
+    "min": 278.5,
+    "ortg": 103.6,
+    "drtg": 99.6,
+    "net": 4.1
+   },
+   "onOff": -10.4,
+   "dd": 0,
+   "td": 0,
+   "high": 7,
+   "zones": {
+    "paint": {
+     "m": 17,
+     "a": 28,
+     "pct": 60.7
+    },
+    "mid": {
+     "m": 0,
+     "a": 0,
+     "pct": null
+    },
+    "corner3": {
+     "m": 1,
+     "a": 6,
+     "pct": 16.7
+    },
+    "above3": {
+     "m": 0,
+     "a": 10,
+     "pct": 0.0
+    }
+   },
+   "log": [
+    {
+     "fibaId": 2892255,
+     "date": "2026-09-30",
+     "opponent": "Děčín",
+     "venue": "away",
+     "result": "L",
+     "min": 15.3,
+     "pts": 2,
+     "reb": 2,
+     "ast": 0,
+     "stl": 2,
+     "blk": 1,
+     "to": 1,
+     "fg": "0/1",
+     "tp": "0/0",
+     "ft": "2/4",
+     "pm": -12,
+     "eff": 3,
+     "ts": 36.2
+    },
+    {
+     "fibaId": 2893258,
+     "date": "2026-10-04",
+     "opponent": "Ústí",
+     "venue": "away",
+     "result": "L",
+     "min": 18.6,
+     "pts": 4,
+     "reb": 7,
+     "ast": 2,
+     "stl": 2,
+     "blk": 0,
+     "to": 3,
+     "fg": "2/7",
+     "tp": "0/4",
+     "ft": "0/2",
+     "pm": -15,
+     "eff": 5,
+     "ts": 25.4
+    },
+    {
+     "fibaId": 2900136,
+     "date": "2026-10-11",
+     "opponent": "Plzeň",
+     "venue": "away",
+     "result": "W",
+     "min": 26.2,
+     "pts": 3,
+     "reb": 4,
+     "ast": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "fg": "1/5",
+     "tp": "0/2",
+     "ft": "1/2",
+     "pm": 12,
+     "eff": 5,
+     "ts": 25.5
+    },
+    {
+     "fibaId": 2910404,
+     "date": "2026-10-18",
+     "opponent": "USK",
+     "venue": "home",
+     "result": "W",
+     "min": 28.0,
+     "pts": 5,
+     "reb": 6,
+     "ast": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "fg": "1/3",
+     "tp": "1/3",
+     "ft": "2/4",
+     "pm": 2,
+     "eff": 7,
+     "ts": 52.5
+    },
+    {
+     "fibaId": 2922251,
+     "date": "2026-10-24",
+     "opponent": "Opava",
+     "venue": "away",
+     "result": "W",
+     "min": 18.3,
+     "pts": 2,
+     "reb": 4,
+     "ast": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 2,
+     "fg": "1/3",
+     "tp": "0/1",
+     "ft": "0/0",
+     "pm": -11,
+     "eff": 4,
+     "ts": 33.3
+    },
+    {
+     "fibaId": 2927620,
+     "date": "2026-10-28",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "L",
+     "min": 16.3,
+     "pts": 3,
+     "reb": 3,
+     "ast": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "fg": "0/4",
+     "tp": "0/1",
+     "ft": "3/8",
+     "pm": -8,
+     "eff": -3,
+     "ts": 19.9
+    },
+    {
+     "fibaId": 2936753,
+     "date": "2026-11-04",
+     "opponent": "Olomoucko",
+     "venue": "home",
+     "result": "W",
+     "min": 11.9,
+     "pts": 7,
+     "reb": 2,
+     "ast": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "fg": "3/4",
+     "tp": "0/0",
+     "ft": "1/2",
+     "pm": 0,
+     "eff": 8,
+     "ts": 71.7
+    },
+    {
+     "fibaId": 2938697,
+     "date": "2026-11-07",
+     "opponent": "Hradec",
+     "venue": "home",
+     "result": "W",
+     "min": 13.4,
+     "pts": 2,
+     "reb": 3,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "fg": "1/3",
+     "tp": "0/2",
+     "ft": "0/0",
+     "pm": 4,
+     "eff": 2,
+     "ts": 33.3
+    },
+    {
+     "fibaId": 2943466,
+     "date": "2026-11-14",
+     "opponent": "Pardubice",
+     "venue": "home",
+     "result": "L",
+     "min": 25.9,
+     "pts": 7,
+     "reb": 6,
+     "ast": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "fg": "3/4",
+     "tp": "0/0",
+     "ft": "1/2",
+     "pm": 2,
+     "eff": 12,
+     "ts": 71.7
+    },
+    {
+     "fibaId": 2945550,
+     "date": "2026-11-18",
+     "opponent": "Ostrava",
+     "venue": "home",
+     "result": "L",
+     "min": 14.5,
+     "pts": 5,
+     "reb": 2,
+     "ast": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "fg": "2/4",
+     "tp": "0/1",
+     "ft": "1/2",
+     "pm": -8,
+     "eff": 8,
+     "ts": 51.2
+    },
+    {
+     "fibaId": 2947450,
+     "date": "2026-11-21",
+     "opponent": "Slavia",
+     "venue": "away",
+     "result": "L",
+     "min": 20.7,
+     "pts": 6,
+     "reb": 4,
+     "ast": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "fg": "3/5",
+     "tp": "0/2",
+     "ft": "0/3",
+     "pm": 3,
+     "eff": 5,
+     "ts": 47.5
+    },
+    {
+     "fibaId": 2953276,
+     "date": "2026-12-05",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 7.2,
+     "pts": 2,
+     "reb": 2,
+     "ast": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 2,
+     "fg": "1/1",
+     "tp": "0/0",
+     "ft": "0/0",
+     "pm": -3,
+     "eff": 3,
+     "ts": 100.0
+    }
+   ]
+  },
+  {
    "id": "brno/viktor-ivanek",
    "name": "Viktor Ivánek",
    "team": "brno",
@@ -17829,95 +19344,95 @@
    "teamLabel": "Brno",
    "shirt": "44",
    "pos": "",
-   "gp": 13,
+   "gp": 14,
    "gs": 1,
-   "min": 171.9,
+   "min": 182.2,
    "totals": {
     "pts": 56,
     "fgm": 17,
-    "fga": 50,
+    "fga": 52,
     "tpm": 12,
-    "tpa": 39,
+    "tpa": 41,
     "twopm": 5,
     "twopa": 11,
     "ftm": 10,
     "fta": 18,
     "oreb": 8,
-    "dreb": 28,
-    "reb": 36,
+    "dreb": 29,
+    "reb": 37,
     "ast": 5,
-    "to": 9,
+    "to": 10,
     "stl": 3,
     "blk": 4,
     "blkr": 0,
-    "pf": 26,
+    "pf": 29,
     "foulon": 12,
-    "pm": -19,
+    "pm": -13,
     "paint": 8,
     "fast": 10,
     "second": 9
    },
    "perGame": {
-    "pts": 4.3,
-    "fgm": 1.3,
-    "fga": 3.8,
+    "pts": 4.0,
+    "fgm": 1.2,
+    "fga": 3.7,
     "tpm": 0.9,
-    "tpa": 3.0,
+    "tpa": 2.9,
     "twopm": 0.4,
     "twopa": 0.8,
-    "ftm": 0.8,
-    "fta": 1.4,
+    "ftm": 0.7,
+    "fta": 1.3,
     "oreb": 0.6,
-    "dreb": 2.2,
-    "reb": 2.8,
+    "dreb": 2.1,
+    "reb": 2.6,
     "ast": 0.4,
     "to": 0.7,
     "stl": 0.2,
     "blk": 0.3,
     "blkr": 0.0,
-    "pf": 2.0,
+    "pf": 2.1,
     "foulon": 0.9,
-    "pm": -1.5,
+    "pm": -0.9,
     "paint": 0.6,
-    "fast": 0.8,
-    "second": 0.7,
-    "min": 13.2,
-    "eff": 4.2,
-    "gmsc": 2.2
+    "fast": 0.7,
+    "second": 0.6,
+    "min": 13.0,
+    "eff": 3.7,
+    "gmsc": 1.8
    },
    "per40": {
-    "pts": 13.0,
-    "reb": 8.4,
-    "ast": 1.2,
+    "pts": 12.3,
+    "reb": 8.1,
+    "ast": 1.1,
     "stl": 0.7,
     "blk": 0.9,
-    "to": 2.1
+    "to": 2.2
    },
-   "ts": 48.3,
-   "efg": 46.0,
-   "fg": 34.0,
+   "ts": 46.7,
+   "efg": 44.2,
+   "fg": 32.7,
    "two": 45.5,
-   "three": 30.8,
+   "three": 29.3,
    "ft": 55.6,
-   "usg": 16.2,
-   "astTo": 0.56,
-   "pm": -19,
-   "pm40": -4.4,
+   "usg": 16.1,
+   "astTo": 0.5,
+   "pm": -13,
+   "pm40": -2.9,
    "on": {
-    "min": 171.9,
-    "pf": 334,
-    "pa": 353,
-    "ortg": 94.5,
-    "drtg": 99.9,
-    "net": -5.4
+    "min": 182.2,
+    "pf": 350,
+    "pa": 363,
+    "ortg": 94.2,
+    "drtg": 97.4,
+    "net": -3.1
    },
    "off": {
-    "min": 363.1,
-    "ortg": 104.0,
-    "drtg": 106.4,
-    "net": -2.5
+    "min": 392.9,
+    "ortg": 103.7,
+    "drtg": 106.7,
+    "net": -2.9
    },
-   "onOff": -2.9,
+   "onOff": -0.2,
    "dd": 0,
    "td": 0,
    "high": 10,
@@ -17939,8 +19454,8 @@
     },
     "above3": {
      "m": 7,
-     "a": 27,
-     "pct": 25.9
+     "a": 29,
+     "pct": 24.1
     }
    },
    "log": [
@@ -18203,351 +19718,26 @@
      "pm": -21,
      "eff": 4,
      "ts": 50.0
-    }
-   ]
-  },
-  {
-   "id": "brno/matej-rychtecky",
-   "name": "Matěj Rychtecký",
-   "team": "brno",
-   "teamName": "PUMPA Basket Brno",
-   "teamLabel": "Brno",
-   "shirt": "4",
-   "pos": "",
-   "gp": 11,
-   "gs": 5,
-   "min": 209.1,
-   "totals": {
-    "pts": 46,
-    "fgm": 17,
-    "fga": 43,
-    "tpm": 1,
-    "tpa": 16,
-    "twopm": 16,
-    "twopa": 27,
-    "ftm": 11,
-    "fta": 29,
-    "oreb": 12,
-    "dreb": 31,
-    "reb": 43,
-    "ast": 13,
-    "to": 12,
-    "stl": 8,
-    "blk": 2,
-    "blkr": 0,
-    "pf": 39,
-    "foulon": 20,
-    "pm": -31,
-    "paint": 32,
-    "fast": 8,
-    "second": 4
-   },
-   "perGame": {
-    "pts": 4.2,
-    "fgm": 1.5,
-    "fga": 3.9,
-    "tpm": 0.1,
-    "tpa": 1.5,
-    "twopm": 1.5,
-    "twopa": 2.5,
-    "ftm": 1.0,
-    "fta": 2.6,
-    "oreb": 1.1,
-    "dreb": 2.8,
-    "reb": 3.9,
-    "ast": 1.2,
-    "to": 1.1,
-    "stl": 0.7,
-    "blk": 0.2,
-    "blkr": 0.0,
-    "pf": 3.5,
-    "foulon": 1.8,
-    "pm": -2.8,
-    "paint": 2.9,
-    "fast": 0.7,
-    "second": 0.4,
-    "min": 19.0,
-    "eff": 5.1,
-    "gmsc": 2.2
-   },
-   "per40": {
-    "pts": 8.8,
-    "reb": 8.2,
-    "ast": 2.5,
-    "stl": 1.5,
-    "blk": 0.4,
-    "to": 2.3
-   },
-   "ts": 41.2,
-   "efg": 40.7,
-   "fg": 39.5,
-   "two": 59.3,
-   "three": 6.2,
-   "ft": 37.9,
-   "usg": 13.4,
-   "astTo": 1.08,
-   "pm": -31,
-   "pm40": -5.9,
-   "on": {
-    "min": 209.3,
-    "pf": 398,
-    "pa": 429,
-    "ortg": 95.4,
-    "drtg": 101.4,
-    "net": -5.9
-   },
-   "off": {
-    "min": 245.7,
-    "ortg": 103.4,
-    "drtg": 99.7,
-    "net": 3.6
-   },
-   "onOff": -9.5,
-   "dd": 0,
-   "td": 0,
-   "high": 7,
-   "zones": {
-    "paint": {
-     "m": 16,
-     "a": 27,
-     "pct": 59.3
     },
-    "mid": {
-     "m": 0,
-     "a": 0,
-     "pct": null
-    },
-    "corner3": {
-     "m": 1,
-     "a": 6,
-     "pct": 16.7
-    },
-    "above3": {
-     "m": 0,
-     "a": 10,
-     "pct": 0.0
-    }
-   },
-   "log": [
     {
-     "fibaId": 2892255,
-     "date": "2026-09-30",
+     "fibaId": 2953276,
+     "date": "2026-12-05",
      "opponent": "Děčín",
-     "venue": "away",
-     "result": "L",
-     "min": 15.3,
-     "pts": 2,
-     "reb": 2,
-     "ast": 0,
-     "stl": 2,
-     "blk": 1,
-     "to": 1,
-     "fg": "0/1",
-     "tp": "0/0",
-     "ft": "2/4",
-     "pm": -12,
-     "eff": 3,
-     "ts": 36.2
-    },
-    {
-     "fibaId": 2893258,
-     "date": "2026-10-04",
-     "opponent": "Ústí",
-     "venue": "away",
-     "result": "L",
-     "min": 18.6,
-     "pts": 4,
-     "reb": 7,
-     "ast": 2,
-     "stl": 2,
-     "blk": 0,
-     "to": 3,
-     "fg": "2/7",
-     "tp": "0/4",
-     "ft": "0/2",
-     "pm": -15,
-     "eff": 5,
-     "ts": 25.4
-    },
-    {
-     "fibaId": 2900136,
-     "date": "2026-10-11",
-     "opponent": "Plzeň",
-     "venue": "away",
-     "result": "W",
-     "min": 26.2,
-     "pts": 3,
-     "reb": 4,
-     "ast": 3,
-     "stl": 0,
-     "blk": 0,
-     "to": 0,
-     "fg": "1/5",
-     "tp": "0/2",
-     "ft": "1/2",
-     "pm": 12,
-     "eff": 5,
-     "ts": 25.5
-    },
-    {
-     "fibaId": 2910404,
-     "date": "2026-10-18",
-     "opponent": "USK",
      "venue": "home",
      "result": "W",
-     "min": 28.0,
-     "pts": 5,
-     "reb": 6,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "to": 2,
-     "fg": "1/3",
-     "tp": "1/3",
-     "ft": "2/4",
-     "pm": 2,
-     "eff": 7,
-     "ts": 52.5
-    },
-    {
-     "fibaId": 2922251,
-     "date": "2026-10-24",
-     "opponent": "Opava",
-     "venue": "away",
-     "result": "W",
-     "min": 18.3,
-     "pts": 2,
-     "reb": 4,
-     "ast": 1,
-     "stl": 0,
-     "blk": 1,
-     "to": 2,
-     "fg": "1/3",
-     "tp": "0/1",
-     "ft": "0/0",
-     "pm": -11,
-     "eff": 4,
-     "ts": 33.3
-    },
-    {
-     "fibaId": 2927620,
-     "date": "2026-10-28",
-     "opponent": "Písek",
-     "venue": "home",
-     "result": "L",
-     "min": 16.3,
-     "pts": 3,
-     "reb": 3,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "to": 1,
-     "fg": "0/4",
-     "tp": "0/1",
-     "ft": "3/8",
-     "pm": -8,
-     "eff": -3,
-     "ts": 19.9
-    },
-    {
-     "fibaId": 2936753,
-     "date": "2026-11-04",
-     "opponent": "Olomoucko",
-     "venue": "home",
-     "result": "W",
-     "min": 11.9,
-     "pts": 7,
-     "reb": 2,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "to": 0,
-     "fg": "3/4",
-     "tp": "0/0",
-     "ft": "1/2",
-     "pm": 0,
-     "eff": 8,
-     "ts": 71.7
-    },
-    {
-     "fibaId": 2938697,
-     "date": "2026-11-07",
-     "opponent": "Hradec",
-     "venue": "home",
-     "result": "W",
-     "min": 13.4,
-     "pts": 2,
-     "reb": 3,
+     "min": 10.3,
+     "pts": 0,
+     "reb": 1,
      "ast": 0,
      "stl": 0,
      "blk": 0,
      "to": 1,
-     "fg": "1/3",
+     "fg": "0/2",
      "tp": "0/2",
      "ft": "0/0",
-     "pm": 4,
-     "eff": 2,
-     "ts": 33.3
-    },
-    {
-     "fibaId": 2943466,
-     "date": "2026-11-14",
-     "opponent": "Pardubice",
-     "venue": "home",
-     "result": "L",
-     "min": 25.9,
-     "pts": 7,
-     "reb": 6,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "to": 1,
-     "fg": "3/4",
-     "tp": "0/0",
-     "ft": "1/2",
-     "pm": 2,
-     "eff": 12,
-     "ts": 71.7
-    },
-    {
-     "fibaId": 2945550,
-     "date": "2026-11-18",
-     "opponent": "Ostrava",
-     "venue": "home",
-     "result": "L",
-     "min": 14.5,
-     "pts": 5,
-     "reb": 2,
-     "ast": 3,
-     "stl": 1,
-     "blk": 0,
-     "to": 0,
-     "fg": "2/4",
-     "tp": "0/1",
-     "ft": "1/2",
-     "pm": -8,
-     "eff": 8,
-     "ts": 51.2
-    },
-    {
-     "fibaId": 2947450,
-     "date": "2026-11-21",
-     "opponent": "Slavia",
-     "venue": "away",
-     "result": "L",
-     "min": 20.7,
-     "pts": 6,
-     "reb": 4,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "to": 1,
-     "fg": "3/5",
-     "tp": "0/2",
-     "ft": "0/3",
-     "pm": 3,
-     "eff": 5,
-     "ts": 47.5
+     "pm": 6,
+     "eff": -2,
+     "ts": 0.0
     }
    ]
   },
@@ -19761,8 +20951,11 @@
    "away": "BK ARMEX ENERGY Děčín",
    "homeSlug": "brno",
    "awaySlug": "decin",
-   "status": "scheduled",
-   "score": null,
+   "status": "final",
+   "score": {
+    "home": 76,
+    "away": 74
+   },
    "links": {
     "nbl": "https://nbl.basketball/zapas/544633",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2953276/",

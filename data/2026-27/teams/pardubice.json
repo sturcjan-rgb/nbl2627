@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-05T10:48:04+00:00",
+ "generatedAt": "2026-12-05T20:16:52+00:00",
  "slug": "pardubice",
  "name": "BK KVIS Pardubice",
  "label": "Pardubice",
@@ -8,209 +8,209 @@
  "code": "PCE",
  "logo": "https://images.statsengine.playbyplay.api.geniussports.com/ea863234232dc6cd5da9faaab40b442eS1.png",
  "coach": "Jan Šotnar",
- "games": 15,
- "minutes": 615.0,
+ "games": 16,
+ "minutes": 655.0,
  "totals": {
-  "pts": 1367,
-  "fgm": 470,
-  "fga": 1079,
-  "tpm": 180,
-  "tpa": 519,
-  "twopm": 290,
-  "twopa": 560,
-  "ftm": 247,
-  "fta": 323,
-  "oreb": 208,
-  "dreb": 418,
-  "reb": 626,
-  "ast": 290,
-  "to": 218,
-  "stl": 162,
-  "blk": 63,
-  "blkr": 45,
-  "pf": 306,
-  "foulon": 311,
-  "paint": 536,
-  "fast": 228,
-  "second": 209,
-  "bench": 489,
-  "offto": 321
+  "pts": 1478,
+  "fgm": 508,
+  "fga": 1157,
+  "tpm": 192,
+  "tpa": 556,
+  "twopm": 316,
+  "twopa": 601,
+  "ftm": 270,
+  "fta": 354,
+  "oreb": 223,
+  "dreb": 449,
+  "reb": 672,
+  "ast": 316,
+  "to": 228,
+  "stl": 177,
+  "blk": 67,
+  "blkr": 46,
+  "pf": 330,
+  "foulon": 339,
+  "paint": 584,
+  "fast": 249,
+  "second": 231,
+  "bench": 535,
+  "offto": 348
  },
  "oppTotals": {
-  "pts": 1203,
-  "fgm": 441,
-  "fga": 1006,
-  "tpm": 119,
-  "tpa": 396,
-  "twopm": 322,
-  "twopa": 610,
-  "ftm": 202,
-  "fta": 309,
-  "oreb": 185,
-  "dreb": 427,
-  "reb": 612,
-  "ast": 295,
-  "to": 278,
-  "stl": 114,
-  "blk": 45,
-  "blkr": 63,
-  "pf": 320,
-  "foulon": 300,
-  "paint": 586,
-  "fast": 218,
-  "second": 152,
-  "bench": 415,
-  "offto": 225
+  "pts": 1277,
+  "fgm": 464,
+  "fga": 1071,
+  "tpm": 123,
+  "tpa": 420,
+  "twopm": 341,
+  "twopa": 651,
+  "ftm": 226,
+  "fta": 338,
+  "oreb": 200,
+  "dreb": 455,
+  "reb": 655,
+  "ast": 310,
+  "to": 298,
+  "stl": 118,
+  "blk": 46,
+  "blkr": 67,
+  "pf": 348,
+  "foulon": 324,
+  "paint": 624,
+  "fast": 230,
+  "second": 163,
+  "bench": 442,
+  "offto": 230
  },
  "perGame": {
-  "pts": 91.1,
-  "fgm": 31.3,
-  "fga": 71.9,
+  "pts": 92.4,
+  "fgm": 31.8,
+  "fga": 72.3,
   "tpm": 12.0,
-  "tpa": 34.6,
-  "twopm": 19.3,
-  "twopa": 37.3,
-  "ftm": 16.5,
-  "fta": 21.5,
+  "tpa": 34.8,
+  "twopm": 19.8,
+  "twopa": 37.6,
+  "ftm": 16.9,
+  "fta": 22.1,
   "oreb": 13.9,
-  "dreb": 27.9,
-  "reb": 41.7,
-  "ast": 19.3,
-  "to": 14.5,
-  "stl": 10.8,
+  "dreb": 28.1,
+  "reb": 42.0,
+  "ast": 19.8,
+  "to": 14.2,
+  "stl": 11.1,
   "blk": 4.2,
-  "blkr": 3.0,
-  "pf": 20.4,
-  "foulon": 20.7,
-  "paint": 35.7,
-  "fast": 15.2,
-  "second": 13.9,
-  "bench": 32.6,
-  "offto": 21.4,
-  "ppg": 91.1,
-  "oppg": 80.2,
-  "diff": 10.9
+  "blkr": 2.9,
+  "pf": 20.6,
+  "foulon": 21.2,
+  "paint": 36.5,
+  "fast": 15.6,
+  "second": 14.4,
+  "bench": 33.4,
+  "offto": 21.8,
+  "ppg": 92.4,
+  "oppg": 79.8,
+  "diff": 12.6
  },
  "oppPerGame": {
-  "pts": 80.2,
-  "fgm": 29.4,
-  "fga": 67.1,
-  "tpm": 7.9,
-  "tpa": 26.4,
-  "twopm": 21.5,
+  "pts": 79.8,
+  "fgm": 29.0,
+  "fga": 66.9,
+  "tpm": 7.7,
+  "tpa": 26.2,
+  "twopm": 21.3,
   "twopa": 40.7,
-  "ftm": 13.5,
-  "fta": 20.6,
-  "oreb": 12.3,
-  "dreb": 28.5,
-  "reb": 40.8,
-  "ast": 19.7,
-  "to": 18.5,
-  "stl": 7.6,
-  "blk": 3.0,
+  "ftm": 14.1,
+  "fta": 21.1,
+  "oreb": 12.5,
+  "dreb": 28.4,
+  "reb": 40.9,
+  "ast": 19.4,
+  "to": 18.6,
+  "stl": 7.4,
+  "blk": 2.9,
   "blkr": 4.2,
-  "pf": 21.3,
-  "foulon": 20.0,
-  "paint": 39.1,
-  "fast": 14.5,
-  "second": 10.1,
-  "bench": 27.7,
-  "offto": 15.0
+  "pf": 21.8,
+  "foulon": 20.2,
+  "paint": 39.0,
+  "fast": 14.4,
+  "second": 10.2,
+  "bench": 27.6,
+  "offto": 14.4
  },
  "adv": {
-  "poss": 1231.1,
-  "pace": 80.2,
-  "ortg": 111.0,
-  "drtg": 97.4,
-  "net": 13.6,
-  "efg": 51.9,
-  "ts": 56.0,
-  "tov": 15.1,
-  "orb": 32.8,
-  "drb": 69.3,
-  "ftr": 22.9,
-  "fta_rate": 29.9,
+  "poss": 1317.8,
+  "pace": 80.5,
+  "ortg": 112.2,
+  "drtg": 96.9,
+  "net": 15.3,
+  "efg": 52.2,
+  "ts": 56.3,
+  "tov": 14.8,
+  "orb": 32.9,
+  "drb": 69.2,
+  "ftr": 23.3,
+  "fta_rate": 30.6,
   "three_par": 48.1,
-  "fg": 43.6,
-  "two": 51.8,
-  "three": 34.7,
-  "ft": 76.5,
-  "ast_pct": 61.7,
-  "ast_to": 1.33,
-  "stl_pct": 13.1,
+  "fg": 43.9,
+  "two": 52.6,
+  "three": 34.5,
+  "ft": 76.3,
+  "ast_pct": 62.2,
+  "ast_to": 1.39,
+  "stl_pct": 13.4,
   "blk_pct": 10.3,
-  "pts_per_shot": 1.12
+  "pts_per_shot": 1.13
  },
  "oppAdv": {
-  "opp_efg": 49.8,
-  "opp_ts": 52.7,
+  "opp_efg": 49.1,
+  "opp_ts": 52.3,
   "opp_tov": 19.6,
-  "opp_ftr": 20.1,
-  "opp_three_par": 39.4,
-  "opp_fg": 43.8,
-  "opp_two": 52.8,
-  "opp_three": 30.1,
-  "opp_ft": 65.4
+  "opp_ftr": 21.1,
+  "opp_three_par": 39.2,
+  "opp_fg": 43.3,
+  "opp_two": 52.4,
+  "opp_three": 29.3,
+  "opp_ft": 66.9
  },
  "factors": {
-  "efg": 51.9,
-  "tov": 15.1,
-  "orb": 32.8,
-  "ftr": 22.9,
-  "opp_efg": 49.8,
+  "efg": 52.2,
+  "tov": 14.8,
+  "orb": 32.9,
+  "ftr": 23.3,
+  "opp_efg": 49.1,
   "opp_tov": 19.6,
-  "drb": 69.3,
-  "opp_ftr": 20.1
+  "drb": 69.2,
+  "opp_ftr": 21.1
  },
  "zones": {
   "paint": {
-   "m": 272,
-   "a": 508,
-   "pct": 53.5,
-   "share": 47.1
+   "m": 295,
+   "a": 541,
+   "pct": 54.5,
+   "share": 46.8
   },
   "mid": {
-   "m": 18,
-   "a": 52,
-   "pct": 34.6,
-   "share": 4.8
+   "m": 21,
+   "a": 60,
+   "pct": 35.0,
+   "share": 5.2
   },
   "corner3": {
-   "m": 63,
-   "a": 143,
-   "pct": 44.1,
+   "m": 67,
+   "a": 154,
+   "pct": 43.5,
    "share": 13.3
   },
   "above3": {
-   "m": 117,
-   "a": 376,
+   "m": 125,
+   "a": 402,
    "pct": 31.1,
-   "share": 34.8
+   "share": 34.7
   }
  },
  "oppZones": {
   "paint": {
-   "m": 296,
-   "a": 549,
-   "pct": 53.9,
+   "m": 315,
+   "a": 588,
+   "pct": 53.6,
    "share": null
   },
   "mid": {
    "m": 26,
-   "a": 61,
-   "pct": 42.6,
+   "a": 63,
+   "pct": 41.3,
    "share": null
   },
   "corner3": {
-   "m": 29,
-   "a": 79,
-   "pct": 36.7,
+   "m": 31,
+   "a": 85,
+   "pct": 36.5,
    "share": null
   },
   "above3": {
-   "m": 90,
-   "a": 317,
-   "pct": 28.4,
+   "m": 92,
+   "a": 335,
+   "pct": 27.5,
    "share": null
   }
  },
@@ -223,16 +223,16 @@
    "20+"
   ],
   "pts": [
-   268,
-   285,
-   334,
-   267,
-   206
+   288,
+   306,
+   367,
+   286,
+   224
   ],
   "unassigned": 7,
-  "possessions": 1268,
-  "ptsPerPoss": 1.08,
-  "avgSec": 12.9
+  "possessions": 1354,
+  "ptsPerPoss": 1.09,
+  "avgSec": 13.0
  },
  "clutch": {
   "pts": 84,
@@ -252,34 +252,34 @@
   {
    "period": 1,
    "label": "Q1",
-   "ppg": 23.3,
-   "oppg": 18.8,
-   "diff": 4.5,
-   "n": 15
+   "ppg": 23.9,
+   "oppg": 18.9,
+   "diff": 4.9,
+   "n": 16
   },
   {
    "period": 2,
    "label": "Q2",
-   "ppg": 21.6,
-   "oppg": 20.1,
-   "diff": 1.5,
-   "n": 15
+   "ppg": 21.8,
+   "oppg": 19.5,
+   "diff": 2.2,
+   "n": 16
   },
   {
    "period": 3,
    "label": "Q3",
-   "ppg": 21.5,
-   "oppg": 19.0,
-   "diff": 2.5,
-   "n": 15
+   "ppg": 22.2,
+   "oppg": 19.1,
+   "diff": 3.1,
+   "n": 16
   },
   {
    "period": 4,
    "label": "Q4",
-   "ppg": 22.5,
-   "oppg": 20.1,
-   "diff": 2.4,
-   "n": 15
+   "ppg": 22.4,
+   "oppg": 20.2,
+   "diff": 2.2,
+   "n": 16
   },
   {
    "period": 5,
@@ -295,7 +295,7 @@
   "biggestDeficit": 45,
   "biggestRun": 20,
   "biggestRunAllowed": 14,
-  "leadChangesPerGame": 5.1
+  "leadChangesPerGame": 4.8
  },
  "lineups": {
   "fives": [
@@ -329,19 +329,19 @@
      "Luboš Kovář",
      "Zed Jackson Key"
     ],
-    "min": 29.0,
-    "pf": 64,
-    "pa": 66,
-    "pm": -2,
-    "poss": 56.0,
-    "pF": 55.2,
-    "pA": 56.8,
-    "ortg": 116.0,
-    "drtg": 116.1,
-    "net": -0.1,
-    "efg": 58.9,
-    "oefg": 48.3,
-    "games": 5
+    "min": 36.0,
+    "pf": 88,
+    "pa": 79,
+    "pm": 9,
+    "poss": 70.1,
+    "pF": 69.4,
+    "pA": 70.8,
+    "ortg": 126.9,
+    "drtg": 111.5,
+    "net": 15.4,
+    "efg": 60.0,
+    "oefg": 48.6,
+    "games": 6
    },
    {
     "players": [
@@ -477,6 +477,28 @@
    },
    {
     "players": [
+     "Adam Lukeš",
+     "Jakub Tůma",
+     "Jamonda Roshawn Bryant",
+     "Luboš Kovář",
+     "Zed Jackson Key"
+    ],
+    "min": 10.3,
+    "pf": 21,
+    "pa": 21,
+    "pm": 0,
+    "poss": 20.6,
+    "pF": 21.0,
+    "pA": 20.2,
+    "ortg": 100.0,
+    "drtg": 104.0,
+    "net": -4.0,
+    "efg": 43.8,
+    "oefg": 50.0,
+    "games": 7
+   },
+   {
+    "players": [
      "Jamonda Roshawn Bryant",
      "Kamil Švrdlík",
      "Luboš Kovář",
@@ -584,28 +606,6 @@
     "efg": 33.3,
     "oefg": 32.1,
     "games": 5
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Jakub Tůma",
-     "Jamonda Roshawn Bryant",
-     "Luboš Kovář",
-     "Zed Jackson Key"
-    ],
-    "min": 8.8,
-    "pf": 17,
-    "pa": 16,
-    "pm": 1,
-    "poss": 17.7,
-    "pF": 18.0,
-    "pA": 17.3,
-    "ortg": 94.4,
-    "drtg": 92.4,
-    "net": 2.1,
-    "efg": 42.5,
-    "oefg": 46.7,
-    "games": 6
    },
    {
     "players": [
@@ -847,6 +847,28 @@
     "net": 58.5,
     "efg": 75.0,
     "oefg": 45.5,
+    "games": 4
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Isaac Davidson",
+     "Jakub Tůma",
+     "Ryan Everett Moffatt",
+     "Zed Jackson Key"
+    ],
+    "min": 6.6,
+    "pf": 25,
+    "pa": 7,
+    "pm": 18,
+    "poss": 14.8,
+    "pF": 13.8,
+    "pA": 15.8,
+    "ortg": 181.7,
+    "drtg": 44.4,
+    "net": 137.3,
+    "efg": 70.0,
+    "oefg": 25.0,
     "games": 4
    },
    {
@@ -1138,28 +1160,6 @@
    {
     "players": [
      "Adam Lukeš",
-     "Isaac Davidson",
-     "Jakub Tůma",
-     "Ryan Everett Moffatt",
-     "Zed Jackson Key"
-    ],
-    "min": 5.1,
-    "pf": 19,
-    "pa": 5,
-    "pm": 14,
-    "poss": 11.8,
-    "pF": 10.8,
-    "pA": 12.8,
-    "ortg": 176.6,
-    "drtg": 39.2,
-    "net": 137.4,
-    "efg": 75.0,
-    "oefg": 16.7,
-    "games": 3
-   },
-   {
-    "players": [
-     "Adam Lukeš",
      "Jamonda Roshawn Bryant",
      "Luboš Kovář",
      "Robert Lee Bonham",
@@ -1442,6 +1442,72 @@
     "efg": 38.9,
     "oefg": 75.0,
     "games": 2
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Jakub Tůma",
+     "Luboš Kovář",
+     "Ryan Everett Moffatt",
+     "Zed Jackson Key"
+    ],
+    "min": 4.0,
+    "pf": 10,
+    "pa": 6,
+    "pm": 4,
+    "poss": 6.4,
+    "pF": 6.9,
+    "pA": 5.9,
+    "ortg": 145.3,
+    "drtg": 102.0,
+    "net": 43.3,
+    "efg": 44.4,
+    "oefg": 25.0,
+    "games": 1
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Jakub Tůma",
+     "Jamonda Roshawn Bryant",
+     "Ryan Everett Moffatt",
+     "Zed Jackson Key"
+    ],
+    "min": 3.8,
+    "pf": 9,
+    "pa": 9,
+    "pm": 0,
+    "poss": 8.6,
+    "pF": 8.0,
+    "pA": 9.2,
+    "ortg": 112.5,
+    "drtg": 97.8,
+    "net": 14.7,
+    "efg": 56.2,
+    "oefg": 25.0,
+    "games": 3
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Grant Lawrence Singleton",
+     "Jamonda Roshawn Bryant",
+     "Kamil Švrdlík",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 3.8,
+    "pf": 15,
+    "pa": 7,
+    "pm": 8,
+    "poss": 9.1,
+    "pF": 9.6,
+    "pA": 8.6,
+    "ortg": 155.6,
+    "drtg": 81.0,
+    "net": 74.6,
+    "efg": 83.3,
+    "oefg": 16.7,
+    "games": 1
    },
    {
     "players": [
@@ -1731,28 +1797,6 @@
    },
    {
     "players": [
-     "Dalibor Vlk",
-     "Jakub Tůma",
-     "Jamonda Roshawn Bryant",
-     "Ryan Everett Moffatt",
-     "Zed Jackson Key"
-    ],
-    "min": 3.0,
-    "pf": 7,
-    "pa": 4,
-    "pm": 3,
-    "poss": 6.4,
-    "pF": 6.0,
-    "pA": 6.9,
-    "ortg": 116.7,
-    "drtg": 58.1,
-    "net": 58.5,
-    "efg": 70.0,
-    "oefg": 14.3,
-    "games": 2
-   },
-   {
-    "players": [
      "Jamonda Roshawn Bryant",
      "Kamil Švrdlík",
      "Luboš Kovář",
@@ -1794,6 +1838,50 @@
     "efg": 60.0,
     "oefg": 80.0,
     "games": 1
+   },
+   {
+    "players": [
+     "Grant Lawrence Singleton",
+     "Jamonda Roshawn Bryant",
+     "Luboš Kovář",
+     "Petr Šťovíček",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 2.9,
+    "pf": 3,
+    "pa": 10,
+    "pm": -7,
+    "poss": 6.1,
+    "pF": 6.0,
+    "pA": 6.2,
+    "ortg": 50.0,
+    "drtg": 161.3,
+    "net": -111.3,
+    "efg": 25.0,
+    "oefg": 87.5,
+    "games": 1
+   },
+   {
+    "players": [
+     "Jakub Tůma",
+     "Luboš Kovář",
+     "Ondřej Provazník",
+     "Ryan Everett Moffatt",
+     "Zed Jackson Key"
+    ],
+    "min": 2.8,
+    "pf": 6,
+    "pa": 9,
+    "pm": -3,
+    "poss": 6.9,
+    "pF": 7.9,
+    "pA": 6.0,
+    "ortg": 76.1,
+    "drtg": 150.0,
+    "net": -73.9,
+    "efg": 50.0,
+    "oefg": 75.0,
+    "games": 2
    },
    {
     "players": [
@@ -1906,6 +1994,25 @@
    },
    {
     "players": [
+     "Jamonda Roshawn Bryant",
+     "Luboš Kovář",
+     "Zed Jackson Key"
+    ],
+    "min": 136.3,
+    "pf": 329,
+    "pa": 261,
+    "pm": 68,
+    "poss": 261.7,
+    "pF": 260.0,
+    "pA": 263.4,
+    "ortg": 126.5,
+    "drtg": 99.1,
+    "net": 27.4,
+    "efg": 58.5,
+    "oefg": 51.3
+   },
+   {
+    "players": [
      "Robert Lee Bonham",
      "Ryan Everett Moffatt",
      "Zed Jackson Key"
@@ -1925,60 +2032,41 @@
    },
    {
     "players": [
-     "Jamonda Roshawn Bryant",
      "Luboš Kovář",
+     "Ryan Everett Moffatt",
      "Zed Jackson Key"
     ],
-    "min": 127.6,
-    "pf": 299,
-    "pa": 243,
-    "pm": 56,
-    "poss": 243.6,
-    "pF": 241.8,
-    "pA": 245.5,
+    "min": 127.7,
+    "pf": 317,
+    "pa": 232,
+    "pm": 85,
+    "poss": 250.4,
+    "pF": 253.8,
+    "pA": 246.9,
+    "ortg": 124.9,
+    "drtg": 94.0,
+    "net": 30.9,
+    "efg": 59.4,
+    "oefg": 50.2
+   },
+   {
+    "players": [
+     "Jamonda Roshawn Bryant",
+     "Ryan Everett Moffatt",
+     "Zed Jackson Key"
+    ],
+    "min": 122.0,
+    "pf": 302,
+    "pa": 240,
+    "pm": 62,
+    "poss": 244.5,
+    "pF": 244.2,
+    "pA": 244.8,
     "ortg": 123.7,
-    "drtg": 99.0,
-    "net": 24.7,
-    "efg": 58.1,
-    "oefg": 51.2
-   },
-   {
-    "players": [
-     "Luboš Kovář",
-     "Ryan Everett Moffatt",
-     "Zed Jackson Key"
-    ],
-    "min": 123.0,
-    "pf": 304,
-    "pa": 224,
-    "pm": 80,
-    "poss": 242.5,
-    "pF": 245.0,
-    "pA": 240.0,
-    "ortg": 124.1,
-    "drtg": 93.3,
-    "net": 30.8,
-    "efg": 59.6,
-    "oefg": 51.0
-   },
-   {
-    "players": [
-     "Jamonda Roshawn Bryant",
-     "Ryan Everett Moffatt",
-     "Zed Jackson Key"
-    ],
-    "min": 121.3,
-    "pf": 300,
-    "pa": 235,
-    "pm": 65,
-    "poss": 242.4,
-    "pF": 242.2,
-    "pA": 242.5,
-    "ortg": 123.9,
-    "drtg": 96.9,
-    "net": 27.0,
-    "efg": 58.3,
-    "oefg": 51.6
+    "drtg": 98.0,
+    "net": 25.6,
+    "efg": 58.0,
+    "oefg": 51.8
    },
    {
     "players": [
@@ -1998,6 +2086,82 @@
     "net": 33.3,
     "efg": 61.1,
     "oefg": 47.4
+   },
+   {
+    "players": [
+     "Jakub Tůma",
+     "Luboš Kovář",
+     "Zed Jackson Key"
+    ],
+    "min": 112.5,
+    "pf": 267,
+    "pa": 246,
+    "pm": 21,
+    "poss": 216.6,
+    "pF": 216.8,
+    "pA": 216.4,
+    "ortg": 123.2,
+    "drtg": 113.7,
+    "net": 9.5,
+    "efg": 56.3,
+    "oefg": 53.5
+   },
+   {
+    "players": [
+     "Jakub Tůma",
+     "Jamonda Roshawn Bryant",
+     "Zed Jackson Key"
+    ],
+    "min": 106.5,
+    "pf": 253,
+    "pa": 228,
+    "pm": 25,
+    "poss": 204.6,
+    "pF": 203.8,
+    "pA": 205.3,
+    "ortg": 124.1,
+    "drtg": 111.0,
+    "net": 13.1,
+    "efg": 55.4,
+    "oefg": 53.7
+   },
+   {
+    "players": [
+     "Jakub Tůma",
+     "Jamonda Roshawn Bryant",
+     "Luboš Kovář"
+    ],
+    "min": 106.2,
+    "pf": 228,
+    "pa": 198,
+    "pm": 30,
+    "poss": 205.4,
+    "pF": 207.3,
+    "pA": 203.5,
+    "ortg": 110.0,
+    "drtg": 97.3,
+    "net": 12.7,
+    "efg": 51.3,
+    "oefg": 49.1
+   },
+   {
+    "players": [
+     "Jamonda Roshawn Bryant",
+     "Luboš Kovář",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 106.0,
+    "pf": 231,
+    "pa": 171,
+    "pm": 60,
+    "poss": 206.6,
+    "pF": 205.0,
+    "pA": 208.2,
+    "ortg": 112.7,
+    "drtg": 82.1,
+    "net": 30.5,
+    "efg": 53.2,
+    "oefg": 47.8
    },
    {
     "players": [
@@ -2021,82 +2185,6 @@
    {
     "players": [
      "Jamonda Roshawn Bryant",
-     "Luboš Kovář",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 102.7,
-    "pf": 228,
-    "pa": 161,
-    "pm": 67,
-    "poss": 199.5,
-    "pF": 198.0,
-    "pA": 201.0,
-    "ortg": 115.1,
-    "drtg": 80.1,
-    "net": 35.0,
-    "efg": 54.5,
-    "oefg": 47.1
-   },
-   {
-    "players": [
-     "Jakub Tůma",
-     "Luboš Kovář",
-     "Zed Jackson Key"
-    ],
-    "min": 98.2,
-    "pf": 221,
-    "pa": 216,
-    "pm": 5,
-    "poss": 189.5,
-    "pF": 188.7,
-    "pA": 190.3,
-    "ortg": 117.1,
-    "drtg": 113.5,
-    "net": 3.6,
-    "efg": 55.1,
-    "oefg": 54.7
-   },
-   {
-    "players": [
-     "Jakub Tůma",
-     "Jamonda Roshawn Bryant",
-     "Luboš Kovář"
-    ],
-    "min": 97.7,
-    "pf": 200,
-    "pa": 180,
-    "pm": 20,
-    "poss": 188.4,
-    "pF": 190.1,
-    "pA": 186.6,
-    "ortg": 105.2,
-    "drtg": 96.4,
-    "net": 8.8,
-    "efg": 50.3,
-    "oefg": 48.8
-   },
-   {
-    "players": [
-     "Jakub Tůma",
-     "Jamonda Roshawn Bryant",
-     "Zed Jackson Key"
-    ],
-    "min": 97.2,
-    "pf": 223,
-    "pa": 205,
-    "pm": 18,
-    "poss": 185.4,
-    "pF": 184.6,
-    "pA": 186.1,
-    "ortg": 120.8,
-    "drtg": 110.1,
-    "net": 10.6,
-    "efg": 55.2,
-    "oefg": 53.5
-   },
-   {
-    "players": [
-     "Jamonda Roshawn Bryant",
      "Robert Lee Bonham",
      "Ryan Everett Moffatt"
     ],
@@ -2112,6 +2200,25 @@
     "net": 33.0,
     "efg": 56.8,
     "oefg": 47.1
+   },
+   {
+    "players": [
+     "Jakub Tůma",
+     "Ryan Everett Moffatt",
+     "Zed Jackson Key"
+    ],
+    "min": 95.5,
+    "pf": 236,
+    "pa": 189,
+    "pm": 47,
+    "poss": 190.1,
+    "pF": 188.4,
+    "pA": 191.8,
+    "ortg": 125.2,
+    "drtg": 98.6,
+    "net": 26.7,
+    "efg": 54.4,
+    "oefg": 50.7
    },
    {
     "players": [
@@ -2154,6 +2261,25 @@
    {
     "players": [
      "Adam Lukeš",
+     "Ryan Everett Moffatt",
+     "Zed Jackson Key"
+    ],
+    "min": 91.1,
+    "pf": 227,
+    "pa": 186,
+    "pm": 41,
+    "poss": 187.9,
+    "pF": 187.3,
+    "pA": 188.4,
+    "ortg": 121.2,
+    "drtg": 98.7,
+    "net": 22.5,
+    "efg": 54.2,
+    "oefg": 51.0
+   },
+   {
+    "players": [
+     "Adam Lukeš",
      "Robert Lee Bonham",
      "Zed Jackson Key"
     ],
@@ -2173,40 +2299,21 @@
    {
     "players": [
      "Adam Lukeš",
-     "Ryan Everett Moffatt",
-     "Zed Jackson Key"
+     "Kamil Švrdlík",
+     "Ryan Everett Moffatt"
     ],
-    "min": 89.6,
-    "pf": 221,
-    "pa": 184,
-    "pm": 37,
-    "poss": 184.9,
-    "pF": 184.3,
-    "pA": 185.4,
-    "ortg": 119.9,
-    "drtg": 99.2,
-    "net": 20.7,
-    "efg": 54.0,
-    "oefg": 51.0
-   },
-   {
-    "players": [
-     "Jakub Tůma",
-     "Ryan Everett Moffatt",
-     "Zed Jackson Key"
-    ],
-    "min": 86.5,
-    "pf": 212,
-    "pa": 173,
-    "pm": 39,
-    "poss": 172.4,
-    "pF": 170.1,
-    "pA": 174.7,
-    "ortg": 124.6,
-    "drtg": 99.0,
-    "net": 25.6,
-    "efg": 55.7,
-    "oefg": 52.3
+    "min": 86.8,
+    "pf": 168,
+    "pa": 167,
+    "pm": 1,
+    "poss": 163.7,
+    "pF": 165.1,
+    "pA": 162.4,
+    "ortg": 101.8,
+    "drtg": 102.9,
+    "net": -1.1,
+    "efg": 45.6,
+    "oefg": 48.5
    },
    {
     "players": [
@@ -2250,25 +2357,6 @@
     "players": [
      "Adam Lukeš",
      "Kamil Švrdlík",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 83.1,
-    "pf": 157,
-    "pa": 162,
-    "pm": -5,
-    "poss": 156.6,
-    "pF": 156.6,
-    "pA": 156.5,
-    "ortg": 100.2,
-    "drtg": 103.5,
-    "net": -3.3,
-    "efg": 44.3,
-    "oefg": 49.2
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Kamil Švrdlík",
      "Robert Lee Bonham"
     ],
     "min": 82.9,
@@ -2290,18 +2378,56 @@
      "Jakub Tůma",
      "Ryan Everett Moffatt"
     ],
-    "min": 73.5,
-    "pf": 172,
-    "pa": 142,
-    "pm": 30,
-    "poss": 148.3,
-    "pF": 146.6,
-    "pA": 149.9,
-    "ortg": 117.3,
-    "drtg": 94.7,
-    "net": 22.6,
-    "efg": 51.1,
+    "min": 75.1,
+    "pf": 178,
+    "pa": 144,
+    "pm": 34,
+    "poss": 151.3,
+    "pF": 149.6,
+    "pA": 152.9,
+    "ortg": 119.0,
+    "drtg": 94.2,
+    "net": 24.8,
+    "efg": 51.5,
     "oefg": 47.8
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Jakub Tůma",
+     "Zed Jackson Key"
+    ],
+    "min": 74.1,
+    "pf": 179,
+    "pa": 159,
+    "pm": 20,
+    "poss": 151.0,
+    "pF": 147.0,
+    "pA": 154.9,
+    "ortg": 121.8,
+    "drtg": 102.6,
+    "net": 19.1,
+    "efg": 54.5,
+    "oefg": 50.0
+   },
+   {
+    "players": [
+     "Jakub Tůma",
+     "Luboš Kovář",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 71.9,
+    "pf": 143,
+    "pa": 130,
+    "pm": 13,
+    "poss": 139.5,
+    "pF": 139.6,
+    "pA": 139.3,
+    "ortg": 102.4,
+    "drtg": 93.3,
+    "net": 9.1,
+    "efg": 46.9,
+    "oefg": 50.5
    },
    {
     "players": [
@@ -2328,56 +2454,18 @@
      "Jamonda Roshawn Bryant",
      "Ryan Everett Moffatt"
     ],
-    "min": 69.3,
-    "pf": 156,
-    "pa": 115,
-    "pm": 41,
-    "poss": 130.3,
-    "pF": 135.9,
-    "pA": 124.8,
-    "ortg": 114.8,
-    "drtg": 92.2,
-    "net": 22.6,
-    "efg": 52.7,
-    "oefg": 48.5
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Jakub Tůma",
-     "Zed Jackson Key"
-    ],
-    "min": 69.3,
-    "pf": 166,
-    "pa": 151,
-    "pm": 15,
-    "poss": 142.4,
-    "pF": 138.1,
-    "pA": 146.6,
-    "ortg": 120.2,
-    "drtg": 103.0,
-    "net": 17.2,
-    "efg": 53.7,
-    "oefg": 51.3
-   },
-   {
-    "players": [
-     "Jakub Tůma",
-     "Luboš Kovář",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 67.3,
-    "pf": 130,
-    "pa": 122,
-    "pm": 8,
-    "poss": 131.6,
-    "pF": 130.8,
-    "pA": 132.4,
-    "ortg": 99.4,
-    "drtg": 92.1,
-    "net": 7.3,
-    "efg": 46.2,
-    "oefg": 52.0
+    "min": 70.1,
+    "pf": 158,
+    "pa": 120,
+    "pm": 38,
+    "poss": 132.5,
+    "pF": 137.9,
+    "pA": 127.1,
+    "ortg": 114.6,
+    "drtg": 94.4,
+    "net": 20.2,
+    "efg": 52.3,
+    "oefg": 49.0
    },
    {
     "players": [
@@ -2397,6 +2485,44 @@
     "net": 14.3,
     "efg": 55.9,
     "oefg": 52.4
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Jakub Tůma",
+     "Zed Jackson Key"
+    ],
+    "min": 64.7,
+    "pf": 171,
+    "pa": 135,
+    "pm": 36,
+    "poss": 124.1,
+    "pF": 123.4,
+    "pA": 124.8,
+    "ortg": 138.6,
+    "drtg": 108.2,
+    "net": 30.4,
+    "efg": 59.7,
+    "oefg": 47.5
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Luboš Kovář",
+     "Zed Jackson Key"
+    ],
+    "min": 64.0,
+    "pf": 162,
+    "pa": 126,
+    "pm": 36,
+    "poss": 133.2,
+    "pF": 136.0,
+    "pA": 130.3,
+    "ortg": 119.1,
+    "drtg": 96.7,
+    "net": 22.4,
+    "efg": 56.1,
+    "oefg": 47.2
    },
    {
     "players": [
@@ -2438,22 +2564,41 @@
    },
    {
     "players": [
-     "Adam Lukeš",
-     "Luboš Kovář",
-     "Zed Jackson Key"
+     "Jamonda Roshawn Bryant",
+     "Kamil Švrdlík",
+     "Ryan Everett Moffatt"
     ],
-    "min": 61.9,
-    "pf": 153,
-    "pa": 120,
-    "pm": 33,
-    "poss": 128.5,
-    "pF": 131.0,
-    "pA": 126.0,
-    "ortg": 116.8,
-    "drtg": 95.3,
-    "net": 21.5,
-    "efg": 55.0,
-    "oefg": 47.1
+    "min": 62.1,
+    "pf": 123,
+    "pa": 94,
+    "pm": 29,
+    "poss": 123.9,
+    "pF": 125.8,
+    "pA": 122.0,
+    "ortg": 97.7,
+    "drtg": 77.0,
+    "net": 20.7,
+    "efg": 44.1,
+    "oefg": 39.8
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Jakub Tůma",
+     "Luboš Kovář"
+    ],
+    "min": 61.0,
+    "pf": 140,
+    "pa": 122,
+    "pm": 18,
+    "poss": 119.4,
+    "pF": 119.8,
+    "pA": 119.0,
+    "ortg": 116.9,
+    "drtg": 102.5,
+    "net": 14.4,
+    "efg": 54.2,
+    "oefg": 44.8
    },
    {
     "players": [
@@ -2495,6 +2640,25 @@
    },
    {
     "players": [
+     "Kamil Švrdlík",
+     "Luboš Kovář",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 59.1,
+    "pf": 104,
+    "pa": 104,
+    "pm": 0,
+    "poss": 120.6,
+    "pF": 117.8,
+    "pA": 123.5,
+    "ortg": 88.3,
+    "drtg": 84.2,
+    "net": 4.1,
+    "efg": 46.3,
+    "oefg": 47.9
+   },
+   {
+    "players": [
      "Luboš Kovář",
      "Nicholas Shyhime Stampley",
      "Zed Jackson Key"
@@ -2511,6 +2675,25 @@
     "net": -16.9,
     "efg": 50.0,
     "oefg": 59.5
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Jakub Tůma",
+     "Jamonda Roshawn Bryant"
+    ],
+    "min": 58.8,
+    "pf": 128,
+    "pa": 109,
+    "pm": 19,
+    "poss": 116.6,
+    "pF": 115.3,
+    "pA": 117.9,
+    "ortg": 111.0,
+    "drtg": 92.4,
+    "net": 18.6,
+    "efg": 50.0,
+    "oefg": 44.0
    },
    {
     "players": [
@@ -2533,60 +2716,41 @@
    },
    {
     "players": [
-     "Kamil Švrdlík",
-     "Luboš Kovář",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 58.6,
-    "pf": 104,
-    "pa": 104,
-    "pm": 0,
-    "poss": 119.6,
-    "pF": 116.8,
-    "pA": 122.5,
-    "ortg": 89.0,
-    "drtg": 84.9,
-    "net": 4.1,
-    "efg": 46.8,
-    "oefg": 48.4
-   },
-   {
-    "players": [
-     "Jamonda Roshawn Bryant",
-     "Kamil Švrdlík",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 57.0,
-    "pf": 106,
-    "pa": 87,
-    "pm": 19,
-    "poss": 112.3,
-    "pF": 113.2,
-    "pA": 111.4,
-    "ortg": 93.6,
-    "drtg": 78.1,
-    "net": 15.5,
-    "efg": 41.5,
-    "oefg": 42.2
-   },
-   {
-    "players": [
      "Jamonda Roshawn Bryant",
      "Kamil Švrdlík",
      "Luboš Kovář"
     ],
-    "min": 55.6,
-    "pf": 108,
-    "pa": 91,
-    "pm": 17,
-    "poss": 114.2,
-    "pF": 113.0,
-    "pA": 115.4,
-    "ortg": 95.5,
-    "drtg": 78.9,
-    "net": 16.7,
-    "efg": 45.7,
-    "oefg": 48.7
+    "min": 57.3,
+    "pf": 110,
+    "pa": 97,
+    "pm": 13,
+    "poss": 119.6,
+    "pF": 118.0,
+    "pA": 121.1,
+    "ortg": 93.2,
+    "drtg": 80.1,
+    "net": 13.1,
+    "efg": 45.3,
+    "oefg": 48.2
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Jamonda Roshawn Bryant",
+     "Luboš Kovář"
+    ],
+    "min": 56.6,
+    "pf": 133,
+    "pa": 108,
+    "pm": 25,
+    "poss": 114.8,
+    "pF": 114.2,
+    "pA": 115.5,
+    "ortg": 116.5,
+    "drtg": 93.5,
+    "net": 22.9,
+    "efg": 55.7,
+    "oefg": 45.2
    },
    {
     "players": [
@@ -2594,18 +2758,18 @@
      "Jamonda Roshawn Bryant",
      "Ryan Everett Moffatt"
     ],
-    "min": 55.0,
-    "pf": 122,
+    "min": 55.9,
+    "pf": 124,
     "pa": 117,
-    "pm": 5,
-    "poss": 107.7,
-    "pF": 109.2,
-    "pA": 106.3,
-    "ortg": 111.8,
-    "drtg": 110.0,
-    "net": 1.7,
-    "efg": 45.5,
-    "oefg": 55.6
+    "pm": 7,
+    "poss": 109.2,
+    "pF": 111.2,
+    "pA": 107.3,
+    "ortg": 111.6,
+    "drtg": 109.0,
+    "net": 2.5,
+    "efg": 46.0,
+    "oefg": 54.9
    },
    {
     "players": [
@@ -2629,59 +2793,21 @@
    {
     "players": [
      "Isaac Davidson",
-     "Jakub Tůma",
-     "Jamonda Roshawn Bryant"
-    ],
-    "min": 51.7,
-    "pf": 104,
-    "pa": 96,
-    "pm": 8,
-    "poss": 102.5,
-    "pF": 101.1,
-    "pA": 103.9,
-    "ortg": 102.8,
-    "drtg": 92.4,
-    "net": 10.5,
-    "efg": 47.8,
-    "oefg": 43.2
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Jamonda Roshawn Bryant",
+     "Luboš Kovář",
      "Zed Jackson Key"
     ],
-    "min": 51.5,
-    "pf": 124,
-    "pa": 98,
-    "pm": 26,
-    "poss": 104.8,
-    "pF": 105.0,
-    "pA": 104.6,
-    "ortg": 118.1,
-    "drtg": 93.7,
-    "net": 24.5,
-    "efg": 50.0,
-    "oefg": 46.5
-   },
-   {
-    "players": [
-     "Isaac Davidson",
-     "Jamonda Roshawn Bryant",
-     "Luboš Kovář"
-    ],
-    "min": 49.5,
-    "pf": 109,
-    "pa": 95,
-    "pm": 14,
-    "poss": 100.7,
-    "pF": 100.0,
-    "pA": 101.5,
-    "ortg": 109.0,
-    "drtg": 93.6,
-    "net": 15.4,
-    "efg": 54.3,
-    "oefg": 44.6
+    "min": 53.8,
+    "pf": 129,
+    "pa": 114,
+    "pm": 15,
+    "poss": 106.8,
+    "pF": 106.9,
+    "pA": 106.8,
+    "ortg": 120.7,
+    "drtg": 106.7,
+    "net": 14.0,
+    "efg": 55.9,
+    "oefg": 48.1
    },
    {
     "players": [
@@ -2689,18 +2815,56 @@
      "Dalibor Vlk",
      "Kamil Švrdlík"
     ],
-    "min": 49.2,
-    "pf": 112,
-    "pa": 104,
-    "pm": 8,
-    "poss": 98.0,
-    "pF": 99.1,
-    "pA": 96.9,
-    "ortg": 113.0,
-    "drtg": 107.3,
-    "net": 5.6,
-    "efg": 50.0,
-    "oefg": 53.0
+    "min": 53.1,
+    "pf": 123,
+    "pa": 113,
+    "pm": 10,
+    "poss": 106.6,
+    "pF": 107.4,
+    "pA": 105.8,
+    "ortg": 114.5,
+    "drtg": 106.8,
+    "net": 7.6,
+    "efg": 51.0,
+    "oefg": 52.8
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Jamonda Roshawn Bryant",
+     "Zed Jackson Key"
+    ],
+    "min": 53.1,
+    "pf": 130,
+    "pa": 103,
+    "pm": 27,
+    "poss": 108.7,
+    "pF": 109.0,
+    "pA": 108.5,
+    "ortg": 119.3,
+    "drtg": 94.9,
+    "net": 24.4,
+    "efg": 50.5,
+    "oefg": 47.2
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Kamil Švrdlík",
+     "Luboš Kovář"
+    ],
+    "min": 49.1,
+    "pf": 87,
+    "pa": 92,
+    "pm": -5,
+    "poss": 99.5,
+    "pF": 100.4,
+    "pA": 98.7,
+    "ortg": 86.7,
+    "drtg": 93.2,
+    "net": -6.6,
+    "efg": 45.9,
+    "oefg": 46.9
    },
    {
     "players": [
@@ -2720,44 +2884,6 @@
     "net": 14.2,
     "efg": 42.3,
     "oefg": 39.3
-   },
-   {
-    "players": [
-     "Isaac Davidson",
-     "Jakub Tůma",
-     "Zed Jackson Key"
-    ],
-    "min": 48.9,
-    "pf": 123,
-    "pa": 110,
-    "pm": 13,
-    "poss": 94.3,
-    "pF": 93.0,
-    "pA": 95.6,
-    "ortg": 132.3,
-    "drtg": 115.1,
-    "net": 17.1,
-    "efg": 59.3,
-    "oefg": 51.1
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Kamil Švrdlík",
-     "Luboš Kovář"
-    ],
-    "min": 47.8,
-    "pf": 85,
-    "pa": 90,
-    "pm": -5,
-    "poss": 94.7,
-    "pF": 95.5,
-    "pA": 93.8,
-    "ortg": 89.0,
-    "drtg": 95.9,
-    "net": -7.0,
-    "efg": 47.0,
-    "oefg": 48.1
    },
    {
     "players": [
@@ -2799,22 +2925,41 @@
    },
    {
     "players": [
-     "Isaac Davidson",
+     "Adam Lukeš",
      "Jakub Tůma",
      "Luboš Kovář"
     ],
-    "min": 46.8,
-    "pf": 98,
-    "pa": 99,
-    "pm": -1,
-    "poss": 92.9,
-    "pF": 92.9,
-    "pA": 92.8,
-    "ortg": 105.5,
-    "drtg": 106.7,
-    "net": -1.2,
-    "efg": 53.8,
-    "oefg": 47.8
+    "min": 47.5,
+    "pf": 94,
+    "pa": 101,
+    "pm": -7,
+    "poss": 98.0,
+    "pF": 94.6,
+    "pA": 101.4,
+    "ortg": 99.4,
+    "drtg": 99.6,
+    "net": -0.2,
+    "efg": 46.9,
+    "oefg": 48.8
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Jamonda Roshawn Bryant",
+     "Zed Jackson Key"
+    ],
+    "min": 47.0,
+    "pf": 108,
+    "pa": 102,
+    "pm": 6,
+    "poss": 91.1,
+    "pF": 89.1,
+    "pA": 93.2,
+    "ortg": 121.2,
+    "drtg": 109.5,
+    "net": 11.7,
+    "efg": 53.0,
+    "oefg": 49.5
    },
    {
     "players": [
@@ -2822,37 +2967,18 @@
      "Jakub Tůma",
      "Kamil Švrdlík"
     ],
-    "min": 45.5,
-    "pf": 109,
+    "min": 46.2,
+    "pf": 111,
     "pa": 82,
-    "pm": 27,
-    "poss": 89.1,
-    "pF": 90.1,
-    "pA": 88.1,
-    "ortg": 121.0,
-    "drtg": 93.1,
-    "net": 27.9,
-    "efg": 51.8,
-    "oefg": 44.1
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Jakub Tůma",
-     "Luboš Kovář"
-    ],
-    "min": 44.7,
-    "pf": 85,
-    "pa": 95,
-    "pm": -10,
-    "poss": 92.4,
-    "pF": 88.7,
-    "pA": 96.1,
-    "ortg": 95.9,
-    "drtg": 98.8,
-    "net": -3.0,
-    "efg": 46.0,
-    "oefg": 49.4
+    "pm": 29,
+    "poss": 91.0,
+    "pF": 92.0,
+    "pA": 90.1,
+    "ortg": 120.7,
+    "drtg": 91.0,
+    "net": 29.7,
+    "efg": 51.2,
+    "oefg": 43.5
    },
    {
     "players": [
@@ -2860,18 +2986,18 @@
      "Dalibor Vlk",
      "Zed Jackson Key"
     ],
-    "min": 43.0,
+    "min": 44.2,
     "pf": 88,
     "pa": 98,
     "pm": -10,
-    "poss": 88.4,
-    "pF": 85.7,
-    "pA": 91.2,
-    "ortg": 102.7,
-    "drtg": 107.5,
-    "net": -4.8,
+    "poss": 90.4,
+    "pF": 87.6,
+    "pA": 93.2,
+    "ortg": 100.5,
+    "drtg": 105.2,
+    "net": -4.7,
     "efg": 46.7,
-    "oefg": 59.3
+    "oefg": 57.1
    },
    {
     "players": [
@@ -2894,22 +3020,41 @@
    },
    {
     "players": [
-     "Isaac Davidson",
-     "Luboš Kovář",
-     "Zed Jackson Key"
+     "Adam Lukeš",
+     "Dalibor Vlk",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 42.2,
+    "pf": 72,
+    "pa": 96,
+    "pm": -24,
+    "poss": 81.5,
+    "pF": 81.4,
+    "pA": 81.7,
+    "ortg": 88.5,
+    "drtg": 117.5,
+    "net": -29.0,
+    "efg": 38.8,
+    "oefg": 59.7
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Jamonda Roshawn Bryant",
+     "Luboš Kovář"
     ],
     "min": 41.5,
-    "pf": 90,
-    "pa": 91,
-    "pm": -1,
-    "poss": 84.2,
-    "pF": 83.8,
-    "pA": 84.6,
-    "ortg": 107.4,
-    "drtg": 107.6,
-    "net": -0.2,
-    "efg": 53.7,
-    "oefg": 50.0
+    "pf": 97,
+    "pa": 71,
+    "pm": 26,
+    "poss": 85.8,
+    "pF": 86.5,
+    "pA": 85.1,
+    "ortg": 112.2,
+    "drtg": 83.4,
+    "net": 28.8,
+    "efg": 51.2,
+    "oefg": 45.8
    },
    {
     "players": [
@@ -2952,59 +3097,40 @@
    {
     "players": [
      "Adam Lukeš",
-     "Dalibor Vlk",
-     "Ryan Everett Moffatt"
+     "Jakub Tůma",
+     "Jamonda Roshawn Bryant"
     ],
-    "min": 40.8,
-    "pf": 69,
-    "pa": 91,
-    "pm": -22,
-    "poss": 78.4,
-    "pF": 77.9,
-    "pA": 78.8,
-    "ortg": 88.6,
-    "drtg": 115.5,
-    "net": -26.9,
-    "efg": 38.4,
-    "oefg": 60.2
-   },
-   {
-    "players": [
-     "Isaac Davidson",
-     "Jamonda Roshawn Bryant",
-     "Zed Jackson Key"
-    ],
-    "min": 39.9,
-    "pf": 84,
-    "pa": 89,
-    "pm": -5,
-    "poss": 77.0,
-    "pF": 74.9,
-    "pA": 79.2,
-    "ortg": 112.1,
-    "drtg": 112.4,
-    "net": -0.3,
-    "efg": 50.7,
-    "oefg": 49.4
+    "min": 41.3,
+    "pf": 114,
+    "pa": 74,
+    "pm": 40,
+    "poss": 82.5,
+    "pF": 83.0,
+    "pA": 82.0,
+    "ortg": 137.3,
+    "drtg": 90.2,
+    "net": 47.0,
+    "efg": 60.8,
+    "oefg": 43.3
    },
    {
     "players": [
      "Adam Lukeš",
-     "Jakub Tůma",
-     "Jamonda Roshawn Bryant"
+     "Jamonda Roshawn Bryant",
+     "Kamil Švrdlík"
     ],
-    "min": 39.8,
-    "pf": 110,
-    "pa": 69,
-    "pm": 41,
-    "poss": 79.6,
+    "min": 40.1,
+    "pf": 83,
+    "pa": 70,
+    "pm": 13,
+    "poss": 80.6,
     "pF": 80.0,
-    "pA": 79.1,
-    "ortg": 137.4,
-    "drtg": 87.2,
-    "net": 50.2,
-    "efg": 61.4,
-    "oefg": 42.3
+    "pA": 81.1,
+    "ortg": 103.7,
+    "drtg": 86.3,
+    "net": 17.4,
+    "efg": 47.9,
+    "oefg": 44.3
    },
    {
     "players": [
@@ -3028,21 +3154,40 @@
    {
     "players": [
      "Adam Lukeš",
-     "Jamonda Roshawn Bryant",
+     "Isaac Davidson",
+     "Kamil Švrdlík"
+    ],
+    "min": 39.6,
+    "pf": 89,
+    "pa": 68,
+    "pm": 21,
+    "poss": 72.0,
+    "pF": 72.8,
+    "pA": 71.2,
+    "ortg": 122.2,
+    "drtg": 95.5,
+    "net": 26.7,
+    "efg": 48.8,
+    "oefg": 39.5
+   },
+   {
+    "players": [
+     "Jakub Tůma",
+     "Kamil Švrdlík",
      "Luboš Kovář"
     ],
-    "min": 39.4,
-    "pf": 91,
-    "pa": 64,
-    "pm": 27,
-    "poss": 78.9,
-    "pF": 79.5,
-    "pA": 78.4,
-    "ortg": 114.5,
-    "drtg": 81.7,
-    "net": 32.8,
-    "efg": 51.4,
-    "oefg": 45.5
+    "min": 37.9,
+    "pf": 52,
+    "pa": 57,
+    "pm": -5,
+    "poss": 81.1,
+    "pF": 79.4,
+    "pA": 82.8,
+    "ortg": 65.5,
+    "drtg": 68.8,
+    "net": -3.3,
+    "efg": 29.2,
+    "oefg": 38.7
    },
    {
     "players": [
@@ -3066,44 +3211,6 @@
    {
     "players": [
      "Adam Lukeš",
-     "Isaac Davidson",
-     "Kamil Švrdlík"
-    ],
-    "min": 37.4,
-    "pf": 81,
-    "pa": 68,
-    "pm": 13,
-    "poss": 67.6,
-    "pF": 68.0,
-    "pA": 67.2,
-    "ortg": 119.2,
-    "drtg": 101.2,
-    "net": 18.0,
-    "efg": 48.1,
-    "oefg": 40.9
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Jamonda Roshawn Bryant",
-     "Kamil Švrdlík"
-    ],
-    "min": 36.2,
-    "pf": 73,
-    "pa": 64,
-    "pm": 9,
-    "poss": 70.7,
-    "pF": 70.2,
-    "pA": 71.2,
-    "ortg": 104.0,
-    "drtg": 89.8,
-    "net": 14.2,
-    "efg": 46.1,
-    "oefg": 45.5
-   },
-   {
-    "players": [
-     "Adam Lukeš",
      "Nicholas Shyhime Stampley",
      "Ryan Everett Moffatt"
     ],
@@ -3119,25 +3226,6 @@
     "net": 23.1,
     "efg": 51.9,
     "oefg": 44.9
-   },
-   {
-    "players": [
-     "Jakub Tůma",
-     "Kamil Švrdlík",
-     "Luboš Kovář"
-    ],
-    "min": 35.9,
-    "pf": 49,
-    "pa": 57,
-    "pm": -8,
-    "poss": 77.2,
-    "pF": 75.6,
-    "pA": 78.8,
-    "ortg": 64.8,
-    "drtg": 72.3,
-    "net": -7.5,
-    "efg": 30.6,
-    "oefg": 41.4
    },
    {
     "players": [
@@ -3198,6 +3286,25 @@
    },
    {
     "players": [
+     "Adam Lukeš",
+     "Isaac Davidson",
+     "Jakub Tůma"
+    ],
+    "min": 34.3,
+    "pf": 83,
+    "pa": 74,
+    "pm": 9,
+    "poss": 63.8,
+    "pF": 62.9,
+    "pA": 64.8,
+    "ortg": 131.9,
+    "drtg": 114.3,
+    "net": 17.6,
+    "efg": 54.6,
+    "oefg": 49.1
+   },
+   {
+    "players": [
      "Jamonda Roshawn Bryant",
      "Nicholas Shyhime Stampley",
      "Ryan Everett Moffatt"
@@ -3214,6 +3321,25 @@
     "net": 10.9,
     "efg": 41.2,
     "oefg": 45.1
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Isaac Davidson",
+     "Zed Jackson Key"
+    ],
+    "min": 33.7,
+    "pf": 86,
+    "pa": 62,
+    "pm": 24,
+    "poss": 70.8,
+    "pF": 68.8,
+    "pA": 72.8,
+    "ortg": 125.0,
+    "drtg": 85.2,
+    "net": 39.8,
+    "efg": 60.5,
+    "oefg": 44.0
    },
    {
     "players": [
@@ -3252,6 +3378,44 @@
     "net": 37.4,
     "efg": 49.1,
     "oefg": 38.2
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Kamil Švrdlík",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 32.8,
+    "pf": 68,
+    "pa": 69,
+    "pm": -1,
+    "poss": 65.2,
+    "pF": 66.5,
+    "pA": 64.0,
+    "ortg": 102.3,
+    "drtg": 107.8,
+    "net": -5.5,
+    "efg": 44.4,
+    "oefg": 46.3
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Isaac Davidson",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 31.8,
+    "pf": 85,
+    "pa": 45,
+    "pm": 40,
+    "poss": 61.5,
+    "pF": 61.6,
+    "pA": 61.3,
+    "ortg": 138.0,
+    "drtg": 73.4,
+    "net": 64.6,
+    "efg": 58.1,
+    "oefg": 29.5
    },
    {
     "players": [
@@ -3312,6 +3476,25 @@
    },
    {
     "players": [
+     "Isaac Davidson",
+     "Jakub Tůma",
+     "Kamil Švrdlík"
+    ],
+    "min": 30.8,
+    "pf": 55,
+    "pa": 53,
+    "pm": 2,
+    "poss": 58.7,
+    "pF": 59.5,
+    "pA": 57.9,
+    "ortg": 92.5,
+    "drtg": 91.5,
+    "net": 1.0,
+    "efg": 37.1,
+    "oefg": 41.5
+   },
+   {
+    "players": [
      "Adam Lukeš",
      "Nicholas Shyhime Stampley",
      "Robert Lee Bonham"
@@ -3331,41 +3514,22 @@
    },
    {
     "players": [
-     "Adam Lukeš",
-     "Isaac Davidson",
+     "Dalibor Vlk",
+     "Ryan Everett Moffatt",
      "Zed Jackson Key"
     ],
-    "min": 30.4,
-    "pf": 77,
-    "pa": 59,
-    "pm": 18,
-    "poss": 65.1,
-    "pF": 62.9,
-    "pA": 67.4,
-    "ortg": 122.4,
-    "drtg": 87.6,
-    "net": 34.8,
-    "efg": 58.8,
-    "oefg": 47.1
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Isaac Davidson",
-     "Jakub Tůma"
-    ],
     "min": 30.3,
-    "pf": 72,
-    "pa": 71,
-    "pm": 1,
-    "poss": 56.2,
-    "pF": 55.2,
-    "pA": 57.3,
-    "ortg": 130.5,
-    "drtg": 123.9,
-    "net": 6.7,
-    "efg": 53.4,
-    "oefg": 54.3
+    "pf": 64,
+    "pa": 69,
+    "pm": -5,
+    "poss": 62.4,
+    "pF": 63.3,
+    "pA": 61.5,
+    "ortg": 101.1,
+    "drtg": 112.2,
+    "net": -11.1,
+    "efg": 46.6,
+    "oefg": 56.0
    },
    {
     "players": [
@@ -3408,44 +3572,6 @@
    {
     "players": [
      "Isaac Davidson",
-     "Jakub Tůma",
-     "Kamil Švrdlík"
-    ],
-    "min": 28.8,
-    "pf": 52,
-    "pa": 53,
-    "pm": -1,
-    "poss": 54.8,
-    "pF": 55.7,
-    "pA": 53.9,
-    "ortg": 93.3,
-    "drtg": 98.3,
-    "net": -5.0,
-    "efg": 39.1,
-    "oefg": 45.3
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Isaac Davidson",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 28.7,
-    "pf": 73,
-    "pa": 43,
-    "pm": 30,
-    "poss": 56.0,
-    "pF": 55.6,
-    "pA": 56.3,
-    "ortg": 131.3,
-    "drtg": 76.3,
-    "net": 54.9,
-    "efg": 56.6,
-    "oefg": 29.3
-   },
-   {
-    "players": [
-     "Isaac Davidson",
      "Luboš Kovář",
      "Robert Lee Bonham"
     ],
@@ -3465,21 +3591,21 @@
    {
     "players": [
      "Dalibor Vlk",
-     "Ryan Everett Moffatt",
-     "Zed Jackson Key"
+     "Jamonda Roshawn Bryant",
+     "Ryan Everett Moffatt"
     ],
-    "min": 28.2,
-    "pf": 62,
-    "pa": 63,
-    "pm": -1,
-    "poss": 57.8,
-    "pF": 59.3,
-    "pA": 56.3,
-    "ortg": 104.6,
-    "drtg": 111.9,
-    "net": -7.4,
-    "efg": 50.0,
-    "oefg": 56.2
+    "min": 28.4,
+    "pf": 70,
+    "pa": 57,
+    "pm": 13,
+    "poss": 61.3,
+    "pF": 65.0,
+    "pA": 57.5,
+    "ortg": 107.6,
+    "drtg": 99.2,
+    "net": 8.5,
+    "efg": 53.8,
+    "oefg": 44.9
    },
    {
     "players": [
@@ -3502,41 +3628,41 @@
    },
    {
     "players": [
-     "Dalibor Vlk",
-     "Kamil Švrdlík",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 27.6,
-    "pf": 50,
-    "pa": 57,
-    "pm": -7,
-    "poss": 52.9,
-    "pF": 53.4,
-    "pA": 52.5,
-    "ortg": 93.6,
-    "drtg": 108.6,
-    "net": -15.0,
-    "efg": 39.6,
-    "oefg": 50.0
-   },
-   {
-    "players": [
      "Adam Lukeš",
      "Isaac Davidson",
      "Luboš Kovář"
     ],
-    "min": 26.0,
-    "pf": 57,
-    "pa": 51,
-    "pm": 6,
-    "poss": 54.0,
-    "pF": 54.6,
-    "pA": 53.4,
-    "ortg": 104.4,
-    "drtg": 95.4,
-    "net": 9.0,
-    "efg": 45.9,
-    "oefg": 48.6
+    "min": 27.3,
+    "pf": 62,
+    "pa": 52,
+    "pm": 10,
+    "poss": 56.7,
+    "pF": 57.5,
+    "pA": 55.9,
+    "ortg": 107.9,
+    "drtg": 93.1,
+    "net": 14.8,
+    "efg": 47.1,
+    "oefg": 46.1
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Jakub Tůma",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 26.4,
+    "pf": 73,
+    "pa": 35,
+    "pm": 38,
+    "poss": 50.6,
+    "pF": 52.2,
+    "pA": 49.0,
+    "ortg": 140.0,
+    "drtg": 71.4,
+    "net": 68.6,
+    "efg": 53.6,
+    "oefg": 29.7
    },
    {
     "players": [
@@ -3559,6 +3685,25 @@
    },
    {
     "players": [
+     "Adam Lukeš",
+     "Dalibor Vlk",
+     "Jakub Tůma"
+    ],
+    "min": 25.4,
+    "pf": 53,
+    "pa": 55,
+    "pm": -2,
+    "poss": 49.3,
+    "pF": 47.9,
+    "pA": 50.7,
+    "ortg": 110.6,
+    "drtg": 108.4,
+    "net": 2.2,
+    "efg": 44.7,
+    "oefg": 53.3
+   },
+   {
+    "players": [
      "Dalibor Vlk",
      "Jakub Tůma",
      "Kamil Švrdlík"
@@ -3578,6 +3723,25 @@
    },
    {
     "players": [
+     "Dalibor Vlk",
+     "Jamonda Roshawn Bryant",
+     "Zed Jackson Key"
+    ],
+    "min": 25.1,
+    "pf": 59,
+    "pa": 50,
+    "pm": 9,
+    "poss": 56.5,
+    "pF": 56.0,
+    "pA": 57.0,
+    "ortg": 105.4,
+    "drtg": 87.7,
+    "net": 17.8,
+    "efg": 56.4,
+    "oefg": 43.0
+   },
+   {
+    "players": [
      "Jamonda Roshawn Bryant",
      "Kamil Švrdlík",
      "Nicholas Shyhime Stampley"
@@ -3594,6 +3758,25 @@
     "net": 3.8,
     "efg": 40.2,
     "oefg": 54.1
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Jamonda Roshawn Bryant",
+     "Kamil Švrdlík"
+    ],
+    "min": 24.8,
+    "pf": 61,
+    "pa": 46,
+    "pm": 15,
+    "poss": 53.4,
+    "pF": 54.2,
+    "pA": 52.6,
+    "ortg": 112.5,
+    "drtg": 87.5,
+    "net": 25.0,
+    "efg": 52.4,
+    "oefg": 43.9
    },
    {
     "players": [
@@ -3635,44 +3818,6 @@
    },
    {
     "players": [
-     "Dalibor Vlk",
-     "Jamonda Roshawn Bryant",
-     "Zed Jackson Key"
-    ],
-    "min": 24.3,
-    "pf": 57,
-    "pa": 45,
-    "pm": 12,
-    "poss": 54.3,
-    "pF": 54.0,
-    "pA": 54.7,
-    "ortg": 105.6,
-    "drtg": 82.2,
-    "net": 23.4,
-    "efg": 58.0,
-    "oefg": 41.7
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Dalibor Vlk",
-     "Jakub Tůma"
-    ],
-    "min": 24.1,
-    "pf": 53,
-    "pa": 55,
-    "pm": -2,
-    "poss": 47.4,
-    "pF": 46.0,
-    "pA": 48.7,
-    "ortg": 115.1,
-    "drtg": 112.9,
-    "net": 2.2,
-    "efg": 44.7,
-    "oefg": 57.1
-   },
-   {
-    "players": [
      "Adam Lukeš",
      "Luboš Kovář",
      "Nicholas Shyhime Stampley"
@@ -3692,22 +3837,41 @@
    },
    {
     "players": [
+     "Adam Lukeš",
      "Dalibor Vlk",
-     "Jamonda Roshawn Bryant",
-     "Ryan Everett Moffatt"
+     "Jamonda Roshawn Bryant"
     ],
-    "min": 23.8,
+    "min": 24.1,
     "pf": 53,
-    "pa": 45,
-    "pm": 8,
-    "poss": 50.0,
-    "pF": 53.4,
-    "pA": 46.5,
-    "ortg": 99.3,
-    "drtg": 96.7,
-    "net": 2.5,
-    "efg": 51.2,
-    "oefg": 47.6
+    "pa": 40,
+    "pm": 13,
+    "poss": 52.7,
+    "pF": 52.0,
+    "pA": 53.5,
+    "ortg": 102.0,
+    "drtg": 74.8,
+    "net": 27.2,
+    "efg": 52.4,
+    "oefg": 40.5
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Ryan Everett Moffatt",
+     "Zed Jackson Key"
+    ],
+    "min": 23.4,
+    "pf": 71,
+    "pa": 31,
+    "pm": 40,
+    "poss": 46.3,
+    "pF": 46.2,
+    "pA": 46.4,
+    "ortg": 153.8,
+    "drtg": 66.9,
+    "net": 86.9,
+    "efg": 59.4,
+    "oefg": 24.3
    },
    {
     "players": [
@@ -3727,25 +3891,6 @@
     "net": -68.8,
     "efg": 33.8,
     "oefg": 67.4
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Dalibor Vlk",
-     "Jamonda Roshawn Bryant"
-    ],
-    "min": 21.6,
-    "pf": 45,
-    "pa": 36,
-    "pm": 9,
-    "poss": 47.3,
-    "pF": 47.1,
-    "pA": 47.5,
-    "ortg": 95.6,
-    "drtg": 75.8,
-    "net": 19.8,
-    "efg": 50.0,
-    "oefg": 39.4
    },
    {
     "players": [
@@ -3788,6 +3933,44 @@
    {
     "players": [
      "Adam Lukeš",
+     "Dalibor Vlk",
+     "Isaac Davidson"
+    ],
+    "min": 21.0,
+    "pf": 47,
+    "pa": 52,
+    "pm": -5,
+    "poss": 40.7,
+    "pF": 40.0,
+    "pA": 41.4,
+    "ortg": 117.6,
+    "drtg": 125.6,
+    "net": -8.0,
+    "efg": 52.6,
+    "oefg": 56.4
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Kamil Švrdlík",
+     "Luboš Kovář"
+    ],
+    "min": 20.6,
+    "pf": 39,
+    "pa": 25,
+    "pm": 14,
+    "poss": 41.2,
+    "pF": 41.5,
+    "pA": 41.0,
+    "ortg": 93.9,
+    "drtg": 61.0,
+    "net": 32.9,
+    "efg": 41.5,
+    "oefg": 29.7
+   },
+   {
+    "players": [
+     "Adam Lukeš",
      "Jakub Tůma",
      "Nicholas Shyhime Stampley"
     ],
@@ -3806,41 +3989,41 @@
    },
    {
     "players": [
-     "Isaac Davidson",
+     "Dalibor Vlk",
      "Jakub Tůma",
      "Ryan Everett Moffatt"
     ],
     "min": 20.1,
-    "pf": 54,
-    "pa": 27,
-    "pm": 27,
-    "poss": 39.0,
-    "pF": 39.8,
-    "pA": 38.2,
-    "ortg": 135.5,
-    "drtg": 70.8,
-    "net": 64.8,
-    "efg": 55.0,
-    "oefg": 30.8
+    "pf": 36,
+    "pa": 43,
+    "pm": -7,
+    "poss": 39.6,
+    "pF": 39.0,
+    "pA": 40.2,
+    "ortg": 92.4,
+    "drtg": 107.1,
+    "net": -14.7,
+    "efg": 38.2,
+    "oefg": 47.2
    },
    {
     "players": [
-     "Adam Lukeš",
-     "Dalibor Vlk",
-     "Isaac Davidson"
+     "Isaac Davidson",
+     "Kamil Švrdlík",
+     "Ryan Everett Moffatt"
     ],
-    "min": 19.8,
-    "pf": 47,
-    "pa": 52,
-    "pm": -5,
-    "poss": 38.7,
-    "pF": 38.1,
-    "pA": 39.4,
-    "ortg": 123.4,
-    "drtg": 132.0,
-    "net": -8.6,
-    "efg": 52.6,
-    "oefg": 61.1
+    "min": 19.6,
+    "pf": 42,
+    "pa": 25,
+    "pm": 17,
+    "poss": 35.6,
+    "pF": 37.0,
+    "pA": 34.2,
+    "ortg": 113.6,
+    "drtg": 73.2,
+    "net": 40.5,
+    "efg": 45.9,
+    "oefg": 28.0
    },
    {
     "players": [
@@ -3860,25 +4043,6 @@
     "net": -55.7,
     "efg": 27.0,
     "oefg": 67.6
-   },
-   {
-    "players": [
-     "Dalibor Vlk",
-     "Jamonda Roshawn Bryant",
-     "Kamil Švrdlík"
-    ],
-    "min": 18.6,
-    "pf": 38,
-    "pa": 35,
-    "pm": 3,
-    "poss": 38.8,
-    "pF": 39.7,
-    "pA": 38.0,
-    "ortg": 95.7,
-    "drtg": 92.2,
-    "net": 3.5,
-    "efg": 43.5,
-    "oefg": 48.4
    },
    {
     "players": [
@@ -3902,44 +4066,6 @@
    {
     "players": [
      "Isaac Davidson",
-     "Kamil Švrdlík",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 18.1,
-    "pf": 36,
-    "pa": 25,
-    "pm": 11,
-    "poss": 33.1,
-    "pF": 34.0,
-    "pA": 32.2,
-    "ortg": 106.0,
-    "drtg": 77.7,
-    "net": 28.3,
-    "efg": 42.4,
-    "oefg": 29.2
-   },
-   {
-    "players": [
-     "Dalibor Vlk",
-     "Jakub Tůma",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 18.0,
-    "pf": 34,
-    "pa": 37,
-    "pm": -3,
-    "poss": 35.0,
-    "pF": 35.0,
-    "pA": 35.0,
-    "ortg": 97.3,
-    "drtg": 105.8,
-    "net": -8.6,
-    "efg": 42.2,
-    "oefg": 47.1
-   },
-   {
-    "players": [
-     "Isaac Davidson",
      "Robert Lee Bonham",
      "Ryan Everett Moffatt"
     ],
@@ -3955,44 +4081,6 @@
     "net": 35.8,
     "efg": 50.0,
     "oefg": 30.4
-   },
-   {
-    "players": [
-     "Isaac Davidson",
-     "Kamil Švrdlík",
-     "Luboš Kovář"
-    ],
-    "min": 17.6,
-    "pf": 32,
-    "pa": 25,
-    "pm": 7,
-    "poss": 34.9,
-    "pF": 34.9,
-    "pA": 35.0,
-    "ortg": 91.7,
-    "drtg": 71.5,
-    "net": 20.2,
-    "efg": 43.2,
-    "oefg": 36.5
-   },
-   {
-    "players": [
-     "Isaac Davidson",
-     "Ryan Everett Moffatt",
-     "Zed Jackson Key"
-    ],
-    "min": 17.1,
-    "pf": 52,
-    "pa": 23,
-    "pm": 29,
-    "poss": 34.7,
-    "pF": 33.8,
-    "pA": 35.5,
-    "ortg": 153.7,
-    "drtg": 64.8,
-    "net": 88.8,
-    "efg": 64.1,
-    "oefg": 23.1
    },
    {
     "players": [
@@ -4095,18 +4183,37 @@
      "Jakub Tůma",
      "Jamonda Roshawn Bryant"
     ],
-    "min": 15.2,
-    "pf": 33,
-    "pa": 29,
-    "pm": 4,
-    "poss": 32.4,
-    "pF": 30.8,
-    "pA": 34.0,
-    "ortg": 107.0,
-    "drtg": 85.4,
-    "net": 21.6,
-    "efg": 50.0,
-    "oefg": 39.7
+    "min": 15.9,
+    "pf": 35,
+    "pa": 34,
+    "pm": 1,
+    "poss": 34.6,
+    "pF": 32.8,
+    "pA": 36.3,
+    "ortg": 106.6,
+    "drtg": 93.7,
+    "net": 12.9,
+    "efg": 48.3,
+    "oefg": 41.7
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Jakub Tůma",
+     "Zed Jackson Key"
+    ],
+    "min": 15.6,
+    "pf": 24,
+    "pa": 38,
+    "pm": -14,
+    "poss": 32.7,
+    "pF": 31.2,
+    "pA": 34.3,
+    "ortg": 76.9,
+    "drtg": 110.9,
+    "net": -33.9,
+    "efg": 41.1,
+    "oefg": 50.0
    },
    {
     "players": [
@@ -4186,41 +4293,22 @@
    },
    {
     "players": [
-     "Dalibor Vlk",
-     "Jakub Tůma",
-     "Zed Jackson Key"
-    ],
-    "min": 12.3,
-    "pf": 22,
-    "pa": 32,
-    "pm": -10,
-    "poss": 26.2,
-    "pF": 25.3,
-    "pA": 27.1,
-    "ortg": 86.9,
-    "drtg": 118.2,
-    "net": -31.3,
-    "efg": 47.7,
-    "oefg": 56.8
-   },
-   {
-    "players": [
      "Isaac Davidson",
      "Jamonda Roshawn Bryant",
      "Ryan Everett Moffatt"
     ],
-    "min": 11.2,
-    "pf": 21,
-    "pa": 16,
-    "pm": 5,
-    "poss": 21.6,
-    "pF": 21.8,
-    "pA": 21.5,
-    "ortg": 96.5,
-    "drtg": 74.3,
-    "net": 22.2,
-    "efg": 37.0,
-    "oefg": 31.2
+    "min": 12.8,
+    "pf": 27,
+    "pa": 18,
+    "pm": 9,
+    "poss": 25.0,
+    "pF": 25.5,
+    "pA": 24.5,
+    "ortg": 105.8,
+    "drtg": 73.4,
+    "net": 32.4,
+    "efg": 40.0,
+    "oefg": 33.3
    },
    {
     "players": [
@@ -4281,6 +4369,25 @@
    },
    {
     "players": [
+     "Isaac Davidson",
+     "Luboš Kovář",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 9.4,
+    "pf": 18,
+    "pa": 23,
+    "pm": -5,
+    "poss": 17.9,
+    "pF": 18.6,
+    "pA": 17.1,
+    "ortg": 96.6,
+    "drtg": 134.7,
+    "net": -38.1,
+    "efg": 39.5,
+    "oefg": 56.2
+   },
+   {
+    "players": [
      "Adam Lukeš",
      "Petr Šťovíček",
      "Ryan Everett Moffatt"
@@ -4297,6 +4404,25 @@
     "net": 21.1,
     "efg": 50.0,
     "oefg": 44.1
+   },
+   {
+    "players": [
+     "Grant Lawrence Singleton",
+     "Jamonda Roshawn Bryant",
+     "Kamil Švrdlík"
+    ],
+    "min": 8.8,
+    "pf": 27,
+    "pa": 17,
+    "pm": 10,
+    "poss": 21.5,
+    "pF": 21.5,
+    "pA": 21.4,
+    "ortg": 125.5,
+    "drtg": 79.4,
+    "net": 46.0,
+    "efg": 71.4,
+    "oefg": 28.6
    },
    {
     "players": [
@@ -4319,6 +4445,44 @@
    },
    {
     "players": [
+     "Dalibor Vlk",
+     "Isaac Davidson",
+     "Jakub Tůma"
+    ],
+    "min": 8.3,
+    "pf": 11,
+    "pa": 24,
+    "pm": -13,
+    "poss": 14.7,
+    "pF": 14.1,
+    "pA": 15.3,
+    "ortg": 78.1,
+    "drtg": 156.7,
+    "net": -78.5,
+    "efg": 20.0,
+    "oefg": 68.8
+   },
+   {
+    "players": [
+     "Luboš Kovář",
+     "Petr Šťovíček",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 8.2,
+    "pf": 13,
+    "pa": 15,
+    "pm": -2,
+    "poss": 16.9,
+    "pF": 15.8,
+    "pA": 18.1,
+    "ortg": 82.5,
+    "drtg": 83.0,
+    "net": -0.5,
+    "efg": 30.0,
+    "oefg": 50.0
+   },
+   {
+    "players": [
      "Adam Lukeš",
      "Hugo Lejsek",
      "Petr Šťovíček"
@@ -4335,6 +4499,63 @@
     "net": -21.6,
     "efg": 75.0,
     "oefg": 64.3
+   },
+   {
+    "players": [
+     "Grant Lawrence Singleton",
+     "Kamil Švrdlík",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 8.0,
+    "pf": 26,
+    "pa": 12,
+    "pm": 14,
+    "poss": 17.3,
+    "pF": 19.1,
+    "pA": 15.5,
+    "ortg": 136.3,
+    "drtg": 77.3,
+    "net": 58.9,
+    "efg": 70.0,
+    "oefg": 20.8
+   },
+   {
+    "players": [
+     "Grant Lawrence Singleton",
+     "Jamonda Roshawn Bryant",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 8.0,
+    "pf": 20,
+    "pa": 17,
+    "pm": 3,
+    "poss": 17.7,
+    "pF": 18.6,
+    "pA": 16.8,
+    "ortg": 107.3,
+    "drtg": 101.0,
+    "net": 6.3,
+    "efg": 53.6,
+    "oefg": 37.5
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Grant Lawrence Singleton",
+     "Kamil Švrdlík"
+    ],
+    "min": 7.7,
+    "pf": 26,
+    "pa": 16,
+    "pm": 10,
+    "poss": 17.7,
+    "pF": 18.0,
+    "pA": 17.5,
+    "ortg": 144.8,
+    "drtg": 91.3,
+    "net": 53.4,
+    "efg": 73.1,
+    "oefg": 34.6
    },
    {
     "players": [
@@ -4435,20 +4656,20 @@
     "players": [
      "Dalibor Vlk",
      "Isaac Davidson",
-     "Jakub Tůma"
+     "Zed Jackson Key"
     ],
-    "min": 7.1,
-    "pf": 11,
-    "pa": 24,
-    "pm": -13,
-    "poss": 12.8,
-    "pF": 12.2,
-    "pA": 13.3,
-    "ortg": 90.2,
-    "drtg": 180.2,
-    "net": -90.0,
-    "efg": 20.0,
-    "oefg": 84.6
+    "min": 6.9,
+    "pf": 9,
+    "pa": 19,
+    "pm": -10,
+    "poss": 14.9,
+    "pF": 13.8,
+    "pA": 16.0,
+    "ortg": 65.4,
+    "drtg": 118.8,
+    "net": -53.3,
+    "efg": 38.9,
+    "oefg": 59.4
    },
    {
     "players": [
@@ -4472,6 +4693,25 @@
    {
     "players": [
      "Adam Lukeš",
+     "Grant Lawrence Singleton",
+     "Kamil Švrdlík"
+    ],
+    "min": 6.8,
+    "pf": 19,
+    "pa": 11,
+    "pm": 8,
+    "poss": 15.5,
+    "pF": 16.3,
+    "pA": 14.8,
+    "ortg": 116.4,
+    "drtg": 74.5,
+    "net": 41.9,
+    "efg": 65.4,
+    "oefg": 35.0
+   },
+   {
+    "players": [
+     "Adam Lukeš",
      "Ondřej Provazník",
      "Robert Lee Bonham"
     ],
@@ -4487,6 +4727,25 @@
     "net": 6.6,
     "efg": 59.1,
     "oefg": 44.1
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Grant Lawrence Singleton",
+     "Jamonda Roshawn Bryant"
+    ],
+    "min": 6.3,
+    "pf": 23,
+    "pa": 11,
+    "pm": 12,
+    "poss": 14.6,
+    "pF": 14.5,
+    "pA": 14.6,
+    "ortg": 158.4,
+    "drtg": 75.1,
+    "net": 83.3,
+    "efg": 80.0,
+    "oefg": 30.0
    },
    {
     "players": [
@@ -4547,22 +4806,41 @@
    },
    {
     "players": [
-     "Dalibor Vlk",
-     "Isaac Davidson",
+     "Jakub Tůma",
+     "Ondřej Provazník",
      "Zed Jackson Key"
     ],
+    "min": 5.8,
+    "pf": 11,
+    "pa": 15,
+    "pm": -4,
+    "poss": 14.1,
+    "pF": 14.2,
+    "pA": 14.1,
+    "ortg": 77.5,
+    "drtg": 106.5,
+    "net": -29.1,
+    "efg": 40.9,
+    "oefg": 61.1
+   },
+   {
+    "players": [
+     "Kamil Švrdlík",
+     "Luboš Kovář",
+     "Ondřej Provazník"
+    ],
     "min": 5.7,
-    "pf": 9,
-    "pa": 19,
-    "pm": -10,
-    "poss": 12.9,
-    "pF": 11.9,
-    "pA": 14.0,
-    "ortg": 75.8,
-    "drtg": 135.7,
-    "net": -60.0,
-    "efg": 38.9,
-    "oefg": 73.1
+    "pf": 11,
+    "pa": 10,
+    "pm": 1,
+    "poss": 11.3,
+    "pF": 10.8,
+    "pA": 11.9,
+    "ortg": 102.2,
+    "drtg": 84.2,
+    "net": 18.1,
+    "efg": 57.1,
+    "oefg": 30.8
    },
    {
     "players": [
@@ -4582,25 +4860,6 @@
     "net": 26.6,
     "efg": 30.0,
     "oefg": 37.5
-   },
-   {
-    "players": [
-     "Luboš Kovář",
-     "Petr Šťovíček",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 5.3,
-    "pf": 10,
-    "pa": 5,
-    "pm": 5,
-    "poss": 10.8,
-    "pF": 9.8,
-    "pA": 11.9,
-    "ortg": 102.5,
-    "drtg": 42.1,
-    "net": 60.4,
-    "efg": 33.3,
-    "oefg": 28.6
    },
    {
     "players": [
@@ -4639,6 +4898,82 @@
     "net": -59.5,
     "efg": 50.0,
     "oefg": 75.0
+   },
+   {
+    "players": [
+     "Jakub Tůma",
+     "Ondřej Provazník",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 5.2,
+    "pf": 9,
+    "pa": 12,
+    "pm": -3,
+    "poss": 12.7,
+    "pF": 13.2,
+    "pA": 12.2,
+    "ortg": 68.2,
+    "drtg": 98.4,
+    "net": -30.2,
+    "efg": 35.0,
+    "oefg": 56.2
+   },
+   {
+    "players": [
+     "Ondřej Provazník",
+     "Ryan Everett Moffatt",
+     "Zed Jackson Key"
+    ],
+    "min": 5.2,
+    "pf": 9,
+    "pa": 12,
+    "pm": -3,
+    "poss": 12.7,
+    "pF": 13.2,
+    "pA": 12.2,
+    "ortg": 68.2,
+    "drtg": 98.4,
+    "net": -30.2,
+    "efg": 35.0,
+    "oefg": 56.2
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Grant Lawrence Singleton",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 5.2,
+    "pf": 18,
+    "pa": 12,
+    "pm": 6,
+    "poss": 12.3,
+    "pF": 13.1,
+    "pA": 11.5,
+    "ortg": 137.6,
+    "drtg": 104.2,
+    "net": 33.4,
+    "efg": 72.2,
+    "oefg": 27.8
+   },
+   {
+    "players": [
+     "Jamonda Roshawn Bryant",
+     "Petr Šťovíček",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 5.0,
+    "pf": 11,
+    "pa": 12,
+    "pm": -1,
+    "poss": 10.4,
+    "pF": 10.6,
+    "pA": 10.2,
+    "ortg": 103.4,
+    "drtg": 117.6,
+    "net": -14.3,
+    "efg": 37.5,
+    "oefg": 64.3
    },
    {
     "players": [
@@ -4722,18 +5057,72 @@
      "Ryan Everett Moffatt",
      "Zed Jackson Key"
     ],
-    "min": 220.0,
-    "pf": 543,
-    "pa": 429,
-    "pm": 114,
-    "poss": 446.0,
-    "pF": 446.2,
-    "pA": 445.8,
-    "ortg": 121.7,
-    "drtg": 96.2,
-    "net": 25.5,
-    "efg": 57.3,
-    "oefg": 50.6
+    "min": 229.0,
+    "pf": 567,
+    "pa": 445,
+    "pm": 122,
+    "poss": 463.7,
+    "pF": 464.5,
+    "pA": 462.9,
+    "ortg": 122.1,
+    "drtg": 96.1,
+    "net": 25.9,
+    "efg": 56.7,
+    "oefg": 50.0
+   },
+   {
+    "players": [
+     "Luboš Kovář",
+     "Zed Jackson Key"
+    ],
+    "min": 226.1,
+    "pf": 549,
+    "pa": 450,
+    "pm": 99,
+    "poss": 444.4,
+    "pF": 448.6,
+    "pA": 440.2,
+    "ortg": 122.4,
+    "drtg": 102.2,
+    "net": 20.1,
+    "efg": 57.7,
+    "oefg": 51.2
+   },
+   {
+    "players": [
+     "Luboš Kovář",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 218.4,
+    "pf": 477,
+    "pa": 395,
+    "pm": 82,
+    "poss": 433.9,
+    "pF": 433.9,
+    "pA": 434.0,
+    "ortg": 109.9,
+    "drtg": 91.0,
+    "net": 18.9,
+    "efg": 52.9,
+    "oefg": 49.7
+   },
+   {
+    "players": [
+     "Jamonda Roshawn Bryant",
+     "Luboš Kovář"
+    ],
+    "min": 215.2,
+    "pf": 485,
+    "pa": 394,
+    "pm": 91,
+    "poss": 425.7,
+    "pF": 424.1,
+    "pA": 427.3,
+    "ortg": 114.4,
+    "drtg": 92.2,
+    "net": 22.2,
+    "efg": 53.3,
+    "oefg": 50.1
    },
    {
     "players": [
@@ -4755,57 +5144,57 @@
    },
    {
     "players": [
-     "Luboš Kovář",
+     "Jamonda Roshawn Bryant",
      "Zed Jackson Key"
     ],
-    "min": 211.6,
-    "pf": 501,
-    "pa": 420,
-    "pm": 81,
-    "poss": 416.3,
-    "pF": 419.6,
-    "pA": 413.1,
-    "ortg": 119.4,
-    "drtg": 101.7,
-    "net": 17.7,
-    "efg": 57.1,
-    "oefg": 51.5
+    "min": 205.3,
+    "pf": 500,
+    "pa": 411,
+    "pm": 89,
+    "poss": 410.7,
+    "pF": 408.0,
+    "pA": 413.4,
+    "ortg": 122.5,
+    "drtg": 99.4,
+    "net": 23.1,
+    "efg": 56.7,
+    "oefg": 51.2
    },
    {
     "players": [
-     "Luboš Kovář",
+     "Adam Lukeš",
      "Ryan Everett Moffatt"
     ],
-    "min": 209.7,
-    "pf": 461,
-    "pa": 375,
-    "pm": 86,
-    "poss": 417.0,
-    "pF": 416.1,
-    "pA": 417.9,
-    "ortg": 110.8,
-    "drtg": 89.7,
-    "net": 21.1,
-    "efg": 53.5,
-    "oefg": 49.7
+    "min": 204.8,
+    "pf": 448,
+    "pa": 406,
+    "pm": 42,
+    "poss": 405.2,
+    "pF": 404.9,
+    "pA": 405.5,
+    "ortg": 110.7,
+    "drtg": 100.1,
+    "net": 10.5,
+    "efg": 49.4,
+    "oefg": 50.0
    },
    {
     "players": [
      "Jamonda Roshawn Bryant",
-     "Luboš Kovář"
+     "Ryan Everett Moffatt"
     ],
-    "min": 201.9,
-    "pf": 450,
-    "pa": 360,
-    "pm": 90,
-    "poss": 396.2,
-    "pF": 394.9,
-    "pA": 397.5,
-    "ortg": 114.0,
-    "drtg": 90.6,
-    "net": 23.4,
-    "efg": 53.4,
-    "oefg": 49.7
+    "min": 201.2,
+    "pf": 458,
+    "pa": 364,
+    "pm": 94,
+    "poss": 402.6,
+    "pF": 405.2,
+    "pA": 400.0,
+    "ortg": 113.0,
+    "drtg": 91.0,
+    "net": 22.0,
+    "efg": 52.1,
+    "oefg": 48.1
    },
    {
     "players": [
@@ -4828,24 +5217,6 @@
    {
     "players": [
      "Adam Lukeš",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 199.6,
-    "pf": 431,
-    "pa": 399,
-    "pm": 32,
-    "poss": 395.0,
-    "pF": 393.4,
-    "pA": 396.6,
-    "ortg": 109.5,
-    "drtg": 100.6,
-    "net": 8.9,
-    "efg": 48.8,
-    "oefg": 50.3
-   },
-   {
-    "players": [
-     "Adam Lukeš",
      "Robert Lee Bonham"
     ],
     "min": 197.1,
@@ -4863,129 +5234,147 @@
    },
    {
     "players": [
-     "Jamonda Roshawn Bryant",
+     "Jakub Tůma",
      "Zed Jackson Key"
     ],
-    "min": 195.9,
-    "pf": 468,
-    "pa": 388,
-    "pm": 80,
-    "poss": 390.5,
-    "pF": 387.8,
-    "pA": 393.2,
-    "ortg": 120.7,
-    "drtg": 98.7,
-    "net": 22.0,
-    "efg": 56.6,
-    "oefg": 50.9
-   },
-   {
-    "players": [
-     "Jamonda Roshawn Bryant",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 190.9,
-    "pf": 430,
-    "pa": 340,
-    "pm": 90,
-    "poss": 379.3,
-    "pF": 380.8,
-    "pA": 377.9,
-    "ortg": 112.9,
-    "drtg": 90.0,
-    "net": 22.9,
-    "efg": 52.1,
-    "oefg": 48.3
+    "min": 176.0,
+    "pf": 419,
+    "pa": 378,
+    "pm": 41,
+    "poss": 346.5,
+    "pF": 343.3,
+    "pA": 349.7,
+    "ortg": 122.1,
+    "drtg": 108.1,
+    "net": 14.0,
+    "efg": 54.9,
+    "oefg": 52.2
    },
    {
     "players": [
      "Adam Lukeš",
      "Zed Jackson Key"
     ],
-    "min": 162.5,
-    "pf": 382,
-    "pa": 340,
-    "pm": 42,
-    "poss": 333.9,
-    "pF": 330.5,
-    "pA": 337.4,
-    "ortg": 115.6,
-    "drtg": 100.8,
-    "net": 14.8,
-    "efg": 52.7,
-    "oefg": 51.1
-   },
-   {
-    "players": [
-     "Jakub Tůma",
-     "Zed Jackson Key"
-    ],
-    "min": 156.0,
-    "pf": 362,
-    "pa": 340,
-    "pm": 22,
-    "poss": 307.7,
-    "pF": 303.9,
-    "pA": 311.4,
-    "ortg": 119.1,
-    "drtg": 109.2,
-    "net": 10.0,
-    "efg": 54.8,
-    "oefg": 53.6
+    "min": 167.4,
+    "pf": 397,
+    "pa": 348,
+    "pm": 49,
+    "poss": 343.5,
+    "pF": 340.4,
+    "pA": 346.7,
+    "ortg": 116.6,
+    "drtg": 100.4,
+    "net": 16.3,
+    "efg": 53.3,
+    "oefg": 50.5
    },
    {
     "players": [
      "Jakub Tůma",
      "Luboš Kovář"
     ],
-    "min": 149.6,
-    "pf": 295,
-    "pa": 300,
-    "pm": -5,
-    "poss": 297.2,
-    "pF": 294.8,
-    "pA": 299.5,
-    "ortg": 100.1,
-    "drtg": 100.2,
-    "net": -0.1,
-    "efg": 47.5,
-    "oefg": 50.6
+    "min": 165.9,
+    "pf": 344,
+    "pa": 330,
+    "pm": 14,
+    "poss": 328.1,
+    "pF": 326.7,
+    "pA": 329.6,
+    "ortg": 105.3,
+    "drtg": 100.1,
+    "net": 5.2,
+    "efg": 48.6,
+    "oefg": 49.5
    },
    {
     "players": [
      "Jakub Tůma",
      "Ryan Everett Moffatt"
     ],
-    "min": 144.9,
-    "pf": 318,
-    "pa": 261,
-    "pm": 57,
-    "poss": 286.9,
-    "pF": 288.0,
-    "pA": 285.9,
-    "ortg": 110.4,
-    "drtg": 91.3,
-    "net": 19.1,
-    "efg": 49.8,
-    "oefg": 47.5
+    "min": 153.9,
+    "pf": 342,
+    "pa": 277,
+    "pm": 65,
+    "poss": 304.6,
+    "pF": 306.3,
+    "pA": 303.0,
+    "ortg": 111.7,
+    "drtg": 91.4,
+    "net": 20.2,
+    "efg": 49.5,
+    "oefg": 46.8
    },
    {
     "players": [
      "Jakub Tůma",
      "Jamonda Roshawn Bryant"
     ],
-    "min": 144.4,
-    "pf": 315,
-    "pa": 263,
-    "pm": 52,
-    "poss": 281.5,
-    "pF": 284.0,
-    "pA": 279.0,
-    "ortg": 110.9,
-    "drtg": 94.3,
-    "net": 16.7,
-    "efg": 51.5,
-    "oefg": 47.2
+    "min": 153.7,
+    "pf": 345,
+    "pa": 286,
+    "pm": 59,
+    "poss": 300.7,
+    "pF": 303.2,
+    "pA": 298.2,
+    "ortg": 113.8,
+    "drtg": 95.9,
+    "net": 17.9,
+    "efg": 51.9,
+    "oefg": 47.8
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Kamil Švrdlík"
+    ],
+    "min": 147.1,
+    "pf": 313,
+    "pa": 278,
+    "pm": 35,
+    "poss": 288.0,
+    "pF": 290.8,
+    "pA": 285.1,
+    "ortg": 107.6,
+    "drtg": 97.5,
+    "net": 10.1,
+    "efg": 49.3,
+    "oefg": 46.6
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Luboš Kovář"
+    ],
+    "min": 143.9,
+    "pf": 316,
+    "pa": 281,
+    "pm": 35,
+    "poss": 292.9,
+    "pF": 295.7,
+    "pA": 290.1,
+    "ortg": 106.9,
+    "drtg": 96.9,
+    "net": 10.0,
+    "efg": 51.4,
+    "oefg": 47.9
+   },
+   {
+    "players": [
+     "Kamil Švrdlík",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 143.4,
+    "pf": 283,
+    "pa": 250,
+    "pm": 33,
+    "poss": 280.6,
+    "pF": 281.9,
+    "pA": 279.2,
+    "ortg": 100.4,
+    "drtg": 89.5,
+    "net": 10.9,
+    "efg": 46.2,
+    "oefg": 43.8
    },
    {
     "players": [
@@ -5008,56 +5397,20 @@
    {
     "players": [
      "Adam Lukeš",
-     "Luboš Kovář"
+     "Jakub Tůma"
     ],
-    "min": 140.4,
-    "pf": 305,
-    "pa": 273,
-    "pm": 32,
-    "poss": 283.3,
-    "pF": 285.8,
-    "pA": 280.9,
-    "ortg": 106.7,
-    "drtg": 97.2,
-    "net": 9.5,
-    "efg": 51.2,
-    "oefg": 48.3
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Kamil Švrdlík"
-    ],
-    "min": 139.6,
-    "pf": 292,
-    "pa": 267,
-    "pm": 25,
-    "poss": 270.5,
-    "pF": 272.6,
-    "pA": 268.3,
-    "ortg": 107.1,
-    "drtg": 99.5,
-    "net": 7.6,
-    "efg": 48.6,
-    "oefg": 47.3
-   },
-   {
-    "players": [
-     "Kamil Švrdlík",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 135.4,
-    "pf": 257,
-    "pa": 238,
-    "pm": 19,
-    "poss": 263.3,
-    "pF": 262.8,
-    "pA": 263.7,
-    "ortg": 97.8,
-    "drtg": 90.2,
-    "net": 7.5,
-    "efg": 44.6,
-    "oefg": 45.1
+    "min": 131.8,
+    "pf": 307,
+    "pa": 268,
+    "pm": 39,
+    "poss": 264.1,
+    "pF": 259.7,
+    "pA": 268.4,
+    "ortg": 118.2,
+    "drtg": 99.9,
+    "net": 18.4,
+    "efg": 52.1,
+    "oefg": 48.4
    },
    {
     "players": [
@@ -5079,57 +5432,75 @@
    },
    {
     "players": [
-     "Adam Lukeš",
-     "Jakub Tůma"
+     "Jamonda Roshawn Bryant",
+     "Kamil Švrdlík"
     ],
-    "min": 126.3,
-    "pf": 292,
-    "pa": 260,
-    "pm": 32,
-    "poss": 253.5,
-    "pF": 249.0,
-    "pA": 258.1,
-    "ortg": 117.3,
-    "drtg": 100.7,
-    "net": 16.5,
-    "efg": 51.8,
-    "oefg": 49.3
-   },
-   {
-    "players": [
-     "Kamil Švrdlík",
-     "Luboš Kovář"
-    ],
-    "min": 103.0,
-    "pf": 194,
-    "pa": 183,
-    "pm": 11,
-    "poss": 210.3,
-    "pF": 207.9,
-    "pA": 212.7,
-    "ortg": 93.3,
-    "drtg": 86.0,
-    "net": 7.3,
-    "efg": 47.0,
-    "oefg": 48.1
+    "min": 108.2,
+    "pf": 221,
+    "pa": 182,
+    "pm": 39,
+    "poss": 220.9,
+    "pF": 220.9,
+    "pA": 221.0,
+    "ortg": 100.1,
+    "drtg": 82.4,
+    "net": 17.7,
+    "efg": 46.5,
+    "oefg": 44.0
    },
    {
     "players": [
      "Adam Lukeš",
      "Dalibor Vlk"
     ],
-    "min": 102.8,
-    "pf": 212,
-    "pa": 228,
-    "pm": -16,
-    "poss": 208.0,
-    "pF": 204.8,
-    "pA": 211.3,
-    "ortg": 103.5,
-    "drtg": 107.9,
-    "net": -4.4,
-    "efg": 47.5,
-    "oefg": 56.5
+    "min": 107.9,
+    "pf": 223,
+    "pa": 237,
+    "pm": -14,
+    "poss": 218.6,
+    "pF": 215.0,
+    "pA": 222.2,
+    "ortg": 103.7,
+    "drtg": 106.7,
+    "net": -2.9,
+    "efg": 48.1,
+    "oefg": 55.3
+   },
+   {
+    "players": [
+     "Kamil Švrdlík",
+     "Luboš Kovář"
+    ],
+    "min": 107.7,
+    "pf": 203,
+    "pa": 189,
+    "pm": 14,
+    "poss": 222.0,
+    "pF": 219.5,
+    "pA": 224.5,
+    "ortg": 92.5,
+    "drtg": 84.2,
+    "net": 8.3,
+    "efg": 46.3,
+    "oefg": 46.2
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Jamonda Roshawn Bryant"
+    ],
+    "min": 105.9,
+    "pf": 244,
+    "pa": 195,
+    "pm": 49,
+    "poss": 215.3,
+    "pF": 215.5,
+    "pA": 215.2,
+    "ortg": 113.2,
+    "drtg": 90.6,
+    "net": 22.6,
+    "efg": 50.3,
+    "oefg": 46.4
    },
    {
     "players": [
@@ -5169,39 +5540,21 @@
    },
    {
     "players": [
-     "Adam Lukeš",
-     "Jamonda Roshawn Bryant"
+     "Isaac Davidson",
+     "Jakub Tůma"
     ],
-    "min": 100.4,
-    "pf": 228,
-    "pa": 184,
-    "pm": 44,
-    "poss": 201.5,
-    "pF": 201.6,
-    "pA": 201.4,
-    "ortg": 113.1,
-    "drtg": 91.4,
-    "net": 21.7,
-    "efg": 49.5,
-    "oefg": 46.5
-   },
-   {
-    "players": [
-     "Jamonda Roshawn Bryant",
-     "Kamil Švrdlík"
-    ],
-    "min": 99.3,
-    "pf": 194,
-    "pa": 165,
-    "pm": 29,
-    "poss": 199.5,
-    "pF": 199.4,
-    "pA": 199.6,
-    "ortg": 97.3,
-    "drtg": 82.7,
-    "net": 14.6,
-    "efg": 44.5,
-    "oefg": 45.4
+    "min": 100.7,
+    "pf": 237,
+    "pa": 198,
+    "pm": 39,
+    "poss": 194.3,
+    "pF": 194.8,
+    "pA": 193.9,
+    "ortg": 121.7,
+    "drtg": 102.1,
+    "net": 19.6,
+    "efg": 52.2,
+    "oefg": 45.5
    },
    {
     "players": [
@@ -5241,21 +5594,75 @@
    },
    {
     "players": [
+     "Isaac Davidson",
+     "Luboš Kovář"
+    ],
+    "min": 87.9,
+    "pf": 202,
+    "pa": 170,
+    "pm": 32,
+    "poss": 176.7,
+    "pF": 178.6,
+    "pA": 174.8,
+    "ortg": 113.1,
+    "drtg": 97.3,
+    "net": 15.9,
+    "efg": 51.9,
+    "oefg": 45.1
+   },
+   {
+    "players": [
      "Jakub Tůma",
      "Kamil Švrdlík"
     ],
-    "min": 85.7,
-    "pf": 167,
+    "min": 87.7,
+    "pf": 170,
     "pa": 143,
-    "pm": 24,
-    "poss": 172.6,
-    "pF": 174.6,
-    "pA": 170.5,
-    "ortg": 95.6,
-    "drtg": 83.9,
-    "net": 11.7,
-    "efg": 41.8,
-    "oefg": 42.6
+    "pm": 27,
+    "poss": 176.4,
+    "pF": 178.4,
+    "pA": 174.5,
+    "ortg": 95.3,
+    "drtg": 82.0,
+    "net": 13.3,
+    "efg": 41.0,
+    "oefg": 41.4
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Zed Jackson Key"
+    ],
+    "min": 86.8,
+    "pf": 216,
+    "pa": 177,
+    "pm": 39,
+    "poss": 172.9,
+    "pF": 170.7,
+    "pA": 175.0,
+    "ortg": 126.6,
+    "drtg": 101.1,
+    "net": 25.4,
+    "efg": 56.8,
+    "oefg": 46.6
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Isaac Davidson"
+    ],
+    "min": 84.5,
+    "pf": 205,
+    "pa": 159,
+    "pm": 46,
+    "poss": 165.5,
+    "pF": 165.0,
+    "pA": 166.0,
+    "ortg": 124.2,
+    "drtg": 95.8,
+    "net": 28.5,
+    "efg": 54.4,
+    "oefg": 43.9
    },
    {
     "players": [
@@ -5278,38 +5685,20 @@
    {
     "players": [
      "Isaac Davidson",
-     "Jakub Tůma"
+     "Jamonda Roshawn Bryant"
     ],
-    "min": 83.0,
-    "pf": 186,
-    "pa": 173,
-    "pm": 13,
-    "poss": 160.6,
-    "pF": 160.6,
-    "pA": 160.7,
-    "ortg": 115.8,
-    "drtg": 107.7,
-    "net": 8.1,
-    "efg": 51.3,
-    "oefg": 48.6
-   },
-   {
-    "players": [
-     "Adam Lukeš",
-     "Isaac Davidson"
-    ],
-    "min": 79.0,
-    "pf": 188,
-    "pa": 156,
-    "pm": 32,
-    "poss": 155.4,
-    "pF": 154.3,
-    "pA": 156.6,
-    "ortg": 121.9,
-    "drtg": 99.6,
-    "net": 22.2,
-    "efg": 53.4,
-    "oefg": 45.9
+    "min": 74.9,
+    "pf": 168,
+    "pa": 138,
+    "pm": 30,
+    "poss": 149.7,
+    "pF": 147.5,
+    "pA": 151.9,
+    "ortg": 113.9,
+    "drtg": 90.9,
+    "net": 23.1,
+    "efg": 51.2,
+    "oefg": 44.4
    },
    {
     "players": [
@@ -5331,39 +5720,39 @@
    },
    {
     "players": [
-     "Isaac Davidson",
-     "Luboš Kovář"
+     "Dalibor Vlk",
+     "Ryan Everett Moffatt"
     ],
-    "min": 72.0,
-    "pf": 156,
-    "pa": 145,
-    "pm": 11,
-    "poss": 145.8,
-    "pF": 147.0,
-    "pA": 144.6,
-    "ortg": 106.2,
-    "drtg": 100.3,
-    "net": 5.9,
-    "efg": 50.8,
-    "oefg": 47.6
+    "min": 68.4,
+    "pf": 138,
+    "pa": 151,
+    "pm": -13,
+    "poss": 138.9,
+    "pF": 140.4,
+    "pA": 137.5,
+    "ortg": 98.3,
+    "drtg": 109.8,
+    "net": -11.5,
+    "efg": 44.8,
+    "oefg": 51.7
    },
    {
     "players": [
-     "Isaac Davidson",
-     "Zed Jackson Key"
+     "Dalibor Vlk",
+     "Kamil Švrdlík"
     ],
-    "min": 71.0,
-    "pf": 168,
-    "pa": 152,
-    "pm": 16,
-    "poss": 143.1,
-    "pF": 140.3,
-    "pA": 145.8,
-    "ortg": 119.8,
-    "drtg": 104.2,
-    "net": 15.5,
-    "efg": 55.8,
-    "oefg": 48.9
+    "min": 68.1,
+    "pf": 158,
+    "pa": 144,
+    "pm": 14,
+    "poss": 137.9,
+    "pF": 139.0,
+    "pA": 136.7,
+    "ortg": 113.6,
+    "drtg": 105.3,
+    "net": 8.3,
+    "efg": 50.4,
+    "oefg": 50.9
    },
    {
     "players": [
@@ -5386,24 +5775,6 @@
    {
     "players": [
      "Isaac Davidson",
-     "Jamonda Roshawn Bryant"
-    ],
-    "min": 66.2,
-    "pf": 138,
-    "pa": 123,
-    "pm": 15,
-    "poss": 132.2,
-    "pF": 129.5,
-    "pA": 134.9,
-    "ortg": 106.5,
-    "drtg": 91.2,
-    "net": 15.4,
-    "efg": 49.1,
-    "oefg": 43.6
-   },
-   {
-    "players": [
-     "Isaac Davidson",
      "Robert Lee Bonham"
     ],
     "min": 66.0,
@@ -5422,56 +5793,38 @@
    {
     "players": [
      "Dalibor Vlk",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 61.1,
-    "pf": 118,
-    "pa": 133,
-    "pm": -15,
-    "poss": 122.0,
-    "pF": 123.3,
-    "pA": 120.8,
-    "ortg": 95.7,
-    "drtg": 110.1,
-    "net": -14.4,
-    "efg": 44.1,
-    "oefg": 53.8
-   },
-   {
-    "players": [
-     "Dalibor Vlk",
      "Zed Jackson Key"
     ],
-    "min": 61.0,
-    "pf": 132,
-    "pa": 135,
-    "pm": -3,
-    "poss": 128.9,
-    "pF": 127.2,
-    "pA": 130.6,
-    "ortg": 103.8,
-    "drtg": 103.4,
-    "net": 0.4,
-    "efg": 50.5,
-    "oefg": 55.7
+    "min": 64.3,
+    "pf": 134,
+    "pa": 141,
+    "pm": -7,
+    "poss": 135.4,
+    "pF": 133.1,
+    "pA": 137.8,
+    "ortg": 100.7,
+    "drtg": 102.4,
+    "net": -1.7,
+    "efg": 48.7,
+    "oefg": 54.1
    },
    {
     "players": [
-     "Dalibor Vlk",
+     "Isaac Davidson",
      "Kamil Švrdlík"
     ],
-    "min": 60.4,
-    "pf": 132,
-    "pa": 128,
-    "pm": 4,
-    "poss": 120.1,
-    "pF": 121.1,
-    "pA": 119.2,
-    "ortg": 109.0,
-    "drtg": 107.4,
-    "net": 1.6,
-    "efg": 47.8,
-    "oefg": 52.9
+    "min": 59.4,
+    "pf": 127,
+    "pa": 94,
+    "pm": 33,
+    "poss": 114.0,
+    "pF": 114.6,
+    "pA": 113.4,
+    "ortg": 110.9,
+    "drtg": 82.9,
+    "net": 28.0,
+    "efg": 47.0,
+    "oefg": 37.4
    },
    {
     "players": [
@@ -5511,57 +5864,57 @@
    },
    {
     "players": [
-     "Isaac Davidson",
-     "Kamil Švrdlík"
-    ],
-    "min": 55.0,
-    "pf": 114,
-    "pa": 94,
-    "pm": 20,
-    "poss": 105.2,
-    "pF": 104.9,
-    "pA": 105.4,
-    "ortg": 108.7,
-    "drtg": 89.2,
-    "net": 19.5,
-    "efg": 46.7,
-    "oefg": 40.5
-   },
-   {
-    "players": [
      "Dalibor Vlk",
      "Jamonda Roshawn Bryant"
     ],
-    "min": 48.0,
-    "pf": 103,
-    "pa": 89,
-    "pm": 14,
-    "poss": 104.4,
-    "pF": 105.6,
-    "pA": 103.2,
-    "ortg": 97.6,
-    "drtg": 86.2,
-    "net": 11.3,
-    "efg": 49.4,
-    "oefg": 44.2
+    "min": 55.1,
+    "pf": 128,
+    "pa": 105,
+    "pm": 23,
+    "poss": 121.1,
+    "pF": 122.1,
+    "pA": 120.2,
+    "ortg": 104.8,
+    "drtg": 87.4,
+    "net": 17.5,
+    "efg": 52.0,
+    "oefg": 43.3
    },
    {
     "players": [
      "Isaac Davidson",
      "Ryan Everett Moffatt"
     ],
-    "min": 39.3,
-    "pf": 96,
-    "pa": 60,
-    "pm": 36,
-    "poss": 76.3,
-    "pF": 76.7,
-    "pA": 75.8,
-    "ortg": 125.2,
-    "drtg": 79.1,
-    "net": 46.1,
-    "efg": 51.4,
-    "oefg": 31.2
+    "min": 49.4,
+    "pf": 127,
+    "pa": 72,
+    "pm": 55,
+    "poss": 95.7,
+    "pF": 97.6,
+    "pA": 93.7,
+    "ortg": 130.1,
+    "drtg": 76.8,
+    "net": 53.2,
+    "efg": 52.6,
+    "oefg": 31.7
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Jakub Tůma"
+    ],
+    "min": 41.4,
+    "pf": 79,
+    "pa": 90,
+    "pm": -11,
+    "poss": 81.9,
+    "pF": 79.8,
+    "pA": 84.1,
+    "ortg": 99.0,
+    "drtg": 107.0,
+    "net": -7.9,
+    "efg": 40.7,
+    "oefg": 51.4
    },
    {
     "players": [
@@ -5580,24 +5933,6 @@
     "net": -34.7,
     "efg": 37.3,
     "oefg": 60.7
-   },
-   {
-    "players": [
-     "Dalibor Vlk",
-     "Jakub Tůma"
-    ],
-    "min": 38.1,
-    "pf": 77,
-    "pa": 84,
-    "pm": -7,
-    "poss": 75.4,
-    "pF": 73.9,
-    "pA": 76.9,
-    "ortg": 104.2,
-    "drtg": 109.2,
-    "net": -5.0,
-    "efg": 42.8,
-    "oefg": 53.7
    },
    {
     "players": [
@@ -5622,18 +5957,18 @@
      "Dalibor Vlk",
      "Isaac Davidson"
     ],
-    "min": 23.8,
+    "min": 25.0,
     "pf": 53,
     "pa": 63,
     "pm": -10,
-    "poss": 47.1,
-    "pF": 44.8,
-    "pA": 49.4,
-    "ortg": 118.2,
-    "drtg": 127.5,
-    "net": -9.3,
+    "poss": 49.1,
+    "pF": 46.7,
+    "pA": 51.4,
+    "ortg": 113.4,
+    "drtg": 122.6,
+    "net": -9.1,
     "efg": 48.8,
-    "oefg": 62.5
+    "oefg": 58.5
    },
    {
     "players": [
@@ -5655,6 +5990,42 @@
    },
    {
     "players": [
+     "Petr Šťovíček",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 14.4,
+    "pf": 29,
+    "pa": 28,
+    "pm": 1,
+    "poss": 30.3,
+    "pF": 29.3,
+    "pA": 31.4,
+    "ortg": 99.0,
+    "drtg": 89.2,
+    "net": 9.9,
+    "efg": 45.5,
+    "oefg": 50.0
+   },
+   {
+    "players": [
+     "Grant Lawrence Singleton",
+     "Kamil Švrdlík"
+    ],
+    "min": 12.7,
+    "pf": 40,
+    "pa": 22,
+    "pm": 18,
+    "poss": 29.6,
+    "pF": 30.8,
+    "pA": 28.3,
+    "ortg": 129.7,
+    "drtg": 77.8,
+    "net": 51.9,
+    "efg": 70.5,
+    "oefg": 27.5
+   },
+   {
+    "players": [
      "Adam Lukeš",
      "Ondřej Provazník"
     ],
@@ -5673,21 +6044,129 @@
    },
    {
     "players": [
-     "Petr Šťovíček",
+     "Grant Lawrence Singleton",
+     "Jamonda Roshawn Bryant"
+    ],
+    "min": 11.8,
+    "pf": 32,
+    "pa": 27,
+    "pm": 5,
+    "poss": 28.6,
+    "pF": 28.5,
+    "pA": 28.6,
+    "ortg": 112.2,
+    "drtg": 94.4,
+    "net": 17.8,
+    "efg": 59.5,
+    "oefg": 41.7
+   },
+   {
+    "players": [
+     "Grant Lawrence Singleton",
+     "Ryan Everett Moffatt"
+    ],
+    "min": 11.6,
+    "pf": 29,
+    "pa": 24,
+    "pm": 5,
+    "poss": 25.3,
+    "pF": 27.0,
+    "pA": 23.7,
+    "ortg": 107.6,
+    "drtg": 101.2,
+    "net": 6.4,
+    "efg": 57.1,
+    "oefg": 41.2
+   },
+   {
+    "players": [
+     "Luboš Kovář",
+     "Ondřej Provazník"
+    ],
+    "min": 11.4,
+    "pf": 21,
+    "pa": 31,
+    "pm": -10,
+    "poss": 25.1,
+    "pF": 25.5,
+    "pA": 24.8,
+    "ortg": 82.3,
+    "drtg": 125.2,
+    "net": -42.9,
+    "efg": 53.1,
+    "oefg": 56.0
+   },
+   {
+    "players": [
+     "Ondřej Provazník",
+     "Zed Jackson Key"
+    ],
+    "min": 10.1,
+    "pf": 16,
+    "pa": 33,
+    "pm": -17,
+    "poss": 22.6,
+    "pF": 22.2,
+    "pA": 23.1,
+    "ortg": 72.1,
+    "drtg": 143.0,
+    "net": -70.9,
+    "efg": 38.9,
+    "oefg": 72.5
+   },
+   {
+    "players": [
+     "Ondřej Provazník",
      "Ryan Everett Moffatt"
     ],
     "min": 9.9,
-    "pf": 20,
-    "pa": 16,
-    "pm": 4,
-    "poss": 20.9,
-    "pF": 19.5,
+    "pf": 17,
+    "pa": 18,
+    "pm": -1,
+    "poss": 22.5,
+    "pF": 22.8,
     "pA": 22.2,
-    "ortg": 102.5,
-    "drtg": 72.1,
-    "net": 30.4,
-    "efg": 50.0,
-    "oefg": 41.7
+    "ortg": 74.4,
+    "drtg": 81.1,
+    "net": -6.7,
+    "efg": 42.9,
+    "oefg": 44.1
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Ondřej Provazník"
+    ],
+    "min": 9.2,
+    "pf": 10,
+    "pa": 18,
+    "pm": -8,
+    "poss": 17.4,
+    "pF": 15.9,
+    "pA": 18.8,
+    "ortg": 63.0,
+    "drtg": 95.5,
+    "net": -32.6,
+    "efg": 30.0,
+    "oefg": 46.4
+   },
+   {
+    "players": [
+     "Luboš Kovář",
+     "Petr Šťovíček"
+    ],
+    "min": 8.9,
+    "pf": 13,
+    "pa": 17,
+    "pm": -4,
+    "poss": 18.4,
+    "pF": 16.8,
+    "pA": 20.1,
+    "ortg": 77.6,
+    "drtg": 84.7,
+    "net": -7.1,
+    "efg": 28.1,
+    "oefg": 50.0
    },
    {
     "players": [
@@ -5763,21 +6242,39 @@
    },
    {
     "players": [
-     "Dalibor Vlk",
+     "Kamil Švrdlík",
      "Ondřej Provazník"
     ],
     "min": 7.9,
-    "pf": 10,
-    "pa": 17,
-    "pm": -7,
-    "poss": 14.9,
-    "pF": 13.9,
-    "pA": 16.0,
-    "ortg": 72.0,
-    "drtg": 106.5,
-    "net": -34.5,
-    "efg": 37.5,
-    "oefg": 50.0
+    "pf": 15,
+    "pa": 12,
+    "pm": 3,
+    "poss": 15.5,
+    "pF": 14.8,
+    "pA": 16.2,
+    "ortg": 101.6,
+    "drtg": 74.1,
+    "net": 27.6,
+    "efg": 60.0,
+    "oefg": 23.5
+   },
+   {
+    "players": [
+     "Dalibor Vlk",
+     "Grant Lawrence Singleton"
+    ],
+    "min": 7.7,
+    "pf": 26,
+    "pa": 16,
+    "pm": 10,
+    "poss": 17.7,
+    "pF": 18.0,
+    "pA": 17.5,
+    "ortg": 144.8,
+    "drtg": 91.3,
+    "net": 53.4,
+    "efg": 73.1,
+    "oefg": 34.6
    },
    {
     "players": [
@@ -5817,39 +6314,75 @@
    },
    {
     "players": [
-     "Ondřej Provazník",
-     "Zed Jackson Key"
+     "Jakub Tůma",
+     "Ondřej Provazník"
     ],
-    "min": 6.7,
-    "pf": 8,
-    "pa": 27,
-    "pm": -19,
-    "poss": 15.0,
-    "pF": 14.8,
-    "pA": 15.3,
-    "ortg": 54.2,
-    "drtg": 176.2,
-    "net": -122.0,
-    "efg": 31.8,
-    "oefg": 78.1
+    "min": 7.1,
+    "pf": 12,
+    "pa": 15,
+    "pm": -3,
+    "poss": 16.1,
+    "pF": 16.1,
+    "pA": 16.1,
+    "ortg": 74.6,
+    "drtg": 93.3,
+    "net": -18.7,
+    "efg": 34.6,
+    "oefg": 45.8
    },
    {
     "players": [
-     "Luboš Kovář",
-     "Ondřej Provazník"
+     "Jamonda Roshawn Bryant",
+     "Petr Šťovíček"
     ],
-    "min": 6.5,
-    "pf": 9,
-    "pa": 20,
-    "pm": -11,
-    "poss": 14.4,
-    "pF": 14.9,
+    "min": 6.9,
+    "pf": 13,
+    "pa": 14,
+    "pm": -1,
+    "poss": 14.3,
+    "pF": 14.6,
     "pA": 14.0,
-    "ortg": 60.5,
-    "drtg": 142.9,
-    "net": -82.4,
-    "efg": 40.0,
-    "oefg": 62.5
+    "ortg": 88.8,
+    "drtg": 100.3,
+    "net": -11.5,
+    "efg": 33.3,
+    "oefg": 56.2
+   },
+   {
+    "players": [
+     "Adam Lukeš",
+     "Grant Lawrence Singleton"
+    ],
+    "min": 6.9,
+    "pf": 21,
+    "pa": 11,
+    "pm": 10,
+    "poss": 16.5,
+    "pF": 17.3,
+    "pA": 15.8,
+    "ortg": 121.2,
+    "drtg": 69.8,
+    "net": 51.5,
+    "efg": 67.9,
+    "oefg": 35.0
+   },
+   {
+    "players": [
+     "Grant Lawrence Singleton",
+     "Luboš Kovář"
+    ],
+    "min": 6.4,
+    "pf": 11,
+    "pa": 18,
+    "pm": -7,
+    "poss": 16.9,
+    "pF": 16.8,
+    "pA": 17.0,
+    "ortg": 65.6,
+    "drtg": 106.1,
+    "net": -40.5,
+    "efg": 40.9,
+    "oefg": 55.0
    },
    {
     "players": [
@@ -5871,24 +6404,6 @@
    },
    {
     "players": [
-     "Luboš Kovář",
-     "Petr Šťovíček"
-    ],
-    "min": 6.1,
-    "pf": 10,
-    "pa": 7,
-    "pm": 3,
-    "poss": 12.3,
-    "pF": 10.8,
-    "pA": 13.9,
-    "ortg": 92.9,
-    "drtg": 50.4,
-    "net": 42.5,
-    "efg": 30.0,
-    "oefg": 33.3
-   },
-   {
-    "players": [
      "Dalibor Vlk",
      "Ondřej Bílek"
     ],
@@ -5904,6 +6419,24 @@
     "net": -6.8,
     "efg": 55.0,
     "oefg": 70.0
+   },
+   {
+    "players": [
+     "Isaac Davidson",
+     "Ondřej Provazník"
+    ],
+    "min": 6.0,
+    "pf": 16,
+    "pa": 7,
+    "pm": 9,
+    "poss": 13.4,
+    "pF": 13.8,
+    "pA": 12.9,
+    "ortg": 115.6,
+    "drtg": 54.3,
+    "net": 61.3,
+    "efg": 56.2,
+    "oefg": 30.0
    },
    {
     "players": [
@@ -5943,6 +6476,24 @@
    },
    {
     "players": [
+     "Ondřej Provazník",
+     "Petr Šťovíček"
+    ],
+    "min": 5.5,
+    "pf": 11,
+    "pa": 6,
+    "pm": 5,
+    "poss": 11.1,
+    "pF": 11.6,
+    "pA": 10.6,
+    "ortg": 94.5,
+    "drtg": 56.4,
+    "net": 38.1,
+    "efg": 38.9,
+    "oefg": 28.6
+   },
+   {
+    "players": [
      "Dalibor Vlk",
      "Hugo Lejsek"
     ],
@@ -5961,39 +6512,21 @@
    },
    {
     "players": [
-     "Kamil Švrdlík",
+     "Jamonda Roshawn Bryant",
      "Ondřej Provazník"
     ],
-    "min": 5.0,
-    "pf": 8,
-    "pa": 8,
+    "min": 5.1,
+    "pf": 10,
+    "pa": 10,
     "pm": 0,
-    "poss": 9.7,
-    "pF": 9.0,
-    "pA": 10.3,
-    "ortg": 88.9,
-    "drtg": 77.5,
-    "net": 11.4,
-    "efg": 66.7,
-    "oefg": 27.3
-   },
-   {
-    "players": [
-     "Ondřej Provazník",
-     "Ryan Everett Moffatt"
-    ],
-    "min": 4.8,
-    "pf": 5,
-    "pa": 11,
-    "pm": -6,
-    "poss": 11.0,
+    "poss": 10.6,
     "pF": 10.8,
-    "pA": 11.3,
-    "ortg": 46.5,
-    "drtg": 97.2,
-    "net": -50.7,
-    "efg": 33.3,
-    "oefg": 40.9
+    "pA": 10.5,
+    "ortg": 92.9,
+    "drtg": 95.1,
+    "net": -2.1,
+    "efg": 43.8,
+    "oefg": 40.0
    },
    {
     "players": [
@@ -6015,24 +6548,6 @@
    },
    {
     "players": [
-     "Ondřej Provazník",
-     "Petr Šťovíček"
-    ],
-    "min": 3.9,
-    "pf": 5,
-    "pa": 4,
-    "pm": 1,
-    "poss": 7.8,
-    "pF": 7.9,
-    "pA": 7.6,
-    "ortg": 63.5,
-    "drtg": 52.4,
-    "net": 11.1,
-    "efg": 28.6,
-    "oefg": 20.0
-   },
-   {
-    "players": [
      "Ondřej Bílek",
      "Zed Jackson Key"
     ],
@@ -6048,6 +6563,24 @@
     "net": 98.1,
     "efg": 83.3,
     "oefg": 40.0
+   },
+   {
+    "players": [
+     "Grant Lawrence Singleton",
+     "Isaac Davidson"
+    ],
+    "min": 3.2,
+    "pf": 10,
+    "pa": 2,
+    "pm": 8,
+    "poss": 6.9,
+    "pF": 7.8,
+    "pA": 6.0,
+    "ortg": 128.9,
+    "drtg": 33.3,
+    "net": 95.5,
+    "efg": 80.0,
+    "oefg": 25.0
    }
   ]
  },
@@ -6083,16 +6616,28 @@
    "pts": 19
   },
   {
-   "passer": "Robert Lee Bonham",
-   "scorer": "Luboš Kovář",
-   "ast": 8,
-   "pts": 17
+   "passer": "Jakub Tůma",
+   "scorer": "Zed Jackson Key",
+   "ast": 10,
+   "pts": 19
   },
   {
    "passer": "Jamonda Roshawn Bryant",
    "scorer": "Luboš Kovář",
-   "ast": 7,
-   "pts": 20
+   "ast": 8,
+   "pts": 22
+  },
+  {
+   "passer": "Jamonda Roshawn Bryant",
+   "scorer": "Ryan Everett Moffatt",
+   "ast": 8,
+   "pts": 21
+  },
+  {
+   "passer": "Robert Lee Bonham",
+   "scorer": "Luboš Kovář",
+   "ast": 8,
+   "pts": 17
   },
   {
    "passer": "Robert Lee Bonham",
@@ -6101,8 +6646,8 @@
    "pts": 19
   },
   {
-   "passer": "Jamonda Roshawn Bryant",
-   "scorer": "Ryan Everett Moffatt",
+   "passer": "Ryan Everett Moffatt",
+   "scorer": "Luboš Kovář",
    "ast": 7,
    "pts": 18
   },
@@ -6111,12 +6656,6 @@
    "scorer": "Adam Lukeš",
    "ast": 7,
    "pts": 17
-  },
-  {
-   "passer": "Jakub Tůma",
-   "scorer": "Zed Jackson Key",
-   "ast": 7,
-   "pts": 13
   },
   {
    "passer": "Ryan Everett Moffatt",
@@ -6131,16 +6670,16 @@
    "pts": 18
   },
   {
+   "passer": "Luboš Kovář",
+   "scorer": "Isaac Davidson",
+   "ast": 6,
+   "pts": 18
+  },
+  {
    "passer": "Adam Lukeš",
    "scorer": "Robert Lee Bonham",
    "ast": 6,
    "pts": 17
-  },
-  {
-   "passer": "Ryan Everett Moffatt",
-   "scorer": "Luboš Kovář",
-   "ast": 6,
-   "pts": 16
   },
   {
    "passer": "Ryan Everett Moffatt",
@@ -6155,6 +6694,12 @@
    "pts": 9
   },
   {
+   "passer": "Jakub Tůma",
+   "scorer": "Ryan Everett Moffatt",
+   "ast": 5,
+   "pts": 14
+  },
+  {
    "passer": "Robert Lee Bonham",
    "scorer": "Dalibor Vlk",
    "ast": 5,
@@ -6167,40 +6712,28 @@
    "pts": 12
   },
   {
-   "passer": "Jakub Tůma",
-   "scorer": "Ryan Everett Moffatt",
-   "ast": 4,
-   "pts": 12
-  },
-  {
    "passer": "Luboš Kovář",
    "scorer": "Ryan Everett Moffatt",
    "ast": 4,
    "pts": 12
   },
   {
-   "passer": "Luboš Kovář",
-   "scorer": "Isaac Davidson",
+   "passer": "Isaac Davidson",
+   "scorer": "Jakub Tůma",
    "ast": 4,
    "pts": 12
   },
   {
-   "passer": "Adam Lukeš",
-   "scorer": "Ryan Everett Moffatt",
+   "passer": "Luboš Kovář",
+   "scorer": "Jakub Tůma",
    "ast": 4,
-   "pts": 10
+   "pts": 11
   },
   {
    "passer": "Jakub Tůma",
-   "scorer": "Isaac Davidson",
+   "scorer": "Jamonda Roshawn Bryant",
    "ast": 4,
-   "pts": 10
-  },
-  {
-   "passer": "Jakub Tůma",
-   "scorer": "Dalibor Vlk",
-   "ast": 4,
-   "pts": 9
+   "pts": 11
   }
  ],
  "log": [
@@ -7745,6 +8278,108 @@
      12
     ]
    }
+  },
+  {
+   "fibaId": 2953273,
+   "nblId": 544630,
+   "date": "2026-12-05",
+   "round": "15. kolo",
+   "venue": "home",
+   "opponent": "Sršni Photomate Písek",
+   "opponentSlug": "pisek",
+   "opponentLabel": "Písek",
+   "score": [
+    111,
+    74
+   ],
+   "result": "W",
+   "ot": false,
+   "ortg": 128.1,
+   "drtg": 89.4,
+   "net": 38.7,
+   "pace": 84.7,
+   "efg": 56.4,
+   "tov": 9.8,
+   "orb": 34.9,
+   "ftr": 29.5,
+   "topScorer": "Jamonda Roshawn Bryant",
+   "oppEfg": 38.5,
+   "oppOrb": 32.6,
+   "tp": [
+    12,
+    37
+   ],
+   "ft": [
+    23,
+    31
+   ],
+   "second": [
+    22,
+    11
+   ],
+   "bench": [
+    46,
+    27
+   ],
+   "paint": [
+    48,
+    38
+   ],
+   "leading": [
+    39.0,
+    0.0
+   ],
+   "leadChanges": 0,
+   "maxLead": [
+    42,
+    0
+   ],
+   "maxRun": [
+    9,
+    7
+   ],
+   "astFg": [
+    [
+     26,
+     38
+    ],
+    [
+     15,
+     23
+    ]
+   ],
+   "quarters": [
+    [
+     33,
+     21
+    ],
+    [
+     24,
+     10
+    ],
+    [
+     33,
+     21
+    ],
+    [
+     21,
+     22
+    ]
+   ],
+   "segments": {
+    "first3": [
+     35,
+     18
+    ],
+    "last3": [
+     38,
+     33
+    ],
+    "last5": [
+     11,
+     16
+    ]
+   }
   }
  ],
  "shots": {
@@ -7764,7 +8399,8 @@
    "Ondřej Bílek",
    "Ondřej Provazník",
    "Michael Škoda",
-   "Isaac Davidson"
+   "Isaac Davidson",
+   "Grant Lawrence Singleton"
   ],
   "list": [
    [
@@ -15319,6 +15955,552 @@
     1,
     1,
     15
+   ],
+   [
+    30.6,
+    78.1,
+    0,
+    1,
+    2
+   ],
+   [
+    8.3,
+    52.7,
+    0,
+    0,
+    7
+   ],
+   [
+    6.0,
+    42.0,
+    1,
+    0,
+    8
+   ],
+   [
+    28.2,
+    21.1,
+    0,
+    1,
+    8
+   ],
+   [
+    12.8,
+    52.1,
+    1,
+    0,
+    2
+   ],
+   [
+    29.5,
+    64.6,
+    1,
+    1,
+    9
+   ],
+   [
+    29.8,
+    27.3,
+    0,
+    1,
+    2
+   ],
+   [
+    19.0,
+    37.2,
+    0,
+    0,
+    2
+   ],
+   [
+    7.1,
+    60.0,
+    1,
+    0,
+    2
+   ],
+   [
+    6.0,
+    54.7,
+    1,
+    0,
+    2
+   ],
+   [
+    21.7,
+    88.0,
+    1,
+    1,
+    15
+   ],
+   [
+    6.7,
+    56.7,
+    1,
+    0,
+    9
+   ],
+   [
+    30.1,
+    33.0,
+    0,
+    1,
+    15
+   ],
+   [
+    23.9,
+    87.1,
+    1,
+    1,
+    15
+   ],
+   [
+    30.4,
+    34.1,
+    1,
+    1,
+    16
+   ],
+   [
+    31.7,
+    66.8,
+    0,
+    1,
+    16
+   ],
+   [
+    23.9,
+    83.5,
+    0,
+    1,
+    0
+   ],
+   [
+    7.4,
+    96.2,
+    0,
+    1,
+    3
+   ],
+   [
+    29.0,
+    28.4,
+    0,
+    1,
+    16
+   ],
+   [
+    5.8,
+    43.7,
+    1,
+    0,
+    16
+   ],
+   [
+    18.4,
+    49.0,
+    0,
+    0,
+    8
+   ],
+   [
+    23.9,
+    47.6,
+    1,
+    0,
+    2
+   ],
+   [
+    23.6,
+    44.2,
+    0,
+    0,
+    2
+   ],
+   [
+    7.2,
+    50.7,
+    1,
+    0,
+    7
+   ],
+   [
+    24.4,
+    69.1,
+    0,
+    0,
+    9
+   ],
+   [
+    9.7,
+    55.0,
+    1,
+    0,
+    15
+   ],
+   [
+    19.8,
+    88.8,
+    0,
+    1,
+    0
+   ],
+   [
+    8.8,
+    57.2,
+    1,
+    0,
+    8
+   ],
+   [
+    6.1,
+    43.7,
+    1,
+    0,
+    0
+   ],
+   [
+    7.7,
+    51.9,
+    1,
+    0,
+    7
+   ],
+   [
+    5.0,
+    4.7,
+    0,
+    1,
+    15
+   ],
+   [
+    5.5,
+    55.2,
+    0,
+    0,
+    0
+   ],
+   [
+    18.6,
+    8.4,
+    0,
+    1,
+    8
+   ],
+   [
+    20.5,
+    53.5,
+    0,
+    0,
+    2
+   ],
+   [
+    10.2,
+    56.7,
+    1,
+    0,
+    4
+   ],
+   [
+    7.7,
+    57.8,
+    1,
+    0,
+    4
+   ],
+   [
+    8.9,
+    46.5,
+    1,
+    0,
+    4
+   ],
+   [
+    6.7,
+    47.6,
+    1,
+    0,
+    16
+   ],
+   [
+    19.4,
+    61.2,
+    1,
+    0,
+    15
+   ],
+   [
+    13.3,
+    93.9,
+    0,
+    1,
+    0
+   ],
+   [
+    8.6,
+    54.4,
+    1,
+    0,
+    7
+   ],
+   [
+    8.1,
+    42.0,
+    1,
+    0,
+    0
+   ],
+   [
+    33.1,
+    52.1,
+    0,
+    1,
+    9
+   ],
+   [
+    5.6,
+    38.0,
+    1,
+    0,
+    2
+   ],
+   [
+    5.2,
+    97.2,
+    0,
+    1,
+    8
+   ],
+   [
+    21.9,
+    85.4,
+    1,
+    1,
+    2
+   ],
+   [
+    6.3,
+    1.0,
+    1,
+    1,
+    15
+   ],
+   [
+    5.6,
+    95.8,
+    0,
+    1,
+    8
+   ],
+   [
+    6.3,
+    72.1,
+    0,
+    0,
+    15
+   ],
+   [
+    25.6,
+    83.7,
+    0,
+    1,
+    15
+   ],
+   [
+    6.3,
+    3.0,
+    0,
+    1,
+    4
+   ],
+   [
+    31.1,
+    48.4,
+    1,
+    1,
+    16
+   ],
+   [
+    5.6,
+    40.8,
+    1,
+    0,
+    16
+   ],
+   [
+    29.5,
+    62.2,
+    0,
+    1,
+    2
+   ],
+   [
+    6.6,
+    53.5,
+    1,
+    0,
+    5
+   ],
+   [
+    9.7,
+    41.9,
+    0,
+    0,
+    5
+   ],
+   [
+    24.5,
+    82.6,
+    1,
+    1,
+    3
+   ],
+   [
+    3.8,
+    95.6,
+    1,
+    1,
+    3
+   ],
+   [
+    10.5,
+    69.9,
+    0,
+    0,
+    2
+   ],
+   [
+    3.3,
+    54.6,
+    0,
+    0,
+    2
+   ],
+   [
+    6.9,
+    55.5,
+    1,
+    0,
+    7
+   ],
+   [
+    28.6,
+    23.3,
+    0,
+    1,
+    3
+   ],
+   [
+    27.2,
+    49.3,
+    0,
+    0,
+    9
+   ],
+   [
+    4.6,
+    98.4,
+    0,
+    1,
+    13
+   ],
+   [
+    28.6,
+    70.4,
+    1,
+    1,
+    9
+   ],
+   [
+    7.4,
+    50.1,
+    1,
+    0,
+    7
+   ],
+   [
+    20.1,
+    10.3,
+    0,
+    1,
+    8
+   ],
+   [
+    6.3,
+    2.1,
+    0,
+    1,
+    13
+   ],
+   [
+    4.8,
+    10.1,
+    1,
+    0,
+    15
+   ],
+   [
+    7.4,
+    50.7,
+    1,
+    0,
+    5
+   ],
+   [
+    34.3,
+    48.7,
+    0,
+    1,
+    16
+   ],
+   [
+    9.8,
+    49.3,
+    0,
+    0,
+    10
+   ],
+   [
+    25.6,
+    76.6,
+    0,
+    1,
+    0
+   ],
+   [
+    6.6,
+    45.3,
+    0,
+    0,
+    16
+   ],
+   [
+    5.8,
+    2.7,
+    1,
+    1,
+    0
+   ],
+   [
+    6.4,
+    42.2,
+    0,
+    0,
+    16
+   ],
+   [
+    7.5,
+    1.9,
+    1,
+    1,
+    0
+   ],
+   [
+    33.7,
+    75.2,
+    0,
+    1,
+    2
    ]
   ]
  },
@@ -15337,79 +16519,90 @@
   {
    "name": "Jamonda Roshawn Bryant",
    "bands": [
+    44,
+    45,
+    67,
     40,
-    43,
-    62,
-    36,
-    20
+    23
    ],
-   "pts": 203
+   "pts": 221
   },
   {
    "name": "Zed Jackson Key",
    "bands": [
     37,
     24,
-    50,
-    45,
+    55,
+    52,
     45
    ],
-   "pts": 203
+   "pts": 215
   },
   {
    "name": "Ryan Everett Moffatt",
    "bands": [
+    43,
+    25,
     39,
-    23,
-    36,
-    35,
+    38,
     9
    ],
-   "pts": 142
+   "pts": 154
   },
   {
    "name": "Luboš Kovář",
    "bands": [
     11,
-    16,
+    18,
     41,
-    27,
-    14
+    28,
+    17
    ],
-   "pts": 110
+   "pts": 116
   },
   {
    "name": "Adam Lukeš",
    "bands": [
+    24,
     20,
-    20,
-    27,
+    29,
     17,
     17
    ],
-   "pts": 101
+   "pts": 107
   },
   {
    "name": "Jakub Tůma",
    "bands": [
-    20,
-    24,
-    14,
+    25,
+    26,
+    19,
     16,
     11
    ],
-   "pts": 85
+   "pts": 97
   },
   {
    "name": "Kamil Švrdlík",
    "bands": [
     8,
-    25,
-    14,
-    17,
+    27,
+    18,
+    19,
     11
    ],
-   "pts": 75
+   "pts": 83
+  },
+  {
+   "name": "Isaac Davidson",
+   "bands": [
+    6,
+    17,
+    14,
+    14,
+    27
+   ],
+   "pts": 78
   },
   {
    "name": "Nicholas Shyhime Stampley",
@@ -15423,26 +16616,26 @@
    "pts": 67
   },
   {
-   "name": "Isaac Davidson",
-   "bands": [
-    6,
-    12,
-    9,
-    12,
-    22
-   ],
-   "pts": 61
-  },
-  {
    "name": "Dalibor Vlk",
    "bands": [
-    9,
-    7,
+    10,
+    13,
     12,
     12,
     6
    ],
-   "pts": 46
+   "pts": 53
+  },
+  {
+   "name": "Grant Lawrence Singleton",
+   "bands": [
+    2,
+    0,
+    4,
+    0,
+    6
+   ],
+   "pts": 12
   },
   {
    "name": "Petr Šťovíček",
@@ -15451,9 +16644,9 @@
     2,
     6,
     0,
-    1
+    2
    ],
-   "pts": 9
+   "pts": 10
   },
   {
    "name": "Hugo Lejsek",
@@ -15491,43 +16684,43 @@
  ],
  "segments": {
   "first3": [
-   435,
-   361
+   470,
+   379
   ],
   "last3": [
-   407,
-   372
+   445,
+   405
   ],
   "last5": [
-   173,
-   153
+   184,
+   169
   ]
  },
  "ranks": {
-  "ppg": 3,
-  "oppg": 2,
+  "ppg": 2,
+  "oppg": 1,
   "diff": 2,
-  "ortg": 3,
+  "ortg": 2,
   "drtg": 1,
   "net": 2,
-  "pace": 5,
+  "pace": 3,
   "efg": 6,
   "ts": 5,
-  "tov": 4,
-  "orb": 5,
+  "tov": 3,
+  "orb": 4,
   "drb": 7,
   "ftr": 7,
-  "three_par": 4,
-  "three": 3,
+  "three_par": 3,
+  "three": 4,
   "two": 9,
   "ft": 1,
   "ast_pct": 7,
-  "ast_to": 5,
+  "ast_to": 3,
   "stl_pct": 1,
   "blk_pct": 1,
-  "opp_efg": 6,
+  "opp_efg": 5,
   "opp_tov": 1,
-  "opp_ftr": 1,
+  "opp_ftr": 2,
   "opp_three": 3,
   "of": 12
  },
@@ -15537,20 +16730,20 @@
   "name": "BK KVIS Pardubice",
   "label": "Pardubice",
   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/ea863234232dc6cd5da9faaab40b442eS1.png",
-  "gp": 15,
-  "w": 13,
+  "gp": 16,
+  "w": 14,
   "l": 2,
-  "pct": 0.867,
-  "pf": 1367,
-  "pa": 1203,
-  "diff": 164,
-  "ppg": 91.1,
-  "oppg": 80.2,
-  "home": "6-1",
+  "pct": 0.875,
+  "pf": 1478,
+  "pa": 1277,
+  "diff": 201,
+  "ppg": 92.4,
+  "oppg": 79.8,
+  "home": "7-1",
   "away": "7-1",
   "close": "1-1",
   "ot": 1,
-  "streak": "W7",
+  "streak": "W8",
   "last5": "WWWWW"
  },
  "players": [
@@ -15987,108 +17180,108 @@
    "teamLabel": "Pardubice",
    "shirt": "4",
    "pos": "",
-   "gp": 15,
-   "gs": 11,
-   "min": 315.8,
+   "gp": 16,
+   "gs": 12,
+   "min": 338.5,
    "totals": {
-    "pts": 203,
-    "fgm": 69,
-    "fga": 165,
-    "tpm": 21,
-    "tpa": 60,
-    "twopm": 48,
-    "twopa": 105,
-    "ftm": 44,
-    "fta": 48,
-    "oreb": 13,
-    "dreb": 42,
-    "reb": 55,
-    "ast": 51,
-    "to": 31,
-    "stl": 33,
+    "pts": 221,
+    "fgm": 75,
+    "fga": 180,
+    "tpm": 22,
+    "tpa": 65,
+    "twopm": 53,
+    "twopa": 115,
+    "ftm": 49,
+    "fta": 53,
+    "oreb": 14,
+    "dreb": 44,
+    "reb": 58,
+    "ast": 54,
+    "to": 33,
+    "stl": 36,
     "blk": 6,
     "blkr": 3,
-    "pf": 40,
-    "foulon": 45,
-    "pm": 126,
-    "paint": 80,
-    "fast": 41,
-    "second": 16
+    "pf": 43,
+    "foulon": 50,
+    "pm": 142,
+    "paint": 88,
+    "fast": 45,
+    "second": 20
    },
    "perGame": {
-    "pts": 13.5,
-    "fgm": 4.6,
-    "fga": 11.0,
+    "pts": 13.8,
+    "fgm": 4.7,
+    "fga": 11.2,
     "tpm": 1.4,
-    "tpa": 4.0,
-    "twopm": 3.2,
-    "twopa": 7.0,
-    "ftm": 2.9,
-    "fta": 3.2,
+    "tpa": 4.1,
+    "twopm": 3.3,
+    "twopa": 7.2,
+    "ftm": 3.1,
+    "fta": 3.3,
     "oreb": 0.9,
     "dreb": 2.8,
-    "reb": 3.7,
+    "reb": 3.6,
     "ast": 3.4,
     "to": 2.1,
     "stl": 2.2,
     "blk": 0.4,
     "blkr": 0.2,
     "pf": 2.7,
-    "foulon": 3.0,
-    "pm": 8.4,
-    "paint": 5.3,
-    "fast": 2.7,
-    "second": 1.1,
-    "min": 21.1,
-    "eff": 14.5,
-    "gmsc": 10.7
+    "foulon": 3.1,
+    "pm": 8.9,
+    "paint": 5.5,
+    "fast": 2.8,
+    "second": 1.2,
+    "min": 21.2,
+    "eff": 14.6,
+    "gmsc": 10.9
    },
    "per40": {
-    "pts": 25.7,
-    "reb": 7.0,
-    "ast": 6.5,
-    "stl": 4.2,
-    "blk": 0.8,
+    "pts": 26.1,
+    "reb": 6.9,
+    "ast": 6.4,
+    "stl": 4.3,
+    "blk": 0.7,
     "to": 3.9
    },
-   "ts": 54.5,
-   "efg": 48.2,
-   "fg": 41.8,
-   "two": 45.7,
-   "three": 35.0,
-   "ft": 91.7,
-   "usg": 29.5,
-   "astTo": 1.65,
-   "pm": 126,
-   "pm40": 16.0,
+   "ts": 54.3,
+   "efg": 47.8,
+   "fg": 41.7,
+   "two": 46.1,
+   "three": 33.8,
+   "ft": 92.5,
+   "usg": 29.8,
+   "astTo": 1.64,
+   "pm": 142,
+   "pm40": 16.8,
    "on": {
-    "min": 315.8,
-    "pf": 707,
-    "pa": 581,
-    "ortg": 112.0,
-    "drtg": 91.8,
-    "net": 20.2
+    "min": 338.6,
+    "pf": 775,
+    "pa": 633,
+    "ortg": 113.5,
+    "drtg": 92.5,
+    "net": 21.0
    },
    "off": {
-    "min": 299.2,
-    "ortg": 110.0,
-    "drtg": 103.4,
-    "net": 6.7
+    "min": 316.4,
+    "ortg": 110.7,
+    "drtg": 101.6,
+    "net": 9.1
    },
-   "onOff": 13.5,
+   "onOff": 11.9,
    "dd": 0,
    "td": 0,
    "high": 20,
    "zones": {
     "paint": {
-     "m": 40,
-     "a": 85,
-     "pct": 47.1
+     "m": 44,
+     "a": 91,
+     "pct": 48.4
     },
     "mid": {
-     "m": 8,
-     "a": 20,
-     "pct": 40.0
+     "m": 9,
+     "a": 24,
+     "pct": 37.5
     },
     "corner3": {
      "m": 8,
@@ -16096,9 +17289,9 @@
      "pct": 50.0
     },
     "above3": {
-     "m": 13,
-     "a": 44,
-     "pct": 29.5
+     "m": 14,
+     "a": 49,
+     "pct": 28.6
     }
    },
    "log": [
@@ -16401,6 +17594,26 @@
      "pm": 6,
      "eff": 14,
      "ts": 50.9
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 22.7,
+     "pts": 18,
+     "reb": 3,
+     "ast": 3,
+     "stl": 3,
+     "blk": 0,
+     "to": 2,
+     "fg": "6/15",
+     "tp": "1/5",
+     "ft": "5/5",
+     "pm": 16,
+     "eff": 16,
+     "ts": 52.3
     }
    ]
   },
@@ -16412,103 +17625,103 @@
    "teamLabel": "Pardubice",
    "shirt": "23",
    "pos": "",
-   "gp": 15,
-   "gs": 13,
-   "min": 347.9,
+   "gp": 16,
+   "gs": 14,
+   "min": 368.0,
    "totals": {
-    "pts": 203,
-    "fgm": 77,
-    "fga": 113,
+    "pts": 215,
+    "fgm": 82,
+    "fga": 119,
     "tpm": 0,
     "tpa": 1,
-    "twopm": 77,
-    "twopa": 112,
-    "ftm": 49,
-    "fta": 68,
-    "oreb": 50,
-    "dreb": 56,
-    "reb": 106,
+    "twopm": 82,
+    "twopa": 118,
+    "ftm": 51,
+    "fta": 72,
+    "oreb": 55,
+    "dreb": 61,
+    "reb": 116,
     "ast": 15,
     "to": 28,
     "stl": 9,
-    "blk": 29,
+    "blk": 30,
     "blkr": 7,
-    "pf": 43,
-    "foulon": 60,
-    "pm": 111,
-    "paint": 152,
+    "pf": 45,
+    "foulon": 68,
+    "pm": 132,
+    "paint": 162,
     "fast": 23,
-    "second": 73
+    "second": 78
    },
    "perGame": {
-    "pts": 13.5,
+    "pts": 13.4,
     "fgm": 5.1,
-    "fga": 7.5,
+    "fga": 7.4,
     "tpm": 0.0,
     "tpa": 0.1,
     "twopm": 5.1,
-    "twopa": 7.5,
-    "ftm": 3.3,
+    "twopa": 7.4,
+    "ftm": 3.2,
     "fta": 4.5,
-    "oreb": 3.3,
-    "dreb": 3.7,
-    "reb": 7.1,
-    "ast": 1.0,
-    "to": 1.9,
+    "oreb": 3.4,
+    "dreb": 3.8,
+    "reb": 7.2,
+    "ast": 0.9,
+    "to": 1.8,
     "stl": 0.6,
     "blk": 1.9,
-    "blkr": 0.5,
-    "pf": 2.9,
-    "foulon": 4.0,
-    "pm": 7.4,
+    "blkr": 0.4,
+    "pf": 2.8,
+    "foulon": 4.2,
+    "pm": 8.2,
     "paint": 10.1,
-    "fast": 1.5,
+    "fast": 1.4,
     "second": 4.9,
-    "min": 23.2,
-    "eff": 18.6,
-    "gmsc": 12.9
+    "min": 23.0,
+    "eff": 18.7,
+    "gmsc": 13.0
    },
    "per40": {
-    "pts": 23.3,
-    "reb": 12.2,
-    "ast": 1.7,
+    "pts": 23.4,
+    "reb": 12.6,
+    "ast": 1.6,
     "stl": 1.0,
     "blk": 3.3,
-    "to": 3.2
+    "to": 3.0
    },
-   "ts": 71.0,
-   "efg": 68.1,
-   "fg": 68.1,
-   "two": 68.8,
+   "ts": 71.3,
+   "efg": 68.9,
+   "fg": 68.9,
+   "two": 69.5,
    "three": 0.0,
-   "ft": 72.1,
-   "usg": 20.9,
+   "ft": 70.8,
+   "usg": 20.6,
    "astTo": 0.54,
-   "pm": 111,
-   "pm40": 12.8,
+   "pm": 132,
+   "pm40": 14.3,
    "on": {
-    "min": 348.0,
-    "pf": 827,
-    "pa": 716,
-    "ortg": 118.2,
-    "drtg": 101.6,
-    "net": 16.7
+    "min": 368.1,
+    "pf": 886,
+    "pa": 754,
+    "ortg": 119.7,
+    "drtg": 101.3,
+    "net": 18.4
    },
    "off": {
-    "min": 267.0,
-    "ortg": 101.6,
-    "drtg": 91.9,
-    "net": 9.7
+    "min": 286.9,
+    "ortg": 102.4,
+    "drtg": 91.2,
+    "net": 11.3
    },
-   "onOff": 7.0,
-   "dd": 2,
+   "onOff": 7.1,
+   "dd": 3,
    "td": 0,
    "high": 21,
    "zones": {
     "paint": {
-     "m": 76,
-     "a": 108,
-     "pct": 70.4
+     "m": 81,
+     "a": 114,
+     "pct": 71.1
     },
     "mid": {
      "m": 1,
@@ -16826,6 +18039,171 @@
      "pm": 35,
      "eff": 30,
      "ts": 69.1
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 20.1,
+     "pts": 12,
+     "reb": 10,
+     "ast": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "fg": "5/6",
+     "tp": "0/0",
+     "ft": "2/4",
+     "pm": 21,
+     "eff": 20,
+     "ts": 77.3
+    }
+   ]
+  },
+  {
+   "id": "pardubice/grant-lawrence-singleton",
+   "name": "Grant Lawrence Singleton",
+   "team": "pardubice",
+   "teamName": "BK KVIS Pardubice",
+   "teamLabel": "Pardubice",
+   "shirt": "5",
+   "pos": "",
+   "gp": 1,
+   "gs": 0,
+   "min": 16.4,
+   "totals": {
+    "pts": 12,
+    "fgm": 5,
+    "fga": 10,
+    "tpm": 2,
+    "tpa": 5,
+    "twopm": 3,
+    "twopa": 5,
+    "ftm": 0,
+    "fta": 0,
+    "oreb": 0,
+    "dreb": 5,
+    "reb": 5,
+    "ast": 7,
+    "to": 5,
+    "stl": 2,
+    "blk": 0,
+    "blkr": 0,
+    "pf": 1,
+    "foulon": 1,
+    "pm": 11,
+    "paint": 6,
+    "fast": 2,
+    "second": 3
+   },
+   "perGame": {
+    "pts": 12.0,
+    "fgm": 5.0,
+    "fga": 10.0,
+    "tpm": 2.0,
+    "tpa": 5.0,
+    "twopm": 3.0,
+    "twopa": 5.0,
+    "ftm": 0.0,
+    "fta": 0.0,
+    "oreb": 0.0,
+    "dreb": 5.0,
+    "reb": 5.0,
+    "ast": 7.0,
+    "to": 5.0,
+    "stl": 2.0,
+    "blk": 0.0,
+    "blkr": 0.0,
+    "pf": 1.0,
+    "foulon": 1.0,
+    "pm": 11.0,
+    "paint": 6.0,
+    "fast": 2.0,
+    "second": 3.0,
+    "min": 16.4,
+    "eff": 16.0,
+    "gmsc": 10.0
+   },
+   "per40": {
+    "pts": 29.3,
+    "reb": 12.2,
+    "ast": 17.1,
+    "stl": 4.9,
+    "blk": 0.0,
+    "to": 12.2
+   },
+   "ts": 60.0,
+   "efg": 60.0,
+   "fg": 50.0,
+   "two": 60.0,
+   "three": 40.0,
+   "ft": null,
+   "usg": 36.0,
+   "astTo": 1.4,
+   "pm": 11,
+   "pm40": 26.8,
+   "on": {
+    "min": 16.4,
+    "pf": 45,
+    "pa": 34,
+    "ortg": 113.3,
+    "drtg": 90.7,
+    "net": 22.6
+   },
+   "off": {
+    "min": 23.6,
+    "ortg": 140.7,
+    "drtg": 88.3,
+    "net": 52.3
+   },
+   "onOff": -29.7,
+   "dd": 0,
+   "td": 0,
+   "high": 12,
+   "zones": {
+    "paint": {
+     "m": 3,
+     "a": 5,
+     "pct": 60.0
+    },
+    "mid": {
+     "m": 0,
+     "a": 0,
+     "pct": null
+    },
+    "corner3": {
+     "m": 0,
+     "a": 0,
+     "pct": null
+    },
+    "above3": {
+     "m": 2,
+     "a": 5,
+     "pct": 40.0
+    }
+   },
+   "log": [
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 16.4,
+     "pts": 12,
+     "reb": 5,
+     "ast": 7,
+     "stl": 2,
+     "blk": 0,
+     "to": 5,
+     "fg": "5/10",
+     "tp": "2/5",
+     "ft": "0/0",
+     "pm": 11,
+     "eff": 16,
+     "ts": 60.0
     }
    ]
   },
@@ -16837,118 +18215,118 @@
    "teamLabel": "Pardubice",
    "shirt": "19",
    "pos": "",
-   "gp": 6,
-   "gs": 4,
-   "min": 138.8,
+   "gp": 7,
+   "gs": 5,
+   "min": 161.4,
    "totals": {
-    "pts": 61,
-    "fgm": 22,
-    "fga": 57,
-    "tpm": 13,
-    "tpa": 36,
-    "twopm": 9,
-    "twopa": 21,
-    "ftm": 4,
-    "fta": 5,
-    "oreb": 5,
-    "dreb": 24,
-    "reb": 29,
-    "ast": 14,
+    "pts": 78,
+    "fgm": 28,
+    "fga": 67,
+    "tpm": 16,
+    "tpa": 42,
+    "twopm": 12,
+    "twopa": 25,
+    "ftm": 6,
+    "fta": 7,
+    "oreb": 7,
+    "dreb": 27,
+    "reb": 34,
+    "ast": 17,
     "to": 2,
-    "stl": 1,
+    "stl": 2,
     "blk": 1,
-    "blkr": 1,
-    "pf": 12,
-    "foulon": 7,
-    "pm": 41,
-    "paint": 16,
+    "blkr": 2,
+    "pf": 14,
+    "foulon": 9,
+    "pm": 79,
+    "paint": 20,
     "fast": 9,
-    "second": 8
+    "second": 13
    },
    "perGame": {
-    "pts": 10.2,
-    "fgm": 3.7,
-    "fga": 9.5,
-    "tpm": 2.2,
+    "pts": 11.1,
+    "fgm": 4.0,
+    "fga": 9.6,
+    "tpm": 2.3,
     "tpa": 6.0,
-    "twopm": 1.5,
-    "twopa": 3.5,
-    "ftm": 0.7,
-    "fta": 0.8,
-    "oreb": 0.8,
-    "dreb": 4.0,
-    "reb": 4.8,
-    "ast": 2.3,
+    "twopm": 1.7,
+    "twopa": 3.6,
+    "ftm": 0.9,
+    "fta": 1.0,
+    "oreb": 1.0,
+    "dreb": 3.9,
+    "reb": 4.9,
+    "ast": 2.4,
     "to": 0.3,
-    "stl": 0.2,
-    "blk": 0.2,
-    "blkr": 0.2,
+    "stl": 0.3,
+    "blk": 0.1,
+    "blkr": 0.3,
     "pf": 2.0,
-    "foulon": 1.2,
-    "pm": 6.8,
-    "paint": 2.7,
-    "fast": 1.5,
-    "second": 1.3,
+    "foulon": 1.3,
+    "pm": 11.3,
+    "paint": 2.9,
+    "fast": 1.3,
+    "second": 1.9,
     "min": 23.1,
-    "eff": 11.3,
-    "gmsc": 7.5
+    "eff": 12.9,
+    "gmsc": 8.8
    },
    "per40": {
-    "pts": 17.6,
+    "pts": 19.3,
     "reb": 8.4,
-    "ast": 4.0,
-    "stl": 0.3,
-    "blk": 0.3,
-    "to": 0.6
+    "ast": 4.2,
+    "stl": 0.5,
+    "blk": 0.2,
+    "to": 0.5
    },
-   "ts": 51.5,
-   "efg": 50.0,
-   "fg": 38.6,
-   "two": 42.9,
-   "three": 36.1,
-   "ft": 80.0,
+   "ts": 55.7,
+   "efg": 53.7,
+   "fg": 41.8,
+   "two": 48.0,
+   "three": 38.1,
+   "ft": 85.7,
    "usg": 19.1,
-   "astTo": 7.0,
-   "pm": 41,
-   "pm40": 11.8,
+   "astTo": 8.5,
+   "pm": 79,
+   "pm40": 19.6,
    "on": {
-    "min": 138.8,
-    "pf": 316,
-    "pa": 275,
-    "ortg": 115.5,
-    "drtg": 99.5,
-    "net": 16.0
+    "min": 161.4,
+    "pf": 383,
+    "pa": 304,
+    "ortg": 120.0,
+    "drtg": 95.5,
+    "net": 24.5
    },
    "off": {
-    "min": 116.2,
-    "ortg": 116.3,
-    "drtg": 98.5,
-    "net": 17.8
+    "min": 133.6,
+    "ortg": 115.0,
+    "drtg": 100.4,
+    "net": 14.6
    },
-   "onOff": -1.8,
+   "onOff": 9.9,
    "dd": 0,
    "td": 0,
-   "high": 15,
+   "high": 17,
    "zones": {
     "paint": {
-     "m": 9,
-     "a": 18,
+     "m": 10,
+     "a": 20,
      "pct": 50.0
     },
     "mid": {
-     "m": 0,
-     "a": 3,
-     "pct": 0.0
+     "m": 2,
+     "a": 5,
+     "pct": 40.0
     },
     "corner3": {
-     "m": 4,
-     "a": 7,
-     "pct": 57.1
+     "m": 5,
+     "a": 9,
+     "pct": 55.6
     },
     "above3": {
-     "m": 9,
-     "a": 29,
-     "pct": 31.0
+     "m": 11,
+     "a": 33,
+     "pct": 33.3
     }
    },
    "log": [
@@ -17071,6 +18449,26 @@
      "pm": 22,
      "eff": 14,
      "ts": 55.0
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 22.6,
+     "pts": 17,
+     "reb": 5,
+     "ast": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "fg": "6/10",
+     "tp": "3/6",
+     "ft": "2/2",
+     "pm": 38,
+     "eff": 22,
+     "ts": 78.1
     }
    ]
   },
@@ -17082,102 +18480,102 @@
    "teamLabel": "Pardubice",
    "shirt": "13",
    "pos": "",
-   "gp": 14,
+   "gp": 15,
    "gs": 10,
-   "min": 388.1,
+   "min": 410.3,
    "totals": {
-    "pts": 142,
-    "fgm": 50,
-    "fga": 129,
-    "tpm": 32,
-    "tpa": 102,
-    "twopm": 18,
-    "twopa": 27,
-    "ftm": 10,
-    "fta": 15,
-    "oreb": 13,
-    "dreb": 42,
-    "reb": 55,
-    "ast": 33,
+    "pts": 154,
+    "fgm": 54,
+    "fga": 138,
+    "tpm": 34,
+    "tpa": 108,
+    "twopm": 20,
+    "twopa": 30,
+    "ftm": 12,
+    "fta": 20,
+    "oreb": 16,
+    "dreb": 43,
+    "reb": 59,
+    "ast": 35,
     "to": 9,
-    "stl": 25,
+    "stl": 26,
     "blk": 1,
     "blkr": 1,
-    "pf": 22,
-    "foulon": 11,
-    "pm": 138,
-    "paint": 36,
-    "fast": 38,
+    "pf": 24,
+    "foulon": 13,
+    "pm": 155,
+    "paint": 40,
+    "fast": 42,
     "second": 17
    },
    "perGame": {
-    "pts": 10.1,
+    "pts": 10.3,
     "fgm": 3.6,
     "fga": 9.2,
     "tpm": 2.3,
-    "tpa": 7.3,
+    "tpa": 7.2,
     "twopm": 1.3,
-    "twopa": 1.9,
-    "ftm": 0.7,
-    "fta": 1.1,
-    "oreb": 0.9,
-    "dreb": 3.0,
+    "twopa": 2.0,
+    "ftm": 0.8,
+    "fta": 1.3,
+    "oreb": 1.1,
+    "dreb": 2.9,
     "reb": 3.9,
-    "ast": 2.4,
+    "ast": 2.3,
     "to": 0.6,
-    "stl": 1.8,
+    "stl": 1.7,
     "blk": 0.1,
     "blkr": 0.1,
     "pf": 1.6,
-    "foulon": 0.8,
-    "pm": 9.9,
-    "paint": 2.6,
-    "fast": 2.7,
-    "second": 1.2,
-    "min": 27.7,
+    "foulon": 0.9,
+    "pm": 10.3,
+    "paint": 2.7,
+    "fast": 2.8,
+    "second": 1.1,
+    "min": 27.4,
     "eff": 11.6,
-    "gmsc": 8.7
+    "gmsc": 8.8
    },
    "per40": {
-    "pts": 14.6,
-    "reb": 5.7,
+    "pts": 15.0,
+    "reb": 5.8,
     "ast": 3.4,
-    "stl": 2.6,
+    "stl": 2.5,
     "blk": 0.1,
     "to": 0.9
    },
-   "ts": 52.4,
-   "efg": 51.2,
-   "fg": 38.8,
+   "ts": 52.5,
+   "efg": 51.4,
+   "fg": 39.1,
    "two": 66.7,
-   "three": 31.4,
-   "ft": 66.7,
-   "usg": 15.9,
-   "astTo": 3.67,
-   "pm": 138,
-   "pm40": 14.2,
+   "three": 31.5,
+   "ft": 60.0,
+   "usg": 16.1,
+   "astTo": 3.89,
+   "pm": 155,
+   "pm40": 15.1,
    "on": {
-    "min": 388.0,
-    "pf": 863,
-    "pa": 725,
-    "ortg": 111.6,
-    "drtg": 93.5,
-    "net": 18.1
+    "min": 410.2,
+    "pf": 922,
+    "pa": 767,
+    "ortg": 112.1,
+    "drtg": 93.6,
+    "net": 18.5
    },
    "off": {
-    "min": 187.0,
-    "ortg": 107.4,
-    "drtg": 105.2,
-    "net": 2.2
+    "min": 204.8,
+    "ortg": 110.2,
+    "drtg": 103.0,
+    "net": 7.2
    },
-   "onOff": 15.9,
+   "onOff": 11.3,
    "dd": 0,
    "td": 0,
    "high": 15,
    "zones": {
     "paint": {
-     "m": 18,
-     "a": 27,
+     "m": 20,
+     "a": 30,
      "pct": 66.7
     },
     "mid": {
@@ -17186,14 +18584,14 @@
      "pct": null
     },
     "corner3": {
-     "m": 14,
-     "a": 32,
-     "pct": 43.8
+     "m": 16,
+     "a": 34,
+     "pct": 47.1
     },
     "above3": {
      "m": 18,
-     "a": 70,
-     "pct": 25.7
+     "a": 74,
+     "pct": 24.3
     }
    },
    "log": [
@@ -17476,6 +18874,26 @@
      "pm": 11,
      "eff": 15,
      "ts": 70.0
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 22.2,
+     "pts": 12,
+     "reb": 4,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "fg": "4/9",
+     "tp": "2/6",
+     "ft": "2/5",
+     "pm": 17,
+     "eff": 11,
+     "ts": 53.6
     }
    ]
   },
@@ -17772,103 +19190,103 @@
    "teamLabel": "Pardubice",
    "shirt": "21",
    "pos": "",
-   "gp": 15,
-   "gs": 15,
-   "min": 353.1,
+   "gp": 16,
+   "gs": 16,
+   "min": 375.9,
    "totals": {
-    "pts": 110,
-    "fgm": 37,
-    "fga": 97,
+    "pts": 116,
+    "fgm": 39,
+    "fga": 105,
     "tpm": 18,
-    "tpa": 57,
-    "twopm": 19,
-    "twopa": 40,
-    "ftm": 18,
-    "fta": 25,
-    "oreb": 19,
-    "dreb": 43,
-    "reb": 62,
-    "ast": 29,
+    "tpa": 62,
+    "twopm": 21,
+    "twopa": 43,
+    "ftm": 20,
+    "fta": 28,
+    "oreb": 21,
+    "dreb": 46,
+    "reb": 67,
+    "ast": 33,
     "to": 13,
-    "stl": 11,
-    "blk": 5,
+    "stl": 12,
+    "blk": 6,
     "blkr": 2,
-    "pf": 32,
-    "foulon": 22,
-    "pm": 104,
-    "paint": 36,
+    "pf": 35,
+    "foulon": 24,
+    "pm": 116,
+    "paint": 40,
     "fast": 6,
-    "second": 17
+    "second": 20
    },
    "perGame": {
-    "pts": 7.3,
-    "fgm": 2.5,
-    "fga": 6.5,
-    "tpm": 1.2,
-    "tpa": 3.8,
+    "pts": 7.2,
+    "fgm": 2.4,
+    "fga": 6.6,
+    "tpm": 1.1,
+    "tpa": 3.9,
     "twopm": 1.3,
     "twopa": 2.7,
     "ftm": 1.2,
-    "fta": 1.7,
+    "fta": 1.8,
     "oreb": 1.3,
     "dreb": 2.9,
-    "reb": 4.1,
-    "ast": 1.9,
-    "to": 0.9,
-    "stl": 0.7,
-    "blk": 0.3,
+    "reb": 4.2,
+    "ast": 2.1,
+    "to": 0.8,
+    "stl": 0.8,
+    "blk": 0.4,
     "blkr": 0.1,
-    "pf": 2.1,
+    "pf": 2.2,
     "foulon": 1.5,
-    "pm": 6.9,
-    "paint": 2.4,
+    "pm": 7.2,
+    "paint": 2.5,
     "fast": 0.4,
-    "second": 1.1,
+    "second": 1.2,
     "min": 23.5,
-    "eff": 9.1,
+    "eff": 9.2,
     "gmsc": 6.0
    },
    "per40": {
-    "pts": 12.5,
-    "reb": 7.0,
-    "ast": 3.3,
-    "stl": 1.2,
+    "pts": 12.3,
+    "reb": 7.1,
+    "ast": 3.5,
+    "stl": 1.3,
     "blk": 0.6,
-    "to": 1.5
+    "to": 1.4
    },
-   "ts": 50.9,
-   "efg": 47.4,
-   "fg": 38.1,
-   "two": 47.5,
-   "three": 31.6,
-   "ft": 72.0,
-   "usg": 14.6,
-   "astTo": 2.23,
-   "pm": 104,
-   "pm40": 11.8,
+   "ts": 49.4,
+   "efg": 45.7,
+   "fg": 37.1,
+   "two": 48.8,
+   "three": 29.0,
+   "ft": 71.4,
+   "usg": 14.7,
+   "astTo": 2.54,
+   "pm": 116,
+   "pm40": 12.3,
    "on": {
-    "min": 353.1,
-    "pf": 776,
-    "pa": 672,
-    "ortg": 110.2,
-    "drtg": 95.8,
-    "net": 14.4
+    "min": 375.9,
+    "pf": 836,
+    "pa": 720,
+    "ortg": 111.1,
+    "drtg": 96.1,
+    "net": 14.9
    },
    "off": {
-    "min": 261.9,
-    "ortg": 112.2,
-    "drtg": 99.6,
-    "net": 12.6
+    "min": 279.1,
+    "ortg": 113.6,
+    "drtg": 97.9,
+    "net": 15.7
    },
-   "onOff": 1.8,
+   "onOff": -0.8,
    "dd": 0,
    "td": 0,
    "high": 15,
    "zones": {
     "paint": {
-     "m": 19,
-     "a": 39,
-     "pct": 48.7
+     "m": 21,
+     "a": 42,
+     "pct": 50.0
     },
     "mid": {
      "m": 0,
@@ -17877,13 +19295,13 @@
     },
     "corner3": {
      "m": 11,
-     "a": 27,
-     "pct": 40.7
+     "a": 29,
+     "pct": 37.9
     },
     "above3": {
      "m": 7,
-     "a": 30,
-     "pct": 23.3
+     "a": 33,
+     "pct": 21.2
     }
    },
    "log": [
@@ -18186,6 +19604,431 @@
      "pm": 14,
      "eff": 12,
      "ts": 56.3
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 22.8,
+     "pts": 6,
+     "reb": 5,
+     "ast": 4,
+     "stl": 1,
+     "blk": 1,
+     "to": 0,
+     "fg": "2/8",
+     "tp": "0/5",
+     "ft": "2/3",
+     "pm": 12,
+     "eff": 10,
+     "ts": 32.2
+    }
+   ]
+  },
+  {
+   "id": "pardubice/jakub-tuma",
+   "name": "Jakub Tůma",
+   "team": "pardubice",
+   "teamName": "BK KVIS Pardubice",
+   "teamLabel": "Pardubice",
+   "shirt": "98",
+   "pos": "",
+   "gp": 14,
+   "gs": 7,
+   "min": 279.1,
+   "totals": {
+    "pts": 97,
+    "fgm": 31,
+    "fga": 76,
+    "tpm": 19,
+    "tpa": 47,
+    "twopm": 12,
+    "twopa": 29,
+    "ftm": 16,
+    "fta": 24,
+    "oreb": 2,
+    "dreb": 17,
+    "reb": 19,
+    "ast": 39,
+    "to": 25,
+    "stl": 17,
+    "blk": 0,
+    "blkr": 4,
+    "pf": 17,
+    "foulon": 36,
+    "pm": 68,
+    "paint": 24,
+    "fast": 27,
+    "second": 8
+   },
+   "perGame": {
+    "pts": 6.9,
+    "fgm": 2.2,
+    "fga": 5.4,
+    "tpm": 1.4,
+    "tpa": 3.4,
+    "twopm": 0.9,
+    "twopa": 2.1,
+    "ftm": 1.1,
+    "fta": 1.7,
+    "oreb": 0.1,
+    "dreb": 1.2,
+    "reb": 1.4,
+    "ast": 2.8,
+    "to": 1.8,
+    "stl": 1.2,
+    "blk": 0.0,
+    "blkr": 0.3,
+    "pf": 1.2,
+    "foulon": 2.6,
+    "pm": 4.9,
+    "paint": 1.7,
+    "fast": 1.9,
+    "second": 0.6,
+    "min": 19.9,
+    "eff": 6.7,
+    "gmsc": 5.1
+   },
+   "per40": {
+    "pts": 13.9,
+    "reb": 2.7,
+    "ast": 5.6,
+    "stl": 2.4,
+    "blk": 0.0,
+    "to": 3.6
+   },
+   "ts": 56.0,
+   "efg": 53.3,
+   "fg": 40.8,
+   "two": 41.4,
+   "three": 40.4,
+   "ft": 66.7,
+   "usg": 17.0,
+   "astTo": 1.56,
+   "pm": 68,
+   "pm40": 9.7,
+   "on": {
+    "min": 279.1,
+    "pf": 614,
+    "pa": 548,
+    "ortg": 111.2,
+    "drtg": 98.8,
+    "net": 12.4
+   },
+   "off": {
+    "min": 295.9,
+    "ortg": 112.8,
+    "drtg": 97.1,
+    "net": 15.6
+   },
+   "onOff": -3.2,
+   "dd": 0,
+   "td": 0,
+   "high": 14,
+   "zones": {
+    "paint": {
+     "m": 12,
+     "a": 25,
+     "pct": 48.0
+    },
+    "mid": {
+     "m": 0,
+     "a": 4,
+     "pct": 0.0
+    },
+    "corner3": {
+     "m": 3,
+     "a": 9,
+     "pct": 33.3
+    },
+    "above3": {
+     "m": 16,
+     "a": 38,
+     "pct": 42.1
+    }
+   },
+   "log": [
+    {
+     "fibaId": 2890471,
+     "date": "2026-09-19",
+     "opponent": "Brno",
+     "venue": "home",
+     "result": "W",
+     "min": 21.8,
+     "pts": 8,
+     "reb": 1,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "fg": "3/6",
+     "tp": "2/4",
+     "ft": "0/0",
+     "pm": -7,
+     "eff": 5,
+     "ts": 66.7
+    },
+    {
+     "fibaId": 2890474,
+     "date": "2026-09-23",
+     "opponent": "Olomoucko",
+     "venue": "away",
+     "result": "W",
+     "min": 10.7,
+     "pts": 2,
+     "reb": 0,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "fg": "0/4",
+     "tp": "0/3",
+     "ft": "2/4",
+     "pm": 0,
+     "eff": -5,
+     "ts": 17.4
+    },
+    {
+     "fibaId": 2890484,
+     "date": "2026-09-26",
+     "opponent": "Hradec",
+     "venue": "away",
+     "result": "W",
+     "min": 19.6,
+     "pts": 4,
+     "reb": 3,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "fg": "2/10",
+     "tp": "0/6",
+     "ft": "0/0",
+     "pm": 8,
+     "eff": 1,
+     "ts": 20.0
+    },
+    {
+     "fibaId": 2893126,
+     "date": "2026-10-03",
+     "opponent": "Ostrava",
+     "venue": "home",
+     "result": "W",
+     "min": 11.9,
+     "pts": 3,
+     "reb": 2,
+     "ast": 2,
+     "stl": 0,
+     "blk": 0,
+     "to": 3,
+     "fg": "1/3",
+     "tp": "1/2",
+     "ft": "0/2",
+     "pm": -1,
+     "eff": 0,
+     "ts": 38.7
+    },
+    {
+     "fibaId": 2899969,
+     "date": "2026-10-10",
+     "opponent": "Slavia",
+     "venue": "away",
+     "result": "L",
+     "min": 21.2,
+     "pts": 5,
+     "reb": 2,
+     "ast": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 3,
+     "fg": "1/8",
+     "tp": "1/7",
+     "ft": "2/2",
+     "pm": -24,
+     "eff": -1,
+     "ts": 28.2
+    },
+    {
+     "fibaId": 2910250,
+     "date": "2026-10-17",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "L",
+     "min": 5.2,
+     "pts": 0,
+     "reb": 1,
+     "ast": 4,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "fg": "0/0",
+     "tp": "0/0",
+     "ft": "0/2",
+     "pm": 13,
+     "eff": 3,
+     "ts": 0.0
+    },
+    {
+     "fibaId": 2923364,
+     "date": "2026-10-25",
+     "opponent": "Ústí",
+     "venue": "away",
+     "result": "W",
+     "min": 16.3,
+     "pts": 6,
+     "reb": 3,
+     "ast": 2,
+     "stl": 3,
+     "blk": 0,
+     "to": 3,
+     "fg": "1/4",
+     "tp": "0/3",
+     "ft": "4/6",
+     "pm": 3,
+     "eff": 6,
+     "ts": 45.2
+    },
+    {
+     "fibaId": 2927622,
+     "date": "2026-10-28",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 18.9,
+     "pts": 10,
+     "reb": 1,
+     "ast": 5,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "fg": "4/5",
+     "tp": "2/2",
+     "ft": "0/0",
+     "pm": 15,
+     "eff": 16,
+     "ts": 100.0
+    },
+    {
+     "fibaId": 2931566,
+     "date": "2026-10-31",
+     "opponent": "USK",
+     "venue": "away",
+     "result": "W",
+     "min": 23.9,
+     "pts": 2,
+     "reb": 1,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 3,
+     "fg": "1/6",
+     "tp": "0/2",
+     "ft": "0/0",
+     "pm": 6,
+     "eff": -2,
+     "ts": 16.7
+    },
+    {
+     "fibaId": 2938698,
+     "date": "2026-11-07",
+     "opponent": "Opava",
+     "venue": "home",
+     "result": "W",
+     "min": 25.8,
+     "pts": 14,
+     "reb": 1,
+     "ast": 7,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "fg": "5/8",
+     "tp": "4/6",
+     "ft": "0/0",
+     "pm": 4,
+     "eff": 20,
+     "ts": 87.5
+    },
+    {
+     "fibaId": 2941615,
+     "date": "2026-11-11",
+     "opponent": "Děčín",
+     "venue": "away",
+     "result": "W",
+     "min": 27.1,
+     "pts": 8,
+     "reb": 0,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "fg": "2/3",
+     "tp": "2/3",
+     "ft": "2/2",
+     "pm": 3,
+     "eff": 9,
+     "ts": 103.1
+    },
+    {
+     "fibaId": 2943466,
+     "date": "2026-11-14",
+     "opponent": "Brno",
+     "venue": "away",
+     "result": "W",
+     "min": 30.1,
+     "pts": 10,
+     "reb": 1,
+     "ast": 3,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "fg": "4/9",
+     "tp": "2/3",
+     "ft": "0/0",
+     "pm": -5,
+     "eff": 10,
+     "ts": 55.6
+    },
+    {
+     "fibaId": 2947654,
+     "date": "2026-11-21",
+     "opponent": "Hradec",
+     "venue": "home",
+     "result": "W",
+     "min": 24.7,
+     "pts": 13,
+     "reb": 1,
+     "ast": 3,
+     "stl": 1,
+     "blk": 0,
+     "to": 3,
+     "fg": "4/4",
+     "tp": "3/3",
+     "ft": "2/2",
+     "pm": 31,
+     "eff": 15,
+     "ts": 133.2
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 21.9,
+     "pts": 12,
+     "reb": 2,
+     "ast": 5,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "fg": "3/6",
+     "tp": "2/3",
+     "ft": "4/4",
+     "pm": 22,
+     "eff": 17,
+     "ts": 77.3
     }
    ]
   },
@@ -18197,17 +20040,17 @@
    "teamLabel": "Pardubice",
    "shirt": "7",
    "pos": "",
-   "gp": 15,
+   "gp": 16,
    "gs": 0,
-   "min": 341.5,
+   "min": 353.9,
    "totals": {
-    "pts": 101,
-    "fgm": 36,
-    "fga": 93,
+    "pts": 107,
+    "fgm": 39,
+    "fga": 97,
     "tpm": 11,
-    "tpa": 44,
-    "twopm": 25,
-    "twopa": 49,
+    "tpa": 45,
+    "twopm": 28,
+    "twopa": 52,
     "ftm": 18,
     "fta": 29,
     "oreb": 14,
@@ -18215,85 +20058,85 @@
     "reb": 41,
     "ast": 24,
     "to": 21,
-    "stl": 14,
+    "stl": 15,
     "blk": 2,
     "blkr": 6,
-    "pf": 30,
+    "pf": 32,
     "foulon": 32,
-    "pm": 67,
-    "paint": 50,
-    "fast": 14,
+    "pm": 84,
+    "paint": 56,
+    "fast": 18,
     "second": 16
    },
    "perGame": {
     "pts": 6.7,
     "fgm": 2.4,
-    "fga": 6.2,
+    "fga": 6.1,
     "tpm": 0.7,
-    "tpa": 2.9,
-    "twopm": 1.7,
-    "twopa": 3.3,
-    "ftm": 1.2,
-    "fta": 1.9,
+    "tpa": 2.8,
+    "twopm": 1.8,
+    "twopa": 3.2,
+    "ftm": 1.1,
+    "fta": 1.8,
     "oreb": 0.9,
-    "dreb": 1.8,
-    "reb": 2.7,
-    "ast": 1.6,
-    "to": 1.4,
+    "dreb": 1.7,
+    "reb": 2.6,
+    "ast": 1.5,
+    "to": 1.3,
     "stl": 0.9,
     "blk": 0.1,
     "blkr": 0.4,
     "pf": 2.0,
-    "foulon": 2.1,
-    "pm": 4.5,
-    "paint": 3.3,
-    "fast": 0.9,
-    "second": 1.1,
-    "min": 22.8,
+    "foulon": 2.0,
+    "pm": 5.2,
+    "paint": 3.5,
+    "fast": 1.1,
+    "second": 1.0,
+    "min": 22.1,
     "eff": 6.2,
     "gmsc": 4.2
    },
    "per40": {
-    "pts": 11.8,
-    "reb": 4.8,
-    "ast": 2.8,
-    "stl": 1.6,
+    "pts": 12.1,
+    "reb": 4.6,
+    "ast": 2.7,
+    "stl": 1.7,
     "blk": 0.2,
-    "to": 2.5
+    "to": 2.4
    },
-   "ts": 47.7,
-   "efg": 44.6,
-   "fg": 38.7,
-   "two": 51.0,
-   "three": 25.0,
+   "ts": 48.7,
+   "efg": 45.9,
+   "fg": 40.2,
+   "two": 53.8,
+   "three": 24.4,
    "ft": 62.1,
-   "usg": 15.8,
+   "usg": 15.7,
    "astTo": 1.14,
-   "pm": 67,
-   "pm40": 7.8,
+   "pm": 84,
+   "pm40": 9.5,
    "on": {
-    "min": 341.6,
-    "pf": 755,
-    "pa": 688,
-    "ortg": 110.8,
-    "drtg": 100.2,
-    "net": 10.6
+    "min": 354.0,
+    "pf": 791,
+    "pa": 707,
+    "ortg": 111.5,
+    "drtg": 99.2,
+    "net": 12.3
    },
    "off": {
-    "min": 273.4,
-    "ortg": 111.4,
-    "drtg": 93.9,
-    "net": 17.4
+    "min": 301.0,
+    "ortg": 113.0,
+    "drtg": 94.2,
+    "net": 18.7
    },
-   "onOff": -6.8,
+   "onOff": -6.4,
    "dd": 0,
    "td": 0,
    "high": 14,
    "zones": {
     "paint": {
-     "m": 25,
-     "a": 48,
-     "pct": 52.1
+     "m": 28,
+     "a": 51,
+     "pct": 54.9
     },
     "mid": {
      "m": 0,
@@ -18302,8 +20145,8 @@
     },
     "corner3": {
      "m": 7,
-     "a": 21,
-     "pct": 33.3
+     "a": 22,
+     "pct": 31.8
     },
     "above3": {
      "m": 4,
@@ -18611,391 +20454,26 @@
      "pm": 7,
      "eff": 7,
      "ts": 51.4
-    }
-   ]
-  },
-  {
-   "id": "pardubice/jakub-tuma",
-   "name": "Jakub Tůma",
-   "team": "pardubice",
-   "teamName": "BK KVIS Pardubice",
-   "teamLabel": "Pardubice",
-   "shirt": "98",
-   "pos": "",
-   "gp": 13,
-   "gs": 6,
-   "min": 257.2,
-   "totals": {
-    "pts": 85,
-    "fgm": 28,
-    "fga": 70,
-    "tpm": 17,
-    "tpa": 44,
-    "twopm": 11,
-    "twopa": 26,
-    "ftm": 12,
-    "fta": 20,
-    "oreb": 2,
-    "dreb": 15,
-    "reb": 17,
-    "ast": 34,
-    "to": 24,
-    "stl": 15,
-    "blk": 0,
-    "blkr": 4,
-    "pf": 16,
-    "foulon": 34,
-    "pm": 46,
-    "paint": 22,
-    "fast": 22,
-    "second": 8
-   },
-   "perGame": {
-    "pts": 6.5,
-    "fgm": 2.2,
-    "fga": 5.4,
-    "tpm": 1.3,
-    "tpa": 3.4,
-    "twopm": 0.8,
-    "twopa": 2.0,
-    "ftm": 0.9,
-    "fta": 1.5,
-    "oreb": 0.2,
-    "dreb": 1.2,
-    "reb": 1.3,
-    "ast": 2.6,
-    "to": 1.8,
-    "stl": 1.2,
-    "blk": 0.0,
-    "blkr": 0.3,
-    "pf": 1.2,
-    "foulon": 2.6,
-    "pm": 3.5,
-    "paint": 1.7,
-    "fast": 1.7,
-    "second": 0.6,
-    "min": 19.8,
-    "eff": 5.9,
-    "gmsc": 4.5
-   },
-   "per40": {
-    "pts": 13.2,
-    "reb": 2.6,
-    "ast": 5.3,
-    "stl": 2.3,
-    "blk": 0.0,
-    "to": 3.7
-   },
-   "ts": 53.9,
-   "efg": 52.1,
-   "fg": 40.0,
-   "two": 42.3,
-   "three": 38.6,
-   "ft": 60.0,
-   "usg": 17.1,
-   "astTo": 1.42,
-   "pm": 46,
-   "pm40": 7.2,
-   "on": {
-    "min": 257.2,
-    "pf": 554,
-    "pa": 510,
-    "ortg": 108.8,
-    "drtg": 99.5,
-    "net": 9.3
-   },
-   "off": {
-    "min": 277.8,
-    "ortg": 112.4,
-    "drtg": 97.7,
-    "net": 14.7
-   },
-   "onOff": -5.4,
-   "dd": 0,
-   "td": 0,
-   "high": 14,
-   "zones": {
-    "paint": {
-     "m": 11,
-     "a": 24,
-     "pct": 45.8
     },
-    "mid": {
-     "m": 0,
-     "a": 2,
-     "pct": 0.0
-    },
-    "corner3": {
-     "m": 3,
-     "a": 9,
-     "pct": 33.3
-    },
-    "above3": {
-     "m": 14,
-     "a": 35,
-     "pct": 40.0
-    }
-   },
-   "log": [
     {
-     "fibaId": 2890471,
-     "date": "2026-09-19",
-     "opponent": "Brno",
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
      "venue": "home",
      "result": "W",
-     "min": 21.8,
-     "pts": 8,
-     "reb": 1,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "to": 2,
-     "fg": "3/6",
-     "tp": "2/4",
-     "ft": "0/0",
-     "pm": -7,
-     "eff": 5,
-     "ts": 66.7
-    },
-    {
-     "fibaId": 2890474,
-     "date": "2026-09-23",
-     "opponent": "Olomoucko",
-     "venue": "away",
-     "result": "W",
-     "min": 10.7,
-     "pts": 2,
-     "reb": 0,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "to": 2,
-     "fg": "0/4",
-     "tp": "0/3",
-     "ft": "2/4",
-     "pm": 0,
-     "eff": -5,
-     "ts": 17.4
-    },
-    {
-     "fibaId": 2890484,
-     "date": "2026-09-26",
-     "opponent": "Hradec",
-     "venue": "away",
-     "result": "W",
-     "min": 19.6,
-     "pts": 4,
-     "reb": 3,
-     "ast": 2,
-     "stl": 1,
-     "blk": 0,
-     "to": 1,
-     "fg": "2/10",
-     "tp": "0/6",
-     "ft": "0/0",
-     "pm": 8,
-     "eff": 1,
-     "ts": 20.0
-    },
-    {
-     "fibaId": 2893126,
-     "date": "2026-10-03",
-     "opponent": "Ostrava",
-     "venue": "home",
-     "result": "W",
-     "min": 11.9,
-     "pts": 3,
-     "reb": 2,
-     "ast": 2,
-     "stl": 0,
-     "blk": 0,
-     "to": 3,
-     "fg": "1/3",
-     "tp": "1/2",
-     "ft": "0/2",
-     "pm": -1,
-     "eff": 0,
-     "ts": 38.7
-    },
-    {
-     "fibaId": 2899969,
-     "date": "2026-10-10",
-     "opponent": "Slavia",
-     "venue": "away",
-     "result": "L",
-     "min": 21.2,
-     "pts": 5,
-     "reb": 2,
-     "ast": 0,
-     "stl": 2,
-     "blk": 0,
-     "to": 3,
-     "fg": "1/8",
-     "tp": "1/7",
-     "ft": "2/2",
-     "pm": -24,
-     "eff": -1,
-     "ts": 28.2
-    },
-    {
-     "fibaId": 2910250,
-     "date": "2026-10-17",
-     "opponent": "Děčín",
-     "venue": "home",
-     "result": "L",
-     "min": 5.2,
-     "pts": 0,
-     "reb": 1,
-     "ast": 4,
-     "stl": 1,
-     "blk": 0,
-     "to": 1,
-     "fg": "0/0",
-     "tp": "0/0",
-     "ft": "0/2",
-     "pm": 13,
-     "eff": 3,
-     "ts": 0.0
-    },
-    {
-     "fibaId": 2923364,
-     "date": "2026-10-25",
-     "opponent": "Ústí",
-     "venue": "away",
-     "result": "W",
-     "min": 16.3,
+     "min": 12.4,
      "pts": 6,
-     "reb": 3,
-     "ast": 2,
-     "stl": 3,
-     "blk": 0,
-     "to": 3,
-     "fg": "1/4",
-     "tp": "0/3",
-     "ft": "4/6",
-     "pm": 3,
-     "eff": 6,
-     "ts": 45.2
-    },
-    {
-     "fibaId": 2927622,
-     "date": "2026-10-28",
-     "opponent": "Plzeň",
-     "venue": "home",
-     "result": "W",
-     "min": 18.9,
-     "pts": 10,
-     "reb": 1,
-     "ast": 5,
+     "reb": 0,
+     "ast": 0,
      "stl": 1,
      "blk": 0,
      "to": 0,
-     "fg": "4/5",
-     "tp": "2/2",
+     "fg": "3/4",
+     "tp": "0/1",
      "ft": "0/0",
-     "pm": 15,
-     "eff": 16,
-     "ts": 100.0
-    },
-    {
-     "fibaId": 2931566,
-     "date": "2026-10-31",
-     "opponent": "USK",
-     "venue": "away",
-     "result": "W",
-     "min": 23.9,
-     "pts": 2,
-     "reb": 1,
-     "ast": 2,
-     "stl": 1,
-     "blk": 0,
-     "to": 3,
-     "fg": "1/6",
-     "tp": "0/2",
-     "ft": "0/0",
-     "pm": 6,
-     "eff": -2,
-     "ts": 16.7
-    },
-    {
-     "fibaId": 2938698,
-     "date": "2026-11-07",
-     "opponent": "Opava",
-     "venue": "home",
-     "result": "W",
-     "min": 25.8,
-     "pts": 14,
-     "reb": 1,
-     "ast": 7,
-     "stl": 2,
-     "blk": 0,
-     "to": 1,
-     "fg": "5/8",
-     "tp": "4/6",
-     "ft": "0/0",
-     "pm": 4,
-     "eff": 20,
-     "ts": 87.5
-    },
-    {
-     "fibaId": 2941615,
-     "date": "2026-11-11",
-     "opponent": "Děčín",
-     "venue": "away",
-     "result": "W",
-     "min": 27.1,
-     "pts": 8,
-     "reb": 0,
-     "ast": 2,
-     "stl": 1,
-     "blk": 0,
-     "to": 1,
-     "fg": "2/3",
-     "tp": "2/3",
-     "ft": "2/2",
-     "pm": 3,
-     "eff": 9,
-     "ts": 103.1
-    },
-    {
-     "fibaId": 2943466,
-     "date": "2026-11-14",
-     "opponent": "Brno",
-     "venue": "away",
-     "result": "W",
-     "min": 30.1,
-     "pts": 10,
-     "reb": 1,
-     "ast": 3,
-     "stl": 2,
-     "blk": 0,
-     "to": 1,
-     "fg": "4/9",
-     "tp": "2/3",
-     "ft": "0/0",
-     "pm": -5,
-     "eff": 10,
-     "ts": 55.6
-    },
-    {
-     "fibaId": 2947654,
-     "date": "2026-11-21",
-     "opponent": "Hradec",
-     "venue": "home",
-     "result": "W",
-     "min": 24.7,
-     "pts": 13,
-     "reb": 1,
-     "ast": 3,
-     "stl": 1,
-     "blk": 0,
-     "to": 3,
-     "fg": "4/4",
-     "tp": "3/3",
-     "ft": "2/2",
-     "pm": 31,
-     "eff": 15,
-     "ts": 133.2
+     "pm": 17,
+     "eff": 6,
+     "ts": 75.0
     }
    ]
   },
@@ -19007,103 +20485,103 @@
    "teamLabel": "Pardubice",
    "shirt": "9",
    "pos": "",
-   "gp": 15,
+   "gp": 16,
    "gs": 2,
-   "min": 218.5,
+   "min": 233.2,
    "totals": {
-    "pts": 75,
-    "fgm": 25,
-    "fga": 50,
+    "pts": 83,
+    "fgm": 27,
+    "fga": 53,
     "tpm": 0,
     "tpa": 4,
-    "twopm": 25,
-    "twopa": 46,
-    "ftm": 25,
-    "fta": 30,
+    "twopm": 27,
+    "twopa": 49,
+    "ftm": 29,
+    "fta": 34,
     "oreb": 30,
-    "dreb": 44,
-    "reb": 74,
-    "ast": 6,
+    "dreb": 48,
+    "reb": 78,
+    "ast": 7,
     "to": 11,
     "stl": 11,
-    "blk": 12,
+    "blk": 13,
     "blkr": 4,
-    "pf": 48,
-    "foulon": 24,
-    "pm": 46,
-    "paint": 50,
-    "fast": 13,
-    "second": 24
+    "pf": 51,
+    "foulon": 26,
+    "pm": 67,
+    "paint": 54,
+    "fast": 15,
+    "second": 26
    },
    "perGame": {
-    "pts": 5.0,
+    "pts": 5.2,
     "fgm": 1.7,
     "fga": 3.3,
     "tpm": 0.0,
-    "tpa": 0.3,
+    "tpa": 0.2,
     "twopm": 1.7,
     "twopa": 3.1,
-    "ftm": 1.7,
-    "fta": 2.0,
-    "oreb": 2.0,
-    "dreb": 2.9,
+    "ftm": 1.8,
+    "fta": 2.1,
+    "oreb": 1.9,
+    "dreb": 3.0,
     "reb": 4.9,
     "ast": 0.4,
     "to": 0.7,
     "stl": 0.7,
     "blk": 0.8,
-    "blkr": 0.3,
+    "blkr": 0.2,
     "pf": 3.2,
     "foulon": 1.6,
-    "pm": 3.1,
-    "paint": 3.3,
+    "pm": 4.2,
+    "paint": 3.4,
     "fast": 0.9,
     "second": 1.6,
     "min": 14.6,
-    "eff": 9.1,
-    "gmsc": 5.0
+    "eff": 9.4,
+    "gmsc": 5.2
    },
    "per40": {
-    "pts": 13.7,
-    "reb": 13.5,
-    "ast": 1.1,
-    "stl": 2.0,
+    "pts": 14.2,
+    "reb": 13.4,
+    "ast": 1.2,
+    "stl": 1.9,
     "blk": 2.2,
-    "to": 2.0
+    "to": 1.9
    },
-   "ts": 59.3,
-   "efg": 50.0,
-   "fg": 50.0,
-   "two": 54.3,
+   "ts": 61.1,
+   "efg": 50.9,
+   "fg": 50.9,
+   "two": 55.1,
    "three": 0.0,
-   "ft": 83.3,
-   "usg": 14.3,
-   "astTo": 0.55,
-   "pm": 46,
-   "pm40": 8.4,
+   "ft": 85.3,
+   "usg": 14.2,
+   "astTo": 0.64,
+   "pm": 67,
+   "pm40": 11.5,
    "on": {
-    "min": 218.5,
-    "pf": 444,
-    "pa": 398,
-    "ortg": 102.4,
-    "drtg": 92.1,
-    "net": 10.3
+    "min": 233.2,
+    "pf": 487,
+    "pa": 420,
+    "ortg": 104.0,
+    "drtg": 90.4,
+    "net": 13.5
    },
    "off": {
-    "min": 396.5,
-    "ortg": 115.8,
-    "drtg": 100.3,
-    "net": 15.5
+    "min": 421.8,
+    "ortg": 116.7,
+    "drtg": 100.4,
+    "net": 16.2
    },
-   "onOff": -5.2,
+   "onOff": -2.7,
    "dd": 0,
    "td": 0,
    "high": 12,
    "zones": {
     "paint": {
-     "m": 25,
-     "a": 46,
-     "pct": 54.3
+     "m": 27,
+     "a": 49,
+     "pct": 55.1
     },
     "mid": {
      "m": 0,
@@ -19421,6 +20899,26 @@
      "pm": -13,
      "eff": 4,
      "ts": 0.0
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 14.7,
+     "pts": 8,
+     "reb": 4,
+     "ast": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "fg": "2/3",
+     "tp": "0/0",
+     "ft": "4/4",
+     "pm": 21,
+     "eff": 13,
+     "ts": 84.0
     }
    ]
   },
@@ -19432,95 +20930,95 @@
    "teamLabel": "Pardubice",
    "shirt": "33",
    "pos": "",
-   "gp": 15,
+   "gp": 16,
    "gs": 0,
-   "min": 134.9,
+   "min": 145.9,
    "totals": {
-    "pts": 46,
-    "fgm": 16,
-    "fga": 43,
-    "tpm": 9,
-    "tpa": 28,
+    "pts": 53,
+    "fgm": 18,
+    "fga": 47,
+    "tpm": 11,
+    "tpa": 32,
     "twopm": 7,
     "twopa": 15,
-    "ftm": 5,
-    "fta": 5,
+    "ftm": 6,
+    "fta": 7,
     "oreb": 4,
-    "dreb": 13,
-    "reb": 17,
+    "dreb": 17,
+    "reb": 21,
     "ast": 4,
-    "to": 4,
-    "stl": 2,
-    "blk": 1,
+    "to": 6,
+    "stl": 5,
+    "blk": 2,
     "blkr": 0,
-    "pf": 20,
-    "foulon": 3,
-    "pm": -13,
+    "pf": 22,
+    "foulon": 6,
+    "pm": -7,
     "paint": 12,
     "fast": 13,
     "second": 0
    },
    "perGame": {
-    "pts": 3.1,
+    "pts": 3.3,
     "fgm": 1.1,
     "fga": 2.9,
-    "tpm": 0.6,
-    "tpa": 1.9,
-    "twopm": 0.5,
-    "twopa": 1.0,
-    "ftm": 0.3,
-    "fta": 0.3,
-    "oreb": 0.3,
-    "dreb": 0.9,
-    "reb": 1.1,
-    "ast": 0.3,
-    "to": 0.3,
-    "stl": 0.1,
+    "tpm": 0.7,
+    "tpa": 2.0,
+    "twopm": 0.4,
+    "twopa": 0.9,
+    "ftm": 0.4,
+    "fta": 0.4,
+    "oreb": 0.2,
+    "dreb": 1.1,
+    "reb": 1.3,
+    "ast": 0.2,
+    "to": 0.4,
+    "stl": 0.3,
     "blk": 0.1,
     "blkr": 0.0,
-    "pf": 1.3,
-    "foulon": 0.2,
-    "pm": -0.9,
+    "pf": 1.4,
+    "foulon": 0.4,
+    "pm": -0.4,
     "paint": 0.8,
-    "fast": 0.9,
+    "fast": 0.8,
     "second": 0.0,
-    "min": 9.0,
-    "eff": 2.6,
-    "gmsc": 1.5
+    "min": 9.1,
+    "eff": 3.1,
+    "gmsc": 1.8
    },
    "per40": {
-    "pts": 13.6,
-    "reb": 5.0,
-    "ast": 1.2,
-    "stl": 0.6,
-    "blk": 0.3,
-    "to": 1.2
+    "pts": 14.5,
+    "reb": 5.8,
+    "ast": 1.1,
+    "stl": 1.4,
+    "blk": 0.5,
+    "to": 1.6
    },
-   "ts": 50.9,
-   "efg": 47.7,
-   "fg": 37.2,
+   "ts": 52.9,
+   "efg": 50.0,
+   "fg": 38.3,
    "two": 46.7,
-   "three": 32.1,
-   "ft": 100.0,
-   "usg": 15.6,
-   "astTo": 1.0,
-   "pm": -13,
-   "pm40": -3.9,
+   "three": 34.4,
+   "ft": 85.7,
+   "usg": 16.3,
+   "astTo": 0.67,
+   "pm": -7,
+   "pm40": -1.9,
    "on": {
-    "min": 135.0,
-    "pf": 281,
-    "pa": 294,
-    "ortg": 102.2,
-    "drtg": 105.5,
-    "net": -3.3
+    "min": 145.9,
+    "pf": 309,
+    "pa": 316,
+    "ortg": 103.4,
+    "drtg": 104.1,
+    "net": -0.7
    },
    "off": {
-    "min": 480.0,
-    "ortg": 113.6,
-    "drtg": 95.1,
-    "net": 18.5
+    "min": 509.1,
+    "ortg": 114.7,
+    "drtg": 94.8,
+    "net": 20.0
    },
-   "onOff": -21.8,
+   "onOff": -20.7,
    "dd": 0,
    "td": 0,
    "high": 10,
@@ -19536,14 +21034,14 @@
      "pct": 100.0
     },
     "corner3": {
-     "m": 5,
-     "a": 9,
-     "pct": 55.6
+     "m": 6,
+     "a": 11,
+     "pct": 54.5
     },
     "above3": {
-     "m": 4,
-     "a": 19,
-     "pct": 21.1
+     "m": 5,
+     "a": 21,
+     "pct": 23.8
     }
    },
    "log": [
@@ -19846,6 +21344,26 @@
      "pm": -12,
      "eff": 2,
      "ts": 0.0
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 11.0,
+     "pts": 7,
+     "reb": 4,
+     "ast": 0,
+     "stl": 3,
+     "blk": 1,
+     "to": 2,
+     "fg": "2/4",
+     "tp": "2/4",
+     "ft": "1/2",
+     "pm": 6,
+     "eff": 10,
+     "ts": 71.7
     }
    ]
   },
@@ -19857,19 +21375,19 @@
    "teamLabel": "Pardubice",
    "shirt": "17",
    "pos": "",
-   "gp": 6,
+   "gp": 7,
    "gs": 0,
-   "min": 17.8,
+   "min": 22.3,
    "totals": {
-    "pts": 9,
+    "pts": 10,
     "fgm": 3,
-    "fga": 7,
+    "fga": 8,
     "tpm": 0,
     "tpa": 0,
     "twopm": 3,
-    "twopa": 7,
-    "ftm": 3,
-    "fta": 4,
+    "twopa": 8,
+    "ftm": 4,
+    "fta": 6,
     "oreb": 2,
     "dreb": 1,
     "reb": 3,
@@ -19878,82 +21396,82 @@
     "stl": 2,
     "blk": 2,
     "blkr": 1,
-    "pf": 4,
-    "foulon": 2,
-    "pm": -1,
+    "pf": 5,
+    "foulon": 3,
+    "pm": -4,
     "paint": 6,
     "fast": 0,
     "second": 2
    },
    "perGame": {
-    "pts": 1.5,
-    "fgm": 0.5,
-    "fga": 1.2,
+    "pts": 1.4,
+    "fgm": 0.4,
+    "fga": 1.1,
     "tpm": 0.0,
     "tpa": 0.0,
-    "twopm": 0.5,
-    "twopa": 1.2,
-    "ftm": 0.5,
-    "fta": 0.7,
+    "twopm": 0.4,
+    "twopa": 1.1,
+    "ftm": 0.6,
+    "fta": 0.9,
     "oreb": 0.3,
-    "dreb": 0.2,
-    "reb": 0.5,
+    "dreb": 0.1,
+    "reb": 0.4,
     "ast": 0.0,
     "to": 0.0,
     "stl": 0.3,
     "blk": 0.3,
-    "blkr": 0.2,
+    "blkr": 0.1,
     "pf": 0.7,
-    "foulon": 0.3,
-    "pm": -0.2,
-    "paint": 1.0,
+    "foulon": 0.4,
+    "pm": -0.6,
+    "paint": 0.9,
     "fast": 0.0,
     "second": 0.3,
-    "min": 3.0,
-    "eff": 1.8,
-    "gmsc": 1.4
+    "min": 3.2,
+    "eff": 1.4,
+    "gmsc": 1.1
    },
    "per40": {
-    "pts": 20.2,
-    "reb": 6.7,
+    "pts": 17.9,
+    "reb": 5.4,
     "ast": 0.0,
-    "stl": 4.5,
-    "blk": 4.5,
+    "stl": 3.6,
+    "blk": 3.6,
     "to": 0.0
    },
-   "ts": 51.4,
-   "efg": 42.9,
-   "fg": 42.9,
-   "two": 42.9,
+   "ts": 47.0,
+   "efg": 37.5,
+   "fg": 37.5,
+   "two": 37.5,
    "three": null,
-   "ft": 75.0,
-   "usg": 20.6,
+   "ft": 66.7,
+   "usg": 19.7,
    "astTo": null,
-   "pm": -1,
-   "pm40": -2.2,
+   "pm": -4,
+   "pm40": -7.2,
    "on": {
-    "min": 17.8,
-    "pf": 29,
-    "pa": 30,
-    "ortg": 81.2,
-    "drtg": 75.8,
-    "net": 5.4
+    "min": 22.3,
+    "pf": 38,
+    "pa": 42,
+    "ortg": 83.6,
+    "drtg": 86.1,
+    "net": -2.5
    },
    "off": {
-    "min": 222.2,
-    "ortg": 123.7,
-    "drtg": 90.8,
-    "net": 32.9
+    "min": 257.7,
+    "ortg": 125.0,
+    "drtg": 89.9,
+    "net": 35.2
    },
-   "onOff": -27.5,
+   "onOff": -37.7,
    "dd": 0,
    "td": 0,
    "high": 4,
    "zones": {
     "paint": {
      "m": 3,
-     "a": 7,
-     "pct": 42.9
+     "a": 8,
+     "pct": 37.5
     },
     "mid": {
      "m": 0,
@@ -20091,6 +21609,26 @@
      "pm": -7,
      "eff": 3,
      "ts": 113.6
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 4.5,
+     "pts": 1,
+     "reb": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "fg": "0/1",
+     "tp": "0/0",
+     "ft": "1/2",
+     "pm": -3,
+     "eff": -1,
+     "ts": 26.6
     }
    ]
   },
@@ -20452,15 +21990,15 @@
    "teamLabel": "Pardubice",
    "shirt": "10",
    "pos": "",
-   "gp": 5,
+   "gp": 6,
    "gs": 0,
-   "min": 15.7,
+   "min": 24.3,
    "totals": {
     "pts": 2,
     "fgm": 1,
-    "fga": 4,
+    "fga": 6,
     "tpm": 0,
-    "tpa": 0,
+    "tpa": 2,
     "twopm": 1,
     "twopa": 4,
     "ftm": 0,
@@ -20468,79 +22006,79 @@
     "oreb": 1,
     "dreb": 1,
     "reb": 2,
-    "ast": 1,
+    "ast": 2,
     "to": 2,
-    "stl": 0,
+    "stl": 1,
     "blk": 0,
     "blkr": 0,
-    "pf": 2,
+    "pf": 4,
     "foulon": 0,
-    "pm": -18,
+    "pm": -11,
     "paint": 2,
     "fast": 0,
     "second": 0
    },
    "perGame": {
-    "pts": 0.4,
+    "pts": 0.3,
     "fgm": 0.2,
-    "fga": 0.8,
+    "fga": 1.0,
     "tpm": 0.0,
-    "tpa": 0.0,
+    "tpa": 0.3,
     "twopm": 0.2,
-    "twopa": 0.8,
+    "twopa": 0.7,
     "ftm": 0.0,
     "fta": 0.0,
     "oreb": 0.2,
     "dreb": 0.2,
-    "reb": 0.4,
-    "ast": 0.2,
-    "to": 0.4,
-    "stl": 0.0,
+    "reb": 0.3,
+    "ast": 0.3,
+    "to": 0.3,
+    "stl": 0.2,
     "blk": 0.0,
     "blkr": 0.0,
-    "pf": 0.4,
+    "pf": 0.7,
     "foulon": 0.0,
-    "pm": -3.6,
-    "paint": 0.4,
+    "pm": -1.8,
+    "paint": 0.3,
     "fast": 0.0,
     "second": 0.0,
-    "min": 3.1,
+    "min": 4.0,
     "eff": 0.0,
     "gmsc": -0.3
    },
    "per40": {
-    "pts": 5.1,
-    "reb": 5.1,
-    "ast": 2.5,
-    "stl": 0.0,
+    "pts": 3.3,
+    "reb": 3.3,
+    "ast": 3.3,
+    "stl": 1.6,
     "blk": 0.0,
-    "to": 5.1
+    "to": 3.3
    },
-   "ts": 25.0,
-   "efg": 25.0,
-   "fg": 25.0,
+   "ts": 16.7,
+   "efg": 16.7,
+   "fg": 16.7,
    "two": 25.0,
-   "three": null,
+   "three": 0.0,
    "ft": null,
-   "usg": 17.3,
-   "astTo": 0.5,
-   "pm": -18,
-   "pm40": -45.9,
+   "usg": 14.2,
+   "astTo": 1.0,
+   "pm": -11,
+   "pm40": -18.1,
    "on": {
-    "min": 15.6,
-    "pf": 21,
-    "pa": 39,
-    "ortg": 66.4,
-    "drtg": 117.2,
-    "net": -50.8
+    "min": 24.3,
+    "pf": 42,
+    "pa": 53,
+    "ortg": 83.2,
+    "drtg": 102.1,
+    "net": -18.9
    },
    "off": {
-    "min": 184.4,
-    "ortg": 111.3,
-    "drtg": 96.5,
-    "net": 14.7
+    "min": 215.7,
+    "ortg": 114.6,
+    "drtg": 96.1,
+    "net": 18.5
    },
-   "onOff": -65.5,
+   "onOff": -37.4,
    "dd": 0,
    "td": 0,
    "high": 2,
@@ -20557,8 +22095,8 @@
     },
     "corner3": {
      "m": 0,
-     "a": 0,
-     "pct": null
+     "a": 2,
+     "pct": 0.0
     },
     "above3": {
      "m": 0,
@@ -20666,6 +22204,26 @@
      "pm": -2,
      "eff": 0,
      "ts": null
+    },
+    {
+     "fibaId": 2953273,
+     "date": "2026-12-05",
+     "opponent": "Písek",
+     "venue": "home",
+     "result": "W",
+     "min": 8.6,
+     "pts": 0,
+     "reb": 0,
+     "ast": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "fg": "0/2",
+     "tp": "0/2",
+     "ft": "0/0",
+     "pm": 7,
+     "eff": 0,
+     "ts": 0.0
     }
    ]
   },
@@ -21140,8 +22698,11 @@
    "away": "Sršni Photomate Písek",
    "homeSlug": "pardubice",
    "awaySlug": "pisek",
-   "status": "scheduled",
-   "score": null,
+   "status": "final",
+   "score": {
+    "home": 111,
+    "away": 74
+   },
    "links": {
     "nbl": "https://nbl.basketball/zapas/544630",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2953273/",

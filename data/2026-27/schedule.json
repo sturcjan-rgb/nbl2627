@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-05T10:48:04+00:00",
+ "generatedAt": "2026-12-05T20:16:52+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
-  "final": 84,
-  "scheduled": 47,
+  "final": 90,
+  "scheduled": 41,
   "withFiba": 120
  },
  "teams": {
@@ -3110,7 +3110,10 @@
    "time": "17:30",
    "home": "USK Praha",
    "away": "BK Loko BaliMania Plzeň",
-   "score": null,
+   "score": {
+    "home": 99,
+    "away": 79
+   },
    "quarters": null,
    "roundNum": 15,
    "date": "2026-12-05",
@@ -3118,14 +3121,14 @@
    "awaySlug": "plzen",
    "homeLabel": "USK",
    "awayLabel": "Plzeň",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544635",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2953278/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2953278/data.json",
     "stats": "matches/2953278.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544631,
@@ -3136,7 +3139,10 @@
    "time": "18:00",
    "home": "BK GAPA Hradec Králové",
    "away": "NH Ostrava",
-   "score": null,
+   "score": {
+    "home": 85,
+    "away": 101
+   },
    "quarters": null,
    "roundNum": 15,
    "date": "2026-12-05",
@@ -3144,14 +3150,14 @@
    "awaySlug": "ostrava",
    "homeLabel": "Hradec",
    "awayLabel": "Ostrava",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544631",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2953274/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2953274/data.json",
     "stats": "matches/2953274.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544632,
@@ -3162,7 +3168,10 @@
    "time": "18:00",
    "home": "BK Olomoucko",
    "away": "SK Slavia Praha ERA NBK",
-   "score": null,
+   "score": {
+    "home": 76,
+    "away": 100
+   },
    "quarters": null,
    "roundNum": 15,
    "date": "2026-12-05",
@@ -3170,14 +3179,14 @@
    "awaySlug": "slavia",
    "homeLabel": "Olomoucko",
    "awayLabel": "Slavia",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544632",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2953275/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2953275/data.json",
     "stats": "matches/2953275.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544633,
@@ -3188,7 +3197,10 @@
    "time": "18:00",
    "home": "PUMPA Basket Brno",
    "away": "BK ARMEX ENERGY Děčín",
-   "score": null,
+   "score": {
+    "home": 76,
+    "away": 74
+   },
    "quarters": null,
    "roundNum": 15,
    "date": "2026-12-05",
@@ -3196,14 +3208,14 @@
    "awaySlug": "decin",
    "homeLabel": "Brno",
    "awayLabel": "Děčín",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544633",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2953276/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2953276/data.json",
     "stats": "matches/2953276.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544634,
@@ -3214,7 +3226,10 @@
    "time": "18:00",
    "home": "BK Opava",
    "away": "SLUNETA Ústí nad Labem",
-   "score": null,
+   "score": {
+    "home": 93,
+    "away": 85
+   },
    "quarters": null,
    "roundNum": 15,
    "date": "2026-12-05",
@@ -3222,14 +3237,14 @@
    "awaySlug": "usti",
    "homeLabel": "Opava",
    "awayLabel": "Ústí",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544634",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2953277/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2953277/data.json",
     "stats": "matches/2953277.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544630,
@@ -3240,7 +3255,10 @@
    "time": "18:30",
    "home": "BK KVIS Pardubice",
    "away": "Sršni Photomate Písek",
-   "score": null,
+   "score": {
+    "home": 111,
+    "away": 74
+   },
    "quarters": null,
    "roundNum": 15,
    "date": "2026-12-05",
@@ -3248,14 +3266,14 @@
    "awaySlug": "pisek",
    "homeLabel": "Pardubice",
    "awayLabel": "Písek",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544630",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2953273/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2953273/data.json",
     "stats": "matches/2953273.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544595,

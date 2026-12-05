@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T10:48:04+00:00",
+ "generatedAt": "2026-12-05T20:16:52+00:00",
  "season": "2026/27",
  "slug": "brno",
  "name": "PUMPA Basket Brno",
@@ -11,86 +11,93 @@
   "gen": "Brna",
   "acc": "Brno"
  },
- "games": 14,
+ "games": 15,
  "record": {
   "pos": 8,
-  "w": 5,
+  "w": 6,
   "l": 9,
-  "streak": "L3",
-  "home": "3-4",
+  "streak": "W1",
+  "home": "4-4",
   "away": "2-5",
-  "last5": "WWLLL"
+  "last5": "WLLLW"
  },
  "ratings": {
-  "ortg": 100.6,
-  "drtg": 103.6,
-  "net": -3.0,
-  "pace": 80.7,
+  "ortg": 100.5,
+  "drtg": 103.1,
+  "net": -2.6,
+  "pace": 80.5,
   "ranks": {
    "ortg": 10,
-   "drtg": 6,
-   "net": 7,
+   "drtg": 5,
+   "net": 8,
    "pace": 3
   },
   "of": 12
  },
  "next": {
-  "datetime": "2026-12-05T18:00:00+01:00",
-  "round": "15. kolo",
+  "datetime": "2026-12-12T18:00:00+01:00",
+  "round": "16. kolo",
   "venue": "home",
-  "opponent": "BK ARMEX ENERGY Děčín",
-  "opponentSlug": "decin",
-  "nblId": 544633
+  "opponent": "SLUNETA Ústí nad Labem",
+  "opponentSlug": "usti",
+  "nblId": 544638
  },
  "plan": [
   {
    "tone": "good",
    "title": "Minuty, kdy hrají Rychtecký a Stráněl",
-   "text": "Spolu 101 minut, skóre <b>185:232</b>, soupeř proti nim eFG 52 %. To jsou minuty na útok.",
-   "weight": 7.7,
+   "text": "Spolu 103 minut, skóre <b>185:233</b>, soupeř proti nim eFG 52 %. To jsou minuty na útok.",
+   "weight": 7.8,
    "key": "bad_pair"
   },
   {
    "tone": "good",
    "title": "Pustit je ke střele z dálky",
-   "text": "Trojky <b>29 %</b> (106/368, 11. v lize). Křivánek 11/45, Půlpán 5/27. Výjimka: <b>Edwards</b> (21/53), toho nenechávat volného.",
-   "weight": 7.4,
+   "text": "Trojky <b>29 %</b> (114/394, 11. v lize). Synáček 16/60, Křivánek 11/46. Výjimka: <b>Edwards</b> (22/58), toho nenechávat volného.",
+   "weight": 7.33,
    "key": "three_low"
-  },
-  {
-   "tone": "warn",
-   "title": "Klíčový hráč: Křivánek",
-   "text": "S ním je Brno <b>+5,3</b> na 100 držení, bez něj −18,3. Minuty bez něj (178 z 575) jsou příležitost.",
-   "weight": 6.93,
-   "key": "impact"
   },
   {
    "tone": "bad",
    "title": "Zavřít koš Webb a Křivánek",
-   "text": "Ve výmalbě <b>Webb 69/104</b>, <b>Křivánek 42/75</b>. Body z výmalby 544:438.",
-   "weight": 6.82,
+   "text": "Ve výmalbě <b>Webb 72/112</b>, <b>Křivánek 46/81</b>. Body z výmalby 576:462.",
+   "weight": 6.32,
    "key": "rim"
+  },
+  {
+   "tone": "warn",
+   "title": "Klíčový hráč: Křivánek",
+   "text": "S ním je Brno <b>+4,4</b> na 100 držení, bez něj −15,5. Minuty bez něj (188 z 615) jsou příležitost.",
+   "weight": 6.32,
+   "key": "impact"
   },
   {
    "tone": "bad",
    "title": "Blokovat doskok",
-   "text": "Útočný doskok <b>34,1 %</b> (3. v lize), druhé šance 197:164. Útočné doskoky: Stráněl 30, Webb 27, Křivánek 22.",
-   "weight": 6.55,
+   "text": "Útočný doskok <b>33,6 %</b> (3. v lize), druhé šance 206:169. Útočné doskoky: Stráněl 32, Webb 28, Křivánek 22.",
+   "weight": 6.3,
    "key": "orb"
   },
   {
    "tone": "good",
    "title": "Útočit na koš a na fauly",
-   "text": "Soupeři Brna chodí často na čáru: 27 proměněných TH na 100 střel (10. v lize). Na faulech: Rychtecký 7,5/40 min, Svoboda 6,7/40 min, Stráněl 6,2/40 min.",
+   "text": "Soupeři Brna chodí často na čáru: 28 proměněných TH na 100 střel (11. v lize). Na faulech: Rychtecký 7,8/40 min, Ivánek 6,4/40 min, Stráněl 6,3/40 min.",
    "weight": 5,
    "key": "foul_prone"
   },
   {
    "tone": "good",
    "title": "Využít 4. čtvrtinu",
-   "text": "Brno prohrává 4. čtvrtiny <b>281:325</b> (−3,1 na zápas), vyhraných jen 3 z 14.",
-   "weight": 4.09,
+   "text": "Brno prohrává 4. čtvrtiny <b>298:345</b> (−3,1 na zápas), vyhraných jen 3 z 15.",
+   "weight": 4.07,
    "key": "q_worst"
+  },
+  {
+   "tone": "bad",
+   "title": "Pozor na 2. čtvrtinu",
+   "text": "2. čtvrtiny vyhrává Brno <b>303:257</b> (+3,1 na zápas).",
+   "weight": 3.37,
+   "key": "q_best"
   }
  ],
  "keyPlayers": [
@@ -99,21 +106,22 @@
    "short": "Půlpán",
    "shirt": "18",
    "role": "rozehrávač",
-   "gp": 14,
-   "gs": 14,
-   "mpg": 28.9,
-   "ppg": 8.5,
-   "rpg": 4.5,
-   "apg": 6.9,
-   "ts": 50.2,
-   "usg": 16.1,
+   "gp": 15,
+   "gs": 15,
+   "mpg": 29.1,
+   "ppg": 8.6,
+   "rpg": 4.6,
+   "apg": 7.1,
+   "ts": 51.4,
+   "usg": 15.8,
    "active": true,
    "notes": [
-    "8,5 bodu na zápas, TS 50 %, USG 16 %",
-    "ve výmalbě 37/69",
-    "trojky 5/27 (19 %)",
+    "8,6 bodu na zápas, TS 51 %, USG 16 %",
+    "ve výmalbě 39/73",
+    "trojky 7/30 (23 %)",
     "TH 26/42 (62 %)",
-    "9,5 asistence na 40 minut"
+    "9,7 asistence na 40 minut",
+    "tým s ním +0,6, bez něj −10,1 na 100 držení"
    ]
   },
   {
@@ -121,21 +129,21 @@
    "short": "Webb",
    "shirt": "22",
    "role": "podkošový hráč",
-   "gp": 14,
-   "gs": 14,
-   "mpg": 28.1,
+   "gp": 15,
+   "gs": 15,
+   "mpg": 28.0,
    "ppg": 17.9,
    "rpg": 6.6,
    "apg": 1.5,
-   "ts": 63.8,
-   "usg": 24.2,
+   "ts": 63.3,
+   "usg": 24.5,
    "active": true,
    "notes": [
-    "17,9 bodu na zápas, TS 64 %, USG 24 %",
-    "ve výmalbě 69/104",
-    "trojky 16/50 (32 %)",
-    "TH 62/84 (74 %)",
-    "27 útočných doskoků"
+    "17,9 bodu na zápas, TS 63 %, USG 24 %",
+    "ve výmalbě 72/112",
+    "trojky 18/55 (33 %)",
+    "TH 68/90 (76 %)",
+    "28 útočných doskoků"
    ]
   },
   {
@@ -143,24 +151,24 @@
    "short": "Křivánek",
    "shirt": "12",
    "role": "rozehrávač",
-   "gp": 13,
+   "gp": 14,
    "gs": 12,
-   "mpg": 27.5,
-   "ppg": 10.8,
-   "rpg": 5.2,
+   "mpg": 27.6,
+   "ppg": 10.9,
+   "rpg": 5.5,
    "apg": 4.8,
-   "ts": 47.4,
-   "usg": 22.2,
+   "ts": 48.4,
+   "usg": 21.8,
    "active": true,
    "notes": [
-    "10,8 bodu na zápas, TS 47 %, USG 22 %",
-    "ve výmalbě 42/75",
-    "trojky 11/45 (24 %)",
-    "TH 15/31 (48 %)",
-    "7,1 asistence na 40 minut",
-    "4,4 ztráty na 40 minut",
+    "10,9 bodu na zápas, TS 48 %, USG 22 %",
+    "ve výmalbě 46/81",
+    "trojky 11/46 (24 %), z rohu 1/8",
+    "TH 15/32 (47 %)",
+    "6,9 asistence na 40 minut",
+    "4,1 ztráty na 40 minut",
     "22 útočných doskoků",
-    "tým s ním +5,3, bez něj −18,3 na 100 držení"
+    "tým s ním +4,4, bez něj −15,5 na 100 držení"
    ]
   },
   {
@@ -168,44 +176,21 @@
    "short": "Synáček",
    "shirt": "27",
    "role": "najíždí na koš",
-   "gp": 14,
+   "gp": 15,
    "gs": 0,
    "mpg": 20.0,
-   "ppg": 11.8,
+   "ppg": 11.5,
    "rpg": 2.3,
    "apg": 2.1,
-   "ts": 50.2,
-   "usg": 29.8,
+   "ts": 48.8,
+   "usg": 30.0,
    "active": true,
    "notes": [
-    "11,8 bodu na zápas, TS 50 %, USG 30 %",
-    "ve výmalbě 25/57",
-    "trojky 16/56 (29 %), z rohu 4/14",
-    "TH 59/71 (83 %)",
-    "5,0 ztráty na 40 minut"
-   ]
-  },
-  {
-   "name": "Jaden Dewar Edwards",
-   "short": "Edwards",
-   "shirt": "20",
-   "role": "doskakovač",
-   "gp": 9,
-   "gs": 5,
-   "mpg": 29.5,
-   "ppg": 14.6,
-   "rpg": 7.6,
-   "apg": 0.6,
-   "ts": 49.2,
-   "usg": 23.0,
-   "active": true,
-   "notes": [
-    "14,6 bodu na zápas, TS 49 %, USG 23 %",
-    "ve výmalbě 26/54",
-    "trojky 21/53 (40 %), z rohu 7/12",
-    "TH 4/14 (29 %)",
-    "14 útočných doskoků",
-    "tým s ním −0,9, bez něj +9,4 na 100 držení"
+    "11,5 bodu na zápas, TS 49 %, USG 30 %",
+    "ve výmalbě 27/63",
+    "trojky 16/60 (27 %), z rohu 4/16",
+    "TH 61/73 (84 %)",
+    "4,8 ztráty na 40 minut"
    ]
   },
   {
@@ -213,21 +198,44 @@
    "short": "Svoboda",
    "shirt": "11",
    "role": "najíždí na koš",
-   "gp": 13,
-   "gs": 3,
-   "mpg": 20.2,
-   "ppg": 6.2,
-   "rpg": 2.6,
+   "gp": 14,
+   "gs": 4,
+   "mpg": 20.7,
+   "ppg": 6.6,
+   "rpg": 2.8,
    "apg": 0.3,
-   "ts": 51.9,
-   "usg": 16.2,
+   "ts": 53.6,
+   "usg": 16.3,
    "active": true,
    "notes": [
-    "6,2 bodu na zápas, TS 52 %, USG 16 %",
-    "ve výmalbě 16/35",
-    "trojky 7/24 (29 %)",
-    "TH 28/41 (68 %)",
-    "6,7 faulu na 40 minut"
+    "6,6 bodu na zápas, TS 54 %, USG 16 %",
+    "ve výmalbě 17/38",
+    "trojky 9/27 (33 %)",
+    "TH 32/47 (68 %)",
+    "6,1 faulu na 40 minut"
+   ]
+  },
+  {
+   "name": "Jaden Dewar Edwards",
+   "short": "Edwards",
+   "shirt": "20",
+   "role": "doskakovač",
+   "gp": 10,
+   "gs": 6,
+   "mpg": 28.9,
+   "ppg": 13.9,
+   "rpg": 7.0,
+   "apg": 0.7,
+   "ts": 48.6,
+   "usg": 23.0,
+   "active": true,
+   "notes": [
+    "13,9 bodu na zápas, TS 49 %, USG 23 %",
+    "ve výmalbě 28/57",
+    "trojky 22/58 (38 %), z rohu 8/14",
+    "TH 5/16 (31 %)",
+    "16 útočných doskoků",
+    "tým s ním −1,0, bez něj +9,2 na 100 držení"
    ]
   }
  ],
@@ -238,15 +246,15 @@
    "ftm": 26,
    "fta": 42,
    "pct": 61.9,
-   "ftaPer40": 4.1
+   "ftaPer40": 3.8
   },
   {
    "name": "Petr Křivánek",
    "short": "Křivánek",
    "ftm": 15,
-   "fta": 31,
-   "pct": 48.4,
-   "ftaPer40": 3.5
+   "fta": 32,
+   "pct": 46.9,
+   "ftaPer40": 3.3
   },
   {
    "name": "Matěj Rychtecký",
@@ -254,7 +262,7 @@
    "ftm": 11,
    "fta": 29,
    "pct": 37.9,
-   "ftaPer40": 5.5
+   "ftaPer40": 5.4
   },
   {
    "name": "Viktor Ivánek",
@@ -262,17 +270,17 @@
    "ftm": 10,
    "fta": 18,
    "pct": 55.6,
-   "ftaPer40": 4.2
+   "ftaPer40": 4.0
   }
  ],
  "dontFoul": [
   {
    "name": "Vojtěch Synáček",
    "short": "Synáček",
-   "ftm": 59,
-   "fta": 71,
-   "pct": 83.1,
-   "ftaPer40": 10.1
+   "ftm": 61,
+   "fta": 73,
+   "pct": 83.6,
+   "ftaPer40": 9.7
   },
   {
    "name": "Milan Tomáš Stráněl",
@@ -280,7 +288,7 @@
    "ftm": 21,
    "fta": 23,
    "pct": 91.3,
-   "ftaPer40": 3.8
+   "ftaPer40": 3.6
   },
   {
    "name": "Corey Maurice Thomas",
@@ -296,22 +304,22 @@
    {
     "name": "Jaden Dewar Edwards",
     "short": "Edwards",
-    "tpm": 21,
-    "tpa": 53,
-    "pct": 39.6,
-    "share": 42,
+    "tpm": 22,
+    "tpa": 58,
+    "pct": 37.9,
+    "share": 43,
     "corner": [
-     7,
-     12
+     8,
+     14
     ]
    },
    {
     "name": "Milan Tomáš Stráněl",
     "short": "Stráněl",
     "tpm": 8,
-    "tpa": 21,
-    "pct": 38.1,
-    "share": 26,
+    "tpa": 22,
+    "pct": 36.4,
+    "share": 27,
     "corner": [
      1,
      1
@@ -320,27 +328,39 @@
   ],
   "leave": [
    {
+    "name": "Vojtěch Synáček",
+    "short": "Synáček",
+    "tpm": 16,
+    "tpa": 60,
+    "pct": 26.7,
+    "share": 41,
+    "corner": [
+     4,
+     16
+    ]
+   },
+   {
     "name": "Petr Křivánek",
     "short": "Křivánek",
     "tpm": 11,
-    "tpa": 45,
-    "pct": 24.4,
-    "share": 34,
+    "tpa": 46,
+    "pct": 23.9,
+    "share": 32,
     "corner": [
      1,
-     7
+     8
     ]
    },
    {
     "name": "Viktor Půlpán",
     "short": "Půlpán",
-    "tpm": 5,
-    "tpa": 27,
-    "pct": 18.5,
-    "share": 27,
+    "tpm": 7,
+    "tpa": 30,
+    "pct": 23.3,
+    "share": 28,
     "corner": [
      0,
-     5
+     6
     ]
    }
   ]
@@ -349,37 +369,37 @@
   {
    "name": "Jermaine Ballisager Webb",
    "short": "Webb",
-   "m": 69,
-   "a": 104,
-   "pct": 66.3,
-   "oreb": 27
+   "m": 72,
+   "a": 112,
+   "pct": 64.3,
+   "oreb": 28
   },
   {
    "name": "Petr Křivánek",
    "short": "Křivánek",
-   "m": 42,
-   "a": 75,
-   "pct": 56.0,
+   "m": 46,
+   "a": 81,
+   "pct": 56.8,
    "oreb": 22
   },
   {
    "name": "Matěj Rychtecký",
    "short": "Rychtecký",
-   "m": 16,
-   "a": 27,
-   "pct": 59.3,
-   "oreb": 12
+   "m": 17,
+   "a": 28,
+   "pct": 60.7,
+   "oreb": 13
   }
  ],
  "lineups": {
   "impact": {
    "name": "Petr Křivánek",
    "short": "Křivánek",
-   "on": 5.3,
-   "off": -18.3,
-   "diff": 23.6,
-   "min": 357.2,
-   "offMin": 177.8
+   "on": 4.4,
+   "off": -15.5,
+   "diff": 19.9,
+   "min": 386.5,
+   "offMin": 188.5
   },
   "bestPair": {
    "players": [
@@ -390,10 +410,10 @@
     "Křivánek",
     "Půlpán"
    ],
-   "min": 206.3,
-   "pf": 431,
-   "pa": 364,
-   "pm": 67
+   "min": 227.3,
+   "pf": 477,
+   "pa": 411,
+   "pm": 66
   },
   "worstPair": {
    "players": [
@@ -404,10 +424,10 @@
     "Rychtecký",
     "Stráněl"
    ],
-   "min": 101.2,
+   "min": 103.0,
    "pf": 185,
-   "pa": 232,
-   "pm": -47
+   "pa": 233,
+   "pm": -48
   },
   "topFive": {
    "players": [
@@ -424,28 +444,15 @@
     "Půlpán",
     "Svoboda"
    ],
-   "min": 28.7,
-   "pf": 65,
-   "pa": 38,
-   "pm": 27,
-   "games": 4
+   "min": 37.8,
+   "pf": 85,
+   "pa": 62,
+   "pm": 23,
+   "games": 5
   }
  },
  "form": {
   "games": [
-   {
-    "fibaId": 2936753,
-    "date": "2026-11-04",
-    "opponent": "Olomoucko",
-    "opponentSlug": "olomoucko",
-    "venue": "home",
-    "score": [
-     81,
-     76
-    ],
-    "result": "W",
-    "net": 3.3
-   },
    {
     "fibaId": 2938697,
     "date": "2026-11-07",
@@ -497,18 +504,26 @@
     ],
     "result": "L",
     "net": -9.0
+   },
+   {
+    "fibaId": 2953276,
+    "date": "2026-12-05",
+    "opponent": "Děčín",
+    "opponentSlug": "decin",
+    "venue": "home",
+    "score": [
+     76,
+     74
+    ],
+    "result": "W",
+    "net": 3.1
    }
   ],
-  "pf": 444,
-  "pa": 434
+  "pf": 439,
+  "pa": 432
  },
  "rotation": {
   "recent": [
-   {
-    "fibaId": 2943466,
-    "date": "2026-11-14",
-    "opponent": "Pardubice"
-   },
    {
     "fibaId": 2945550,
     "date": "2026-11-18",
@@ -518,6 +533,11 @@
     "fibaId": 2947450,
     "date": "2026-11-21",
     "opponent": "Slavia"
+   },
+   {
+    "fibaId": 2953276,
+    "date": "2026-12-05",
+    "opponent": "Děčín"
    }
   ],
   "out": [
@@ -528,66 +548,83 @@
     "ppg": 7.0,
     "mpg": 23.8,
     "last": "2026-10-04"
+   },
+   {
+    "name": "Corey Maurice Thomas",
+    "short": "Thomas",
+    "gp": 7,
+    "ppg": 5.4,
+    "mpg": 15.8,
+    "last": "2026-11-14"
    }
   ],
-  "new": []
+  "new": [
+   {
+    "name": "David Ayotominwa Dixon",
+    "short": "Dixon",
+    "gp": 1,
+    "ppg": 6.0,
+    "mpg": 13.6,
+    "first": "2026-12-05"
+   }
+  ]
  },
  "quarters": [
   {
    "q": 1,
-   "pf": 277,
-   "pa": 301,
+   "pf": 292,
+   "pa": 326,
    "won": 4,
-   "perGame": -1.7
+   "perGame": -2.3
   },
   {
    "q": 2,
-   "pf": 280,
-   "pa": 240,
-   "won": 6,
-   "perGame": 2.9
+   "pf": 303,
+   "pa": 257,
+   "won": 7,
+   "perGame": 3.1
   },
   {
    "q": 3,
-   "pf": 302,
-   "pa": 298,
-   "won": 10,
-   "perGame": 0.3
+   "pf": 323,
+   "pa": 310,
+   "won": 11,
+   "perGame": 0.9
   },
   {
    "q": 4,
-   "pf": 281,
-   "pa": 325,
+   "pf": 298,
+   "pa": 345,
    "won": 3,
    "perGame": -3.1
   }
  ],
  "closing": {
   "last5": [
-   155,
-   176
+   166,
+   190
   ],
   "last3": [
-   367,
-   389
+   386,
+   409
   ],
   "first3": [
-   347,
-   333
+   369,
+   356
   ],
   "clutch": {
-   "pts": 68,
-   "opp": 89,
-   "fgm": 21,
-   "fga": 54,
+   "pts": 75,
+   "opp": 92,
+   "fgm": 24,
+   "fga": 58,
    "ftm": 23,
    "fta": 36,
-   "to": 10,
-   "games": 8,
-   "w": 2,
+   "to": 12,
+   "games": 9,
+   "w": 3,
    "l": 6,
-   "fgPct": 38.9,
-   "net": -21
+   "fgPct": 41.4,
+   "net": -17
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-05T10:48:04+00:00",
+ "generatedAt": "2026-12-05T20:16:52+00:00",
  "slug": "usk",
  "name": "USK Praha",
  "label": "USK",
@@ -8,209 +8,209 @@
  "code": "USK",
  "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
  "coach": "Teo Hojč",
- "games": 14,
- "minutes": 560.0,
+ "games": 15,
+ "minutes": 600.0,
  "totals": {
-  "pts": 1167,
-  "fgm": 406,
-  "fga": 889,
-  "tpm": 115,
-  "tpa": 350,
-  "twopm": 291,
-  "twopa": 539,
-  "ftm": 240,
-  "fta": 363,
-  "oreb": 139,
-  "dreb": 371,
-  "reb": 510,
-  "ast": 226,
-  "to": 197,
-  "stl": 108,
-  "blk": 23,
-  "blkr": 22,
-  "pf": 315,
-  "foulon": 332,
-  "paint": 550,
-  "fast": 218,
-  "second": 123,
-  "bench": 389,
-  "offto": 212
+  "pts": 1266,
+  "fgm": 441,
+  "fga": 956,
+  "tpm": 125,
+  "tpa": 377,
+  "twopm": 316,
+  "twopa": 579,
+  "ftm": 259,
+  "fta": 391,
+  "oreb": 154,
+  "dreb": 393,
+  "reb": 547,
+  "ast": 243,
+  "to": 204,
+  "stl": 122,
+  "blk": 27,
+  "blkr": 27,
+  "pf": 333,
+  "foulon": 357,
+  "paint": 594,
+  "fast": 241,
+  "second": 143,
+  "bench": 426,
+  "offto": 245
  },
  "oppTotals": {
-  "pts": 1202,
-  "fgm": 424,
-  "fga": 930,
-  "tpm": 112,
-  "tpa": 398,
-  "twopm": 312,
-  "twopa": 532,
-  "ftm": 242,
-  "fta": 347,
-  "oreb": 172,
-  "dreb": 397,
-  "reb": 569,
-  "ast": 262,
-  "to": 195,
-  "stl": 95,
-  "blk": 22,
-  "blkr": 23,
-  "pf": 337,
-  "foulon": 307,
-  "paint": 556,
-  "fast": 200,
-  "second": 182,
-  "bench": 444,
-  "offto": 227
+  "pts": 1281,
+  "fgm": 450,
+  "fga": 993,
+  "tpm": 123,
+  "tpa": 428,
+  "twopm": 327,
+  "twopa": 565,
+  "ftm": 258,
+  "fta": 369,
+  "oreb": 188,
+  "dreb": 418,
+  "reb": 606,
+  "ast": 276,
+  "to": 213,
+  "stl": 99,
+  "blk": 27,
+  "blkr": 27,
+  "pf": 362,
+  "foulon": 325,
+  "paint": 578,
+  "fast": 208,
+  "second": 198,
+  "bench": 473,
+  "offto": 236
  },
  "perGame": {
-  "pts": 83.4,
-  "fgm": 29.0,
-  "fga": 63.5,
-  "tpm": 8.2,
-  "tpa": 25.0,
-  "twopm": 20.8,
-  "twopa": 38.5,
-  "ftm": 17.1,
-  "fta": 25.9,
-  "oreb": 9.9,
-  "dreb": 26.5,
-  "reb": 36.4,
-  "ast": 16.1,
-  "to": 14.1,
-  "stl": 7.7,
-  "blk": 1.6,
-  "blkr": 1.6,
-  "pf": 22.5,
-  "foulon": 23.7,
-  "paint": 39.3,
-  "fast": 15.6,
-  "second": 8.8,
-  "bench": 27.8,
-  "offto": 15.1,
-  "ppg": 83.4,
-  "oppg": 85.9,
-  "diff": -2.5
+  "pts": 84.4,
+  "fgm": 29.4,
+  "fga": 63.7,
+  "tpm": 8.3,
+  "tpa": 25.1,
+  "twopm": 21.1,
+  "twopa": 38.6,
+  "ftm": 17.3,
+  "fta": 26.1,
+  "oreb": 10.3,
+  "dreb": 26.2,
+  "reb": 36.5,
+  "ast": 16.2,
+  "to": 13.6,
+  "stl": 8.1,
+  "blk": 1.8,
+  "blkr": 1.8,
+  "pf": 22.2,
+  "foulon": 23.8,
+  "paint": 39.6,
+  "fast": 16.1,
+  "second": 9.5,
+  "bench": 28.4,
+  "offto": 16.3,
+  "ppg": 84.4,
+  "oppg": 85.4,
+  "diff": -1.0
  },
  "oppPerGame": {
-  "pts": 85.9,
-  "fgm": 30.3,
-  "fga": 66.4,
-  "tpm": 8.0,
-  "tpa": 28.4,
-  "twopm": 22.3,
-  "twopa": 38.0,
-  "ftm": 17.3,
-  "fta": 24.8,
-  "oreb": 12.3,
-  "dreb": 28.4,
-  "reb": 40.6,
-  "ast": 18.7,
-  "to": 13.9,
-  "stl": 6.8,
-  "blk": 1.6,
-  "blkr": 1.6,
+  "pts": 85.4,
+  "fgm": 30.0,
+  "fga": 66.2,
+  "tpm": 8.2,
+  "tpa": 28.5,
+  "twopm": 21.8,
+  "twopa": 37.7,
+  "ftm": 17.2,
+  "fta": 24.6,
+  "oreb": 12.5,
+  "dreb": 27.9,
+  "reb": 40.4,
+  "ast": 18.4,
+  "to": 14.2,
+  "stl": 6.6,
+  "blk": 1.8,
+  "blkr": 1.8,
   "pf": 24.1,
-  "foulon": 21.9,
-  "paint": 39.7,
-  "fast": 14.3,
-  "second": 13.0,
-  "bench": 31.7,
-  "offto": 16.2
+  "foulon": 21.7,
+  "paint": 38.5,
+  "fast": 13.9,
+  "second": 13.2,
+  "bench": 31.5,
+  "offto": 15.7
  },
  "adv": {
-  "poss": 1106.7,
-  "pace": 79.0,
-  "ortg": 105.4,
-  "drtg": 108.7,
-  "net": -3.3,
-  "efg": 52.1,
-  "ts": 55.6,
-  "tov": 15.8,
-  "orb": 25.9,
-  "drb": 68.3,
-  "ftr": 27.0,
-  "fta_rate": 40.8,
+  "poss": 1178.0,
+  "pace": 78.6,
+  "ortg": 107.5,
+  "drtg": 108.5,
+  "net": -1.1,
+  "efg": 52.7,
+  "ts": 56.1,
+  "tov": 15.3,
+  "orb": 26.9,
+  "drb": 67.6,
+  "ftr": 27.1,
+  "fta_rate": 40.9,
   "three_par": 39.4,
-  "fg": 45.7,
-  "two": 54.0,
-  "three": 32.9,
-  "ft": 66.1,
-  "ast_pct": 55.7,
-  "ast_to": 1.15,
-  "stl_pct": 9.8,
-  "blk_pct": 4.3,
-  "pts_per_shot": 1.11
+  "fg": 46.1,
+  "two": 54.6,
+  "three": 33.2,
+  "ft": 66.2,
+  "ast_pct": 55.1,
+  "ast_to": 1.19,
+  "stl_pct": 10.3,
+  "blk_pct": 4.8,
+  "pts_per_shot": 1.12
  },
  "oppAdv": {
-  "opp_efg": 51.6,
-  "opp_ts": 55.5,
-  "opp_tov": 15.3,
+  "opp_efg": 51.5,
+  "opp_ts": 55.4,
+  "opp_tov": 15.6,
   "opp_ftr": 26.0,
-  "opp_three_par": 42.8,
-  "opp_fg": 45.6,
-  "opp_two": 58.6,
-  "opp_three": 28.1,
-  "opp_ft": 69.7
+  "opp_three_par": 43.1,
+  "opp_fg": 45.3,
+  "opp_two": 57.9,
+  "opp_three": 28.7,
+  "opp_ft": 69.9
  },
  "factors": {
-  "efg": 52.1,
-  "tov": 15.8,
-  "orb": 25.9,
-  "ftr": 27.0,
-  "opp_efg": 51.6,
-  "opp_tov": 15.3,
-  "drb": 68.3,
+  "efg": 52.7,
+  "tov": 15.3,
+  "orb": 26.9,
+  "ftr": 27.1,
+  "opp_efg": 51.5,
+  "opp_tov": 15.6,
+  "drb": 67.6,
   "opp_ftr": 26.0
  },
  "zones": {
   "paint": {
-   "m": 279,
-   "a": 493,
-   "pct": 56.6,
-   "share": 55.5
+   "m": 301,
+   "a": 527,
+   "pct": 57.1,
+   "share": 55.1
   },
   "mid": {
-   "m": 12,
-   "a": 46,
-   "pct": 26.1,
-   "share": 5.2
+   "m": 15,
+   "a": 52,
+   "pct": 28.8,
+   "share": 5.4
   },
   "corner3": {
    "m": 21,
-   "a": 51,
-   "pct": 41.2,
-   "share": 5.7
+   "a": 54,
+   "pct": 38.9,
+   "share": 5.6
   },
   "above3": {
-   "m": 94,
-   "a": 299,
-   "pct": 31.4,
-   "share": 33.6
+   "m": 104,
+   "a": 323,
+   "pct": 32.2,
+   "share": 33.8
   }
  },
  "oppZones": {
   "paint": {
-   "m": 283,
-   "a": 465,
-   "pct": 60.9,
+   "m": 295,
+   "a": 493,
+   "pct": 59.8,
    "share": null
   },
   "mid": {
-   "m": 29,
-   "a": 67,
-   "pct": 43.3,
+   "m": 32,
+   "a": 72,
+   "pct": 44.4,
    "share": null
   },
   "corner3": {
-   "m": 29,
-   "a": 81,
-   "pct": 35.8,
+   "m": 30,
+   "a": 85,
+   "pct": 35.3,
    "share": null
   },
   "above3": {
-   "m": 83,
-   "a": 317,
-   "pct": 26.2,
+   "m": 93,
+   "a": 343,
+   "pct": 27.1,
    "share": null
   }
  },
@@ -223,16 +223,16 @@
    "20+"
   ],
   "pts": [
-   234,
-   185,
-   263,
-   267,
-   206
+   271,
+   192,
+   285,
+   286,
+   220
   ],
   "unassigned": 12,
-  "possessions": 1128,
-  "ptsPerPoss": 1.03,
-  "avgSec": 13.6
+  "possessions": 1205,
+  "ptsPerPoss": 1.05,
+  "avgSec": 13.5
  },
  "clutch": {
   "pts": 40,
@@ -252,34 +252,34 @@
   {
    "period": 1,
    "label": "Q1",
-   "ppg": 21.4,
-   "oppg": 20.6,
-   "diff": 0.8,
-   "n": 14
+   "ppg": 22.1,
+   "oppg": 20.1,
+   "diff": 1.9,
+   "n": 15
   },
   {
    "period": 2,
    "label": "Q2",
-   "ppg": 21.6,
-   "oppg": 20.6,
-   "diff": 1.0,
-   "n": 14
+   "ppg": 21.7,
+   "oppg": 21.2,
+   "diff": 0.5,
+   "n": 15
   },
   {
    "period": 3,
    "label": "Q3",
-   "ppg": 20.3,
+   "ppg": 20.2,
    "oppg": 21.6,
-   "diff": -1.3,
-   "n": 14
+   "diff": -1.4,
+   "n": 15
   },
   {
    "period": 4,
    "label": "Q4",
-   "ppg": 20.0,
-   "oppg": 23.0,
-   "diff": -3.0,
-   "n": 14
+   "ppg": 20.5,
+   "oppg": 22.5,
+   "diff": -2.0,
+   "n": 15
   }
  ],
  "flow": {
@@ -287,7 +287,7 @@
   "biggestDeficit": 29,
   "biggestRun": 14,
   "biggestRunAllowed": 14,
-  "leadChangesPerGame": 4.6
+  "leadChangesPerGame": 4.3
  },
  "lineups": {
   "fives": [
@@ -321,19 +321,19 @@
      "Tomáš Kyzlink",
      "Xavier Johnson"
     ],
-    "min": 30.1,
-    "pf": 63,
-    "pa": 57,
+    "min": 36.3,
+    "pf": 72,
+    "pa": 66,
     "pm": 6,
-    "poss": 54.5,
-    "pF": 54.2,
-    "pA": 54.7,
-    "ortg": 116.2,
-    "drtg": 104.2,
-    "net": 12.0,
-    "efg": 56.7,
-    "oefg": 44.2,
-    "games": 5
+    "poss": 65.8,
+    "pF": 65.1,
+    "pA": 66.5,
+    "ortg": 110.6,
+    "drtg": 99.3,
+    "net": 11.3,
+    "efg": 54.6,
+    "oefg": 41.8,
+    "games": 6
    },
    {
     "players": [
@@ -365,19 +365,63 @@
      "Patrik Auda",
      "Tomáš Kyzlink"
     ],
-    "min": 22.6,
+    "min": 23.9,
     "pf": 52,
-    "pa": 56,
-    "pm": -4,
-    "poss": 38.8,
-    "pF": 38.4,
-    "pA": 39.3,
-    "ortg": 135.4,
-    "drtg": 142.6,
-    "net": -7.1,
-    "efg": 71.9,
-    "oefg": 57.1,
-    "games": 4
+    "pa": 61,
+    "pm": -9,
+    "poss": 41.3,
+    "pF": 40.4,
+    "pA": 42.3,
+    "ortg": 128.7,
+    "drtg": 144.3,
+    "net": -15.6,
+    "efg": 69.7,
+    "oefg": 57.6,
+    "games": 5
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Matěj Šafařík",
+     "Petr Macháč",
+     "Tomáš Kyzlink",
+     "Xavier Johnson"
+    ],
+    "min": 22.1,
+    "pf": 53,
+    "pa": 50,
+    "pm": 3,
+    "poss": 43.4,
+    "pF": 45.8,
+    "pA": 41.0,
+    "ortg": 115.6,
+    "drtg": 122.1,
+    "net": -6.5,
+    "efg": 52.3,
+    "oefg": 65.2,
+    "games": 5
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Ondřej Švec",
+     "Patrik Auda",
+     "Tomáš Kyzlink",
+     "Xavier Johnson"
+    ],
+    "min": 16.9,
+    "pf": 30,
+    "pa": 25,
+    "pm": 5,
+    "poss": 29.8,
+    "pF": 30.2,
+    "pA": 29.4,
+    "ortg": 99.3,
+    "drtg": 85.0,
+    "net": 14.3,
+    "efg": 54.3,
+    "oefg": 36.0,
+    "games": 7
    },
    {
     "players": [
@@ -448,28 +492,6 @@
    {
     "players": [
      "Kenneth Jamar Doucet",
-     "Ondřej Švec",
-     "Patrik Auda",
-     "Tomáš Kyzlink",
-     "Xavier Johnson"
-    ],
-    "min": 14.2,
-    "pf": 26,
-    "pa": 22,
-    "pm": 4,
-    "poss": 25.9,
-    "pF": 26.3,
-    "pA": 25.4,
-    "ortg": 98.8,
-    "drtg": 86.6,
-    "net": 12.2,
-    "efg": 57.5,
-    "oefg": 35.7,
-    "games": 6
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
      "Matěj Šafařík",
      "Patrik Auda",
      "Sidney Wilson",
@@ -488,28 +510,6 @@
     "efg": 47.1,
     "oefg": 44.6,
     "games": 2
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Matěj Šafařík",
-     "Petr Macháč",
-     "Tomáš Kyzlink",
-     "Xavier Johnson"
-    ],
-    "min": 12.4,
-    "pf": 20,
-    "pa": 30,
-    "pm": -10,
-    "poss": 25.4,
-    "pF": 27.1,
-    "pA": 23.6,
-    "ortg": 73.9,
-    "drtg": 126.9,
-    "net": -53.0,
-    "efg": 33.3,
-    "oefg": 62.5,
-    "games": 4
    },
    {
     "players": [
@@ -553,6 +553,28 @@
     "net": 40.7,
     "efg": 73.7,
     "oefg": 59.1,
+    "games": 3
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Ondřej Švec",
+     "Patrik Auda",
+     "Samuel Macht",
+     "Xavier Johnson"
+    ],
+    "min": 9.2,
+    "pf": 21,
+    "pa": 19,
+    "pm": 2,
+    "poss": 19.0,
+    "pF": 19.2,
+    "pA": 18.8,
+    "ortg": 109.4,
+    "drtg": 101.3,
+    "net": 8.1,
+    "efg": 61.5,
+    "oefg": 60.0,
     "games": 3
    },
    {
@@ -619,28 +641,6 @@
     "net": 38.5,
     "efg": 65.6,
     "oefg": 55.0,
-    "games": 2
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Ondřej Švec",
-     "Patrik Auda",
-     "Samuel Macht",
-     "Xavier Johnson"
-    ],
-    "min": 7.9,
-    "pf": 17,
-    "pa": 16,
-    "pm": 1,
-    "poss": 16.1,
-    "pF": 16.3,
-    "pA": 15.9,
-    "ortg": 104.2,
-    "drtg": 100.8,
-    "net": 3.4,
-    "efg": 63.6,
-    "oefg": 57.1,
     "games": 2
    },
    {
@@ -717,19 +717,19 @@
      "Patrik Auda",
      "Xavier Johnson"
     ],
-    "min": 6.5,
+    "min": 6.9,
     "pf": 17,
-    "pa": 15,
-    "pm": 2,
-    "poss": 15.6,
+    "pa": 17,
+    "pm": 0,
+    "poss": 16.1,
     "pF": 14.2,
-    "pA": 17.1,
+    "pA": 18.1,
     "ortg": 119.7,
-    "drtg": 87.8,
-    "net": 31.9,
+    "drtg": 94.0,
+    "net": 25.7,
     "efg": 75.0,
-    "oefg": 39.3,
-    "games": 4
+    "oefg": 43.3,
+    "games": 5
    },
    {
     "players": [
@@ -774,6 +774,28 @@
     "efg": 54.5,
     "oefg": 41.7,
     "games": 2
+   },
+   {
+    "players": [
+     "Matěj Šafařík",
+     "Ondřej Švec",
+     "Patrik Auda",
+     "Samuel Macht",
+     "Tomáš Kyzlink"
+    ],
+    "min": 6.1,
+    "pf": 19,
+    "pa": 11,
+    "pm": 8,
+    "poss": 10.6,
+    "pF": 11.5,
+    "pA": 9.8,
+    "ortg": 164.9,
+    "drtg": 112.7,
+    "net": 52.2,
+    "efg": 65.0,
+    "oefg": 57.1,
+    "games": 3
    },
    {
     "players": [
@@ -843,6 +865,28 @@
    },
    {
     "players": [
+     "Ondřej Švec",
+     "Patrik Auda",
+     "Samuel Macht",
+     "Tomáš Kyzlink",
+     "Xavier Johnson"
+    ],
+    "min": 5.2,
+    "pf": 16,
+    "pa": 9,
+    "pm": 7,
+    "poss": 10.5,
+    "pF": 11.0,
+    "pA": 10.1,
+    "ortg": 145.5,
+    "drtg": 89.3,
+    "net": 56.2,
+    "efg": 72.7,
+    "oefg": 35.7,
+    "games": 4
+   },
+   {
+    "players": [
      "Matěj Šafařík",
      "Petr Macháč",
      "Samuel Macht",
@@ -862,6 +906,28 @@
     "efg": 75.0,
     "oefg": 55.6,
     "games": 2
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Patrik Auda",
+     "Samuel Macht",
+     "Tomáš Kyzlink",
+     "Xavier Johnson"
+    ],
+    "min": 5.2,
+    "pf": 18,
+    "pa": 17,
+    "pm": 1,
+    "poss": 10.7,
+    "pF": 10.4,
+    "pA": 11.0,
+    "ortg": 173.1,
+    "drtg": 154.5,
+    "net": 18.5,
+    "efg": 75.0,
+    "oefg": 65.4,
+    "games": 3
    },
    {
     "players": [
@@ -998,6 +1064,28 @@
    {
     "players": [
      "Kenneth Jamar Doucet",
+     "Ondřej Švec",
+     "Petr Macháč",
+     "Tomáš Kyzlink",
+     "Xavier Johnson"
+    ],
+    "min": 4.6,
+    "pf": 13,
+    "pa": 4,
+    "pm": 9,
+    "poss": 8.0,
+    "pF": 9.1,
+    "pA": 6.9,
+    "ortg": 143.2,
+    "drtg": 58.1,
+    "net": 85.0,
+    "efg": 100.0,
+    "oefg": 20.0,
+    "games": 3
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
      "Matěj Šafařík",
      "Petr Macháč",
      "Sidney Wilson",
@@ -1107,6 +1195,28 @@
    },
    {
     "players": [
+     "Matěj Šafařík",
+     "Ondřej Švec",
+     "Petr Macháč",
+     "Samuel Macht",
+     "Xavier Johnson"
+    ],
+    "min": 4.3,
+    "pf": 9,
+    "pa": 7,
+    "pm": 2,
+    "poss": 6.5,
+    "pF": 5.9,
+    "pA": 7.2,
+    "ortg": 153.1,
+    "drtg": 97.2,
+    "net": 55.8,
+    "efg": 57.1,
+    "oefg": 50.0,
+    "games": 2
+   },
+   {
+    "players": [
      "Kenneth Jamar Doucet",
      "Matěj Šafařík",
      "Ondřej Švec",
@@ -1195,28 +1305,6 @@
    },
    {
     "players": [
-     "Ondřej Švec",
-     "Patrik Auda",
-     "Samuel Macht",
-     "Tomáš Kyzlink",
-     "Xavier Johnson"
-    ],
-    "min": 4.0,
-    "pf": 13,
-    "pa": 9,
-    "pm": 4,
-    "poss": 9.1,
-    "pF": 10.0,
-    "pA": 8.2,
-    "ortg": 130.0,
-    "drtg": 109.8,
-    "net": 20.2,
-    "efg": 65.0,
-    "oefg": 50.0,
-    "games": 3
-   },
-   {
-    "players": [
      "Jakub Soldán",
      "Ondřej Švec",
      "Samuel Macht",
@@ -1257,28 +1345,6 @@
     "net": -38.1,
     "efg": 42.9,
     "oefg": 78.6,
-    "games": 2
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Patrik Auda",
-     "Samuel Macht",
-     "Tomáš Kyzlink",
-     "Xavier Johnson"
-    ],
-    "min": 3.9,
-    "pf": 13,
-    "pa": 15,
-    "pm": -2,
-    "poss": 8.7,
-    "pF": 8.4,
-    "pA": 9.0,
-    "ortg": 154.8,
-    "drtg": 166.7,
-    "net": -11.9,
-    "efg": 50.0,
-    "oefg": 83.3,
     "games": 2
    },
    {
@@ -1345,28 +1411,6 @@
     "net": 62.2,
     "efg": 133.3,
     "oefg": 42.9,
-    "games": 2
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Ondřej Švec",
-     "Petr Macháč",
-     "Tomáš Kyzlink",
-     "Xavier Johnson"
-    ],
-    "min": 3.5,
-    "pf": 10,
-    "pa": 4,
-    "pm": 6,
-    "poss": 6.5,
-    "pF": 7.1,
-    "pA": 5.9,
-    "ortg": 141.2,
-    "drtg": 68.0,
-    "net": 73.2,
-    "efg": 87.5,
-    "oefg": 25.0,
     "games": 2
    },
    {
@@ -1729,18 +1773,37 @@
      "Patrik Auda",
      "Tomáš Kyzlink"
     ],
-    "min": 160.2,
-    "pf": 345,
-    "pa": 357,
-    "pm": -12,
-    "poss": 299.6,
-    "pF": 298.1,
-    "pA": 301.1,
-    "ortg": 115.7,
-    "drtg": 118.6,
-    "net": -2.8,
-    "efg": 60.7,
-    "oefg": 51.5
+    "min": 172.0,
+    "pf": 365,
+    "pa": 378,
+    "pm": -13,
+    "poss": 320.8,
+    "pF": 317.8,
+    "pA": 323.7,
+    "ortg": 114.8,
+    "drtg": 116.8,
+    "net": -1.9,
+    "efg": 60.2,
+    "oefg": 50.5
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Tomáš Kyzlink",
+     "Xavier Johnson"
+    ],
+    "min": 169.6,
+    "pf": 395,
+    "pa": 352,
+    "pm": 43,
+    "poss": 323.3,
+    "pF": 325.4,
+    "pA": 321.2,
+    "ortg": 121.4,
+    "drtg": 109.6,
+    "net": 11.8,
+    "efg": 61.0,
+    "oefg": 52.2
    },
    {
     "players": [
@@ -1763,41 +1826,22 @@
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
-     "Tomáš Kyzlink",
-     "Xavier Johnson"
-    ],
-    "min": 147.2,
-    "pf": 341,
-    "pa": 313,
-    "pm": 28,
-    "poss": 282.5,
-    "pF": 284.0,
-    "pA": 281.1,
-    "ortg": 120.1,
-    "drtg": 111.3,
-    "net": 8.7,
-    "efg": 60.2,
-    "oefg": 52.7
-   },
-   {
-    "players": [
      "Patrik Auda",
      "Tomáš Kyzlink",
      "Xavier Johnson"
     ],
-    "min": 133.2,
-    "pf": 292,
-    "pa": 297,
-    "pm": -5,
-    "poss": 254.4,
-    "pF": 257.2,
-    "pA": 251.7,
-    "ortg": 113.5,
-    "drtg": 118.0,
-    "net": -4.5,
+    "min": 144.6,
+    "pf": 313,
+    "pa": 311,
+    "pm": 2,
+    "poss": 273.1,
+    "pF": 275.0,
+    "pA": 271.3,
+    "ortg": 113.8,
+    "drtg": 114.6,
+    "net": -0.8,
     "efg": 60.0,
-    "oefg": 51.9
+    "oefg": 50.0
    },
    {
     "players": [
@@ -1805,18 +1849,18 @@
      "Patrik Auda",
      "Xavier Johnson"
     ],
-    "min": 130.9,
-    "pf": 309,
-    "pa": 288,
-    "pm": 21,
-    "poss": 251.6,
-    "pF": 252.5,
-    "pA": 250.8,
-    "ortg": 122.4,
-    "drtg": 114.8,
-    "net": 7.6,
-    "efg": 64.2,
-    "oefg": 52.9
+    "min": 142.9,
+    "pf": 331,
+    "pa": 307,
+    "pm": 24,
+    "poss": 272.3,
+    "pF": 272.1,
+    "pA": 272.4,
+    "ortg": 121.6,
+    "drtg": 112.7,
+    "net": 9.0,
+    "efg": 63.4,
+    "oefg": 51.6
    },
    {
     "players": [
@@ -1824,18 +1868,18 @@
      "Matěj Šafařík",
      "Tomáš Kyzlink"
     ],
-    "min": 113.2,
-    "pf": 240,
-    "pa": 244,
-    "pm": -4,
-    "poss": 217.2,
-    "pF": 215.8,
-    "pA": 218.6,
-    "ortg": 111.2,
-    "drtg": 111.6,
-    "net": -0.4,
-    "efg": 54.7,
-    "oefg": 49.0
+    "min": 130.8,
+    "pf": 284,
+    "pa": 280,
+    "pm": 4,
+    "poss": 250.5,
+    "pF": 248.4,
+    "pA": 252.6,
+    "ortg": 114.3,
+    "drtg": 110.8,
+    "net": 3.5,
+    "efg": 55.9,
+    "oefg": 49.6
    },
    {
     "players": [
@@ -1843,18 +1887,18 @@
      "Patrik Auda",
      "Tomáš Kyzlink"
     ],
-    "min": 112.9,
-    "pf": 233,
-    "pa": 226,
-    "pm": 7,
-    "poss": 216.0,
-    "pF": 216.0,
-    "pA": 216.0,
-    "ortg": 107.9,
-    "drtg": 104.6,
-    "net": 3.2,
-    "efg": 56.3,
-    "oefg": 45.0
+    "min": 125.7,
+    "pf": 260,
+    "pa": 252,
+    "pm": 8,
+    "poss": 239.5,
+    "pF": 238.4,
+    "pA": 240.5,
+    "ortg": 109.0,
+    "drtg": 104.8,
+    "net": 4.3,
+    "efg": 55.4,
+    "oefg": 44.8
    },
    {
     "players": [
@@ -1862,18 +1906,56 @@
      "Tomáš Kyzlink",
      "Xavier Johnson"
     ],
-    "min": 104.7,
-    "pf": 234,
-    "pa": 215,
-    "pm": 19,
-    "poss": 203.9,
-    "pF": 206.3,
-    "pA": 201.5,
-    "ortg": 113.4,
-    "drtg": 106.7,
-    "net": 6.7,
-    "efg": 54.2,
-    "oefg": 49.1
+    "min": 120.6,
+    "pf": 276,
+    "pa": 244,
+    "pm": 32,
+    "poss": 233.3,
+    "pF": 236.0,
+    "pA": 230.6,
+    "ortg": 117.0,
+    "drtg": 105.8,
+    "net": 11.2,
+    "efg": 55.5,
+    "oefg": 49.5
+   },
+   {
+    "players": [
+     "Ondřej Švec",
+     "Patrik Auda",
+     "Tomáš Kyzlink"
+    ],
+    "min": 110.2,
+    "pf": 212,
+    "pa": 242,
+    "pm": -30,
+    "poss": 208.2,
+    "pF": 208.3,
+    "pA": 208.1,
+    "ortg": 101.8,
+    "drtg": 116.3,
+    "net": -14.5,
+    "efg": 53.8,
+    "oefg": 49.5
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Matěj Šafařík",
+     "Patrik Auda"
+    ],
+    "min": 105.9,
+    "pf": 231,
+    "pa": 222,
+    "pm": 9,
+    "poss": 204.4,
+    "pF": 200.6,
+    "pA": 208.2,
+    "ortg": 115.2,
+    "drtg": 106.6,
+    "net": 8.5,
+    "efg": 58.3,
+    "oefg": 48.4
    },
    {
     "players": [
@@ -1915,41 +1997,41 @@
    },
    {
     "players": [
+     "Kenneth Jamar Doucet",
      "Ondřej Švec",
-     "Patrik Auda",
-     "Tomáš Kyzlink"
+     "Patrik Auda"
     ],
-    "min": 100.1,
-    "pf": 189,
-    "pa": 224,
-    "pm": -35,
-    "poss": 192.1,
-    "pF": 192.9,
-    "pA": 191.3,
-    "ortg": 98.0,
-    "drtg": 117.1,
-    "net": -19.1,
-    "efg": 54.1,
-    "oefg": 50.0
+    "min": 99.1,
+    "pf": 192,
+    "pa": 206,
+    "pm": -14,
+    "poss": 186.9,
+    "pF": 186.1,
+    "pA": 187.6,
+    "ortg": 103.2,
+    "drtg": 109.8,
+    "net": -6.6,
+    "efg": 52.5,
+    "oefg": 51.8
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
-     "Matěj Šafařík",
-     "Patrik Auda"
+     "Petr Macháč",
+     "Tomáš Kyzlink",
+     "Xavier Johnson"
     ],
-    "min": 97.6,
-    "pf": 220,
-    "pa": 204,
-    "pm": 16,
-    "poss": 188.6,
-    "pF": 186.7,
-    "pA": 190.6,
-    "ortg": 117.8,
-    "drtg": 107.1,
-    "net": 10.8,
-    "efg": 59.2,
-    "oefg": 48.9
+    "min": 98.6,
+    "pf": 226,
+    "pa": 195,
+    "pm": 31,
+    "poss": 192.7,
+    "pF": 198.1,
+    "pA": 187.2,
+    "ortg": 114.1,
+    "drtg": 104.1,
+    "net": 10.0,
+    "efg": 55.8,
+    "oefg": 55.8
    },
    {
     "players": [
@@ -1992,40 +2074,40 @@
    {
     "players": [
      "Kenneth Jamar Doucet",
-     "Ondřej Švec",
-     "Patrik Auda"
+     "Matěj Šafařík",
+     "Xavier Johnson"
     ],
-    "min": 93.4,
-    "pf": 184,
-    "pa": 193,
-    "pm": -9,
-    "poss": 177.0,
-    "pF": 177.3,
-    "pA": 176.8,
-    "ortg": 103.8,
-    "drtg": 109.2,
-    "net": -5.4,
-    "efg": 53.3,
-    "oefg": 51.3
+    "min": 90.2,
+    "pf": 220,
+    "pa": 185,
+    "pm": 35,
+    "poss": 179.5,
+    "pF": 177.5,
+    "pA": 181.4,
+    "ortg": 124.0,
+    "drtg": 102.0,
+    "net": 22.0,
+    "efg": 60.0,
+    "oefg": 49.3
    },
    {
     "players": [
-     "Petr Macháč",
-     "Tomáš Kyzlink",
+     "Matěj Šafařík",
+     "Patrik Auda",
      "Xavier Johnson"
     ],
-    "min": 87.1,
-    "pf": 190,
-    "pa": 170,
-    "pm": 20,
-    "poss": 171.1,
-    "pF": 175.3,
-    "pA": 166.9,
-    "ortg": 108.4,
-    "drtg": 101.8,
-    "net": 6.5,
-    "efg": 53.0,
-    "oefg": 53.8
+    "min": 89.1,
+    "pf": 194,
+    "pa": 158,
+    "pm": 36,
+    "poss": 169.8,
+    "pF": 171.6,
+    "pA": 167.9,
+    "ortg": 113.0,
+    "drtg": 94.1,
+    "net": 18.9,
+    "efg": 56.1,
+    "oefg": 42.9
    },
    {
     "players": [
@@ -2048,22 +2130,41 @@
    },
    {
     "players": [
-     "Matěj Šafařík",
-     "Patrik Auda",
-     "Xavier Johnson"
+     "Kenneth Jamar Doucet",
+     "Ondřej Švec",
+     "Tomáš Kyzlink"
     ],
-    "min": 81.3,
-    "pf": 181,
-    "pa": 147,
-    "pm": 34,
-    "poss": 156.0,
-    "pF": 158.8,
-    "pA": 153.2,
-    "ortg": 114.0,
-    "drtg": 96.0,
-    "net": 18.0,
-    "efg": 56.6,
-    "oefg": 43.4
+    "min": 82.2,
+    "pf": 150,
+    "pa": 164,
+    "pm": -14,
+    "poss": 151.6,
+    "pF": 151.2,
+    "pA": 152.1,
+    "ortg": 99.2,
+    "drtg": 107.8,
+    "net": -8.6,
+    "efg": 53.7,
+    "oefg": 46.6
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Petr Macháč",
+     "Tomáš Kyzlink"
+    ],
+    "min": 79.4,
+    "pf": 173,
+    "pa": 152,
+    "pm": 21,
+    "poss": 153.1,
+    "pF": 157.1,
+    "pA": 149.2,
+    "ortg": 110.1,
+    "drtg": 101.9,
+    "net": 8.2,
+    "efg": 52.9,
+    "oefg": 51.3
    },
    {
     "players": [
@@ -2086,22 +2187,41 @@
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
+     "Ondřej Švec",
+     "Tomáš Kyzlink",
+     "Xavier Johnson"
+    ],
+    "min": 76.6,
+    "pf": 150,
+    "pa": 148,
+    "pm": 2,
+    "poss": 154.2,
+    "pF": 155.5,
+    "pA": 153.0,
+    "ortg": 96.5,
+    "drtg": 96.7,
+    "net": -0.3,
+    "efg": 53.0,
+    "oefg": 47.1
+   },
+   {
+    "players": [
+     "Matěj Šafařík",
      "Ondřej Švec",
      "Tomáš Kyzlink"
     ],
     "min": 76.5,
-    "pf": 143,
-    "pa": 156,
-    "pm": -13,
-    "poss": 141.8,
-    "pF": 141.4,
-    "pA": 142.1,
-    "ortg": 101.1,
-    "drtg": 109.8,
-    "net": -8.7,
-    "efg": 53.8,
-    "oefg": 47.2
+    "pf": 155,
+    "pa": 188,
+    "pm": -33,
+    "poss": 151.3,
+    "pF": 147.8,
+    "pA": 154.8,
+    "ortg": 104.9,
+    "drtg": 121.4,
+    "net": -16.6,
+    "efg": 47.0,
+    "oefg": 53.5
    },
    {
     "players": [
@@ -2124,60 +2244,79 @@
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
      "Matěj Šafařík",
-     "Xavier Johnson"
-    ],
-    "min": 73.5,
-    "pf": 175,
-    "pa": 152,
-    "pm": 23,
-    "poss": 147.7,
-    "pF": 146.1,
-    "pA": 149.4,
-    "ortg": 119.8,
-    "drtg": 101.8,
-    "net": 18.0,
-    "efg": 59.2,
-    "oefg": 48.8
-   },
-   {
-    "players": [
      "Ondřej Švec",
-     "Tomáš Kyzlink",
-     "Xavier Johnson"
+     "Patrik Auda"
     ],
-    "min": 70.9,
-    "pf": 140,
-    "pa": 145,
-    "pm": -5,
-    "poss": 145.4,
-    "pF": 146.7,
-    "pA": 144.1,
-    "ortg": 95.4,
-    "drtg": 100.6,
-    "net": -5.2,
-    "efg": 51.8,
-    "oefg": 49.1
+    "min": 74.3,
+    "pf": 154,
+    "pa": 148,
+    "pm": 6,
+    "poss": 143.1,
+    "pF": 141.3,
+    "pA": 144.8,
+    "ortg": 109.0,
+    "drtg": 102.2,
+    "net": 6.8,
+    "efg": 52.2,
+    "oefg": 47.6
    },
    {
     "players": [
      "Matěj Šafařík",
-     "Ondřej Švec",
+     "Petr Macháč",
      "Tomáš Kyzlink"
     ],
-    "min": 70.4,
-    "pf": 139,
-    "pa": 173,
-    "pm": -34,
-    "poss": 140.6,
-    "pF": 137.3,
-    "pA": 143.9,
-    "ortg": 101.3,
-    "drtg": 120.2,
-    "net": -19.0,
-    "efg": 47.2,
-    "oefg": 53.4
+    "min": 73.5,
+    "pf": 170,
+    "pa": 159,
+    "pm": 11,
+    "poss": 143.6,
+    "pF": 147.7,
+    "pA": 139.4,
+    "ortg": 115.1,
+    "drtg": 114.0,
+    "net": 1.1,
+    "efg": 50.4,
+    "oefg": 53.6
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Petr Macháč",
+     "Xavier Johnson"
+    ],
+    "min": 71.0,
+    "pf": 158,
+    "pa": 143,
+    "pm": 15,
+    "poss": 138.2,
+    "pF": 140.4,
+    "pA": 136.0,
+    "ortg": 112.5,
+    "drtg": 105.2,
+    "net": 7.4,
+    "efg": 54.7,
+    "oefg": 55.8
+   },
+   {
+    "players": [
+     "Ondřej Švec",
+     "Patrik Auda",
+     "Xavier Johnson"
+    ],
+    "min": 69.8,
+    "pf": 149,
+    "pa": 137,
+    "pm": 12,
+    "poss": 137.8,
+    "pF": 138.5,
+    "pA": 137.0,
+    "ortg": 107.6,
+    "drtg": 100.0,
+    "net": 7.6,
+    "efg": 59.8,
+    "oefg": 47.8
    },
    {
     "players": [
@@ -2197,44 +2336,6 @@
     "net": 24.2,
     "efg": 52.3,
     "oefg": 50.0
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Petr Macháč",
-     "Tomáš Kyzlink"
-    ],
-    "min": 67.9,
-    "pf": 137,
-    "pa": 127,
-    "pm": 10,
-    "poss": 131.6,
-    "pF": 134.4,
-    "pA": 128.8,
-    "ortg": 102.0,
-    "drtg": 98.6,
-    "net": 3.4,
-    "efg": 48.7,
-    "oefg": 48.0
-   },
-   {
-    "players": [
-     "Matěj Šafařík",
-     "Ondřej Švec",
-     "Patrik Auda"
-    ],
-    "min": 66.6,
-    "pf": 134,
-    "pa": 131,
-    "pm": 3,
-    "poss": 129.9,
-    "pF": 128.8,
-    "pA": 130.9,
-    "ortg": 104.0,
-    "drtg": 100.1,
-    "net": 4.0,
-    "efg": 52.5,
-    "oefg": 46.5
    },
    {
     "players": [
@@ -2276,79 +2377,79 @@
    },
    {
     "players": [
-     "Matěj Šafařík",
-     "Petr Macháč",
-     "Tomáš Kyzlink"
-    ],
-    "min": 63.7,
-    "pf": 137,
-    "pa": 139,
-    "pm": -2,
-    "poss": 125.5,
-    "pF": 129.0,
-    "pA": 122.1,
-    "ortg": 106.2,
-    "drtg": 113.8,
-    "net": -7.6,
-    "efg": 46.2,
-    "oefg": 51.5
-   },
-   {
-    "players": [
-     "Ondřej Švec",
-     "Patrik Auda",
-     "Xavier Johnson"
-    ],
-    "min": 62.9,
-    "pf": 134,
-    "pa": 129,
-    "pm": 5,
-    "poss": 127.0,
-    "pF": 128.8,
-    "pA": 125.3,
-    "ortg": 104.1,
-    "drtg": 103.0,
-    "net": 1.1,
-    "efg": 59.7,
-    "oefg": 48.1
-   },
-   {
-    "players": [
      "Kenneth Jamar Doucet",
      "Matěj Šafařík",
      "Ondřej Švec"
     ],
-    "min": 62.4,
-    "pf": 131,
-    "pa": 136,
-    "pm": -5,
-    "poss": 124.7,
-    "pF": 122.7,
-    "pA": 126.7,
-    "ortg": 106.8,
-    "drtg": 107.3,
-    "net": -0.5,
-    "efg": 54.4,
-    "oefg": 53.4
+    "min": 64.5,
+    "pf": 134,
+    "pa": 145,
+    "pm": -11,
+    "poss": 129.6,
+    "pF": 126.4,
+    "pA": 132.7,
+    "ortg": 106.0,
+    "drtg": 109.3,
+    "net": -3.3,
+    "efg": 53.8,
+    "oefg": 53.6
+   },
+   {
+    "players": [
+     "Matěj Šafařík",
+     "Petr Macháč",
+     "Xavier Johnson"
+    ],
+    "min": 58.8,
+    "pf": 140,
+    "pa": 122,
+    "pm": 18,
+    "poss": 110.8,
+    "pF": 114.1,
+    "pA": 107.4,
+    "ortg": 122.7,
+    "drtg": 113.6,
+    "net": 9.2,
+    "efg": 57.8,
+    "oefg": 56.6
    },
    {
     "players": [
      "Kenneth Jamar Doucet",
-     "Petr Macháč",
+     "Ondřej Švec",
      "Xavier Johnson"
     ],
-    "min": 58.5,
-    "pf": 120,
+    "min": 57.9,
+    "pf": 131,
     "pa": 110,
-    "pm": 10,
-    "poss": 113.8,
-    "pF": 114.8,
-    "pA": 112.8,
-    "ortg": 104.6,
-    "drtg": 97.6,
-    "net": 7.0,
-    "efg": 51.5,
-    "oefg": 51.2
+    "pm": 21,
+    "poss": 115.6,
+    "pF": 115.0,
+    "pA": 116.1,
+    "ortg": 113.9,
+    "drtg": 94.8,
+    "net": 19.1,
+    "efg": 59.9,
+    "oefg": 46.8
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Matěj Šafařík",
+     "Petr Macháč"
+    ],
+    "min": 57.9,
+    "pf": 132,
+    "pa": 120,
+    "pm": 12,
+    "poss": 115.6,
+    "pF": 119.5,
+    "pA": 111.6,
+    "ortg": 110.5,
+    "drtg": 107.5,
+    "net": 3.0,
+    "efg": 53.6,
+    "oefg": 53.3
    },
    {
     "players": [
@@ -2394,37 +2495,18 @@
      "Petr Macháč",
      "Tomáš Kyzlink"
     ],
-    "min": 53.6,
-    "pf": 93,
+    "min": 54.7,
+    "pf": 96,
     "pa": 116,
-    "pm": -23,
-    "poss": 112.7,
-    "pF": 108.9,
-    "pA": 116.5,
-    "ortg": 85.4,
-    "drtg": 99.6,
-    "net": -14.2,
-    "efg": 35.2,
-    "oefg": 53.7
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Ondřej Švec",
-     "Xavier Johnson"
-    ],
-    "min": 50.1,
-    "pf": 115,
-    "pa": 92,
-    "pm": 23,
-    "poss": 100.0,
-    "pF": 99.8,
-    "pA": 100.3,
-    "ortg": 115.3,
-    "drtg": 91.7,
-    "net": 23.6,
-    "efg": 61.8,
-    "oefg": 45.7
+    "pm": -20,
+    "poss": 114.2,
+    "pF": 110.9,
+    "pA": 117.5,
+    "ortg": 86.6,
+    "drtg": 98.7,
+    "net": -12.2,
+    "efg": 36.6,
+    "oefg": 53.0
    },
    {
     "players": [
@@ -2432,37 +2514,75 @@
      "Ondřej Švec",
      "Petr Macháč"
     ],
-    "min": 49.2,
-    "pf": 91,
-    "pa": 111,
-    "pm": -20,
-    "poss": 100.9,
-    "pF": 100.4,
-    "pA": 101.4,
-    "ortg": 90.6,
-    "drtg": 109.5,
-    "net": -18.9,
-    "efg": 36.7,
+    "min": 52.8,
+    "pf": 98,
+    "pa": 116,
+    "pm": -18,
+    "poss": 106.4,
+    "pF": 105.3,
+    "pA": 107.6,
+    "ortg": 93.0,
+    "drtg": 107.8,
+    "net": -14.8,
+    "efg": 37.7,
+    "oefg": 51.3
+   },
+   {
+    "players": [
+     "Matěj Šafařík",
+     "Ondřej Švec",
+     "Samuel Macht"
+    ],
+    "min": 51.3,
+    "pf": 111,
+    "pa": 101,
+    "pm": 10,
+    "poss": 101.3,
+    "pF": 99.3,
+    "pA": 103.3,
+    "ortg": 111.8,
+    "drtg": 97.8,
+    "net": 14.0,
+    "efg": 48.8,
     "oefg": 52.0
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
-     "Matěj Šafařík",
-     "Petr Macháč"
+     "Ondřej Švec",
+     "Samuel Macht",
+     "Xavier Johnson"
     ],
-    "min": 48.2,
-    "pf": 99,
-    "pa": 100,
+    "min": 48.1,
+    "pf": 105,
+    "pa": 105,
+    "pm": 0,
+    "poss": 96.1,
+    "pF": 93.1,
+    "pA": 99.2,
+    "ortg": 112.8,
+    "drtg": 105.9,
+    "net": 6.9,
+    "efg": 54.2,
+    "oefg": 54.5
+   },
+   {
+    "players": [
+     "Ondřej Švec",
+     "Petr Macháč",
+     "Xavier Johnson"
+    ],
+    "min": 47.7,
+    "pf": 95,
+    "pa": 96,
     "pm": -1,
-    "poss": 97.5,
-    "pF": 100.7,
-    "pA": 94.3,
-    "ortg": 98.3,
-    "drtg": 106.0,
-    "net": -7.7,
-    "efg": 48.7,
-    "oefg": 50.6
+    "poss": 93.8,
+    "pF": 91.4,
+    "pA": 96.2,
+    "ortg": 103.9,
+    "drtg": 99.8,
+    "net": 4.1,
+    "efg": 45.3,
+    "oefg": 52.7
    },
    {
     "players": [
@@ -2505,21 +2625,21 @@
    {
     "players": [
      "Matěj Šafařík",
-     "Petr Macháč",
+     "Ondřej Švec",
      "Xavier Johnson"
     ],
     "min": 45.5,
-    "pf": 100,
-    "pa": 97,
-    "pm": 3,
-    "poss": 87.2,
-    "pF": 90.4,
-    "pA": 83.9,
-    "ortg": 110.6,
-    "drtg": 115.6,
-    "net": -5.0,
-    "efg": 54.7,
-    "oefg": 55.3
+    "pf": 104,
+    "pa": 81,
+    "pm": 23,
+    "poss": 93.6,
+    "pF": 91.5,
+    "pA": 95.8,
+    "ortg": 113.6,
+    "drtg": 84.6,
+    "net": 29.0,
+    "efg": 53.2,
+    "oefg": 43.7
    },
    {
     "players": [
@@ -2542,60 +2662,41 @@
    },
    {
     "players": [
-     "Matěj Šafařík",
-     "Ondřej Švec",
-     "Samuel Macht"
-    ],
-    "min": 42.4,
-    "pf": 85,
-    "pa": 86,
-    "pm": -1,
-    "poss": 85.5,
-    "pF": 83.9,
-    "pA": 87.2,
-    "ortg": 101.3,
-    "drtg": 98.6,
-    "net": 2.7,
-    "efg": 47.8,
-    "oefg": 53.2
-   },
-   {
-    "players": [
-     "Ondřej Švec",
-     "Petr Macháč",
-     "Xavier Johnson"
-    ],
-    "min": 42.0,
-    "pf": 83,
-    "pa": 83,
-    "pm": 0,
-    "poss": 83.9,
-    "pF": 81.7,
-    "pA": 86.1,
-    "ortg": 101.6,
-    "drtg": 96.4,
-    "net": 5.2,
-    "efg": 44.7,
-    "oefg": 52.3
-   },
-   {
-    "players": [
      "Kenneth Jamar Doucet",
      "Ondřej Švec",
      "Petr Macháč"
     ],
-    "min": 41.4,
-    "pf": 87,
-    "pa": 79,
-    "pm": 8,
-    "poss": 84.0,
-    "pF": 85.5,
-    "pA": 82.5,
+    "min": 43.4,
+    "pf": 92,
+    "pa": 87,
+    "pm": 5,
+    "poss": 88.4,
+    "pF": 90.4,
+    "pA": 86.4,
     "ortg": 101.8,
-    "drtg": 95.7,
-    "net": 6.0,
-    "efg": 49.2,
-    "oefg": 46.6
+    "drtg": 100.7,
+    "net": 1.1,
+    "efg": 49.3,
+    "oefg": 48.4
+   },
+   {
+    "players": [
+     "Matěj Šafařík",
+     "Samuel Macht",
+     "Xavier Johnson"
+    ],
+    "min": 42.7,
+    "pf": 99,
+    "pa": 103,
+    "pm": -4,
+    "poss": 82.9,
+    "pF": 80.2,
+    "pA": 85.5,
+    "ortg": 123.4,
+    "drtg": 120.4,
+    "net": 3.0,
+    "efg": 61.4,
+    "oefg": 59.8
    },
    {
     "players": [
@@ -2619,25 +2720,6 @@
    {
     "players": [
      "Matěj Šafařík",
-     "Ondřej Švec",
-     "Xavier Johnson"
-    ],
-    "min": 39.9,
-    "pf": 90,
-    "pa": 72,
-    "pm": 18,
-    "poss": 83.7,
-    "pF": 82.9,
-    "pA": 84.6,
-    "ortg": 108.6,
-    "drtg": 85.1,
-    "net": 23.4,
-    "efg": 52.9,
-    "oefg": 43.8
-   },
-   {
-    "players": [
-     "Matěj Šafařík",
      "Michael Christmas",
      "Petr Macháč"
     ],
@@ -2657,40 +2739,40 @@
    {
     "players": [
      "Ondřej Švec",
-     "Samuel Macht",
-     "Xavier Johnson"
+     "Patrik Auda",
+     "Samuel Macht"
     ],
     "min": 38.3,
-    "pf": 80,
-    "pa": 84,
-    "pm": -4,
-    "poss": 76.6,
-    "pF": 74.8,
-    "pA": 78.3,
-    "ortg": 106.9,
-    "drtg": 107.3,
-    "net": -0.4,
-    "efg": 53.8,
-    "oefg": 54.8
+    "pf": 88,
+    "pa": 68,
+    "pm": 20,
+    "poss": 75.7,
+    "pF": 78.0,
+    "pA": 73.3,
+    "ortg": 112.8,
+    "drtg": 92.7,
+    "net": 20.1,
+    "efg": 54.9,
+    "oefg": 47.3
    },
    {
     "players": [
-     "Matěj Šafařík",
      "Samuel Macht",
+     "Tomáš Kyzlink",
      "Xavier Johnson"
     ],
-    "min": 37.5,
-    "pf": 85,
-    "pa": 96,
-    "pm": -11,
-    "poss": 73.4,
-    "pF": 71.6,
-    "pA": 75.3,
-    "ortg": 118.8,
-    "drtg": 127.5,
-    "net": -8.7,
-    "efg": 62.3,
-    "oefg": 62.5
+    "min": 37.2,
+    "pf": 79,
+    "pa": 101,
+    "pm": -22,
+    "poss": 71.4,
+    "pF": 71.4,
+    "pA": 71.4,
+    "ortg": 110.6,
+    "drtg": 141.5,
+    "net": -30.9,
+    "efg": 59.6,
+    "oefg": 55.6
    },
    {
     "players": [
@@ -2751,6 +2833,25 @@
    },
    {
     "players": [
+     "Ondřej Švec",
+     "Samuel Macht",
+     "Tomáš Kyzlink"
+    ],
+    "min": 34.6,
+    "pf": 77,
+    "pa": 75,
+    "pm": 2,
+    "poss": 64.4,
+    "pF": 64.8,
+    "pA": 64.1,
+    "ortg": 118.9,
+    "drtg": 117.0,
+    "net": 1.9,
+    "efg": 60.9,
+    "oefg": 46.7
+   },
+   {
+    "players": [
      "Kenneth Jamar Doucet",
      "Patrik Auda",
      "Sidney Wilson"
@@ -2770,41 +2871,22 @@
    },
    {
     "players": [
-     "Samuel Macht",
-     "Tomáš Kyzlink",
-     "Xavier Johnson"
-    ],
-    "min": 33.1,
-    "pf": 71,
-    "pa": 94,
-    "pm": -23,
-    "poss": 64.0,
-    "pF": 64.6,
-    "pA": 63.5,
-    "ortg": 110.0,
-    "drtg": 148.0,
-    "net": -38.0,
-    "efg": 55.1,
-    "oefg": 58.1
-   },
-   {
-    "players": [
+     "Kenneth Jamar Doucet",
      "Ondřej Švec",
-     "Patrik Auda",
      "Samuel Macht"
     ],
-    "min": 30.8,
-    "pf": 65,
-    "pa": 57,
-    "pm": 8,
-    "poss": 63.0,
-    "pF": 65.4,
-    "pA": 60.7,
-    "ortg": 99.4,
-    "drtg": 93.9,
-    "net": 5.5,
-    "efg": 53.2,
-    "oefg": 46.9
+    "min": 31.8,
+    "pf": 56,
+    "pa": 68,
+    "pm": -12,
+    "poss": 66.4,
+    "pF": 65.8,
+    "pA": 67.0,
+    "ortg": 85.2,
+    "drtg": 101.5,
+    "net": -16.3,
+    "efg": 38.9,
+    "oefg": 49.1
    },
    {
     "players": [
@@ -2847,21 +2929,40 @@
    {
     "players": [
      "Ondřej Švec",
-     "Samuel Macht",
-     "Tomáš Kyzlink"
+     "Petr Macháč",
+     "Samuel Macht"
     ],
-    "min": 28.9,
-    "pf": 62,
-    "pa": 67,
-    "pm": -5,
-    "poss": 54.7,
-    "pF": 55.1,
-    "pA": 54.3,
-    "ortg": 112.5,
-    "drtg": 123.3,
-    "net": -10.9,
-    "efg": 60.8,
-    "oefg": 48.1
+    "min": 29.3,
+    "pf": 48,
+    "pa": 65,
+    "pm": -17,
+    "poss": 56.1,
+    "pF": 51.5,
+    "pA": 60.6,
+    "ortg": 93.2,
+    "drtg": 107.2,
+    "net": -13.9,
+    "efg": 39.6,
+    "oefg": 47.9
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Patrik Auda",
+     "Samuel Macht"
+    ],
+    "min": 29.1,
+    "pf": 65,
+    "pa": 64,
+    "pm": 1,
+    "poss": 58.7,
+    "pF": 58.9,
+    "pA": 58.5,
+    "ortg": 110.4,
+    "drtg": 109.4,
+    "net": 1.0,
+    "efg": 52.6,
+    "oefg": 55.0
    },
    {
     "players": [
@@ -2903,22 +3004,22 @@
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
-     "Ondřej Švec",
-     "Samuel Macht"
+     "Patrik Auda",
+     "Samuel Macht",
+     "Xavier Johnson"
     ],
-    "min": 28.2,
-    "pf": 47,
-    "pa": 55,
-    "pm": -8,
-    "poss": 56.8,
-    "pF": 56.4,
-    "pA": 57.2,
-    "ortg": 83.4,
-    "drtg": 96.1,
-    "net": -12.7,
-    "efg": 39.7,
-    "oefg": 46.7
+    "min": 28.4,
+    "pf": 70,
+    "pa": 62,
+    "pm": 8,
+    "poss": 54.8,
+    "pF": 55.4,
+    "pA": 54.3,
+    "ortg": 126.4,
+    "drtg": 114.2,
+    "net": 12.2,
+    "efg": 57.6,
+    "oefg": 60.6
    },
    {
     "players": [
@@ -2960,22 +3061,60 @@
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
+     "Matěj Šafařík",
+     "Samuel Macht",
+     "Tomáš Kyzlink"
+    ],
+    "min": 26.3,
+    "pf": 65,
+    "pa": 72,
+    "pm": -7,
+    "poss": 50.4,
+    "pF": 49.9,
+    "pA": 50.9,
+    "ortg": 130.3,
+    "drtg": 141.5,
+    "net": -11.2,
+    "efg": 65.3,
+    "oefg": 58.0
+   },
+   {
+    "players": [
      "Patrik Auda",
+     "Samuel Macht",
+     "Tomáš Kyzlink"
+    ],
+    "min": 25.8,
+    "pf": 76,
+    "pa": 52,
+    "pm": 24,
+    "poss": 48.8,
+    "pF": 51.8,
+    "pA": 45.8,
+    "ortg": 146.8,
+    "drtg": 113.5,
+    "net": 33.3,
+    "efg": 68.4,
+    "oefg": 50.0
+   },
+   {
+    "players": [
+     "Matěj Šafařík",
+     "Petr Macháč",
      "Samuel Macht"
     ],
-    "min": 26.0,
-    "pf": 54,
-    "pa": 57,
-    "pm": -3,
-    "poss": 52.4,
-    "pF": 53.0,
-    "pA": 51.7,
-    "ortg": 101.9,
-    "drtg": 110.2,
-    "net": -8.3,
-    "efg": 47.1,
-    "oefg": 56.7
+    "min": 24.5,
+    "pf": 53,
+    "pa": 53,
+    "pm": 0,
+    "poss": 48.0,
+    "pF": 47.2,
+    "pA": 48.7,
+    "ortg": 112.2,
+    "drtg": 108.9,
+    "net": 3.3,
+    "efg": 54.1,
+    "oefg": 52.9
    },
    {
     "players": [
@@ -3014,6 +3153,25 @@
     "net": 0.8,
     "efg": 55.1,
     "oefg": 60.3
+   },
+   {
+    "players": [
+     "Petr Macháč",
+     "Samuel Macht",
+     "Xavier Johnson"
+    ],
+    "min": 24.2,
+    "pf": 52,
+    "pa": 66,
+    "pm": -14,
+    "poss": 48.4,
+    "pF": 46.5,
+    "pA": 50.3,
+    "ortg": 111.9,
+    "drtg": 131.2,
+    "net": -19.3,
+    "efg": 51.2,
+    "oefg": 59.8
    },
    {
     "players": [
@@ -3074,25 +3232,6 @@
    },
    {
     "players": [
-     "Patrik Auda",
-     "Samuel Macht",
-     "Xavier Johnson"
-    ],
-    "min": 23.2,
-    "pf": 54,
-    "pa": 57,
-    "pm": -3,
-    "poss": 46.5,
-    "pF": 47.5,
-    "pA": 45.5,
-    "ortg": 113.7,
-    "drtg": 125.2,
-    "net": -11.5,
-    "efg": 51.3,
-    "oefg": 66.2
-   },
-   {
-    "players": [
      "Matěj Šafařík",
      "Patrik Auda",
      "Sidney Wilson"
@@ -3109,25 +3248,6 @@
     "net": 2.8,
     "efg": 51.4,
     "oefg": 40.2
-   },
-   {
-    "players": [
-     "Ondřej Švec",
-     "Petr Macháč",
-     "Samuel Macht"
-    ],
-    "min": 23.1,
-    "pf": 37,
-    "pa": 52,
-    "pm": -15,
-    "poss": 45.6,
-    "pF": 41.7,
-    "pA": 49.6,
-    "ortg": 88.7,
-    "drtg": 104.9,
-    "net": -16.2,
-    "efg": 40.0,
-    "oefg": 48.7
    },
    {
     "players": [
@@ -3150,25 +3270,6 @@
    },
    {
     "players": [
-     "Matěj Šafařík",
-     "Samuel Macht",
-     "Tomáš Kyzlink"
-    ],
-    "min": 22.2,
-    "pf": 51,
-    "pa": 62,
-    "pm": -11,
-    "poss": 42.6,
-    "pF": 42.1,
-    "pA": 43.1,
-    "ortg": 121.1,
-    "drtg": 143.8,
-    "net": -22.7,
-    "efg": 68.5,
-    "oefg": 57.7
-   },
-   {
-    "players": [
      "Michael Christmas",
      "Ondřej Švec",
      "Samuel Macht"
@@ -3188,25 +3289,6 @@
    },
    {
     "players": [
-     "Matěj Šafařík",
-     "Petr Macháč",
-     "Samuel Macht"
-    ],
-    "min": 20.9,
-    "pf": 46,
-    "pa": 48,
-    "pm": -2,
-    "poss": 42.4,
-    "pF": 42.4,
-    "pA": 42.5,
-    "ortg": 108.6,
-    "drtg": 113.0,
-    "net": -4.4,
-    "efg": 54.8,
-    "oefg": 54.7
-   },
-   {
-    "players": [
      "Jakub Soldán",
      "Matěj Šafařík",
      "Xavier Johnson"
@@ -3223,6 +3305,25 @@
     "net": -28.5,
     "efg": 51.6,
     "oefg": 68.8
+   },
+   {
+    "players": [
+     "Matěj Šafařík",
+     "Patrik Auda",
+     "Samuel Macht"
+    ],
+    "min": 20.1,
+    "pf": 44,
+    "pa": 42,
+    "pm": 2,
+    "poss": 39.5,
+    "pF": 38.2,
+    "pA": 40.8,
+    "ortg": 115.3,
+    "drtg": 102.8,
+    "net": 12.5,
+    "efg": 45.8,
+    "oefg": 60.3
    },
    {
     "players": [
@@ -3264,41 +3365,22 @@
    },
    {
     "players": [
-     "Patrik Auda",
-     "Samuel Macht",
-     "Tomáš Kyzlink"
-    ],
-    "min": 19.1,
-    "pf": 54,
-    "pa": 40,
-    "pm": 14,
-    "poss": 37.6,
-    "pF": 41.0,
-    "pA": 34.2,
-    "ortg": 131.7,
-    "drtg": 117.1,
-    "net": 14.6,
-    "efg": 65.4,
-    "oefg": 55.2
-   },
-   {
-    "players": [
-     "Petr Macháč",
+     "Kenneth Jamar Doucet",
      "Samuel Macht",
      "Xavier Johnson"
     ],
-    "min": 18.9,
-    "pf": 43,
-    "pa": 48,
-    "pm": -5,
-    "poss": 38.0,
-    "pF": 36.7,
-    "pA": 39.2,
-    "ortg": 117.1,
-    "drtg": 122.3,
-    "net": -5.2,
-    "efg": 54.8,
-    "oefg": 54.5
+    "min": 18.8,
+    "pf": 44,
+    "pa": 53,
+    "pm": -9,
+    "poss": 40.8,
+    "pF": 40.1,
+    "pA": 41.5,
+    "ortg": 109.7,
+    "drtg": 127.6,
+    "net": -18.0,
+    "efg": 50.0,
+    "oefg": 65.8
    },
    {
     "players": [
@@ -3511,25 +3593,6 @@
    },
    {
     "players": [
-     "Matěj Šafařík",
-     "Patrik Auda",
-     "Samuel Macht"
-    ],
-    "min": 14.8,
-    "pf": 26,
-    "pa": 32,
-    "pm": -6,
-    "poss": 29.7,
-    "pF": 28.4,
-    "pA": 31.1,
-    "ortg": 91.5,
-    "drtg": 103.0,
-    "net": -11.4,
-    "efg": 39.6,
-    "oefg": 60.4
-   },
-   {
-    "players": [
      "Michael Christmas",
      "Petr Macháč",
      "Samuel Macht"
@@ -3549,6 +3612,25 @@
    },
    {
     "players": [
+     "Petr Macháč",
+     "Samuel Macht",
+     "Tomáš Kyzlink"
+    ],
+    "min": 14.5,
+    "pf": 30,
+    "pa": 44,
+    "pm": -14,
+    "poss": 29.9,
+    "pF": 29.4,
+    "pA": 30.4,
+    "ortg": 102.0,
+    "drtg": 144.9,
+    "net": -42.9,
+    "efg": 66.7,
+    "oefg": 53.2
+   },
+   {
+    "players": [
      "Matěj Šafařík",
      "Ondřej Švec",
      "Sidney Wilson"
@@ -3565,6 +3647,25 @@
     "net": -30.9,
     "efg": 40.0,
     "oefg": 39.6
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Samuel Macht",
+     "Tomáš Kyzlink"
+    ],
+    "min": 14.1,
+    "pf": 37,
+    "pa": 37,
+    "pm": 0,
+    "poss": 29.8,
+    "pF": 29.2,
+    "pA": 30.3,
+    "ortg": 126.5,
+    "drtg": 122.2,
+    "net": 4.3,
+    "efg": 87.5,
+    "oefg": 51.9
    },
    {
     "players": [
@@ -3606,25 +3707,6 @@
    },
    {
     "players": [
-     "Petr Macháč",
-     "Samuel Macht",
-     "Tomáš Kyzlink"
-    ],
-    "min": 13.8,
-    "pf": 30,
-    "pa": 39,
-    "pm": -9,
-    "poss": 27.9,
-    "pF": 27.4,
-    "pA": 28.4,
-    "ortg": 109.5,
-    "drtg": 137.5,
-    "net": -28.0,
-    "efg": 66.7,
-    "oefg": 48.3
-   },
-   {
-    "players": [
      "Matej Šafařík",
      "Patrik Auda",
      "Xavier Johnson"
@@ -3660,25 +3742,6 @@
     "net": 18.6,
     "efg": 50.0,
     "oefg": 43.8
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Samuel Macht",
-     "Xavier Johnson"
-    ],
-    "min": 13.2,
-    "pf": 30,
-    "pa": 33,
-    "pm": -3,
-    "poss": 27.2,
-    "pF": 26.7,
-    "pA": 27.8,
-    "ortg": 112.3,
-    "drtg": 118.9,
-    "net": -6.6,
-    "efg": 47.4,
-    "oefg": 68.8
    },
    {
     "players": [
@@ -3815,25 +3878,6 @@
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
-     "Samuel Macht",
-     "Tomáš Kyzlink"
-    ],
-    "min": 10.9,
-    "pf": 30,
-    "pa": 28,
-    "pm": 2,
-    "poss": 22.4,
-    "pF": 22.4,
-    "pA": 22.4,
-    "ortg": 134.2,
-    "drtg": 125.0,
-    "net": 9.2,
-    "efg": 77.8,
-    "oefg": 52.5
-   },
-   {
-    "players": [
      "Matej Šafařík",
      "Sidney Wilson",
      "Tomáš Kyzlink"
@@ -3967,6 +4011,25 @@
    },
    {
     "players": [
+     "Kenneth Jamar Doucet",
+     "Matěj Šafařík",
+     "Samuel Macht"
+    ],
+    "min": 9.9,
+    "pf": 15,
+    "pa": 22,
+    "pm": -7,
+    "poss": 24.0,
+    "pF": 21.4,
+    "pA": 26.6,
+    "ortg": 70.1,
+    "drtg": 82.6,
+    "net": -12.5,
+    "efg": 25.0,
+    "oefg": 42.5
+   },
+   {
+    "players": [
      "Kj Doucet",
      "Michael Christmas",
      "Xavier Johnson"
@@ -4021,25 +4084,6 @@
     "net": -20.1,
     "efg": 42.9,
     "oefg": 43.8
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Matěj Šafařík",
-     "Samuel Macht"
-    ],
-    "min": 9.1,
-    "pf": 10,
-    "pa": 18,
-    "pm": -8,
-    "poss": 20.7,
-    "pF": 18.6,
-    "pA": 22.8,
-    "ortg": 53.6,
-    "drtg": 79.1,
-    "net": -25.4,
-    "efg": 19.2,
-    "oefg": 44.1
    },
    {
     "players": [
@@ -4154,6 +4198,25 @@
     "net": -13.3,
     "efg": 57.1,
     "oefg": 65.0
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Petr Macháč",
+     "Samuel Macht"
+    ],
+    "min": 7.5,
+    "pf": 8,
+    "pa": 24,
+    "pm": -16,
+    "poss": 17.6,
+    "pF": 16.6,
+    "pA": 18.5,
+    "ortg": 48.1,
+    "drtg": 129.6,
+    "net": -81.5,
+    "efg": 19.2,
+    "oefg": 60.0
    },
    {
     "players": [
@@ -4306,25 +4369,6 @@
     "net": -45.5,
     "efg": 55.6,
     "oefg": 68.2
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Petr Macháč",
-     "Samuel Macht"
-    ],
-    "min": 5.8,
-    "pf": 6,
-    "pa": 11,
-    "pm": -5,
-    "poss": 12.7,
-    "pF": 11.8,
-    "pA": 13.6,
-    "ortg": 51.0,
-    "drtg": 80.6,
-    "net": -29.6,
-    "efg": 16.7,
-    "oefg": 35.0
    },
    {
     "players": [
@@ -4523,54 +4567,108 @@
      "Tomáš Kyzlink",
      "Xavier Johnson"
     ],
-    "min": 255.0,
-    "pf": 554,
-    "pa": 545,
-    "pm": 9,
-    "poss": 497.9,
-    "pF": 502.2,
-    "pA": 493.6,
-    "ortg": 110.3,
-    "drtg": 110.4,
-    "net": -0.1,
-    "efg": 55.9,
-    "oefg": 52.4
+    "min": 278.7,
+    "pf": 611,
+    "pa": 584,
+    "pm": 27,
+    "poss": 540.1,
+    "pF": 544.6,
+    "pA": 535.6,
+    "ortg": 112.2,
+    "drtg": 109.0,
+    "net": 3.2,
+    "efg": 57.0,
+    "oefg": 51.9
    },
    {
     "players": [
      "Kenneth Jamar Doucet",
      "Tomáš Kyzlink"
     ],
-    "min": 238.6,
-    "pf": 513,
-    "pa": 513,
-    "pm": 0,
-    "poss": 455.8,
-    "pF": 455.5,
-    "pA": 456.2,
-    "ortg": 112.6,
-    "drtg": 112.5,
-    "net": 0.2,
-    "efg": 56.8,
-    "oefg": 51.0
+    "min": 262.6,
+    "pf": 569,
+    "pa": 559,
+    "pm": 10,
+    "poss": 500.5,
+    "pF": 499.9,
+    "pA": 501.2,
+    "ortg": 113.8,
+    "drtg": 111.5,
+    "net": 2.3,
+    "efg": 57.6,
+    "oefg": 50.9
    },
    {
     "players": [
      "Patrik Auda",
      "Tomáš Kyzlink"
     ],
-    "min": 226.6,
-    "pf": 470,
-    "pa": 496,
-    "pm": -26,
-    "poss": 433.7,
-    "pF": 435.2,
-    "pA": 432.2,
-    "ortg": 108.0,
-    "drtg": 114.8,
-    "net": -6.8,
-    "efg": 57.2,
-    "oefg": 50.2
+    "min": 244.5,
+    "pf": 509,
+    "pa": 527,
+    "pm": -18,
+    "poss": 464.5,
+    "pF": 464.4,
+    "pA": 464.6,
+    "ortg": 109.6,
+    "drtg": 113.4,
+    "net": -3.8,
+    "efg": 57.1,
+    "oefg": 49.3
+   },
+   {
+    "players": [
+     "Matěj Šafařík",
+     "Tomáš Kyzlink"
+    ],
+    "min": 232.0,
+    "pf": 499,
+    "pa": 502,
+    "pm": -3,
+    "poss": 453.2,
+    "pF": 451.4,
+    "pA": 455.0,
+    "ortg": 110.6,
+    "drtg": 110.3,
+    "net": 0.2,
+    "efg": 52.3,
+    "oefg": 49.7
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Patrik Auda"
+    ],
+    "min": 226.7,
+    "pf": 486,
+    "pa": 492,
+    "pm": -6,
+    "poss": 432.2,
+    "pF": 430.1,
+    "pA": 434.4,
+    "ortg": 113.0,
+    "drtg": 113.3,
+    "net": -0.3,
+    "efg": 58.0,
+    "oefg": 51.5
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Xavier Johnson"
+    ],
+    "min": 226.0,
+    "pf": 532,
+    "pa": 474,
+    "pm": 58,
+    "poss": 440.1,
+    "pF": 440.1,
+    "pA": 440.0,
+    "ortg": 120.9,
+    "drtg": 107.7,
+    "net": 13.2,
+    "efg": 60.9,
+    "oefg": 52.1
    },
    {
     "players": [
@@ -4592,57 +4690,57 @@
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
-     "Patrik Auda"
+     "Patrik Auda",
+     "Xavier Johnson"
     ],
-    "min": 213.1,
-    "pf": 462,
-    "pa": 466,
-    "pm": -4,
-    "poss": 407.7,
-    "pF": 407.5,
-    "pA": 407.8,
-    "ortg": 113.4,
-    "drtg": 114.3,
-    "net": -0.9,
-    "efg": 58.3,
-    "oefg": 52.1
+    "min": 204.1,
+    "pf": 451,
+    "pa": 426,
+    "pm": 25,
+    "poss": 390.3,
+    "pF": 393.0,
+    "pA": 387.5,
+    "ortg": 114.8,
+    "drtg": 109.9,
+    "net": 4.8,
+    "efg": 59.7,
+    "oefg": 50.3
+   },
+   {
+    "players": [
+     "Ondřej Švec",
+     "Tomáš Kyzlink"
+    ],
+    "min": 192.8,
+    "pf": 360,
+    "pa": 430,
+    "pm": -70,
+    "poss": 379.0,
+    "pF": 374.9,
+    "pA": 383.1,
+    "ortg": 96.0,
+    "drtg": 112.2,
+    "net": -16.2,
+    "efg": 47.2,
+    "oefg": 51.1
    },
    {
     "players": [
      "Matěj Šafařík",
-     "Tomáš Kyzlink"
-    ],
-    "min": 209.5,
-    "pf": 439,
-    "pa": 456,
-    "pm": -17,
-    "poss": 411.7,
-    "pF": 410.2,
-    "pA": 413.2,
-    "ortg": 107.0,
-    "drtg": 110.4,
-    "net": -3.3,
-    "efg": 51.4,
-    "oefg": 49.4
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
      "Xavier Johnson"
     ],
-    "min": 200.3,
-    "pf": 469,
-    "pa": 420,
-    "pm": 49,
-    "poss": 391.2,
-    "pF": 391.2,
-    "pA": 391.2,
-    "ortg": 119.9,
-    "drtg": 107.4,
-    "net": 12.5,
-    "efg": 60.8,
-    "oefg": 52.0
+    "min": 192.0,
+    "pf": 438,
+    "pa": 386,
+    "pm": 52,
+    "poss": 375.8,
+    "pF": 375.3,
+    "pA": 376.3,
+    "ortg": 116.7,
+    "drtg": 102.6,
+    "net": 14.1,
+    "efg": 56.2,
+    "oefg": 50.0
    },
    {
     "players": [
@@ -4664,110 +4762,56 @@
    },
    {
     "players": [
-     "Patrik Auda",
-     "Xavier Johnson"
+     "Kenneth Jamar Doucet",
+     "Matěj Šafařík"
     ],
-    "min": 189.6,
-    "pf": 422,
-    "pa": 407,
-    "pm": 15,
-    "poss": 366.2,
-    "pF": 370.4,
-    "pA": 362.0,
-    "ortg": 113.9,
-    "drtg": 112.4,
-    "net": 1.5,
-    "efg": 59.7,
-    "oefg": 51.4
-   },
-   {
-    "players": [
-     "Ondřej Švec",
-     "Tomáš Kyzlink"
-    ],
-    "min": 180.9,
-    "pf": 334,
-    "pa": 412,
-    "pm": -78,
-    "poss": 359.5,
-    "pF": 355.6,
-    "pA": 363.4,
-    "ortg": 93.9,
-    "drtg": 113.4,
-    "net": -19.5,
-    "efg": 46.7,
-    "oefg": 51.8
-   },
-   {
-    "players": [
-     "Matěj Šafařík",
-     "Xavier Johnson"
-    ],
-    "min": 170.5,
-    "pf": 382,
-    "pa": 348,
-    "pm": 34,
-    "poss": 336.5,
-    "pF": 337.0,
-    "pA": 336.0,
-    "ortg": 113.3,
-    "drtg": 103.6,
-    "net": 9.8,
-    "efg": 55.5,
-    "oefg": 50.0
+    "min": 174.9,
+    "pf": 395,
+    "pa": 370,
+    "pm": 25,
+    "poss": 346.7,
+    "pF": 344.0,
+    "pA": 349.4,
+    "ortg": 114.8,
+    "drtg": 105.9,
+    "net": 8.9,
+    "efg": 56.5,
+    "oefg": 50.2
    },
    {
     "players": [
      "Matěj Šafařík",
      "Patrik Auda"
     ],
-    "min": 159.3,
-    "pf": 339,
-    "pa": 308,
-    "pm": 31,
-    "poss": 308.1,
-    "pF": 308.8,
-    "pA": 307.5,
-    "ortg": 109.8,
-    "drtg": 100.2,
-    "net": 9.6,
-    "efg": 55.4,
+    "min": 173.7,
+    "pf": 370,
+    "pa": 336,
+    "pm": 34,
+    "poss": 334.1,
+    "pF": 333.2,
+    "pA": 335.0,
+    "ortg": 111.1,
+    "drtg": 100.3,
+    "net": 10.8,
+    "efg": 55.0,
     "oefg": 45.7
    },
    {
     "players": [
-     "Kenneth Jamar Doucet",
-     "Matěj Šafařík"
-    ],
-    "min": 156.5,
-    "pf": 348,
-    "pa": 330,
-    "pm": 18,
-    "poss": 311.0,
-    "pF": 309.6,
-    "pA": 312.4,
-    "ortg": 112.4,
-    "drtg": 105.6,
-    "net": 6.8,
-    "efg": 55.8,
-    "oefg": 49.8
-   },
-   {
-    "players": [
      "Ondřej Švec",
      "Patrik Auda"
     ],
-    "min": 146.4,
-    "pf": 282,
-    "pa": 306,
-    "pm": -24,
-    "poss": 285.4,
-    "pF": 287.4,
-    "pA": 283.4,
-    "ortg": 98.1,
-    "drtg": 108.0,
-    "net": -9.9,
-    "efg": 51.8,
+    "min": 159.4,
+    "pf": 313,
+    "pa": 329,
+    "pm": -16,
+    "poss": 306.8,
+    "pF": 307.7,
+    "pA": 306.0,
+    "ortg": 101.7,
+    "drtg": 107.5,
+    "net": -5.8,
+    "efg": 51.9,
     "oefg": 49.6
    },
    {
@@ -4775,17 +4819,17 @@
      "Matěj Šafařík",
      "Ondřej Švec"
     ],
-    "min": 145.5,
-    "pf": 295,
-    "pa": 313,
-    "pm": -18,
-    "poss": 293.9,
-    "pF": 290.9,
-    "pA": 296.8,
-    "ortg": 101.4,
-    "drtg": 105.4,
-    "net": -4.0,
-    "efg": 47.6,
+    "min": 157.3,
+    "pf": 325,
+    "pa": 337,
+    "pm": -12,
+    "poss": 314.5,
+    "pF": 310.1,
+    "pA": 318.9,
+    "ortg": 104.8,
+    "drtg": 105.7,
+    "net": -0.9,
+    "efg": 47.8,
     "oefg": 50.6
    },
    {
@@ -4793,18 +4837,54 @@
      "Kenneth Jamar Doucet",
      "Ondřej Švec"
     ],
-    "min": 140.0,
-    "pf": 283,
-    "pa": 288,
-    "pm": -5,
-    "poss": 274.2,
-    "pF": 275.6,
-    "pA": 272.9,
-    "ortg": 102.7,
-    "drtg": 105.5,
-    "net": -2.8,
-    "efg": 52.2,
-    "oefg": 50.4
+    "min": 149.0,
+    "pf": 299,
+    "pa": 311,
+    "pm": -12,
+    "poss": 292.3,
+    "pF": 292.8,
+    "pA": 291.7,
+    "ortg": 102.1,
+    "drtg": 106.6,
+    "net": -4.5,
+    "efg": 51.6,
+    "oefg": 50.8
+   },
+   {
+    "players": [
+     "Ondřej Švec",
+     "Xavier Johnson"
+    ],
+    "min": 146.2,
+    "pf": 310,
+    "pa": 289,
+    "pm": 21,
+    "poss": 293.6,
+    "pF": 291.4,
+    "pA": 295.8,
+    "ortg": 106.4,
+    "drtg": 97.7,
+    "net": 8.7,
+    "efg": 53.8,
+    "oefg": 49.2
+   },
+   {
+    "players": [
+     "Petr Macháč",
+     "Tomáš Kyzlink"
+    ],
+    "min": 143.5,
+    "pf": 310,
+    "pa": 293,
+    "pm": 17,
+    "poss": 284.1,
+    "pF": 287.9,
+    "pA": 280.3,
+    "ortg": 107.7,
+    "drtg": 104.5,
+    "net": 3.1,
+    "efg": 50.6,
+    "oefg": 53.0
    },
    {
     "players": [
@@ -4826,39 +4906,21 @@
    },
    {
     "players": [
-     "Ondřej Švec",
+     "Petr Macháč",
      "Xavier Johnson"
     ],
-    "min": 132.3,
-    "pf": 278,
-    "pa": 263,
-    "pm": 15,
-    "poss": 268.1,
-    "pF": 267.2,
-    "pA": 269.0,
-    "ortg": 104.0,
-    "drtg": 97.8,
-    "net": 6.3,
-    "efg": 53.5,
-    "oefg": 49.1
-   },
-   {
-    "players": [
-     "Petr Macháč",
-     "Tomáš Kyzlink"
-    ],
-    "min": 132.0,
-    "pf": 274,
-    "pa": 268,
-    "pm": 6,
-    "poss": 262.5,
-    "pF": 265.1,
-    "pA": 260.0,
-    "ortg": 103.3,
-    "drtg": 103.1,
-    "net": 0.3,
-    "efg": 48.2,
-    "oefg": 51.5
+    "min": 129.2,
+    "pf": 289,
+    "pa": 259,
+    "pm": 30,
+    "poss": 252.0,
+    "pF": 254.4,
+    "pA": 249.6,
+    "ortg": 113.6,
+    "drtg": 103.8,
+    "net": 9.9,
+    "efg": 54.2,
+    "oefg": 54.3
    },
    {
     "players": [
@@ -4898,57 +4960,57 @@
    },
    {
     "players": [
-     "Petr Macháč",
-     "Xavier Johnson"
+     "Matěj Šafařík",
+     "Petr Macháč"
     ],
-    "min": 113.1,
-    "pf": 244,
-    "pa": 221,
-    "pm": 23,
-    "poss": 222.0,
-    "pF": 223.8,
-    "pA": 220.2,
-    "ortg": 109.0,
-    "drtg": 100.4,
-    "net": 8.6,
-    "efg": 52.6,
-    "oefg": 52.3
+    "min": 116.2,
+    "pf": 257,
+    "pa": 243,
+    "pm": 14,
+    "poss": 229.3,
+    "pF": 233.5,
+    "pA": 225.2,
+    "ortg": 110.1,
+    "drtg": 107.9,
+    "net": 2.2,
+    "efg": 50.5,
+    "oefg": 52.0
    },
    {
     "players": [
      "Ondřej Švec",
      "Petr Macháč"
     ],
-    "min": 104.0,
-    "pf": 200,
-    "pa": 220,
-    "pm": -20,
-    "poss": 215.9,
-    "pF": 213.5,
-    "pA": 218.4,
-    "ortg": 93.7,
-    "drtg": 100.7,
-    "net": -7.0,
-    "efg": 41.3,
-    "oefg": 51.9
+    "min": 111.3,
+    "pf": 214,
+    "pa": 233,
+    "pm": -19,
+    "poss": 227.9,
+    "pF": 225.2,
+    "pA": 230.5,
+    "ortg": 95.0,
+    "drtg": 101.1,
+    "net": -6.1,
+    "efg": 41.7,
+    "oefg": 51.2
    },
    {
     "players": [
-     "Matěj Šafařík",
+     "Kenneth Jamar Doucet",
      "Petr Macháč"
     ],
-    "min": 102.9,
-    "pf": 217,
-    "pa": 218,
-    "pm": -1,
-    "poss": 205.8,
-    "pF": 209.8,
-    "pA": 201.7,
-    "ortg": 103.4,
-    "drtg": 108.1,
-    "net": -4.7,
-    "efg": 47.9,
-    "oefg": 50.9
+    "min": 110.9,
+    "pf": 248,
+    "pa": 224,
+    "pm": 24,
+    "poss": 219.6,
+    "pF": 225.0,
+    "pA": 214.2,
+    "ortg": 110.2,
+    "drtg": 104.6,
+    "net": 5.6,
+    "efg": 53.6,
+    "oefg": 52.4
    },
    {
     "players": [
@@ -4967,24 +5029,6 @@
     "net": 2.9,
     "efg": 50.0,
     "oefg": 54.6
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Petr Macháč"
-    ],
-    "min": 98.4,
-    "pf": 210,
-    "pa": 191,
-    "pm": 19,
-    "poss": 195.2,
-    "pF": 199.4,
-    "pA": 191.0,
-    "ortg": 105.3,
-    "drtg": 100.0,
-    "net": 5.3,
-    "efg": 51.5,
-    "oefg": 49.3
    },
    {
     "players": [
@@ -5009,54 +5053,54 @@
      "Ondřej Švec",
      "Samuel Macht"
     ],
-    "min": 80.2,
-    "pf": 158,
-    "pa": 173,
-    "pm": -15,
-    "poss": 158.8,
-    "pF": 156.2,
-    "pA": 161.3,
-    "ortg": 101.1,
-    "drtg": 107.3,
-    "net": -6.1,
-    "efg": 49.2,
-    "oefg": 51.5
+    "min": 95.2,
+    "pf": 197,
+    "pa": 202,
+    "pm": -5,
+    "poss": 186.6,
+    "pF": 183.3,
+    "pA": 190.0,
+    "ortg": 107.5,
+    "drtg": 106.3,
+    "net": 1.2,
+    "efg": 49.7,
+    "oefg": 51.0
    },
    {
     "players": [
      "Samuel Macht",
      "Xavier Johnson"
     ],
-    "min": 68.8,
-    "pf": 149,
-    "pa": 173,
-    "pm": -24,
-    "poss": 135.1,
-    "pF": 132.6,
-    "pA": 137.6,
-    "ortg": 112.4,
-    "drtg": 125.8,
-    "net": -13.4,
-    "efg": 55.0,
-    "oefg": 60.2
+    "min": 80.7,
+    "pf": 179,
+    "pa": 201,
+    "pm": -22,
+    "poss": 158.6,
+    "pF": 154.9,
+    "pA": 162.4,
+    "ortg": 115.6,
+    "drtg": 123.8,
+    "net": -8.2,
+    "efg": 56.2,
+    "oefg": 59.4
    },
    {
     "players": [
      "Matěj Šafařík",
      "Samuel Macht"
     ],
-    "min": 65.5,
-    "pf": 134,
-    "pa": 156,
-    "pm": -22,
-    "poss": 130.5,
-    "pF": 126.8,
-    "pA": 134.1,
-    "ortg": 105.7,
-    "drtg": 116.3,
-    "net": -10.6,
-    "efg": 52.0,
-    "oefg": 58.1
+    "min": 74.7,
+    "pf": 162,
+    "pa": 173,
+    "pm": -11,
+    "poss": 147.6,
+    "pF": 143.2,
+    "pA": 152.1,
+    "ortg": 113.1,
+    "drtg": 113.8,
+    "net": -0.6,
+    "efg": 52.5,
+    "oefg": 56.9
    },
    {
     "players": [
@@ -5075,6 +5119,24 @@
     "net": -39.8,
     "efg": 38.1,
     "oefg": 57.9
+   },
+   {
+    "players": [
+     "Samuel Macht",
+     "Tomáš Kyzlink"
+    ],
+    "min": 59.4,
+    "pf": 136,
+    "pa": 150,
+    "pm": -14,
+    "poss": 113.5,
+    "pF": 113.3,
+    "pA": 113.8,
+    "ortg": 120.0,
+    "drtg": 131.9,
+    "net": -11.8,
+    "efg": 62.8,
+    "oefg": 52.8
    },
    {
     "players": [
@@ -5132,21 +5194,21 @@
    },
    {
     "players": [
-     "Samuel Macht",
-     "Tomáš Kyzlink"
+     "Patrik Auda",
+     "Samuel Macht"
     ],
-    "min": 51.2,
-    "pf": 114,
-    "pa": 133,
-    "pm": -19,
+    "min": 50.5,
+    "pf": 119,
+    "pa": 104,
+    "pm": 15,
     "poss": 98.4,
-    "pF": 98.7,
-    "pA": 98.1,
-    "ortg": 115.5,
-    "drtg": 135.5,
-    "net": -20.0,
-    "efg": 60.6,
-    "oefg": 53.7
+    "pF": 100.2,
+    "pA": 96.6,
+    "ortg": 118.8,
+    "drtg": 107.6,
+    "net": 11.2,
+    "efg": 53.8,
+    "oefg": 54.4
    },
    {
     "players": [
@@ -5204,21 +5266,39 @@
    },
    {
     "players": [
-     "Patrik Auda",
+     "Petr Macháč",
      "Samuel Macht"
     ],
-    "min": 41.3,
-    "pf": 89,
-    "pa": 89,
-    "pm": 0,
-    "poss": 82.3,
-    "pF": 84.5,
-    "pA": 80.1,
-    "ortg": 105.3,
-    "drtg": 111.1,
-    "net": -5.8,
-    "efg": 49.2,
-    "oefg": 56.6
+    "min": 41.0,
+    "pf": 79,
+    "pa": 98,
+    "pm": -19,
+    "poss": 80.7,
+    "pF": 77.3,
+    "pA": 84.0,
+    "ortg": 102.2,
+    "drtg": 116.6,
+    "net": -14.4,
+    "efg": 48.4,
+    "oefg": 52.2
+   },
+   {
+    "players": [
+     "Kenneth Jamar Doucet",
+     "Samuel Macht"
+    ],
+    "min": 38.5,
+    "pf": 76,
+    "pa": 94,
+    "pm": -18,
+    "poss": 82.0,
+    "pF": 80.2,
+    "pA": 83.9,
+    "ortg": 94.8,
+    "drtg": 112.1,
+    "net": -17.3,
+    "efg": 44.2,
+    "oefg": 54.2
    },
    {
     "players": [
@@ -5255,42 +5335,6 @@
     "net": 1.1,
     "efg": 48.1,
     "oefg": 38.5
-   },
-   {
-    "players": [
-     "Petr Macháč",
-     "Samuel Macht"
-    ],
-    "min": 34.1,
-    "pf": 68,
-    "pa": 80,
-    "pm": -12,
-    "poss": 68.3,
-    "pF": 65.6,
-    "pA": 71.0,
-    "ortg": 103.7,
-    "drtg": 112.7,
-    "net": -9.0,
-    "efg": 51.0,
-    "oefg": 50.9
-   },
-   {
-    "players": [
-     "Kenneth Jamar Doucet",
-     "Samuel Macht"
-    ],
-    "min": 32.5,
-    "pf": 60,
-    "pa": 72,
-    "pm": -12,
-    "poss": 67.0,
-    "pF": 65.8,
-    "pA": 68.2,
-    "ortg": 91.2,
-    "drtg": 105.5,
-    "net": -14.3,
-    "efg": 40.7,
-    "oefg": 52.6
    },
    {
     "players": [
@@ -5708,6 +5752,24 @@
    },
    {
     "players": [
+     "Ondřej Švec",
+     "Tomáš Palas"
+    ],
+    "min": 7.5,
+    "pf": 21,
+    "pa": 18,
+    "pm": 3,
+    "poss": 18.5,
+    "pF": 18.4,
+    "pA": 18.5,
+    "ortg": 114.1,
+    "drtg": 97.2,
+    "net": 16.9,
+    "efg": 46.9,
+    "oefg": 50.0
+   },
+   {
+    "players": [
      "Lukáš Dejmek",
      "Tomáš Kyzlink"
     ],
@@ -5759,6 +5821,24 @@
     "net": -45.5,
     "efg": 55.6,
     "oefg": 68.2
+   },
+   {
+    "players": [
+     "Samuel Wangle",
+     "Xavier Johnson"
+    ],
+    "min": 6.0,
+    "pf": 5,
+    "pa": 14,
+    "pm": -9,
+    "poss": 13.3,
+    "pF": 13.3,
+    "pA": 13.3,
+    "ortg": 37.5,
+    "drtg": 105.1,
+    "net": -67.6,
+    "efg": 20.0,
+    "oefg": 60.0
    },
    {
     "players": [
@@ -5816,24 +5896,6 @@
    },
    {
     "players": [
-     "Samuel Wangle",
-     "Xavier Johnson"
-    ],
-    "min": 5.8,
-    "pf": 3,
-    "pa": 11,
-    "pm": -8,
-    "poss": 12.3,
-    "pF": 12.3,
-    "pA": 12.3,
-    "ortg": 24.4,
-    "drtg": 89.3,
-    "net": -64.9,
-    "efg": 11.1,
-    "oefg": 50.0
-   },
-   {
-    "players": [
      "Kenneth Jamar Doucet",
      "Lukáš Dejmek"
     ],
@@ -5849,6 +5911,24 @@
     "net": -5.3,
     "efg": 45.5,
     "oefg": 58.3
+   },
+   {
+    "players": [
+     "Ondřej Švec",
+     "Samuel Wangle"
+    ],
+    "min": 5.2,
+    "pf": 9,
+    "pa": 5,
+    "pm": 4,
+    "poss": 13.5,
+    "pF": 14.6,
+    "pA": 12.3,
+    "ortg": 61.5,
+    "drtg": 40.6,
+    "net": 20.9,
+    "efg": 36.4,
+    "oefg": 27.8
    },
    {
     "players": [
@@ -5888,21 +5968,21 @@
    },
    {
     "players": [
-     "Ondřej Švec",
+     "Matěj Šafařík",
      "Tomáš Palas"
     ],
-    "min": 4.6,
-    "pf": 13,
-    "pa": 13,
-    "pm": 0,
-    "poss": 13.6,
-    "pF": 13.6,
-    "pA": 13.5,
-    "ortg": 95.3,
-    "drtg": 96.2,
-    "net": -0.8,
-    "efg": 45.8,
-    "oefg": 66.7
+    "min": 4.9,
+    "pf": 18,
+    "pa": 17,
+    "pm": 1,
+    "poss": 11.1,
+    "pF": 10.1,
+    "pA": 12.1,
+    "ortg": 178.6,
+    "drtg": 140.7,
+    "net": 37.8,
+    "efg": 68.8,
+    "oefg": 55.6
    },
    {
     "players": [
@@ -5960,39 +6040,93 @@
    },
    {
     "players": [
-     "Matěj Šafařík",
+     "Samuel Macht",
      "Tomáš Palas"
     ],
-    "min": 3.7,
-    "pf": 14,
-    "pa": 15,
+    "min": 3.9,
+    "pf": 10,
+    "pa": 11,
     "pm": -1,
-    "poss": 9.2,
-    "pF": 8.3,
-    "pA": 10.1,
-    "ortg": 168.3,
-    "drtg": 148.8,
-    "net": 19.5,
-    "efg": 68.8,
-    "oefg": 66.7
+    "poss": 7.9,
+    "pF": 7.0,
+    "pA": 8.9,
+    "ortg": 142.9,
+    "drtg": 123.9,
+    "net": 19.0,
+    "efg": 62.5,
+    "oefg": 50.0
    },
    {
     "players": [
-     "Ondřej Švec",
+     "Samuel Wangle",
+     "Tomáš Palas"
+    ],
+    "min": 3.9,
+    "pf": 9,
+    "pa": 5,
+    "pm": 4,
+    "poss": 10.0,
+    "pF": 10.8,
+    "pA": 9.3,
+    "ortg": 83.6,
+    "drtg": 53.6,
+    "net": 30.0,
+    "efg": 40.0,
+    "oefg": 41.7
+   },
+   {
+    "players": [
+     "Petr Macháč",
      "Samuel Wangle"
     ],
-    "min": 3.5,
-    "pf": 5,
+    "min": 3.7,
+    "pf": 7,
     "pa": 2,
-    "pm": 3,
-    "poss": 10.5,
-    "pF": 11.6,
-    "pA": 9.3,
-    "ortg": 43.0,
-    "drtg": 21.5,
-    "net": 21.5,
-    "efg": 28.6,
+    "pm": 5,
+    "poss": 9.0,
+    "pF": 9.8,
+    "pA": 8.3,
+    "ortg": 71.7,
+    "drtg": 24.0,
+    "net": 47.7,
+    "efg": 33.3,
     "oefg": 20.0
+   },
+   {
+    "players": [
+     "Petr Macháč",
+     "Tomáš Palas"
+    ],
+    "min": 3.7,
+    "pf": 7,
+    "pa": 2,
+    "pm": 5,
+    "poss": 9.0,
+    "pF": 9.8,
+    "pA": 8.3,
+    "ortg": 71.7,
+    "drtg": 24.0,
+    "net": 47.7,
+    "efg": 33.3,
+    "oefg": 20.0
+   },
+   {
+    "players": [
+     "Tomáš Palas",
+     "Xavier Johnson"
+    ],
+    "min": 3.1,
+    "pf": 13,
+    "pa": 13,
+    "pm": 0,
+    "poss": 7.0,
+    "pF": 6.3,
+    "pA": 7.8,
+    "ortg": 205.7,
+    "drtg": 167.5,
+    "net": 38.2,
+    "efg": 100.0,
+    "oefg": 75.0
    }
   ]
  },
@@ -6000,14 +6134,14 @@
   {
    "passer": "Xavier Johnson",
    "scorer": "Tomáš Kyzlink",
-   "ast": 15,
-   "pts": 42
+   "ast": 19,
+   "pts": 54
   },
   {
    "passer": "Tomáš Kyzlink",
    "scorer": "Patrik Auda",
-   "ast": 14,
-   "pts": 26
+   "ast": 16,
+   "pts": 30
   },
   {
    "passer": "Xavier Johnson",
@@ -6018,8 +6152,14 @@
   {
    "passer": "Kenneth Jamar Doucet",
    "scorer": "Tomáš Kyzlink",
+   "ast": 10,
+   "pts": 26
+  },
+  {
+   "passer": "Xavier Johnson",
+   "scorer": "Kenneth Jamar Doucet",
    "ast": 9,
-   "pts": 23
+   "pts": 22
   },
   {
    "passer": "Xavier Johnson",
@@ -6041,21 +6181,15 @@
   },
   {
    "passer": "Xavier Johnson",
-   "scorer": "Kenneth Jamar Doucet",
+   "scorer": "Matěj Šafařík",
    "ast": 7,
-   "pts": 16
+   "pts": 17
   },
   {
    "passer": "Matěj Šafařík",
    "scorer": "Tomáš Kyzlink",
    "ast": 6,
    "pts": 15
-  },
-  {
-   "passer": "Xavier Johnson",
-   "scorer": "Matěj Šafařík",
-   "ast": 6,
-   "pts": 14
   },
   {
    "passer": "Tomáš Kyzlink",
@@ -6130,6 +6264,12 @@
    "pts": 8
   },
   {
+   "passer": "Tomáš Kyzlink",
+   "scorer": "Matěj Šafařík",
+   "ast": 3,
+   "pts": 8
+  },
+  {
    "passer": "Xavier Johnson",
    "scorer": "Ondřej Švec",
    "ast": 3,
@@ -6138,12 +6278,6 @@
   {
    "passer": "Tomáš Kyzlink",
    "scorer": "Ondřej Švec",
-   "ast": 3,
-   "pts": 6
-  },
-  {
-   "passer": "Michael Christmas",
-   "scorer": "Patrik Auda",
    "ast": 3,
    "pts": 6
   }
@@ -7576,6 +7710,108 @@
      8
     ]
    }
+  },
+  {
+   "fibaId": 2953278,
+   "nblId": 544635,
+   "date": "2026-12-05",
+   "round": "15. kolo",
+   "venue": "home",
+   "opponent": "BK Loko BaliMania Plzeň",
+   "opponentSlug": "plzen",
+   "opponentLabel": "Plzeň",
+   "score": [
+    99,
+    79
+   ],
+   "result": "W",
+   "ot": false,
+   "ortg": 138.8,
+   "drtg": 105.8,
+   "net": 33.0,
+   "pace": 73.0,
+   "efg": 59.7,
+   "tov": 8.1,
+   "orb": 41.7,
+   "ftr": 28.4,
+   "topScorer": "Tomáš Kyzlink",
+   "oppEfg": 50.0,
+   "oppOrb": 42.1,
+   "tp": [
+    10,
+    27
+   ],
+   "ft": [
+    19,
+    28
+   ],
+   "second": [
+    20,
+    16
+   ],
+   "bench": [
+    37,
+    29
+   ],
+   "paint": [
+    44,
+    22
+   ],
+   "leading": [
+    38.1,
+    0.3
+   ],
+   "leadChanges": 1,
+   "maxLead": [
+    21,
+    3
+   ],
+   "maxRun": [
+    14,
+    8
+   ],
+   "astFg": [
+    [
+     17,
+     35
+    ],
+    [
+     14,
+     26
+    ]
+   ],
+   "quarters": [
+    [
+     31,
+     13
+    ],
+    [
+     22,
+     29
+    ],
+    [
+     19,
+     22
+    ],
+    [
+     27,
+     15
+    ]
+   ],
+   "segments": {
+    "first3": [
+     26,
+     15
+    ],
+    "last3": [
+     28,
+     27
+    ],
+    "last5": [
+     15,
+     9
+    ]
+   }
   }
  ],
  "shots": {
@@ -7595,7 +7831,8 @@
    "Kj Doucet",
    "Samuel Macht",
    "Tomáš Palas",
-   "Jakub Chaloupka"
+   "Jakub Chaloupka",
+   "Samuel Wangle"
   ],
   "list": [
    [
@@ -13820,6 +14057,475 @@
     0,
     1,
     0
+   ],
+   [
+    17.2,
+    30.8,
+    0,
+    0,
+    9
+   ],
+   [
+    30.3,
+    79.9,
+    0,
+    1,
+    0
+   ],
+   [
+    19.7,
+    8.2,
+    1,
+    1,
+    9
+   ],
+   [
+    10.3,
+    44.1,
+    0,
+    0,
+    4
+   ],
+   [
+    9.1,
+    50.6,
+    0,
+    0,
+    0
+   ],
+   [
+    6.0,
+    50.0,
+    1,
+    0,
+    0
+   ],
+   [
+    7.5,
+    45.5,
+    0,
+    0,
+    5
+   ],
+   [
+    10.8,
+    57.4,
+    1,
+    0,
+    4
+   ],
+   [
+    26.8,
+    13.3,
+    1,
+    1,
+    0
+   ],
+   [
+    32.0,
+    35.6,
+    1,
+    1,
+    9
+   ],
+   [
+    23.9,
+    96.9,
+    0,
+    1,
+    2
+   ],
+   [
+    32.6,
+    31.1,
+    0,
+    1,
+    0
+   ],
+   [
+    16.2,
+    76.0,
+    0,
+    0,
+    5
+   ],
+   [
+    8.7,
+    37.3,
+    0,
+    0,
+    0
+   ],
+   [
+    6.0,
+    50.0,
+    1,
+    0,
+    5
+   ],
+   [
+    31.7,
+    75.2,
+    1,
+    1,
+    2
+   ],
+   [
+    34.2,
+    54.8,
+    0,
+    1,
+    3
+   ],
+   [
+    25.6,
+    52.6,
+    1,
+    0,
+    5
+   ],
+   [
+    8.3,
+    52.3,
+    0,
+    0,
+    7
+   ],
+   [
+    7.3,
+    58.8,
+    1,
+    0,
+    7
+   ],
+   [
+    31.7,
+    74.0,
+    0,
+    1,
+    2
+   ],
+   [
+    8.7,
+    56.5,
+    1,
+    0,
+    5
+   ],
+   [
+    10.1,
+    54.8,
+    1,
+    0,
+    0
+   ],
+   [
+    26.5,
+    15.0,
+    1,
+    1,
+    2
+   ],
+   [
+    32.5,
+    21.8,
+    0,
+    1,
+    2
+   ],
+   [
+    26.5,
+    81.1,
+    1,
+    1,
+    9
+   ],
+   [
+    29.3,
+    27.4,
+    1,
+    1,
+    2
+   ],
+   [
+    36.7,
+    52.8,
+    1,
+    1,
+    2
+   ],
+   [
+    28.5,
+    80.5,
+    0,
+    1,
+    0
+   ],
+   [
+    26.2,
+    13.0,
+    0,
+    1,
+    3
+   ],
+   [
+    12.9,
+    54.5,
+    1,
+    0,
+    5
+   ],
+   [
+    5.9,
+    41.5,
+    0,
+    0,
+    5
+   ],
+   [
+    8.3,
+    44.0,
+    1,
+    0,
+    7
+   ],
+   [
+    9.5,
+    47.2,
+    1,
+    0,
+    9
+   ],
+   [
+    27.6,
+    16.7,
+    0,
+    1,
+    0
+   ],
+   [
+    29.9,
+    18.6,
+    0,
+    1,
+    5
+   ],
+   [
+    9.4,
+    42.9,
+    0,
+    0,
+    7
+   ],
+   [
+    4.8,
+    2.8,
+    0,
+    1,
+    9
+   ],
+   [
+    6.0,
+    50.0,
+    1,
+    0,
+    7
+   ],
+   [
+    8.0,
+    35.0,
+    1,
+    0,
+    0
+   ],
+   [
+    24.2,
+    84.1,
+    1,
+    1,
+    0
+   ],
+   [
+    10.9,
+    3.4,
+    0,
+    1,
+    3
+   ],
+   [
+    14.8,
+    56.5,
+    0,
+    0,
+    13
+   ],
+   [
+    31.4,
+    39.2,
+    0,
+    1,
+    5
+   ],
+   [
+    6.2,
+    52.0,
+    1,
+    0,
+    5
+   ],
+   [
+    7.8,
+    39.2,
+    1,
+    0,
+    13
+   ],
+   [
+    17.3,
+    28.0,
+    1,
+    0,
+    3
+   ],
+   [
+    5.3,
+    41.0,
+    0,
+    0,
+    13
+   ],
+   [
+    6.0,
+    50.0,
+    1,
+    0,
+    13
+   ],
+   [
+    7.8,
+    46.0,
+    0,
+    0,
+    9
+   ],
+   [
+    27.3,
+    18.1,
+    0,
+    1,
+    5
+   ],
+   [
+    8.4,
+    48.8,
+    1,
+    0,
+    5
+   ],
+   [
+    22.6,
+    89.2,
+    0,
+    1,
+    5
+   ],
+   [
+    6.0,
+    50.0,
+    1,
+    0,
+    7
+   ],
+   [
+    28.6,
+    9.9,
+    0,
+    1,
+    3
+   ],
+   [
+    8.1,
+    40.7,
+    0,
+    0,
+    13
+   ],
+   [
+    6.1,
+    44.3,
+    1,
+    0,
+    13
+   ],
+   [
+    8.0,
+    47.2,
+    1,
+    0,
+    13
+   ],
+   [
+    4.4,
+    80.2,
+    0,
+    0,
+    3
+   ],
+   [
+    6.0,
+    50.0,
+    1,
+    0,
+    7
+   ],
+   [
+    16.8,
+    46.0,
+    1,
+    0,
+    13
+   ],
+   [
+    18.4,
+    28.5,
+    1,
+    0,
+    5
+   ],
+   [
+    36.7,
+    47.4,
+    1,
+    1,
+    2
+   ],
+   [
+    6.6,
+    52.5,
+    1,
+    0,
+    3
+   ],
+   [
+    8.1,
+    98.3,
+    0,
+    1,
+    14
+   ],
+   [
+    7.2,
+    31.1,
+    0,
+    0,
+    16
+   ],
+   [
+    6.0,
+    50.0,
+    1,
+    0,
+    13
    ]
   ]
  },
@@ -13827,57 +14533,57 @@
   {
    "name": "Kenneth Jamar Doucet",
    "bands": [
-    53,
+    65,
     32,
-    25,
+    27,
     51,
-    39
+    41
    ],
-   "pts": 202
+   "pts": 218
   },
   {
    "name": "Tomáš Kyzlink",
    "bands": [
-    31,
+    37,
     29,
-    60,
-    51,
+    67,
+    54,
     21
    ],
-   "pts": 193
+   "pts": 209
   },
   {
    "name": "Xavier Johnson",
    "bands": [
-    25,
+    31,
     22,
-    42,
-    33,
+    46,
+    37,
     25
    ],
-   "pts": 149
+   "pts": 163
   },
   {
    "name": "Patrik Auda",
    "bands": [
-    19,
-    30,
-    29,
+    23,
+    32,
+    35,
     33,
-    27
+    31
    ],
-   "pts": 139
+   "pts": 155
   },
   {
    "name": "Matěj Šafařík",
    "bands": [
-    30,
+    32,
+    23,
     21,
-    18,
-    38,
+    44,
     22
    ],
-   "pts": 132
+   "pts": 145
   },
   {
    "name": "Michael Christmas",
@@ -13893,35 +14599,35 @@
   {
    "name": "Ondřej Švec",
    "bands": [
-    32,
-    13,
+    36,
+    14,
     15,
-    13,
+    15,
     25
    ],
-   "pts": 100
+   "pts": 107
   },
   {
    "name": "Samuel Macht",
    "bands": [
+    12,
+    6,
     10,
-    4,
-    10,
-    9,
-    10
+    13,
+    16
    ],
-   "pts": 43
+   "pts": 57
   },
   {
    "name": "Petr Macháč",
    "bands": [
-    4,
+    5,
     4,
     7,
     6,
-    3
+    5
    ],
-   "pts": 24
+   "pts": 27
   },
   {
    "name": "Jakub Soldán",
@@ -14003,42 +14709,42 @@
  ],
  "segments": {
   "first3": [
-   315,
-   325
+   341,
+   340
   ],
   "last3": [
-   388,
-   364
+   416,
+   391
   ],
   "last5": [
-   170,
-   173
+   185,
+   182
   ]
  },
  "ranks": {
-  "ppg": 8,
+  "ppg": 7,
   "oppg": 8,
-  "diff": 8,
-  "ortg": 8,
+  "diff": 7,
+  "ortg": 6,
   "drtg": 8,
-  "net": 8,
+  "net": 7,
   "pace": 8,
   "efg": 5,
   "ts": 6,
-  "tov": 6,
-  "orb": 10,
+  "tov": 5,
+  "orb": 9,
   "drb": 8,
-  "ftr": 4,
-  "three_par": 10,
-  "three": 6,
-  "two": 7,
+  "ftr": 3,
+  "three_par": 11,
+  "three": 5,
+  "two": 4,
   "ft": 10,
   "ast_pct": 11,
-  "ast_to": 9,
-  "stl_pct": 6,
-  "blk_pct": 11,
+  "ast_to": 8,
+  "stl_pct": 5,
+  "blk_pct": 9,
   "opp_efg": 8,
-  "opp_tov": 9,
+  "opp_tov": 8,
   "opp_ftr": 8,
   "opp_three": 2,
   "of": 12
@@ -14049,21 +14755,21 @@
   "name": "USK Praha",
   "label": "USK",
   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
-  "gp": 14,
-  "w": 6,
+  "gp": 15,
+  "w": 7,
   "l": 8,
-  "pct": 0.429,
-  "pf": 1167,
-  "pa": 1202,
-  "diff": -35,
-  "ppg": 83.4,
-  "oppg": 85.9,
-  "home": "3-4",
+  "pct": 0.467,
+  "pf": 1266,
+  "pa": 1281,
+  "diff": -15,
+  "ppg": 84.4,
+  "oppg": 85.4,
+  "home": "4-4",
   "away": "3-4",
   "close": "2-0",
   "ot": 0,
-  "streak": "L1",
-  "last5": "LWLWL"
+  "streak": "W1",
+  "last5": "WLWLW"
  },
  "players": [
   {
@@ -14074,103 +14780,103 @@
    "teamLabel": "USK",
    "shirt": "12",
    "pos": "",
-   "gp": 11,
-   "gs": 10,
-   "min": 323.6,
+   "gp": 12,
+   "gs": 11,
+   "min": 350.9,
    "totals": {
-    "pts": 202,
-    "fgm": 68,
-    "fga": 130,
-    "tpm": 20,
-    "tpa": 50,
-    "twopm": 48,
-    "twopa": 80,
-    "ftm": 46,
-    "fta": 67,
-    "oreb": 7,
-    "dreb": 42,
-    "reb": 49,
-    "ast": 26,
-    "to": 21,
-    "stl": 11,
-    "blk": 1,
+    "pts": 218,
+    "fgm": 73,
+    "fga": 141,
+    "tpm": 22,
+    "tpa": 56,
+    "twopm": 51,
+    "twopa": 85,
+    "ftm": 50,
+    "fta": 75,
+    "oreb": 8,
+    "dreb": 48,
+    "reb": 56,
+    "ast": 27,
+    "to": 22,
+    "stl": 13,
+    "blk": 2,
     "blkr": 1,
-    "pf": 36,
-    "foulon": 62,
-    "pm": 20,
-    "paint": 96,
-    "fast": 53,
-    "second": 19
+    "pf": 40,
+    "foulon": 66,
+    "pm": 24,
+    "paint": 102,
+    "fast": 59,
+    "second": 21
    },
    "perGame": {
-    "pts": 18.4,
-    "fgm": 6.2,
+    "pts": 18.2,
+    "fgm": 6.1,
     "fga": 11.8,
     "tpm": 1.8,
-    "tpa": 4.5,
-    "twopm": 4.4,
-    "twopa": 7.3,
+    "tpa": 4.7,
+    "twopm": 4.2,
+    "twopa": 7.1,
     "ftm": 4.2,
-    "fta": 6.1,
-    "oreb": 0.6,
-    "dreb": 3.8,
-    "reb": 4.5,
-    "ast": 2.4,
-    "to": 1.9,
-    "stl": 1.0,
-    "blk": 0.1,
+    "fta": 6.2,
+    "oreb": 0.7,
+    "dreb": 4.0,
+    "reb": 4.7,
+    "ast": 2.2,
+    "to": 1.8,
+    "stl": 1.1,
+    "blk": 0.2,
     "blkr": 0.1,
     "pf": 3.3,
-    "foulon": 5.6,
-    "pm": 1.8,
-    "paint": 8.7,
-    "fast": 4.8,
-    "second": 1.7,
-    "min": 29.4,
+    "foulon": 5.5,
+    "pm": 2.0,
+    "paint": 8.5,
+    "fast": 4.9,
+    "second": 1.8,
+    "min": 29.2,
     "eff": 16.8,
-    "gmsc": 12.9
+    "gmsc": 12.8
    },
    "per40": {
-    "pts": 25.0,
-    "reb": 6.1,
-    "ast": 3.2,
-    "stl": 1.4,
-    "blk": 0.1,
-    "to": 2.6
+    "pts": 24.9,
+    "reb": 6.4,
+    "ast": 3.1,
+    "stl": 1.5,
+    "blk": 0.2,
+    "to": 2.5
    },
-   "ts": 63.3,
-   "efg": 60.0,
-   "fg": 52.3,
+   "ts": 62.6,
+   "efg": 59.6,
+   "fg": 51.8,
    "two": 60.0,
-   "three": 40.0,
-   "ft": 68.7,
+   "three": 39.3,
+   "ft": 66.7,
    "usg": 25.5,
-   "astTo": 1.24,
-   "pm": 20,
-   "pm40": 2.5,
+   "astTo": 1.23,
+   "pm": 24,
+   "pm40": 2.7,
    "on": {
-    "min": 323.6,
-    "pf": 707,
-    "pa": 688,
-    "ortg": 111.6,
-    "drtg": 109.2,
-    "net": 2.4
+    "min": 350.9,
+    "pf": 772,
+    "pa": 749,
+    "ortg": 112.7,
+    "drtg": 109.5,
+    "net": 3.1
    },
    "off": {
-    "min": 116.4,
-    "ortg": 97.2,
-    "drtg": 106.9,
-    "net": -9.8
+    "min": 129.1,
+    "ortg": 103.2,
+    "drtg": 105.2,
+    "net": -1.9
    },
-   "onOff": 12.2,
+   "onOff": 5.0,
    "dd": 0,
    "td": 0,
    "high": 36,
    "zones": {
     "paint": {
-     "m": 48,
-     "a": 75,
-     "pct": 64.0
+     "m": 51,
+     "a": 80,
+     "pct": 63.8
     },
     "mid": {
      "m": 0,
@@ -14183,9 +14889,9 @@
      "pct": 50.0
     },
     "above3": {
-     "m": 15,
-     "a": 40,
-     "pct": 37.5
+     "m": 17,
+     "a": 46,
+     "pct": 37.0
     }
    },
    "log": [
@@ -14408,6 +15114,26 @@
      "pm": -10,
      "eff": 10,
      "ts": 51.6
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 27.3,
+     "pts": 16,
+     "reb": 7,
+     "ast": 1,
+     "stl": 2,
+     "blk": 1,
+     "to": 1,
+     "fg": "5/11",
+     "tp": "2/6",
+     "ft": "4/8",
+     "pm": 4,
+     "eff": 16,
+     "ts": 55.1
     }
    ]
   },
@@ -14419,95 +15145,95 @@
    "teamLabel": "USK",
    "shirt": "77",
    "pos": "",
-   "gp": 14,
-   "gs": 12,
-   "min": 406.5,
+   "gp": 15,
+   "gs": 13,
+   "min": 436.7,
    "totals": {
-    "pts": 193,
-    "fgm": 66,
-    "fga": 149,
-    "tpm": 44,
-    "tpa": 102,
+    "pts": 209,
+    "fgm": 71,
+    "fga": 157,
+    "tpm": 49,
+    "tpa": 110,
     "twopm": 22,
     "twopa": 47,
-    "ftm": 17,
-    "fta": 27,
-    "oreb": 3,
-    "dreb": 52,
-    "reb": 55,
-    "ast": 39,
+    "ftm": 18,
+    "fta": 29,
+    "oreb": 4,
+    "dreb": 53,
+    "reb": 57,
+    "ast": 42,
     "to": 27,
     "stl": 12,
     "blk": 3,
     "blkr": 2,
-    "pf": 39,
-    "foulon": 25,
-    "pm": -58,
+    "pf": 42,
+    "foulon": 27,
+    "pm": -39,
     "paint": 38,
-    "fast": 23,
+    "fast": 29,
     "second": 8
    },
    "perGame": {
-    "pts": 13.8,
+    "pts": 13.9,
     "fgm": 4.7,
-    "fga": 10.6,
-    "tpm": 3.1,
+    "fga": 10.5,
+    "tpm": 3.3,
     "tpa": 7.3,
-    "twopm": 1.6,
-    "twopa": 3.4,
+    "twopm": 1.5,
+    "twopa": 3.1,
     "ftm": 1.2,
     "fta": 1.9,
-    "oreb": 0.2,
-    "dreb": 3.7,
-    "reb": 3.9,
+    "oreb": 0.3,
+    "dreb": 3.5,
+    "reb": 3.8,
     "ast": 2.8,
-    "to": 1.9,
-    "stl": 0.9,
+    "to": 1.8,
+    "stl": 0.8,
     "blk": 0.2,
     "blkr": 0.1,
     "pf": 2.8,
     "foulon": 1.8,
-    "pm": -4.1,
-    "paint": 2.7,
-    "fast": 1.6,
-    "second": 0.6,
-    "min": 29.0,
-    "eff": 13.0,
-    "gmsc": 9.1
+    "pm": -2.6,
+    "paint": 2.5,
+    "fast": 1.9,
+    "second": 0.5,
+    "min": 29.1,
+    "eff": 13.3,
+    "gmsc": 9.4
    },
    "per40": {
-    "pts": 19.0,
-    "reb": 5.4,
+    "pts": 19.1,
+    "reb": 5.2,
     "ast": 3.8,
-    "stl": 1.2,
+    "stl": 1.1,
     "blk": 0.3,
-    "to": 2.7
+    "to": 2.5
    },
-   "ts": 60.0,
-   "efg": 59.1,
-   "fg": 44.3,
+   "ts": 61.6,
+   "efg": 60.8,
+   "fg": 45.2,
    "two": 46.8,
-   "three": 43.1,
-   "ft": 63.0,
-   "usg": 20.8,
-   "astTo": 1.44,
-   "pm": -58,
-   "pm40": -5.7,
+   "three": 44.5,
+   "ft": 62.1,
+   "usg": 20.3,
+   "astTo": 1.56,
+   "pm": -39,
+   "pm40": -3.6,
    "on": {
-    "min": 406.4,
-    "pf": 836,
-    "pa": 893,
-    "ortg": 105.3,
-    "drtg": 112.2,
-    "net": -6.9
+    "min": 436.6,
+    "pf": 911,
+    "pa": 949,
+    "ortg": 107.5,
+    "drtg": 111.6,
+    "net": -4.1
    },
    "off": {
-    "min": 153.6,
-    "ortg": 105.7,
-    "drtg": 99.7,
-    "net": 6.1
+    "min": 163.4,
+    "ortg": 107.4,
+    "drtg": 100.6,
+    "net": 6.8
    },
-   "onOff": -13.0,
+   "onOff": -10.9,
    "dd": 1,
    "td": 0,
    "high": 23,
@@ -14528,9 +15254,9 @@
      "pct": 71.4
     },
     "above3": {
-     "m": 39,
-     "a": 95,
-     "pct": 41.1
+     "m": 44,
+     "a": 103,
+     "pct": 42.7
     }
    },
    "log": [
@@ -14813,6 +15539,26 @@
      "pm": -1,
      "eff": 17,
      "ts": 69.8
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 30.2,
+     "pts": 16,
+     "reb": 2,
+     "ast": 3,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "fg": "5/8",
+     "tp": "5/8",
+     "ft": "1/2",
+     "pm": 19,
+     "eff": 17,
+     "ts": 90.1
     }
    ]
   },
@@ -14824,108 +15570,108 @@
    "teamLabel": "USK",
    "shirt": "17",
    "pos": "",
-   "gp": 12,
-   "gs": 12,
-   "min": 355.0,
+   "gp": 13,
+   "gs": 13,
+   "min": 386.9,
    "totals": {
-    "pts": 149,
-    "fgm": 51,
-    "fga": 114,
+    "pts": 163,
+    "fgm": 58,
+    "fga": 128,
     "tpm": 16,
-    "tpa": 51,
-    "twopm": 35,
-    "twopa": 63,
+    "tpa": 55,
+    "twopm": 42,
+    "twopa": 73,
     "ftm": 31,
     "fta": 41,
-    "oreb": 4,
-    "dreb": 38,
-    "reb": 42,
-    "ast": 59,
+    "oreb": 5,
+    "dreb": 41,
+    "reb": 46,
+    "ast": 67,
     "to": 27,
-    "stl": 25,
-    "blk": 1,
-    "blkr": 3,
-    "pf": 36,
-    "foulon": 33,
-    "pm": 32,
-    "paint": 60,
+    "stl": 31,
+    "blk": 3,
+    "blkr": 4,
+    "pf": 37,
+    "foulon": 36,
+    "pm": 49,
+    "paint": 70,
     "fast": 32,
-    "second": 16
+    "second": 18
    },
    "perGame": {
-    "pts": 12.4,
-    "fgm": 4.2,
-    "fga": 9.5,
-    "tpm": 1.3,
+    "pts": 12.5,
+    "fgm": 4.5,
+    "fga": 9.8,
+    "tpm": 1.2,
     "tpa": 4.2,
-    "twopm": 2.9,
-    "twopa": 5.2,
-    "ftm": 2.6,
-    "fta": 3.4,
-    "oreb": 0.3,
+    "twopm": 3.2,
+    "twopa": 5.6,
+    "ftm": 2.4,
+    "fta": 3.2,
+    "oreb": 0.4,
     "dreb": 3.2,
     "reb": 3.5,
-    "ast": 4.9,
-    "to": 2.2,
-    "stl": 2.1,
-    "blk": 0.1,
-    "blkr": 0.2,
-    "pf": 3.0,
+    "ast": 5.2,
+    "to": 2.1,
+    "stl": 2.4,
+    "blk": 0.2,
+    "blkr": 0.3,
+    "pf": 2.8,
     "foulon": 2.8,
-    "pm": 2.7,
-    "paint": 5.0,
-    "fast": 2.7,
-    "second": 1.3,
-    "min": 29.6,
-    "eff": 14.7,
-    "gmsc": 10.5
+    "pm": 3.8,
+    "paint": 5.4,
+    "fast": 2.5,
+    "second": 1.4,
+    "min": 29.8,
+    "eff": 15.6,
+    "gmsc": 11.3
    },
    "per40": {
-    "pts": 16.8,
-    "reb": 4.7,
-    "ast": 6.6,
-    "stl": 2.8,
-    "blk": 0.1,
-    "to": 3.0
+    "pts": 16.9,
+    "reb": 4.8,
+    "ast": 6.9,
+    "stl": 3.2,
+    "blk": 0.3,
+    "to": 2.8
    },
-   "ts": 56.4,
-   "efg": 51.8,
-   "fg": 44.7,
-   "two": 55.6,
-   "three": 31.4,
+   "ts": 55.8,
+   "efg": 51.6,
+   "fg": 45.3,
+   "two": 57.5,
+   "three": 29.1,
    "ft": 75.6,
    "usg": 20.1,
-   "astTo": 2.19,
-   "pm": 32,
-   "pm40": 3.6,
+   "astTo": 2.48,
+   "pm": 49,
+   "pm40": 5.1,
    "on": {
-    "min": 355.0,
-    "pf": 779,
-    "pa": 747,
-    "ortg": 111.5,
-    "drtg": 107.3,
-    "net": 4.2
+    "min": 386.9,
+    "pf": 858,
+    "pa": 809,
+    "ortg": 113.4,
+    "drtg": 107.0,
+    "net": 6.4
    },
    "off": {
-    "min": 125.0,
-    "ortg": 98.7,
+    "min": 133.1,
+    "ortg": 101.2,
     "drtg": 114.2,
-    "net": -15.5
+    "net": -13.0
    },
-   "onOff": 19.7,
+   "onOff": 19.4,
    "dd": 1,
    "td": 0,
    "high": 23,
    "zones": {
     "paint": {
-     "m": 30,
-     "a": 45,
-     "pct": 66.7
+     "m": 35,
+     "a": 52,
+     "pct": 67.3
     },
     "mid": {
-     "m": 5,
-     "a": 18,
-     "pct": 27.8
+     "m": 7,
+     "a": 21,
+     "pct": 33.3
     },
     "corner3": {
      "m": 3,
@@ -14934,8 +15680,8 @@
     },
     "above3": {
      "m": 13,
-     "a": 45,
-     "pct": 28.9
+     "a": 49,
+     "pct": 26.5
     }
    },
    "log": [
@@ -15178,6 +15924,26 @@
      "pm": -2,
      "eff": 22,
      "ts": 66.2
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 31.9,
+     "pts": 14,
+     "reb": 4,
+     "ast": 8,
+     "stl": 6,
+     "blk": 2,
+     "to": 0,
+     "fg": "7/14",
+     "tp": "0/4",
+     "ft": "0/0",
+     "pm": 17,
+     "eff": 27,
+     "ts": 50.0
     }
    ]
   },
@@ -15514,103 +16280,103 @@
    "teamLabel": "USK",
    "shirt": "2",
    "pos": "",
-   "gp": 13,
+   "gp": 14,
    "gs": 5,
-   "min": 301.6,
+   "min": 322.6,
    "totals": {
-    "pts": 139,
-    "fgm": 50,
-    "fga": 80,
+    "pts": 155,
+    "fgm": 55,
+    "fga": 87,
     "tpm": 0,
     "tpa": 0,
-    "twopm": 50,
-    "twopa": 80,
-    "ftm": 39,
-    "fta": 61,
-    "oreb": 11,
-    "dreb": 41,
-    "reb": 52,
-    "ast": 14,
-    "to": 21,
+    "twopm": 55,
+    "twopa": 87,
+    "ftm": 45,
+    "fta": 67,
+    "oreb": 15,
+    "dreb": 46,
+    "reb": 61,
+    "ast": 15,
+    "to": 23,
     "stl": 3,
     "blk": 1,
-    "blkr": 3,
-    "pf": 41,
-    "foulon": 61,
-    "pm": -10,
-    "paint": 96,
-    "fast": 21,
-    "second": 12
+    "blkr": 5,
+    "pf": 43,
+    "foulon": 65,
+    "pm": 1,
+    "paint": 106,
+    "fast": 23,
+    "second": 20
    },
    "perGame": {
-    "pts": 10.7,
-    "fgm": 3.8,
+    "pts": 11.1,
+    "fgm": 3.9,
     "fga": 6.2,
     "tpm": 0.0,
     "tpa": 0.0,
-    "twopm": 3.8,
+    "twopm": 3.9,
     "twopa": 6.2,
-    "ftm": 3.0,
-    "fta": 4.7,
-    "oreb": 0.8,
-    "dreb": 3.2,
-    "reb": 4.0,
+    "ftm": 3.2,
+    "fta": 4.8,
+    "oreb": 1.1,
+    "dreb": 3.3,
+    "reb": 4.4,
     "ast": 1.1,
     "to": 1.6,
     "stl": 0.2,
     "blk": 0.1,
-    "blkr": 0.2,
-    "pf": 3.2,
-    "foulon": 4.7,
-    "pm": -0.8,
-    "paint": 7.4,
+    "blkr": 0.4,
+    "pf": 3.1,
+    "foulon": 4.6,
+    "pm": 0.1,
+    "paint": 7.6,
     "fast": 1.6,
-    "second": 0.9,
-    "min": 23.2,
-    "eff": 10.5,
-    "gmsc": 6.9
+    "second": 1.4,
+    "min": 23.0,
+    "eff": 11.3,
+    "gmsc": 7.5
    },
    "per40": {
-    "pts": 18.4,
-    "reb": 6.9,
+    "pts": 19.2,
+    "reb": 7.6,
     "ast": 1.9,
     "stl": 0.4,
     "blk": 0.1,
-    "to": 2.8
+    "to": 2.9
    },
-   "ts": 65.1,
-   "efg": 62.5,
-   "fg": 62.5,
-   "two": 62.5,
+   "ts": 66.5,
+   "efg": 63.2,
+   "fg": 63.2,
+   "two": 63.2,
    "three": null,
-   "ft": 63.9,
-   "usg": 19.2,
-   "astTo": 0.67,
-   "pm": -10,
-   "pm40": -1.3,
+   "ft": 67.2,
+   "usg": 19.6,
+   "astTo": 0.65,
+   "pm": 1,
+   "pm40": 0.1,
    "on": {
-    "min": 301.4,
-    "pf": 630,
-    "pa": 640,
-    "ortg": 107.6,
-    "drtg": 110.6,
-    "net": -3.0
+    "min": 322.4,
+    "pf": 677,
+    "pa": 676,
+    "ortg": 109.3,
+    "drtg": 109.6,
+    "net": -0.3
    },
    "off": {
-    "min": 218.6,
-    "ortg": 101.8,
-    "drtg": 107.3,
-    "net": -5.5
+    "min": 237.6,
+    "ortg": 104.8,
+    "drtg": 108.2,
+    "net": -3.4
    },
-   "onOff": 2.5,
+   "onOff": 3.1,
    "dd": 0,
    "td": 0,
    "high": 19,
    "zones": {
     "paint": {
-     "m": 48,
-     "a": 77,
-     "pct": 62.3
+     "m": 53,
+     "a": 84,
+     "pct": 63.1
     },
     "mid": {
      "m": 2,
@@ -15888,6 +16654,26 @@
      "pm": 9,
      "eff": 13,
      "ts": 76.1
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 21.0,
+     "pts": 16,
+     "reb": 9,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 2,
+     "fg": "5/7",
+     "tp": "0/0",
+     "ft": "6/6",
+     "pm": 11,
+     "eff": 22,
+     "ts": 83.0
     }
    ]
   },
@@ -15899,118 +16685,118 @@
    "teamLabel": "USK",
    "shirt": "5",
    "pos": "",
-   "gp": 14,
-   "gs": 6,
-   "min": 340.9,
+   "gp": 15,
+   "gs": 7,
+   "min": 369.0,
    "totals": {
-    "pts": 142,
-    "fgm": 49,
-    "fga": 99,
-    "tpm": 9,
-    "tpa": 32,
-    "twopm": 40,
-    "twopa": 67,
-    "ftm": 35,
-    "fta": 46,
+    "pts": 155,
+    "fgm": 53,
+    "fga": 106,
+    "tpm": 12,
+    "tpa": 36,
+    "twopm": 41,
+    "twopa": 70,
+    "ftm": 37,
+    "fta": 48,
     "oreb": 13,
-    "dreb": 26,
-    "reb": 39,
-    "ast": 32,
+    "dreb": 28,
+    "reb": 41,
+    "ast": 33,
     "to": 21,
-    "stl": 13,
+    "stl": 16,
     "blk": 4,
-    "blkr": 1,
-    "pf": 38,
-    "foulon": 41,
-    "pm": -5,
-    "paint": 78,
-    "fast": 28,
+    "blkr": 2,
+    "pf": 41,
+    "foulon": 45,
+    "pm": 14,
+    "paint": 80,
+    "fast": 32,
     "second": 8
    },
    "perGame": {
-    "pts": 10.1,
+    "pts": 10.3,
     "fgm": 3.5,
     "fga": 7.1,
-    "tpm": 0.6,
-    "tpa": 2.3,
-    "twopm": 2.9,
-    "twopa": 4.8,
+    "tpm": 0.8,
+    "tpa": 2.4,
+    "twopm": 2.7,
+    "twopa": 4.7,
     "ftm": 2.5,
-    "fta": 3.3,
+    "fta": 3.2,
     "oreb": 0.9,
     "dreb": 1.9,
-    "reb": 2.8,
-    "ast": 2.3,
-    "to": 1.5,
-    "stl": 0.9,
+    "reb": 2.7,
+    "ast": 2.2,
+    "to": 1.4,
+    "stl": 1.1,
     "blk": 0.3,
     "blkr": 0.1,
     "pf": 2.7,
-    "foulon": 2.9,
-    "pm": -0.4,
-    "paint": 5.6,
-    "fast": 2.0,
-    "second": 0.6,
-    "min": 24.4,
-    "eff": 10.6,
-    "gmsc": 7.6
+    "foulon": 3.0,
+    "pm": 0.9,
+    "paint": 5.3,
+    "fast": 2.1,
+    "second": 0.5,
+    "min": 24.6,
+    "eff": 10.9,
+    "gmsc": 8.0
    },
    "per40": {
-    "pts": 16.7,
-    "reb": 4.6,
-    "ast": 3.8,
-    "stl": 1.5,
-    "blk": 0.5,
-    "to": 2.5
+    "pts": 16.8,
+    "reb": 4.4,
+    "ast": 3.6,
+    "stl": 1.7,
+    "blk": 0.4,
+    "to": 2.3
    },
-   "ts": 59.5,
-   "efg": 54.0,
-   "fg": 49.5,
-   "two": 59.7,
-   "three": 28.1,
-   "ft": 76.1,
-   "usg": 18.5,
-   "astTo": 1.52,
-   "pm": -5,
-   "pm40": -0.6,
+   "ts": 61.0,
+   "efg": 55.7,
+   "fg": 50.0,
+   "two": 58.6,
+   "three": 33.3,
+   "ft": 77.1,
+   "usg": 18.1,
+   "astTo": 1.57,
+   "pm": 14,
+   "pm40": 1.5,
    "on": {
-    "min": 340.9,
-    "pf": 720,
-    "pa": 725,
-    "ortg": 107.2,
-    "drtg": 107.2,
-    "net": -0.1
+    "min": 368.9,
+    "pf": 794,
+    "pa": 780,
+    "ortg": 110.0,
+    "drtg": 107.0,
+    "net": 3.1
    },
    "off": {
-    "min": 219.1,
-    "ortg": 102.8,
+    "min": 231.1,
+    "ortg": 103.4,
     "drtg": 111.0,
-    "net": -8.3
+    "net": -7.6
    },
-   "onOff": 8.2,
+   "onOff": 10.7,
    "dd": 0,
    "td": 0,
    "high": 15,
    "zones": {
     "paint": {
-     "m": 39,
-     "a": 65,
-     "pct": 60.0
+     "m": 40,
+     "a": 67,
+     "pct": 59.7
     },
     "mid": {
      "m": 1,
-     "a": 2,
-     "pct": 50.0
+     "a": 3,
+     "pct": 33.3
     },
     "corner3": {
      "m": 4,
-     "a": 10,
-     "pct": 40.0
+     "a": 11,
+     "pct": 36.4
     },
     "above3": {
-     "m": 5,
-     "a": 22,
-     "pct": 22.7
+     "m": 8,
+     "a": 25,
+     "pct": 32.0
     }
    },
    "log": [
@@ -16293,6 +17079,26 @@
      "pm": -9,
      "eff": 4,
      "ts": 50.0
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 28.1,
+     "pts": 13,
+     "reb": 2,
+     "ast": 1,
+     "stl": 3,
+     "blk": 0,
+     "to": 0,
+     "fg": "4/7",
+     "tp": "3/4",
+     "ft": "2/2",
+     "pm": 19,
+     "eff": 16,
+     "ts": 82.5
     }
    ]
   },
@@ -16304,118 +17110,118 @@
    "teamLabel": "USK",
    "shirt": "16",
    "pos": "",
-   "gp": 14,
+   "gp": 15,
    "gs": 3,
-   "min": 296.0,
+   "min": 317.6,
    "totals": {
-    "pts": 100,
-    "fgm": 27,
-    "fga": 71,
+    "pts": 107,
+    "fgm": 29,
+    "fga": 78,
     "tpm": 6,
-    "tpa": 28,
-    "twopm": 21,
-    "twopa": 43,
-    "ftm": 40,
-    "fta": 62,
+    "tpa": 32,
+    "twopm": 23,
+    "twopa": 46,
+    "ftm": 43,
+    "fta": 66,
     "oreb": 12,
     "dreb": 29,
     "reb": 41,
     "ast": 30,
-    "to": 22,
-    "stl": 17,
-    "blk": 1,
+    "to": 23,
+    "stl": 19,
+    "blk": 2,
     "blkr": 1,
     "pf": 25,
-    "foulon": 53,
-    "pm": -59,
-    "paint": 42,
-    "fast": 25,
+    "foulon": 56,
+    "pm": -50,
+    "paint": 44,
+    "fast": 28,
     "second": 12
    },
    "perGame": {
     "pts": 7.1,
     "fgm": 1.9,
-    "fga": 5.1,
+    "fga": 5.2,
     "tpm": 0.4,
-    "tpa": 2.0,
+    "tpa": 2.1,
     "twopm": 1.5,
     "twopa": 3.1,
     "ftm": 2.9,
     "fta": 4.4,
-    "oreb": 0.9,
-    "dreb": 2.1,
-    "reb": 2.9,
-    "ast": 2.1,
-    "to": 1.6,
-    "stl": 1.2,
+    "oreb": 0.8,
+    "dreb": 1.9,
+    "reb": 2.7,
+    "ast": 2.0,
+    "to": 1.5,
+    "stl": 1.3,
     "blk": 0.1,
     "blkr": 0.1,
-    "pf": 1.8,
-    "foulon": 3.8,
-    "pm": -4.2,
-    "paint": 3.0,
-    "fast": 1.8,
-    "second": 0.9,
-    "min": 21.1,
-    "eff": 7.2,
+    "pf": 1.7,
+    "foulon": 3.7,
+    "pm": -3.3,
+    "paint": 2.9,
+    "fast": 1.9,
+    "second": 0.8,
+    "min": 21.2,
+    "eff": 6.9,
     "gmsc": 5.4
    },
    "per40": {
     "pts": 13.5,
-    "reb": 5.5,
-    "ast": 4.1,
-    "stl": 2.3,
-    "blk": 0.1,
-    "to": 3.0
+    "reb": 5.2,
+    "ast": 3.8,
+    "stl": 2.4,
+    "blk": 0.3,
+    "to": 2.9
    },
-   "ts": 50.9,
-   "efg": 42.3,
-   "fg": 38.0,
-   "two": 48.8,
-   "three": 21.4,
-   "ft": 64.5,
-   "usg": 18.2,
-   "astTo": 1.36,
-   "pm": -59,
-   "pm40": -8.0,
+   "ts": 50.0,
+   "efg": 41.0,
+   "fg": 37.2,
+   "two": 50.0,
+   "three": 18.8,
+   "ft": 65.2,
+   "usg": 18.4,
+   "astTo": 1.3,
+   "pm": -50,
+   "pm40": -6.3,
    "on": {
-    "min": 295.9,
-    "pf": 578,
-    "pa": 637,
-    "ortg": 97.5,
-    "drtg": 106.9,
-    "net": -9.4
+    "min": 317.5,
+    "pf": 628,
+    "pa": 678,
+    "ortg": 99.8,
+    "drtg": 106.7,
+    "net": -6.9
    },
    "off": {
-    "min": 264.1,
-    "ortg": 114.6,
-    "drtg": 110.8,
-    "net": 3.8
+    "min": 282.5,
+    "ortg": 116.3,
+    "drtg": 110.7,
+    "net": 5.6
    },
-   "onOff": -13.2,
+   "onOff": -12.5,
    "dd": 0,
    "td": 0,
    "high": 14,
    "zones": {
     "paint": {
-     "m": 21,
-     "a": 42,
-     "pct": 50.0
+     "m": 22,
+     "a": 43,
+     "pct": 51.2
     },
     "mid": {
-     "m": 0,
-     "a": 1,
-     "pct": 0.0
+     "m": 1,
+     "a": 3,
+     "pct": 33.3
     },
     "corner3": {
      "m": 3,
-     "a": 6,
-     "pct": 50.0
+     "a": 7,
+     "pct": 42.9
     },
     "above3": {
      "m": 3,
-     "a": 22,
-     "pct": 13.6
+     "a": 25,
+     "pct": 12.0
     }
    },
    "log": [
@@ -16698,6 +17504,26 @@
      "pm": 1,
      "eff": 2,
      "ts": 45.0
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 21.6,
+     "pts": 7,
+     "reb": 0,
+     "ast": 0,
+     "stl": 2,
+     "blk": 1,
+     "to": 1,
+     "fg": "2/7",
+     "tp": "0/4",
+     "ft": "3/4",
+     "pm": 9,
+     "eff": 3,
+     "ts": 40.0
     }
    ]
   },
@@ -16843,6 +17669,311 @@
      "pm": -12,
      "eff": 0,
      "ts": 39.4
+    }
+   ]
+  },
+  {
+   "id": "usk/samuel-macht",
+   "name": "Samuel Macht",
+   "team": "usk",
+   "teamName": "USK Praha",
+   "teamLabel": "USK",
+   "shirt": "11",
+   "pos": "",
+   "gp": 9,
+   "gs": 0,
+   "min": 128.6,
+   "totals": {
+    "pts": 57,
+    "fgm": 25,
+    "fga": 39,
+    "tpm": 1,
+    "tpa": 3,
+    "twopm": 24,
+    "twopa": 36,
+    "ftm": 6,
+    "fta": 12,
+    "oreb": 11,
+    "dreb": 17,
+    "reb": 28,
+    "ast": 5,
+    "to": 8,
+    "stl": 4,
+    "blk": 2,
+    "blkr": 3,
+    "pf": 10,
+    "foulon": 9,
+    "pm": -29,
+    "paint": 48,
+    "fast": 15,
+    "second": 14
+   },
+   "perGame": {
+    "pts": 6.3,
+    "fgm": 2.8,
+    "fga": 4.3,
+    "tpm": 0.1,
+    "tpa": 0.3,
+    "twopm": 2.7,
+    "twopa": 4.0,
+    "ftm": 0.7,
+    "fta": 1.3,
+    "oreb": 1.2,
+    "dreb": 1.9,
+    "reb": 3.1,
+    "ast": 0.6,
+    "to": 0.9,
+    "stl": 0.4,
+    "blk": 0.2,
+    "blkr": 0.3,
+    "pf": 1.1,
+    "foulon": 1.0,
+    "pm": -3.2,
+    "paint": 5.3,
+    "fast": 1.7,
+    "second": 1.6,
+    "min": 14.3,
+    "eff": 7.6,
+    "gmsc": 5.2
+   },
+   "per40": {
+    "pts": 17.7,
+    "reb": 8.7,
+    "ast": 1.6,
+    "stl": 1.2,
+    "blk": 0.6,
+    "to": 2.5
+   },
+   "ts": 64.4,
+   "efg": 65.4,
+   "fg": 64.1,
+   "two": 66.7,
+   "three": 33.3,
+   "ft": 50.0,
+   "usg": 18.2,
+   "astTo": 0.62,
+   "pm": -29,
+   "pm40": -9.0,
+   "on": {
+    "min": 128.6,
+    "pf": 273,
+    "pa": 302,
+    "ortg": 110.5,
+    "drtg": 117.5,
+    "net": -6.9
+   },
+   "off": {
+    "min": 231.4,
+    "ortg": 108.7,
+    "drtg": 101.9,
+    "net": 6.8
+   },
+   "onOff": -13.7,
+   "dd": 0,
+   "td": 0,
+   "high": 14,
+   "zones": {
+    "paint": {
+     "m": 24,
+     "a": 36,
+     "pct": 66.7
+    },
+    "mid": {
+     "m": 0,
+     "a": 0,
+     "pct": null
+    },
+    "corner3": {
+     "m": 0,
+     "a": 1,
+     "pct": 0.0
+    },
+    "above3": {
+     "m": 1,
+     "a": 2,
+     "pct": 50.0
+    }
+   },
+   "log": [
+    {
+     "fibaId": 2910404,
+     "date": "2026-10-18",
+     "opponent": "Brno",
+     "venue": "away",
+     "result": "L",
+     "min": 6.2,
+     "pts": 0,
+     "reb": 0,
+     "ast": 1,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "fg": "0/0",
+     "tp": "0/0",
+     "ft": "0/0",
+     "pm": -3,
+     "eff": 2,
+     "ts": null
+    },
+    {
+     "fibaId": 2922250,
+     "date": "2026-10-24",
+     "opponent": "Olomoucko",
+     "venue": "home",
+     "result": "W",
+     "min": 10.9,
+     "pts": 6,
+     "reb": 4,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "fg": "3/4",
+     "tp": "0/0",
+     "ft": "0/0",
+     "pm": -4,
+     "eff": 9,
+     "ts": 75.0
+    },
+    {
+     "fibaId": 2927621,
+     "date": "2026-10-28",
+     "opponent": "Hradec",
+     "venue": "away",
+     "result": "W",
+     "min": 9.6,
+     "pts": 3,
+     "reb": 3,
+     "ast": 0,
+     "stl": 1,
+     "blk": 0,
+     "to": 0,
+     "fg": "1/2",
+     "tp": "1/1",
+     "ft": "0/0",
+     "pm": 10,
+     "eff": 6,
+     "ts": 75.0
+    },
+    {
+     "fibaId": 2931566,
+     "date": "2026-10-31",
+     "opponent": "Pardubice",
+     "venue": "home",
+     "result": "L",
+     "min": 10.5,
+     "pts": 5,
+     "reb": 2,
+     "ast": 1,
+     "stl": 0,
+     "blk": 1,
+     "to": 0,
+     "fg": "2/4",
+     "tp": "0/0",
+     "ft": "1/2",
+     "pm": 0,
+     "eff": 6,
+     "ts": 51.2
+    },
+    {
+     "fibaId": 2938699,
+     "date": "2026-11-07",
+     "opponent": "Ostrava",
+     "venue": "away",
+     "result": "W",
+     "min": 22.8,
+     "pts": 14,
+     "reb": 4,
+     "ast": 0,
+     "stl": 2,
+     "blk": 0,
+     "to": 1,
+     "fg": "6/6",
+     "tp": "0/0",
+     "ft": "2/3",
+     "pm": -5,
+     "eff": 18,
+     "ts": 95.6
+    },
+    {
+     "fibaId": 2943551,
+     "date": "2026-11-15",
+     "opponent": "Slavia",
+     "venue": "away",
+     "result": "L",
+     "min": 20.6,
+     "pts": 7,
+     "reb": 5,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 3,
+     "fg": "3/5",
+     "tp": "0/1",
+     "ft": "1/3",
+     "pm": -31,
+     "eff": 5,
+     "ts": 55.4
+    },
+    {
+     "fibaId": 2945551,
+     "date": "2026-11-18",
+     "opponent": "Děčín",
+     "venue": "home",
+     "result": "W",
+     "min": 15.2,
+     "pts": 4,
+     "reb": 3,
+     "ast": 0,
+     "stl": 0,
+     "blk": 1,
+     "to": 1,
+     "fg": "2/4",
+     "tp": "0/0",
+     "ft": "0/0",
+     "pm": -4,
+     "eff": 5,
+     "ts": 50.0
+    },
+    {
+     "fibaId": 2947895,
+     "date": "2026-11-22",
+     "opponent": "Ústí",
+     "venue": "away",
+     "result": "L",
+     "min": 15.3,
+     "pts": 4,
+     "reb": 1,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "fg": "2/5",
+     "tp": "0/1",
+     "ft": "0/0",
+     "pm": 0,
+     "eff": 2,
+     "ts": 40.0
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 17.5,
+     "pts": 14,
+     "reb": 6,
+     "ast": 1,
+     "stl": 0,
+     "blk": 0,
+     "to": 1,
+     "fg": "6/9",
+     "tp": "0/0",
+     "ft": "2/4",
+     "pm": 8,
+     "eff": 15,
+     "ts": 65.1
     }
    ]
   },
@@ -17028,291 +18159,6 @@
      "pm": -5,
      "eff": 5,
      "ts": 35.0
-    }
-   ]
-  },
-  {
-   "id": "usk/samuel-macht",
-   "name": "Samuel Macht",
-   "team": "usk",
-   "teamName": "USK Praha",
-   "teamLabel": "USK",
-   "shirt": "11",
-   "pos": "",
-   "gp": 8,
-   "gs": 0,
-   "min": 111.1,
-   "totals": {
-    "pts": 43,
-    "fgm": 19,
-    "fga": 30,
-    "tpm": 1,
-    "tpa": 3,
-    "twopm": 18,
-    "twopa": 27,
-    "ftm": 4,
-    "fta": 8,
-    "oreb": 8,
-    "dreb": 14,
-    "reb": 22,
-    "ast": 4,
-    "to": 7,
-    "stl": 4,
-    "blk": 2,
-    "blkr": 3,
-    "pf": 7,
-    "foulon": 7,
-    "pm": -37,
-    "paint": 36,
-    "fast": 13,
-    "second": 8
-   },
-   "perGame": {
-    "pts": 5.4,
-    "fgm": 2.4,
-    "fga": 3.8,
-    "tpm": 0.1,
-    "tpa": 0.4,
-    "twopm": 2.2,
-    "twopa": 3.4,
-    "ftm": 0.5,
-    "fta": 1.0,
-    "oreb": 1.0,
-    "dreb": 1.8,
-    "reb": 2.8,
-    "ast": 0.5,
-    "to": 0.9,
-    "stl": 0.5,
-    "blk": 0.2,
-    "blkr": 0.4,
-    "pf": 0.9,
-    "foulon": 0.9,
-    "pm": -4.6,
-    "paint": 4.5,
-    "fast": 1.6,
-    "second": 1.0,
-    "min": 13.9,
-    "eff": 6.6,
-    "gmsc": 4.5
-   },
-   "per40": {
-    "pts": 15.5,
-    "reb": 7.9,
-    "ast": 1.4,
-    "stl": 1.4,
-    "blk": 0.7,
-    "to": 2.5
-   },
-   "ts": 64.1,
-   "efg": 65.0,
-   "fg": 63.3,
-   "two": 66.7,
-   "three": 33.3,
-   "ft": 50.0,
-   "usg": 16.2,
-   "astTo": 0.57,
-   "pm": -37,
-   "pm40": -13.3,
-   "on": {
-    "min": 111.1,
-    "pf": 227,
-    "pa": 264,
-    "ortg": 105.6,
-    "drtg": 118.6,
-    "net": -13.1
-   },
-   "off": {
-    "min": 208.9,
-    "ortg": 106.3,
-    "drtg": 101.9,
-    "net": 4.4
-   },
-   "onOff": -17.5,
-   "dd": 0,
-   "td": 0,
-   "high": 14,
-   "zones": {
-    "paint": {
-     "m": 18,
-     "a": 27,
-     "pct": 66.7
-    },
-    "mid": {
-     "m": 0,
-     "a": 0,
-     "pct": null
-    },
-    "corner3": {
-     "m": 0,
-     "a": 1,
-     "pct": 0.0
-    },
-    "above3": {
-     "m": 1,
-     "a": 2,
-     "pct": 50.0
-    }
-   },
-   "log": [
-    {
-     "fibaId": 2910404,
-     "date": "2026-10-18",
-     "opponent": "Brno",
-     "venue": "away",
-     "result": "L",
-     "min": 6.2,
-     "pts": 0,
-     "reb": 0,
-     "ast": 1,
-     "stl": 1,
-     "blk": 0,
-     "to": 0,
-     "fg": "0/0",
-     "tp": "0/0",
-     "ft": "0/0",
-     "pm": -3,
-     "eff": 2,
-     "ts": null
-    },
-    {
-     "fibaId": 2922250,
-     "date": "2026-10-24",
-     "opponent": "Olomoucko",
-     "venue": "home",
-     "result": "W",
-     "min": 10.9,
-     "pts": 6,
-     "reb": 4,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "to": 1,
-     "fg": "3/4",
-     "tp": "0/0",
-     "ft": "0/0",
-     "pm": -4,
-     "eff": 9,
-     "ts": 75.0
-    },
-    {
-     "fibaId": 2927621,
-     "date": "2026-10-28",
-     "opponent": "Hradec",
-     "venue": "away",
-     "result": "W",
-     "min": 9.6,
-     "pts": 3,
-     "reb": 3,
-     "ast": 0,
-     "stl": 1,
-     "blk": 0,
-     "to": 0,
-     "fg": "1/2",
-     "tp": "1/1",
-     "ft": "0/0",
-     "pm": 10,
-     "eff": 6,
-     "ts": 75.0
-    },
-    {
-     "fibaId": 2931566,
-     "date": "2026-10-31",
-     "opponent": "Pardubice",
-     "venue": "home",
-     "result": "L",
-     "min": 10.5,
-     "pts": 5,
-     "reb": 2,
-     "ast": 1,
-     "stl": 0,
-     "blk": 1,
-     "to": 0,
-     "fg": "2/4",
-     "tp": "0/0",
-     "ft": "1/2",
-     "pm": 0,
-     "eff": 6,
-     "ts": 51.2
-    },
-    {
-     "fibaId": 2938699,
-     "date": "2026-11-07",
-     "opponent": "Ostrava",
-     "venue": "away",
-     "result": "W",
-     "min": 22.8,
-     "pts": 14,
-     "reb": 4,
-     "ast": 0,
-     "stl": 2,
-     "blk": 0,
-     "to": 1,
-     "fg": "6/6",
-     "tp": "0/0",
-     "ft": "2/3",
-     "pm": -5,
-     "eff": 18,
-     "ts": 95.6
-    },
-    {
-     "fibaId": 2943551,
-     "date": "2026-11-15",
-     "opponent": "Slavia",
-     "venue": "away",
-     "result": "L",
-     "min": 20.6,
-     "pts": 7,
-     "reb": 5,
-     "ast": 0,
-     "stl": 0,
-     "blk": 0,
-     "to": 3,
-     "fg": "3/5",
-     "tp": "0/1",
-     "ft": "1/3",
-     "pm": -31,
-     "eff": 5,
-     "ts": 55.4
-    },
-    {
-     "fibaId": 2945551,
-     "date": "2026-11-18",
-     "opponent": "Děčín",
-     "venue": "home",
-     "result": "W",
-     "min": 15.2,
-     "pts": 4,
-     "reb": 3,
-     "ast": 0,
-     "stl": 0,
-     "blk": 1,
-     "to": 1,
-     "fg": "2/4",
-     "tp": "0/0",
-     "ft": "0/0",
-     "pm": -4,
-     "eff": 5,
-     "ts": 50.0
-    },
-    {
-     "fibaId": 2947895,
-     "date": "2026-11-22",
-     "opponent": "Ústí",
-     "venue": "away",
-     "result": "L",
-     "min": 15.3,
-     "pts": 4,
-     "reb": 1,
-     "ast": 1,
-     "stl": 0,
-     "blk": 0,
-     "to": 1,
-     "fg": "2/5",
-     "tp": "0/1",
-     "ft": "0/0",
-     "pm": 0,
-     "eff": 2,
-     "ts": 40.0
     }
    ]
   },
@@ -17654,36 +18500,36 @@
    "teamLabel": "USK",
    "shirt": "14",
    "pos": "",
-   "gp": 14,
-   "gs": 9,
-   "min": 190.4,
+   "gp": 15,
+   "gs": 10,
+   "min": 208.0,
    "totals": {
-    "pts": 24,
-    "fgm": 10,
-    "fga": 26,
+    "pts": 27,
+    "fgm": 11,
+    "fga": 28,
     "tpm": 0,
     "tpa": 1,
-    "twopm": 10,
-    "twopa": 25,
-    "ftm": 4,
-    "fta": 16,
-    "oreb": 21,
+    "twopm": 11,
+    "twopa": 27,
+    "ftm": 5,
+    "fta": 18,
+    "oreb": 24,
     "dreb": 27,
-    "reb": 48,
-    "ast": 8,
-    "to": 14,
-    "stl": 4,
+    "reb": 51,
+    "ast": 10,
+    "to": 15,
+    "stl": 5,
     "blk": 5,
-    "blkr": 2,
-    "pf": 42,
-    "foulon": 13,
-    "pm": 13,
-    "paint": 20,
+    "blkr": 3,
+    "pf": 44,
+    "foulon": 16,
+    "pm": 22,
+    "paint": 22,
     "fast": 0,
-    "second": 7
+    "second": 9
    },
    "perGame": {
-    "pts": 1.7,
+    "pts": 1.8,
     "fgm": 0.7,
     "fga": 1.9,
     "tpm": 0.0,
@@ -17691,66 +18537,66 @@
     "twopm": 0.7,
     "twopa": 1.8,
     "ftm": 0.3,
-    "fta": 1.1,
-    "oreb": 1.5,
-    "dreb": 1.9,
+    "fta": 1.2,
+    "oreb": 1.6,
+    "dreb": 1.8,
     "reb": 3.4,
-    "ast": 0.6,
+    "ast": 0.7,
     "to": 1.0,
     "stl": 0.3,
-    "blk": 0.4,
-    "blkr": 0.1,
-    "pf": 3.0,
-    "foulon": 0.9,
-    "pm": 0.9,
-    "paint": 1.4,
+    "blk": 0.3,
+    "blkr": 0.2,
+    "pf": 2.9,
+    "foulon": 1.1,
+    "pm": 1.5,
+    "paint": 1.5,
     "fast": 0.0,
-    "second": 0.5,
-    "min": 13.6,
-    "eff": 3.4,
-    "gmsc": 0.7
+    "second": 0.6,
+    "min": 13.9,
+    "eff": 3.5,
+    "gmsc": 1.0
    },
    "per40": {
-    "pts": 5.0,
-    "reb": 10.1,
-    "ast": 1.7,
-    "stl": 0.8,
-    "blk": 1.1,
+    "pts": 5.2,
+    "reb": 9.8,
+    "ast": 1.9,
+    "stl": 1.0,
+    "blk": 1.0,
     "to": 2.9
    },
-   "ts": 36.3,
-   "efg": 38.5,
-   "fg": 38.5,
-   "two": 40.0,
+   "ts": 37.6,
+   "efg": 39.3,
+   "fg": 39.3,
+   "two": 40.7,
    "three": 0.0,
-   "ft": 25.0,
-   "usg": 11.1,
-   "astTo": 0.57,
-   "pm": 13,
-   "pm40": 2.7,
+   "ft": 27.8,
+   "usg": 11.0,
+   "astTo": 0.67,
+   "pm": 22,
+   "pm40": 4.2,
    "on": {
-    "min": 190.5,
-    "pf": 399,
-    "pa": 386,
-    "ortg": 103.1,
-    "drtg": 101.4,
-    "net": 1.7
+    "min": 208.1,
+    "pf": 446,
+    "pa": 424,
+    "ortg": 106.3,
+    "drtg": 102.9,
+    "net": 3.4
    },
    "off": {
-    "min": 369.5,
-    "ortg": 106.7,
-    "drtg": 112.6,
-    "net": -5.9
+    "min": 391.9,
+    "ortg": 108.1,
+    "drtg": 111.6,
+    "net": -3.4
    },
-   "onOff": 7.6,
+   "onOff": 6.8,
    "dd": 0,
    "td": 0,
    "high": 5,
    "zones": {
     "paint": {
-     "m": 10,
-     "a": 25,
-     "pct": 40.0
+     "m": 11,
+     "a": 27,
+     "pct": 40.7
     },
     "mid": {
      "m": 0,
@@ -18048,6 +18894,26 @@
      "pm": -12,
      "eff": 0,
      "ts": 0.0
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 17.6,
+     "pts": 3,
+     "reb": 3,
+     "ast": 2,
+     "stl": 1,
+     "blk": 0,
+     "to": 1,
+     "fg": "1/2",
+     "tp": "0/0",
+     "ft": "1/2",
+     "pm": 9,
+     "eff": 6,
+     "ts": 52.1
     }
    ]
   },
@@ -18444,15 +19310,15 @@
    "teamLabel": "USK",
    "shirt": "8",
    "pos": "",
-   "gp": 5,
+   "gp": 6,
    "gs": 0,
-   "min": 6.8,
+   "min": 9.8,
    "totals": {
     "pts": 2,
     "fgm": 1,
-    "fga": 2,
+    "fga": 3,
     "tpm": 0,
-    "tpa": 1,
+    "tpa": 2,
     "twopm": 1,
     "twopa": 1,
     "ftm": 0,
@@ -18467,17 +19333,17 @@
     "blkr": 0,
     "pf": 2,
     "foulon": 0,
-    "pm": 3,
+    "pm": 6,
     "paint": 2,
     "fast": 0,
     "second": 0
    },
    "perGame": {
-    "pts": 0.4,
+    "pts": 0.3,
     "fgm": 0.2,
-    "fga": 0.4,
+    "fga": 0.5,
     "tpm": 0.0,
-    "tpa": 0.2,
+    "tpa": 0.3,
     "twopm": 0.2,
     "twopa": 0.2,
     "ftm": 0.0,
@@ -18490,49 +19356,49 @@
     "stl": 0.0,
     "blk": 0.0,
     "blkr": 0.0,
-    "pf": 0.4,
+    "pf": 0.3,
     "foulon": 0.0,
-    "pm": 0.6,
-    "paint": 0.4,
+    "pm": 1.0,
+    "paint": 0.3,
     "fast": 0.0,
     "second": 0.0,
-    "min": 1.4,
-    "eff": 0.2,
-    "gmsc": 0.0
+    "min": 1.6,
+    "eff": 0.0,
+    "gmsc": -0.1
    },
    "per40": {
-    "pts": 11.8,
+    "pts": 8.2,
     "reb": 0.0,
     "ast": 0.0,
     "stl": 0.0,
     "blk": 0.0,
     "to": 0.0
    },
-   "ts": 50.0,
-   "efg": 50.0,
-   "fg": 50.0,
+   "ts": 33.3,
+   "efg": 33.3,
+   "fg": 33.3,
    "two": 100.0,
    "three": 0.0,
    "ft": null,
-   "usg": 12.6,
+   "usg": 13.4,
    "astTo": null,
-   "pm": 3,
-   "pm40": 17.6,
+   "pm": 6,
+   "pm40": 24.5,
    "on": {
-    "min": 6.9,
-    "pf": 22,
-    "pa": 19,
-    "ortg": 122.5,
-    "drtg": 103.3,
-    "net": 19.2
+    "min": 9.8,
+    "pf": 30,
+    "pa": 24,
+    "ortg": 132.0,
+    "drtg": 102.6,
+    "net": 29.5
    },
    "off": {
-    "min": 193.1,
-    "ortg": 98.7,
-    "drtg": 103.7,
-    "net": -5.0
+    "min": 230.2,
+    "ortg": 104.3,
+    "drtg": 104.1,
+    "net": 0.2
    },
-   "onOff": 24.2,
+   "onOff": 29.3,
    "dd": 0,
    "td": 0,
    "high": 2,
@@ -18549,8 +19415,8 @@
     },
     "corner3": {
      "m": 0,
-     "a": 0,
-     "pct": null
+     "a": 1,
+     "pct": 0.0
     },
     "above3": {
      "m": 0,
@@ -18656,6 +19522,26 @@
      "tp": "0/1",
      "ft": "0/0",
      "pm": 1,
+     "eff": -1,
+     "ts": 0.0
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 3.0,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "fg": "0/1",
+     "tp": "0/1",
+     "ft": "0/0",
+     "pm": 3,
      "eff": -1,
      "ts": 0.0
     }
@@ -18814,17 +19700,17 @@
    "teamLabel": "USK",
    "shirt": "88",
    "pos": "",
-   "gp": 2,
+   "gp": 3,
    "gs": 0,
-   "min": 7.9,
+   "min": 9.7,
    "totals": {
     "pts": 0,
     "fgm": 0,
-    "fga": 0,
+    "fga": 1,
     "tpm": 0,
     "tpa": 0,
     "twopm": 0,
-    "twopa": 0,
+    "twopa": 1,
     "ftm": 0,
     "fta": 0,
     "oreb": 1,
@@ -18837,7 +19723,7 @@
     "blkr": 0,
     "pf": 3,
     "foulon": 0,
-    "pm": -5,
+    "pm": -4,
     "paint": 0,
     "fast": 0,
     "second": 0
@@ -18845,72 +19731,72 @@
    "perGame": {
     "pts": 0.0,
     "fgm": 0.0,
-    "fga": 0.0,
+    "fga": 0.3,
     "tpm": 0.0,
     "tpa": 0.0,
     "twopm": 0.0,
-    "twopa": 0.0,
+    "twopa": 0.3,
     "ftm": 0.0,
     "fta": 0.0,
-    "oreb": 0.5,
-    "dreb": 0.5,
-    "reb": 1.0,
+    "oreb": 0.3,
+    "dreb": 0.3,
+    "reb": 0.7,
     "ast": 0.0,
-    "to": 0.5,
-    "stl": 0.5,
+    "to": 0.3,
+    "stl": 0.3,
     "blk": 0.0,
     "blkr": 0.0,
-    "pf": 1.5,
+    "pf": 1.0,
     "foulon": 0.0,
-    "pm": -2.5,
+    "pm": -1.3,
     "paint": 0.0,
     "fast": 0.0,
     "second": 0.0,
-    "min": 4.0,
-    "eff": 1.0,
-    "gmsc": -0.1
+    "min": 3.2,
+    "eff": 0.3,
+    "gmsc": -0.3
    },
    "per40": {
     "pts": 0.0,
-    "reb": 10.1,
+    "reb": 8.2,
     "ast": 0.0,
-    "stl": 5.1,
+    "stl": 4.1,
     "blk": 0.0,
-    "to": 5.1
+    "to": 4.1
    },
-   "ts": null,
-   "efg": null,
-   "fg": null,
-   "two": null,
+   "ts": 0.0,
+   "efg": 0.0,
+   "fg": 0.0,
+   "two": 0.0,
    "three": null,
    "ft": null,
-   "usg": 5.5,
+   "usg": 9.1,
    "astTo": 0.0,
-   "pm": -5,
-   "pm40": -25.3,
+   "pm": -4,
+   "pm40": -16.5,
    "on": {
-    "min": 7.9,
-    "pf": 8,
-    "pa": 13,
-    "ortg": 39.8,
-    "drtg": 69.7,
-    "net": -29.9
+    "min": 9.7,
+    "pf": 12,
+    "pa": 16,
+    "ortg": 52.0,
+    "drtg": 73.9,
+    "net": -21.9
    },
    "off": {
-    "min": 72.1,
-    "ortg": 104.7,
-    "drtg": 114.6,
-    "net": -9.9
+    "min": 110.3,
+    "ortg": 115.9,
+    "drtg": 111.8,
+    "net": 4.1
    },
-   "onOff": -20.0,
+   "onOff": -26.0,
    "dd": 0,
    "td": 0,
    "high": 0,
    "zones": {
     "paint": {
      "m": 0,
-     "a": 0,
-     "pct": null
+     "a": 1,
+     "pct": 0.0
     },
     "mid": {
      "m": 0,
@@ -18968,6 +19854,26 @@
      "pm": 3,
      "eff": 2,
      "ts": null
+    },
+    {
+     "fibaId": 2953278,
+     "date": "2026-12-05",
+     "opponent": "Plzeň",
+     "venue": "home",
+     "result": "W",
+     "min": 1.8,
+     "pts": 0,
+     "reb": 0,
+     "ast": 0,
+     "stl": 0,
+     "blk": 0,
+     "to": 0,
+     "fg": "0/1",
+     "tp": "0/0",
+     "ft": "0/0",
+     "pm": 1,
+     "eff": -1,
+     "ts": 0.0
     }
    ]
   }
@@ -19276,8 +20182,11 @@
    "away": "BK Loko BaliMania Plzeň",
    "homeSlug": "usk",
    "awaySlug": "plzen",
-   "status": "scheduled",
-   "score": null,
+   "status": "final",
+   "score": {
+    "home": 99,
+    "away": 79
+   },
    "links": {
     "nbl": "https://nbl.basketball/zapas/544635",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2953278/",
