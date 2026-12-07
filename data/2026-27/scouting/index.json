@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-07T15:29:48+00:00",
+ "generatedAt": "2026-12-07T18:50:26+00:00",
  "teams": [
   {
    "slug": "slavia",
@@ -272,12 +272,12 @@
      "title": "Minuty, kdy hrají Švec a Kyzlink"
     },
     {
-     "tone": "warn",
-     "title": "Klíčový hráč: Johnson"
+     "tone": "good",
+     "title": "Hrát přes výmalbu"
     },
     {
      "tone": "warn",
-     "title": "Když faulovat, tak správné hráče"
+     "title": "Klíčový hráč: Johnson"
     }
    ],
    "file": "scouting/usk.json"
@@ -329,23 +329,23 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/1d1218c08ef7c36394cde630381d58f5S1.png",
    "record": {
     "pos": 9,
-    "w": 5,
+    "w": 6,
     "l": 10,
-    "streak": "W1",
+    "streak": "W2",
     "home": "4-4",
-    "away": "1-6",
-    "last5": "LLLLW"
+    "away": "2-6",
+    "last5": "LLLWW"
    },
-   "games": 15,
+   "games": 16,
    "next": {
-    "datetime": "2026-12-07T17:00:00+01:00",
-    "round": "9. kolo",
+    "datetime": "2026-12-13T18:00:00+01:00",
+    "round": "16. kolo",
     "venue": "away",
-    "opponent": "BK Olomoucko",
-    "opponentSlug": "olomoucko",
-    "nblId": 544595
+    "opponent": "BK Loko BaliMania Plzeň",
+    "opponentSlug": "plzen",
+    "nblId": 544637
    },
-   "net": -7.6,
+   "net": -5.8,
    "headline": [
     {
      "tone": "good",
@@ -403,52 +403,12 @@
    "file": "scouting/hradec.json"
   },
   {
-   "slug": "olomoucko",
-   "name": "BK Olomoucko",
-   "label": "Olomoucko",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/5c0b557b8116e62e90522f09fdcb2535S1.png",
-   "record": {
-    "pos": 11,
-    "w": 1,
-    "l": 13,
-    "streak": "L11",
-    "home": "1-6",
-    "away": "0-7",
-    "last5": "LLLLL"
-   },
-   "games": 14,
-   "next": {
-    "datetime": "2026-12-07T17:00:00+01:00",
-    "round": "9. kolo",
-    "venue": "home",
-    "opponent": "BK Opava",
-    "opponentSlug": "opava",
-    "nblId": 544595
-   },
-   "net": -26.9,
-   "headline": [
-    {
-     "tone": "good",
-     "title": "Minuty, kdy hrají Žák a Šiška"
-    },
-    {
-     "tone": "good",
-     "title": "Tlačit na míč"
-    },
-    {
-     "tone": "good",
-     "title": "Využít 2. čtvrtinu"
-    }
-   ],
-   "file": "scouting/olomoucko.json"
-  },
-  {
    "slug": "plzen",
    "name": "BK Loko BaliMania Plzeň",
    "label": "Plzeň",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/d233c2d1aeacd8ab47255b298e89fabbS1.png",
    "record": {
-    "pos": 12,
+    "pos": 11,
     "w": 1,
     "l": 14,
     "streak": "L8",
@@ -481,6 +441,46 @@
     }
    ],
    "file": "scouting/plzen.json"
+  },
+  {
+   "slug": "olomoucko",
+   "name": "BK Olomoucko",
+   "label": "Olomoucko",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/5c0b557b8116e62e90522f09fdcb2535S1.png",
+   "record": {
+    "pos": 12,
+    "w": 1,
+    "l": 14,
+    "streak": "L12",
+    "home": "1-7",
+    "away": "0-7",
+    "last5": "LLLLL"
+   },
+   "games": 15,
+   "next": {
+    "datetime": "2026-12-12T18:00:00+01:00",
+    "round": "16. kolo",
+    "venue": "away",
+    "opponent": "BK ARMEX ENERGY Děčín",
+    "opponentSlug": "decin",
+    "nblId": 544639
+   },
+   "net": -26.6,
+   "headline": [
+    {
+     "tone": "good",
+     "title": "Minuty, kdy hrají Žák a Šiška"
+    },
+    {
+     "tone": "good",
+     "title": "Tlačit na míč"
+    },
+    {
+     "tone": "good",
+     "title": "Využít 2. čtvrtinu"
+    }
+   ],
+   "file": "scouting/olomoucko.json"
   }
  ]
 }

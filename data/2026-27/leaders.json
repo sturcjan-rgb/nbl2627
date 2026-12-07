@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-07T15:29:48+00:00",
+ "generatedAt": "2026-12-07T18:50:26+00:00",
  "minGames": 7,
  "pts": {
   "label": "Body na zápas",
@@ -78,14 +78,6 @@
     "value": 14.9
    },
    {
-    "id": "olomoucko/lamb-autrey",
-    "name": "Lamb Autrey",
-    "team": "olomoucko",
-    "teamLabel": "Olomoucko",
-    "gp": 10,
-    "value": 14.9
-   },
-   {
     "id": "plzen/troy-thomas-damico",
     "name": "Troy Thomas Dˇamico",
     "team": "plzen",
@@ -100,6 +92,14 @@
     "teamLabel": "Plzeň",
     "gp": 15,
     "value": 14.3
+   },
+   {
+    "id": "olomoucko/lamb-autrey",
+    "name": "Lamb Autrey",
+    "team": "olomoucko",
+    "teamLabel": "Olomoucko",
+    "gp": 11,
+    "value": 14.2
    },
    {
     "id": "slavia/javian-mccollum",
@@ -171,18 +171,18 @@
     "value": 7.0
    },
    {
-    "id": "plzen/damon-edward-nicholas-jr",
-    "name": "Damon Edward Nicholas Jr",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 13,
-    "value": 6.7
-   },
-   {
     "id": "opava/simon-pursl",
     "name": "Šimon Puršl",
     "team": "opava",
     "teamLabel": "Opava",
+    "gp": 14,
+    "value": 6.9
+   },
+   {
+    "id": "plzen/damon-edward-nicholas-jr",
+    "name": "Damon Edward Nicholas Jr",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
     "gp": 13,
     "value": 6.7
    },
@@ -247,8 +247,8 @@
     "name": "Ethan Maxwell Chargois",
     "team": "opava",
     "teamLabel": "Opava",
-    "gp": 15,
-    "value": 5.9
+    "gp": 16,
+    "value": 6.0
    }
   ]
  },
@@ -332,8 +332,16 @@
     "name": "Lamb Autrey",
     "team": "olomoucko",
     "teamLabel": "Olomoucko",
-    "gp": 10,
-    "value": 4.8
+    "gp": 11,
+    "value": 4.7
+   },
+   {
+    "id": "opava/jakub-sirina",
+    "name": "Jakub Šiřina",
+    "team": "opava",
+    "teamLabel": "Opava",
+    "gp": 15,
+    "value": 4.6
    },
    {
     "id": "ostrava/adam-ciz",
@@ -358,14 +366,6 @@
     "teamLabel": "Děčín",
     "gp": 11,
     "value": 4.5
-   },
-   {
-    "id": "opava/jakub-sirina",
-    "name": "Jakub Šiřina",
-    "team": "opava",
-    "teamLabel": "Opava",
-    "gp": 14,
-    "value": 4.3
    },
    {
     "id": "decin/marek-houska",
@@ -429,20 +429,20 @@
     "value": 2.1
    },
    {
-    "id": "olomoucko/lamb-autrey",
-    "name": "Lamb Autrey",
-    "team": "olomoucko",
-    "teamLabel": "Olomoucko",
-    "gp": 10,
-    "value": 2.0
-   },
-   {
     "id": "ostrava/alex-lomax",
     "name": "Alex Lomax",
     "team": "ostrava",
     "teamLabel": "Ostrava",
     "gp": 12,
     "value": 2.0
+   },
+   {
+    "id": "olomoucko/lamb-autrey",
+    "name": "Lamb Autrey",
+    "team": "olomoucko",
+    "teamLabel": "Olomoucko",
+    "gp": 11,
+    "value": 1.9
    },
    {
     "id": "pardubice/ryan-everett-moffatt",
@@ -550,7 +550,7 @@
     "name": "Immanuel Domonick Bates",
     "team": "olomoucko",
     "teamLabel": "Olomoucko",
-    "gp": 14,
+    "gp": 15,
     "value": 1.5
    },
    {
@@ -719,12 +719,12 @@
     "value": 16.2
    },
    {
-    "id": "olomoucko/lamb-autrey",
-    "name": "Lamb Autrey",
-    "team": "olomoucko",
-    "teamLabel": "Olomoucko",
-    "gp": 10,
-    "value": 16.0
+    "id": "opava/simon-pursl",
+    "name": "Šimon Puršl",
+    "team": "opava",
+    "teamLabel": "Opava",
+    "gp": 14,
+    "value": 15.9
    },
    {
     "id": "decin/marek-houska",
@@ -929,6 +929,14 @@
     "value": 2.7
    },
    {
+    "id": "opava/jan-svandrlik",
+    "name": "Jan Švandrlík",
+    "team": "opava",
+    "teamLabel": "Opava",
+    "gp": 16,
+    "value": 2.6
+   },
+   {
     "id": "hradec/christian-ashby",
     "name": "Christian Ashby",
     "team": "hradec",
@@ -945,10 +953,10 @@
     "value": 2.5
    },
    {
-    "id": "opava/jan-svandrlik",
-    "name": "Jan Švandrlík",
-    "team": "opava",
-    "teamLabel": "Opava",
+    "id": "olomoucko/ondrej-siska",
+    "name": "Ondřej Šiška",
+    "team": "olomoucko",
+    "teamLabel": "Olomoucko",
     "gp": 15,
     "value": 2.4
    },
@@ -958,14 +966,6 @@
     "team": "pardubice",
     "teamLabel": "Pardubice",
     "gp": 15,
-    "value": 2.3
-   },
-   {
-    "id": "olomoucko/ondrej-siska",
-    "name": "Ondřej Šiška",
-    "team": "olomoucko",
-    "teamLabel": "Olomoucko",
-    "gp": 14,
     "value": 2.3
    },
    {
@@ -1066,8 +1066,8 @@
     "name": "Šimon Puršl",
     "team": "opava",
     "teamLabel": "Opava",
-    "gp": 13,
-    "value": 64.5
+    "gp": 14,
+    "value": 64.4
    },
    {
     "id": "hradec/cortesao-joao-eduardo",
@@ -1159,8 +1159,8 @@
     "name": "Šimon Puršl",
     "team": "opava",
     "teamLabel": "Opava",
-    "gp": 13,
-    "value": 65.2
+    "gp": 14,
+    "value": 64.8
    },
    {
     "id": "slavia/vojtech-hruban",
@@ -1610,20 +1610,20 @@
     "value": 26.1
    },
    {
+    "id": "opava/elijah-kole-tucker",
+    "name": "Elijah Kole Tucker",
+    "team": "opava",
+    "teamLabel": "Opava",
+    "gp": 15,
+    "value": 25.8
+   },
+   {
     "id": "plzen/michal-svojanovsky",
     "name": "Michal Svojanovský",
     "team": "plzen",
     "teamLabel": "Plzeň",
     "gp": 7,
     "value": 25.8
-   },
-   {
-    "id": "usk/kenneth-jamar-doucet",
-    "name": "Kenneth Jamar Doucet",
-    "team": "usk",
-    "teamLabel": "USK",
-    "gp": 12,
-    "value": 25.5
    }
   ]
  },
@@ -1772,20 +1772,20 @@
     "value": 24.4
    },
    {
-    "id": "olomoucko/immanuel-domonick-bates",
-    "name": "Immanuel Domonick Bates",
-    "team": "olomoucko",
-    "teamLabel": "Olomoucko",
-    "gp": 14,
-    "value": 22.6
-   },
-   {
     "id": "brno/petr-krivanek",
     "name": "Petr Křivánek",
     "team": "brno",
     "teamLabel": "Brno",
     "gp": 14,
     "value": 19.9
+   },
+   {
+    "id": "olomoucko/immanuel-domonick-bates",
+    "name": "Immanuel Domonick Bates",
+    "team": "olomoucko",
+    "teamLabel": "Olomoucko",
+    "gp": 15,
+    "value": 19.7
    },
    {
     "id": "usti/jaborri-mcghee",
@@ -1941,7 +1941,7 @@
     "name": "Ethan Maxwell Chargois",
     "team": "opava",
     "teamLabel": "Opava",
-    "gp": 15,
+    "gp": 16,
     "value": 2
    },
    {
@@ -1953,19 +1953,19 @@
     "value": 2
    },
    {
+    "id": "opava/simon-pursl",
+    "name": "Šimon Puršl",
+    "team": "opava",
+    "teamLabel": "Opava",
+    "gp": 14,
+    "value": 2
+   },
+   {
     "id": "brno/jaden-dewar-edwards",
     "name": "Jaden Dewar Edwards",
     "team": "brno",
     "teamLabel": "Brno",
     "gp": 10,
-    "value": 2
-   },
-   {
-    "id": "opava/simon-pursl",
-    "name": "Šimon Puršl",
-    "team": "opava",
-    "teamLabel": "Opava",
-    "gp": 13,
     "value": 2
    },
    {

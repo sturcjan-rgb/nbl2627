@@ -1,9 +1,9 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-07T15:29:48+00:00",
+ "generatedAt": "2026-12-07T18:50:26+00:00",
  "counts": {
   "fixtures": 132,
-  "final": 90,
+  "final": 91,
   "teams": 12,
   "players": 180
  },
@@ -79,18 +79,18 @@
    "file": "teams/hradec.json"
   },
   {
-   "slug": "olomoucko",
-   "name": "BK Olomoucko",
-   "label": "Olomoucko",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/5c0b557b8116e62e90522f09fdcb2535S1.png",
-   "file": "teams/olomoucko.json"
-  },
-  {
    "slug": "plzen",
    "name": "BK Loko BaliMania Plzeň",
    "label": "Plzeň",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/d233c2d1aeacd8ab47255b298e89fabbS1.png",
    "file": "teams/plzen.json"
+  },
+  {
+   "slug": "olomoucko",
+   "name": "BK Olomoucko",
+   "label": "Olomoucko",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/5c0b557b8116e62e90522f09fdcb2535S1.png",
+   "file": "teams/olomoucko.json"
   }
  ],
  "files": {
@@ -1093,6 +1093,17 @@
    "score": [
     111,
     74
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2954133,
+   "date": "2026-12-07",
+   "home": "olomoucko",
+   "away": "opava",
+   "score": [
+    59,
+    75
    ],
    "status": "final"
   }

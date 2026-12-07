@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T15:29:48+00:00",
+ "generatedAt": "2026-12-07T18:50:26+00:00",
  "season": "2026/27",
  "slug": "decin",
  "name": "BK ARMEX ENERGY Děčín",
@@ -53,8 +53,8 @@
   {
    "tone": "good",
    "title": "Pustit je ke střele z dálky",
-   "text": "Trojky <b>29 %</b> (131/450, 10. v lize). Vyoral 18/76, Houška 19/71. Výjimka: <b>Pomikálek</b> (20/55), toho nenechávat volného.",
-   "weight": 7.2,
+   "text": "Trojky <b>29 %</b> (131/450, 8. v lize). Vyoral 18/76, Houška 19/71. Výjimka: <b>Pomikálek</b> (20/55), toho nenechávat volného.",
+   "weight": 7.13,
    "key": "three_low"
   },
   {
@@ -79,6 +79,13 @@
    "key": "impact"
   },
   {
+   "tone": "good",
+   "title": "Útočit na koš a na fauly",
+   "text": "Soupeři Děčína chodí často na čáru: 27 proměněných TH na 100 střel (10. v lize). Na faulech: Grill 11,0/40 min, Žižka 9,3/40 min, Křišťan 7,6/40 min.",
+   "weight": 5,
+   "key": "foul_prone"
+  },
+  {
    "tone": "bad",
    "title": "Pozor na 4. čtvrtinu",
    "text": "4. čtvrtiny vyhrává Děčín <b>363:295</b> (+4,2 na zápas).",
@@ -91,13 +98,6 @@
    "text": "Trestné hody <b>71 %</b> (2. v lize). Timko 76/90, Vyoral 40/43.",
    "weight": 4.5,
    "key": "ft_high"
-  },
-  {
-   "tone": "good",
-   "title": "Hrát přes výmalbu",
-   "text": "Soupeři Děčína trefují ve výmalbě <b>50 %</b> a Děčín má jen 23 bloků za 16 zápasů (11. v lize).",
-   "weight": 4.0,
-   "key": "rim_d"
   }
  ],
  "keyPlayers": [
