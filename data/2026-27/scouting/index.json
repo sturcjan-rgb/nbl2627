@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-10T10:26:59+00:00",
+ "generatedAt": "2026-12-11T05:55:11+00:00",
  "teams": [
   {
    "slug": "slavia",
@@ -9,23 +9,23 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/7aa188dfbe3d731fb1199e1c55a72312S1.png",
    "record": {
     "pos": 1,
-    "w": 14,
+    "w": 15,
     "l": 1,
-    "streak": "W8",
-    "home": "7-0",
+    "streak": "W9",
+    "home": "8-0",
     "away": "7-1",
     "last5": "WWWWW"
    },
-   "games": 15,
+   "games": 16,
    "next": {
-    "datetime": "2026-12-10T18:00:00+01:00",
-    "round": "16. kolo",
+    "datetime": "2026-12-14T18:00:00+01:00",
+    "round": "18. kolo",
     "venue": "home",
-    "opponent": "BK GAPA Hradec Králové",
-    "opponentSlug": "hradec",
-    "nblId": 544640
+    "opponent": "NH Ostrava",
+    "opponentSlug": "ostrava",
+    "nblId": 544653
    },
-   "net": 22.0,
+   "net": 23.8,
    "headline": [
     {
      "tone": "bad",
@@ -37,7 +37,7 @@
     },
     {
      "tone": "bad",
-     "title": "Zavřít koš Böhm a Segu"
+     "title": "Zavřít koš Böhm a Kříž"
     }
    ],
    "file": "scouting/slavia.json"
@@ -317,7 +317,7 @@
     },
     {
      "tone": "bad",
-     "title": "Zavřít koš Webb a Křivánek"
+     "title": "Blokovat doskok"
     }
    ],
    "file": "scouting/brno.json"
@@ -370,34 +370,34 @@
    "record": {
     "pos": 10,
     "w": 4,
-    "l": 11,
-    "streak": "L3",
+    "l": 12,
+    "streak": "L4",
     "home": "2-6",
-    "away": "2-5",
-    "last5": "LWLLL"
+    "away": "2-6",
+    "last5": "WLLLL"
    },
-   "games": 15,
+   "games": 16,
    "next": {
-    "datetime": "2026-12-10T18:00:00+01:00",
-    "round": "16. kolo",
+    "datetime": "2026-12-19T18:00:00+01:00",
+    "round": "17. kolo",
     "venue": "away",
-    "opponent": "SK Slavia Praha ERA NBK",
-    "opponentSlug": "slavia",
-    "nblId": 544640
+    "opponent": "BK ARMEX ENERGY Děčín",
+    "opponentSlug": "decin",
+    "nblId": 544644
    },
-   "net": -10.6,
+   "net": -13.1,
    "headline": [
     {
      "tone": "good",
-     "title": "Minuty, kdy hrají Morgan a Banks"
-    },
-    {
-     "tone": "warn",
-     "title": "Zavřít rohy"
+     "title": "Minuty, kdy hrají Banks a Dvořák"
     },
     {
      "tone": "good",
      "title": "Tlačit na míč"
+    },
+    {
+     "tone": "warn",
+     "title": "Zavřít rohy"
     }
    ],
    "file": "scouting/hradec.json"

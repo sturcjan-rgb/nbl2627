@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T10:26:59+00:00",
+ "generatedAt": "2026-12-11T05:55:11+00:00",
  "season": "2026/27",
  "slug": "slavia",
  "name": "SK Slavia Praha ERA NBK",
@@ -11,21 +11,21 @@
   "gen": "Slavie",
   "acc": "Slavii"
  },
- "games": 15,
+ "games": 16,
  "record": {
   "pos": 1,
-  "w": 14,
+  "w": 15,
   "l": 1,
-  "streak": "W8",
-  "home": "7-0",
+  "streak": "W9",
+  "home": "8-0",
   "away": "7-1",
   "last5": "WWWWW"
  },
  "ratings": {
   "ortg": 121.9,
-  "drtg": 99.9,
-  "net": 22.0,
-  "pace": 80.3,
+  "drtg": 98.1,
+  "net": 23.8,
+  "pace": 80.1,
   "ranks": {
    "ortg": 1,
    "drtg": 2,
@@ -35,67 +35,67 @@
   "of": 12
  },
  "next": {
-  "datetime": "2026-12-10T18:00:00+01:00",
-  "round": "16. kolo",
+  "datetime": "2026-12-14T18:00:00+01:00",
+  "round": "18. kolo",
   "venue": "home",
-  "opponent": "BK GAPA Hradec Králové",
-  "opponentSlug": "hradec",
-  "nblId": 544640
+  "opponent": "NH Ostrava",
+  "opponentSlug": "ostrava",
+  "nblId": 544653
  },
  "plan": [
   {
    "tone": "bad",
    "title": "Pozor na 1. čtvrtinu",
-   "text": "1. čtvrtiny vyhrává Slavia <b>386:258</b> (+8,5 na zápas).",
+   "text": "1. čtvrtiny vyhrává Slavia <b>410:277</b> (+8,3 na zápas).",
    "weight": 9,
    "key": "q_best"
   },
   {
    "tone": "warn",
    "title": "Zavřít rohy",
-   "text": "Z rohu dává Slavia <b>53/116 (46 %)</b>, mimo roh 138/414 (33 %). Z rohu: Hruban 11/14, Bohačík 10/19, Rylich 10/20.",
-   "weight": 8.35,
+   "text": "Z rohu dává Slavia <b>56/121 (46 %)</b>, mimo roh 148/437 (34 %). Z rohu: Hruban 13/16, Bohačík 10/19, Rylich 10/20.",
+   "weight": 8.65,
    "key": "corner"
   },
   {
    "tone": "bad",
-   "title": "Zavřít koš Böhm a Segu",
-   "text": "Ve výmalbě <b>Böhm 40/56</b>, <b>Segu 36/48</b>. Body z výmalby 588:494.",
+   "title": "Zavřít koš Böhm a Kříž",
+   "text": "Ve výmalbě <b>Böhm 40/56</b>, <b>Kříž 38/60</b>. Body z výmalby 624:514.",
    "weight": 8.1,
    "key": "rim"
   },
   {
    "tone": "bad",
-   "title": "Silná lavička",
-   "text": "Lavička dává <b>49,1 bodu na zápas</b> (soupeři 29,3). Při střídání nepouštět do hry slabší sestavu.",
-   "weight": 7.93,
-   "key": "bench_hi"
-  },
-  {
-   "tone": "bad",
    "title": "Zavřít trojky",
-   "text": "Trojky <b>36 %</b> (2. v lize). Hlídat: Bohačík 29/77 (38 %), Harper II 29/70 (41 %), Hruban 26/52 (50 %).",
-   "weight": 7.47,
+   "text": "Trojky <b>37 %</b> (2. v lize). Hlídat: Harper II 35/78 (45 %), Bohačík 29/77 (38 %), Hruban 28/56 (50 %).",
+   "weight": 7.87,
    "key": "three_high"
   },
   {
    "tone": "bad",
+   "title": "Silná lavička",
+   "text": "Lavička dává <b>47,0 bodu na zápas</b> (soupeři 28,6). Při střídání nepouštět do hry slabší sestavu.",
+   "weight": 7.59,
+   "key": "bench_hi"
+  },
+  {
+   "tone": "bad",
    "title": "Blokovat doskok",
-   "text": "Útočný doskok <b>35,0 %</b> (1. v lize), druhé šance 231:173. Útočné doskoky: Brown 26, Kříž 24, Owusu-Anane 19.",
-   "weight": 7.0,
+   "text": "Útočný doskok <b>34,8 %</b> (1. v lize), druhé šance 243:180. Útočné doskoky: Brown 26, Kříž 24, Owusu-Anane 19.",
+   "weight": 6.95,
    "key": "orb"
   },
   {
-   "tone": "warn",
-   "title": "Klíčový hráč: Brown",
-   "text": "S ním je Slavia <b>+32,9</b> na 100 držení, bez něj +16,0. Minuty bez něj (263 z 600) jsou příležitost.",
-   "weight": 5.82,
-   "key": "impact"
+   "tone": "bad",
+   "title": "Nepustit je do koncovky",
+   "text": "Posledních 5 minut zápasů vyhrává Slavia <b>186:143</b>, vyrovnané koncovky 2-0.",
+   "weight": 5.91,
+   "key": "close_good"
   },
   {
    "tone": "good",
    "title": "Útočit na koš a na fauly",
-   "text": "Soupeři Slavie chodí často na čáru: 28 proměněných TH na 100 střel (11. v lize). Na faulech: Paulicap 10,0/40 min, Böhm 7,4/40 min, Brown 5,9/40 min.",
+   "text": "Soupeři Slavie chodí často na čáru: 27 proměněných TH na 100 střel (10. v lize). Na faulech: Paulicap 9,1/40 min, Böhm 7,4/40 min, Brown 5,9/40 min.",
    "weight": 5,
    "key": "foul_prone"
   }
@@ -124,6 +124,27 @@
    ]
   },
   {
+   "name": "Travis Harper Ii",
+   "short": "Harper II",
+   "shirt": "2",
+   "role": "střelec",
+   "gp": 16,
+   "gs": 1,
+   "mpg": 19.2,
+   "ppg": 12.1,
+   "rpg": 3.8,
+   "apg": 1.1,
+   "ts": 66.7,
+   "usg": 23.1,
+   "active": true,
+   "notes": [
+    "12,1 bodu na zápas, TS 67 %, USG 23 %",
+    "ve výmalbě 26/39",
+    "trojky 35/78 (45 %), z rohu 4/12",
+    "TH 29/42 (69 %)"
+   ]
+  },
+  {
    "name": "Jaromír Bohačík",
    "short": "Bohačík",
    "shirt": "17",
@@ -143,6 +164,28 @@
     "trojky 29/77 (38 %), z rohu 10/19",
     "TH 20/25 (80 %)",
     "6,6 asistence na 40 minut"
+   ]
+  },
+  {
+   "name": "Martin Kříž",
+   "short": "Kříž",
+   "shirt": "31",
+   "role": "křídlo",
+   "gp": 15,
+   "gs": 6,
+   "mpg": 19.2,
+   "ppg": 9.6,
+   "rpg": 3.9,
+   "apg": 1.7,
+   "ts": 57.0,
+   "usg": 20.5,
+   "active": true,
+   "notes": [
+    "9,6 bodu na zápas, TS 57 %, USG 20 %",
+    "ve výmalbě 38/60",
+    "trojky 16/48 (33 %), z rohu 4/12",
+    "TH 18/35 (51 %)",
+    "24 útočných doskoků"
    ]
   },
   {
@@ -168,68 +211,24 @@
    ]
   },
   {
-   "name": "Travis Harper Ii",
-   "short": "Harper II",
-   "shirt": "2",
-   "role": "střelec",
-   "gp": 15,
-   "gs": 0,
-   "mpg": 18.3,
-   "ppg": 10.9,
-   "rpg": 3.6,
-   "apg": 1.1,
-   "ts": 62.9,
-   "usg": 22.8,
-   "active": true,
-   "notes": [
-    "10,9 bodu na zápas, TS 63 %, USG 23 %",
-    "ve výmalbě 23/35",
-    "trojky 29/70 (41 %), z rohu 4/12",
-    "TH 23/35 (66 %)",
-    "tým s ním +16,2, bez něj +27,0 na 100 držení"
-   ]
-  },
-  {
-   "name": "Nana Owusu-Anane",
-   "short": "Owusu-Anane",
-   "shirt": "11",
-   "role": "doskakovač",
-   "gp": 13,
-   "gs": 10,
-   "mpg": 20.4,
-   "ppg": 7.2,
-   "rpg": 5.5,
-   "apg": 2.1,
-   "ts": 56.6,
-   "usg": 14.3,
-   "active": true,
-   "notes": [
-    "7,2 bodu na zápas, TS 57 %, USG 14 %",
-    "ve výmalbě 18/29",
-    "trojky 12/38 (32 %), z rohu 2/12",
-    "TH 19/23 (83 %)"
-   ]
-  },
-  {
-   "name": "Martin Kříž",
-   "short": "Kříž",
-   "shirt": "31",
+   "name": "Vojtěch Hruban",
+   "short": "Hruban",
+   "shirt": "77",
    "role": "křídlo",
-   "gp": 14,
-   "gs": 5,
-   "mpg": 18.8,
-   "ppg": 9.8,
-   "rpg": 3.6,
-   "apg": 1.6,
-   "ts": 58.2,
-   "usg": 20.8,
+   "gp": 16,
+   "gs": 3,
+   "mpg": 17.7,
+   "ppg": 9.5,
+   "rpg": 2.6,
+   "apg": 2.0,
+   "ts": 65.1,
+   "usg": 20.0,
    "active": true,
    "notes": [
-    "9,8 bodu na zápas, TS 58 %, USG 21 %",
-    "ve výmalbě 36/56",
-    "trojky 15/45 (33 %), z rohu 4/12",
-    "TH 18/31 (58 %)",
-    "24 útočných doskoků"
+    "9,5 bodu na zápas, TS 65 %, USG 20 %",
+    "ve výmalbě 18/38",
+    "trojky 28/56 (50 %), z rohu 13/16",
+    "TH 20/22 (91 %)"
    ]
   }
  ],
@@ -238,25 +237,25 @@
    "name": "Martin Kříž",
    "short": "Kříž",
    "ftm": 18,
-   "fta": 31,
-   "pct": 58.1,
-   "ftaPer40": 4.7
+   "fta": 35,
+   "pct": 51.4,
+   "ftaPer40": 4.9
   },
   {
    "name": "Pauly Paulicap",
    "short": "Paulicap",
-   "ftm": 9,
-   "fta": 21,
-   "pct": 42.9,
-   "ftaPer40": 9.1
+   "ftm": 10,
+   "fta": 25,
+   "pct": 40.0,
+   "ftaPer40": 9.5
   },
   {
    "name": "Patrick Samoura",
    "short": "Samoura",
-   "ftm": 7,
-   "fta": 14,
-   "pct": 50.0,
-   "ftaPer40": 3.1
+   "ftm": 9,
+   "fta": 16,
+   "pct": 56.2,
+   "ftaPer40": 3.2
   },
   {
    "name": "Martez Brown",
@@ -298,11 +297,23 @@
    "ftm": 20,
    "fta": 22,
    "pct": 90.9,
-   "ftaPer40": 3.5
+   "ftaPer40": 3.1
   }
  ],
  "shooters": {
   "guard": [
+   {
+    "name": "Travis Harper Ii",
+    "short": "Harper II",
+    "tpm": 35,
+    "tpa": 78,
+    "pct": 44.9,
+    "share": 61,
+    "corner": [
+     4,
+     12
+    ]
+   },
    {
     "name": "Jaromír Bohačík",
     "short": "Bohačík",
@@ -316,27 +327,15 @@
     ]
    },
    {
-    "name": "Travis Harper Ii",
-    "short": "Harper II",
-    "tpm": 29,
-    "tpa": 70,
-    "pct": 41.4,
-    "share": 61,
-    "corner": [
-     4,
-     12
-    ]
-   },
-   {
     "name": "Vojtěch Hruban",
     "short": "Hruban",
-    "tpm": 26,
-    "tpa": 52,
+    "tpm": 28,
+    "tpa": 56,
     "pct": 50.0,
-    "share": 53,
+    "share": 52,
     "corner": [
-     11,
-     14
+     13,
+     16
     ]
    },
    {
@@ -377,20 +376,20 @@
    "oreb": 16
   },
   {
+   "name": "Martin Kříž",
+   "short": "Kříž",
+   "m": 38,
+   "a": 60,
+   "pct": 63.3,
+   "oreb": 24
+  },
+  {
    "name": "Ronaldo Segu",
    "short": "Segu",
    "m": 36,
    "a": 48,
    "pct": 75.0,
    "oreb": 11
-  },
-  {
-   "name": "Martin Kříž",
-   "short": "Kříž",
-   "m": 36,
-   "a": 56,
-   "pct": 64.3,
-   "oreb": 24
   }
  ],
  "lineups": {
@@ -420,16 +419,16 @@
   "worstPair": {
    "players": [
     "Thomas Stanko",
-    "Travis Harper Ii"
+    "Vojtěch Hruban"
    ],
    "short": [
     "Stanko",
-    "Harper II"
+    "Hruban"
    ],
-   "min": 57.7,
-   "pf": 138,
-   "pa": 143,
-   "pm": -5
+   "min": 49.0,
+   "pf": 108,
+   "pa": 102,
+   "pm": 6
   },
   "topFive": {
    "players": [
@@ -455,19 +454,6 @@
  },
  "form": {
   "games": [
-   {
-    "fibaId": 2936752,
-    "date": "2026-11-04",
-    "opponent": "Děčín",
-    "opponentSlug": "decin",
-    "venue": "home",
-    "score": [
-     89,
-     78
-    ],
-    "result": "W",
-    "net": 15.2
-   },
    {
     "fibaId": 2938852,
     "date": "2026-11-08",
@@ -519,18 +505,26 @@
     ],
     "result": "W",
     "net": 27.4
+   },
+   {
+    "fibaId": 2955455,
+    "date": "2026-12-10",
+    "opponent": "Hradec",
+    "opponentSlug": "hradec",
+    "venue": "home",
+    "score": [
+     95,
+     53
+    ],
+    "result": "W",
+    "net": 52.2
    }
   ],
-  "pf": 487,
-  "pa": 390
+  "pf": 493,
+  "pa": 365
  },
  "rotation": {
   "recent": [
-   {
-    "fibaId": 2943551,
-    "date": "2026-11-15",
-    "opponent": "USK"
-   },
    {
     "fibaId": 2947450,
     "date": "2026-11-21",
@@ -540,6 +534,11 @@
     "fibaId": 2953275,
     "date": "2026-12-05",
     "opponent": "Olomoucko"
+   },
+   {
+    "fibaId": 2955455,
+    "date": "2026-12-10",
+    "opponent": "Hradec"
    }
   ],
   "out": [
@@ -552,50 +551,59 @@
     "last": "2026-11-08"
    }
   ],
-  "new": []
+  "new": [
+   {
+    "name": "Jaborri Mcghee",
+    "short": "McGhee",
+    "gp": 1,
+    "ppg": 27.0,
+    "mpg": 29.9,
+    "first": "2026-12-10"
+   }
+  ]
  },
  "quarters": [
   {
    "q": 1,
-   "pf": 386,
-   "pa": 258,
-   "won": 15,
-   "perGame": 8.5
+   "pf": 410,
+   "pa": 277,
+   "won": 16,
+   "perGame": 8.3
   },
   {
    "q": 2,
-   "pf": 376,
-   "pa": 346,
-   "won": 8,
-   "perGame": 2.0
+   "pf": 390,
+   "pa": 356,
+   "won": 9,
+   "perGame": 2.1
   },
   {
    "q": 3,
-   "pf": 396,
-   "pa": 302,
-   "won": 11,
-   "perGame": 6.3
+   "pf": 420,
+   "pa": 314,
+   "won": 12,
+   "perGame": 6.6
   },
   {
    "q": 4,
-   "pf": 313,
-   "pa": 295,
-   "won": 10,
-   "perGame": 1.2
+   "pf": 346,
+   "pa": 307,
+   "won": 11,
+   "perGame": 2.4
   }
  ],
  "closing": {
   "last5": [
-   163,
-   136
+   186,
+   143
   ],
   "last3": [
-   442,
-   359
+   475,
+   379
   ],
   "first3": [
-   404,
-   353
+   430,
+   362
   ],
   "clutch": {
    "pts": 20,

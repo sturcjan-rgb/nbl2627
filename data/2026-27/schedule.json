@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-10T10:26:59+00:00",
+ "generatedAt": "2026-12-11T05:55:11+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
-  "final": 91,
-  "scheduled": 40,
+  "final": 92,
+  "scheduled": 39,
   "withFiba": 126
  },
  "teams": {
@@ -3313,7 +3313,10 @@
    "time": "18:00",
    "home": "SK Slavia Praha ERA NBK",
    "away": "BK GAPA Hradec Králové",
-   "score": null,
+   "score": {
+    "home": 95,
+    "away": 53
+   },
    "quarters": null,
    "roundNum": 16,
    "date": "2026-12-10",
@@ -3321,14 +3324,14 @@
    "awaySlug": "hradec",
    "homeLabel": "Slavia",
    "awayLabel": "Hradec",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544640",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2955455/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2955455/data.json",
     "stats": "matches/2955455.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544641,
