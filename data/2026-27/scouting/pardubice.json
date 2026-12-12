@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T14:52:02+00:00",
+ "generatedAt": "2026-12-12T18:52:42+00:00",
  "season": "2026/27",
  "slug": "pardubice",
  "name": "BK KVIS Pardubice",
@@ -11,21 +11,21 @@
   "gen": "Pardubic",
   "acc": "Pardubice"
  },
- "games": 16,
+ "games": 17,
  "record": {
   "pos": 2,
-  "w": 14,
+  "w": 15,
   "l": 2,
-  "streak": "W8",
+  "streak": "W9",
   "home": "7-1",
-  "away": "7-1",
+  "away": "8-1",
   "last5": "WWWWW"
  },
  "ratings": {
-  "ortg": 112.2,
-  "drtg": 96.9,
-  "net": 15.3,
-  "pace": 80.5,
+  "ortg": 112.7,
+  "drtg": 98.1,
+  "net": 14.6,
+  "pace": 80.3,
   "ranks": {
    "ortg": 2,
    "drtg": 1,
@@ -35,53 +35,53 @@
   "of": 12
  },
  "next": {
-  "datetime": "2026-12-12T17:30:00+01:00",
-  "round": "16. kolo",
-  "venue": "away",
-  "opponent": "NH Ostrava",
-  "opponentSlug": "ostrava",
-  "nblId": 544641
+  "datetime": "2026-12-19T17:30:00+01:00",
+  "round": "17. kolo",
+  "venue": "home",
+  "opponent": "SK Slavia Praha ERA NBK",
+  "opponentSlug": "slavia",
+  "nblId": 544643
  },
  "plan": [
   {
    "tone": "bad",
    "title": "Zavřít koš Key a Švrdlík",
-   "text": "Ve výmalbě <b>Key 81/114</b>, <b>Švrdlík 27/49</b>. Body z výmalby 584:624.",
-   "weight": 8.02,
+   "text": "Ve výmalbě <b>Key 85/119</b>, <b>Švrdlík 29/51</b>. Body z výmalby 636:670.",
+   "weight": 8.1,
    "key": "rim"
   },
   {
    "tone": "warn",
    "title": "Zavřít rohy",
-   "text": "Z rohu dávají Pardubice <b>67/154 (44 %)</b>, mimo roh 125/402 (31 %). Z rohu: Moffatt 16/34, Kovář 11/29, Bryant 8/16.",
-   "weight": 7.25,
+   "text": "Z rohu dávají Pardubice <b>68/160 (42 %)</b>, mimo roh 131/424 (31 %). Z rohu: Moffatt 16/35, Kovář 11/30, Bryant 8/17.",
+   "weight": 6.75,
    "key": "corner"
   },
   {
    "tone": "warn",
    "title": "Klíčový hráč: Bonham",
-   "text": "S ním jsou Pardubice <b>+20,7</b> na 100 držení, bez něj +3,4. Minuty bez něj (255 z 655) jsou příležitost.",
+   "text": "S ním jsou Pardubice <b>+20,7</b> na 100 držení, bez něj +3,4. Minuty bez něj (255 z 695) jsou příležitost.",
    "weight": 5.88,
    "key": "impact"
   },
   {
    "tone": "bad",
    "title": "Chránit míč",
-   "text": "Pardubice mají 177 zisků (1. v lize), body ze ztrát soupeře <b>348:230</b>.",
+   "text": "Pardubice mají 183 zisků (1. v lize), body ze ztrát soupeře <b>366:241</b>.",
    "weight": 5.5,
    "key": "stl"
   },
   {
    "tone": "bad",
    "title": "Pozor na 1. čtvrtinu",
-   "text": "1. čtvrtiny vyhrávají Pardubice <b>382:303</b> (+4,9 na zápas).",
-   "weight": 5.43,
+   "text": "1. čtvrtiny vyhrávají Pardubice <b>401:326</b> (+4,4 na zápas).",
+   "weight": 4.85,
    "key": "q_best"
   },
   {
    "tone": "warn",
    "title": "Nefaulovat",
-   "text": "Trestné hody <b>76 %</b> (1. v lize). Bonham 55/67, Bryant 49/53, Švrdlík 29/34.",
+   "text": "Trestné hody <b>76 %</b> (1. v lize). Bonham 55/67, Bryant 56/62, Švrdlík 31/36.",
    "weight": 4.5,
    "key": "ft_high"
   },
@@ -95,7 +95,7 @@
   {
    "tone": "warn",
    "title": "Míč neztrácí",
-   "text": "Ztráty jen v <b>14,8 % držení</b> (3. v lize). Body z presinku nečekat, bránit postupný útok.",
+   "text": "Ztráty jen v <b>14,5 % držení</b> (3. v lize). Body z presinku nečekat, bránit postupný útok.",
    "weight": 4,
    "key": "tov_low"
   }
@@ -106,21 +106,21 @@
    "short": "Moffatt",
    "shirt": "13",
    "role": "střelec",
-   "gp": 15,
+   "gp": 16,
    "gs": 10,
-   "mpg": 27.4,
-   "ppg": 10.3,
+   "mpg": 27.5,
+   "ppg": 10.4,
    "rpg": 3.9,
-   "apg": 2.3,
-   "ts": 52.5,
-   "usg": 16.1,
+   "apg": 2.2,
+   "ts": 53.9,
+   "usg": 15.8,
    "active": true,
    "notes": [
-    "10,3 bodu na zápas, TS 52 %, USG 16 %",
-    "ve výmalbě 20/30",
-    "trojky 34/108 (31 %), z rohu 16/34",
-    "TH 12/20 (60 %)",
-    "tým s ním +18,5, bez něj +7,2 na 100 držení"
+    "10,4 bodu na zápas, TS 54 %, USG 16 %",
+    "ve výmalbě 23/33",
+    "trojky 35/111 (32 %), z rohu 16/35",
+    "TH 15/23 (65 %)",
+    "tým s ním +17,9, bez něj +6,1 na 100 držení"
    ]
   },
   {
@@ -128,20 +128,20 @@
    "short": "Kovář",
    "shirt": "21",
    "role": "křídlo",
-   "gp": 16,
-   "gs": 16,
-   "mpg": 23.5,
-   "ppg": 7.2,
-   "rpg": 4.2,
-   "apg": 2.1,
-   "ts": 49.4,
+   "gp": 17,
+   "gs": 17,
+   "mpg": 23.7,
+   "ppg": 7.4,
+   "rpg": 4.1,
+   "apg": 1.9,
+   "ts": 49.9,
    "usg": 14.7,
    "active": true,
    "notes": [
-    "7,2 bodu na zápas, TS 49 %, USG 15 %",
-    "ve výmalbě 21/42",
-    "trojky 18/62 (29 %), z rohu 11/29",
-    "TH 20/28 (71 %)"
+    "7,4 bodu na zápas, TS 50 %, USG 15 %",
+    "ve výmalbě 22/46",
+    "trojky 20/66 (30 %), z rohu 11/30",
+    "TH 22/30 (73 %)"
    ]
   },
   {
@@ -149,20 +149,43 @@
    "short": "Key",
    "shirt": "23",
    "role": "podkošový hráč",
-   "gp": 16,
-   "gs": 14,
-   "mpg": 23.0,
-   "ppg": 13.4,
-   "rpg": 7.2,
+   "gp": 17,
+   "gs": 15,
+   "mpg": 23.1,
+   "ppg": 13.3,
+   "rpg": 7.4,
    "apg": 0.9,
-   "ts": 71.3,
-   "usg": 20.6,
+   "ts": 71.1,
+   "usg": 20.4,
    "active": true,
    "notes": [
-    "13,4 bodu na zápas, TS 71 %, USG 21 %",
-    "ve výmalbě 81/114",
-    "TH 51/72 (71 %)",
-    "55 útočných doskoků"
+    "13,3 bodu na zápas, TS 71 %, USG 20 %",
+    "ve výmalbě 85/119",
+    "TH 54/77 (70 %)",
+    "59 útočných doskoků"
+   ]
+  },
+  {
+   "name": "Jamonda Roshawn Bryant",
+   "short": "Bryant",
+   "shirt": "4",
+   "role": "rozehrávač",
+   "gp": 17,
+   "gs": 13,
+   "mpg": 21.7,
+   "ppg": 14.6,
+   "rpg": 3.8,
+   "apg": 3.5,
+   "ts": 55.0,
+   "usg": 30.2,
+   "active": true,
+   "notes": [
+    "14,6 bodu na zápas, TS 55 %, USG 30 %",
+    "ve výmalbě 52/104",
+    "trojky 23/70 (33 %), z rohu 8/17",
+    "TH 56/62 (90 %)",
+    "6,4 asistence na 40 minut",
+    "tým s ním +19,9, bez něj +8,5 na 100 držení"
    ]
   },
   {
@@ -209,29 +232,6 @@
     "trojky 11/45 (24 %), z rohu 7/22",
     "TH 18/29 (62 %)"
    ]
-  },
-  {
-   "name": "Jamonda Roshawn Bryant",
-   "short": "Bryant",
-   "shirt": "4",
-   "role": "rozehrávač",
-   "gp": 16,
-   "gs": 12,
-   "mpg": 21.2,
-   "ppg": 13.8,
-   "rpg": 3.6,
-   "apg": 3.4,
-   "ts": 54.3,
-   "usg": 29.8,
-   "active": true,
-   "notes": [
-    "13,8 bodu na zápas, TS 54 %, USG 30 %",
-    "ve výmalbě 44/91",
-    "trojky 22/65 (34 %), z rohu 8/16",
-    "TH 49/53 (92 %)",
-    "6,4 asistence na 40 minut",
-    "tým s ním +21,0, bez něj +9,1 na 100 držení"
-   ]
   }
  ],
  "foulTargets": [
@@ -242,14 +242,6 @@
    "fta": 29,
    "pct": 62.1,
    "ftaPer40": 3.3
-  },
-  {
-   "name": "Ryan Everett Moffatt",
-   "short": "Moffatt",
-   "ftm": 12,
-   "fta": 20,
-   "pct": 60.0,
-   "ftaPer40": 1.9
   }
  ],
  "dontFoul": [
@@ -264,17 +256,17 @@
   {
    "name": "Jamonda Roshawn Bryant",
    "short": "Bryant",
-   "ftm": 49,
-   "fta": 53,
-   "pct": 92.5,
-   "ftaPer40": 6.3
+   "ftm": 56,
+   "fta": 62,
+   "pct": 90.3,
+   "ftaPer40": 6.7
   },
   {
    "name": "Kamil Švrdlík",
    "short": "Švrdlík",
-   "ftm": 29,
-   "fta": 34,
-   "pct": 85.3,
+   "ftm": 31,
+   "fta": 36,
+   "pct": 86.1,
    "ftaPer40": 5.8
   }
  ],
@@ -295,13 +287,13 @@
    {
     "name": "Jakub Tůma",
     "short": "Tůma",
-    "tpm": 19,
-    "tpa": 47,
-    "pct": 40.4,
-    "share": 62,
+    "tpm": 20,
+    "tpa": 52,
+    "pct": 38.5,
+    "share": 58,
     "corner": [
-     3,
-     9
+     4,
+     11
     ]
    },
    {
@@ -314,18 +306,6 @@
     "corner": [
      8,
      13
-    ]
-   },
-   {
-    "name": "Isaac Davidson",
-    "short": "Davidson",
-    "tpm": 16,
-    "tpa": 42,
-    "pct": 38.1,
-    "share": 63,
-    "corner": [
-     5,
-     9
     ]
    }
   ],
@@ -348,25 +328,25 @@
   {
    "name": "Zed Jackson Key",
    "short": "Key",
-   "m": 81,
-   "a": 114,
-   "pct": 71.1,
-   "oreb": 55
+   "m": 85,
+   "a": 119,
+   "pct": 71.4,
+   "oreb": 59
   },
   {
    "name": "Kamil Švrdlík",
    "short": "Švrdlík",
-   "m": 27,
-   "a": 49,
-   "pct": 55.1,
-   "oreb": 30
+   "m": 29,
+   "a": 51,
+   "pct": 56.9,
+   "oreb": 33
   },
   {
    "name": "Ryan Everett Moffatt",
    "short": "Moffatt",
-   "m": 20,
-   "a": 30,
-   "pct": 66.7,
+   "m": 23,
+   "a": 33,
+   "pct": 69.7,
    "oreb": 16
   }
  ],
@@ -389,10 +369,10 @@
     "Moffatt",
     "Key"
    ],
-   "min": 229.0,
-   "pf": 567,
-   "pa": 445,
-   "pm": 122
+   "min": 243.9,
+   "pf": 612,
+   "pa": 480,
+   "pm": 132
   },
   "worstPair": {
    "players": [
@@ -410,41 +390,28 @@
   },
   "topFive": {
    "players": [
+    "Isaac Davidson",
+    "Jakub Tůma",
     "Jamonda Roshawn Bryant",
     "Luboš Kovář",
-    "Robert Lee Bonham",
-    "Ryan Everett Moffatt",
     "Zed Jackson Key"
    ],
    "short": [
+    "Davidson",
+    "Tůma",
     "Bryant",
     "Kovář",
-    "Bonham",
-    "Moffatt",
     "Key"
    ],
-   "min": 39.3,
-   "pf": 100,
-   "pa": 62,
-   "pm": 38,
+   "min": 45.1,
+   "pf": 101,
+   "pa": 100,
+   "pm": 1,
    "games": 7
   }
  },
  "form": {
   "games": [
-   {
-    "fibaId": 2938698,
-    "date": "2026-11-07",
-    "opponent": "Opava",
-    "opponentSlug": "opava",
-    "venue": "home",
-    "score": [
-     99,
-     80
-    ],
-    "result": "W",
-    "net": 24.0
-   },
    {
     "fibaId": 2941615,
     "date": "2026-11-11",
@@ -496,18 +463,26 @@
     ],
     "result": "W",
     "net": 38.7
+   },
+   {
+    "fibaId": 2956015,
+    "date": "2026-12-12",
+    "opponent": "Ostrava",
+    "opponentSlug": "ostrava",
+    "venue": "away",
+    "score": [
+     94,
+     93
+    ],
+    "result": "W",
+    "net": 3.0
    }
   ],
-  "pf": 493,
-  "pa": 415
+  "pf": 488,
+  "pa": 428
  },
  "rotation": {
   "recent": [
-   {
-    "fibaId": 2943466,
-    "date": "2026-11-14",
-    "opponent": "Brno"
-   },
    {
     "fibaId": 2947654,
     "date": "2026-11-21",
@@ -517,6 +492,11 @@
     "fibaId": 2953273,
     "date": "2026-12-05",
     "opponent": "Písek"
+   },
+   {
+    "fibaId": 2956015,
+    "date": "2026-12-12",
+    "opponent": "Ostrava"
    }
   ],
   "out": [
@@ -533,9 +513,9 @@
    {
     "name": "Grant Lawrence Singleton",
     "short": "Singleton",
-    "gp": 1,
-    "ppg": 12.0,
-    "mpg": 16.4,
+    "gp": 2,
+    "ppg": 11.5,
+    "mpg": 13.7,
     "first": "2026-12-05"
    }
   ]
@@ -543,59 +523,59 @@
  "quarters": [
   {
    "q": 1,
-   "pf": 382,
-   "pa": 303,
+   "pf": 401,
+   "pa": 326,
    "won": 11,
-   "perGame": 4.9
+   "perGame": 4.4
   },
   {
    "q": 2,
-   "pf": 348,
-   "pa": 312,
-   "won": 9,
+   "pf": 368,
+   "pa": 330,
+   "won": 10,
    "perGame": 2.2
   },
   {
    "q": 3,
-   "pf": 356,
-   "pa": 306,
+   "pf": 385,
+   "pa": 335,
    "won": 7,
-   "perGame": 3.1
+   "perGame": 2.9
   },
   {
    "q": 4,
-   "pf": 359,
-   "pa": 324,
-   "won": 11,
+   "pf": 385,
+   "pa": 347,
+   "won": 12,
    "perGame": 2.2
   }
  ],
  "closing": {
   "last5": [
-   184,
-   169
+   196,
+   176
   ],
   "last3": [
-   445,
-   405
+   479,
+   426
   ],
   "first3": [
-   470,
-   379
+   496,
+   405
   ],
   "clutch": {
-   "pts": 84,
-   "opp": 61,
-   "fgm": 26,
-   "fga": 60,
-   "ftm": 19,
-   "fta": 25,
+   "pts": 94,
+   "opp": 68,
+   "fgm": 28,
+   "fga": 65,
+   "ftm": 25,
+   "fta": 33,
    "to": 8,
-   "games": 6,
-   "w": 5,
+   "games": 7,
+   "w": 6,
    "l": 1,
-   "fgPct": 43.3,
-   "net": 23
+   "fgPct": 43.1,
+   "net": 26
   }
  }
 }

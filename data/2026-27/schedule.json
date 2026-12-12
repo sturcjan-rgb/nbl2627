@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-12T14:52:02+00:00",
+ "generatedAt": "2026-12-12T18:52:42+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
-  "final": 92,
-  "scheduled": 39,
+  "final": 95,
+  "scheduled": 36,
   "withFiba": 126
  },
  "teams": {
@@ -3342,7 +3342,10 @@
    "time": "17:30",
    "home": "NH Ostrava",
    "away": "BK KVIS Pardubice",
-   "score": null,
+   "score": {
+    "home": 93,
+    "away": 94
+   },
    "quarters": null,
    "roundNum": 16,
    "date": "2026-12-12",
@@ -3350,14 +3353,14 @@
    "awaySlug": "pardubice",
    "homeLabel": "Ostrava",
    "awayLabel": "Pardubice",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544641",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2956015/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2956015/data.json",
     "stats": "matches/2956015.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544638,
@@ -3368,7 +3371,10 @@
    "time": "18:00",
    "home": "PUMPA Basket Brno",
    "away": "SLUNETA Ústí nad Labem",
-   "score": null,
+   "score": {
+    "home": 97,
+    "away": 62
+   },
    "quarters": null,
    "roundNum": 16,
    "date": "2026-12-12",
@@ -3376,14 +3382,14 @@
    "awaySlug": "usti",
    "homeLabel": "Brno",
    "awayLabel": "Ústí",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544638",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2956013/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2956013/data.json",
     "stats": "matches/2956013.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544639,
@@ -3394,7 +3400,10 @@
    "time": "18:00",
    "home": "BK ARMEX ENERGY Děčín",
    "away": "BK Olomoucko",
-   "score": null,
+   "score": {
+    "home": 90,
+    "away": 71
+   },
    "quarters": null,
    "roundNum": 16,
    "date": "2026-12-12",
@@ -3402,14 +3411,14 @@
    "awaySlug": "olomoucko",
    "homeLabel": "Děčín",
    "awayLabel": "Olomoucko",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544639",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2956014/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2956014/data.json",
     "stats": "matches/2956014.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544636,
