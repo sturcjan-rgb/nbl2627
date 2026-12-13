@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-13T09:00:26+00:00",
+ "generatedAt": "2026-12-13T23:51:10+00:00",
  "teams": [
   {
    "slug": "slavia",
@@ -89,23 +89,23 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/bd87c5d17b95173283244bbd063bd7c0S1.png",
    "record": {
     "pos": 3,
-    "w": 11,
+    "w": 12,
     "l": 4,
-    "streak": "L1",
-    "home": "5-2",
+    "streak": "W1",
+    "home": "6-2",
     "away": "6-2",
-    "last5": "WWWWL"
+    "last5": "WWWLW"
    },
-   "games": 15,
+   "games": 16,
    "next": {
-    "datetime": "2026-12-13T17:00:00+01:00",
-    "round": "16. kolo",
-    "venue": "home",
-    "opponent": "USK Praha",
-    "opponentSlug": "usk",
-    "nblId": 544636
+    "datetime": "2026-12-19T17:30:00+01:00",
+    "round": "17. kolo",
+    "venue": "away",
+    "opponent": "NH Ostrava",
+    "opponentSlug": "ostrava",
+    "nblId": 544642
    },
-   "net": 9.0,
+   "net": 8.3,
    "headline": [
     {
      "tone": "bad",
@@ -116,8 +116,8 @@
      "title": "Zavřít rohy"
     },
     {
-     "tone": "good",
-     "title": "Minuty, kdy hrají Čank a Klement"
+     "tone": "warn",
+     "title": "Nefaulovat"
     }
    ],
    "file": "scouting/pisek.json"
@@ -243,52 +243,12 @@
    "file": "scouting/usti.json"
   },
   {
-   "slug": "usk",
-   "name": "USK Praha",
-   "label": "USK",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
-   "record": {
-    "pos": 7,
-    "w": 7,
-    "l": 8,
-    "streak": "W1",
-    "home": "4-4",
-    "away": "3-4",
-    "last5": "WLWLW"
-   },
-   "games": 15,
-   "next": {
-    "datetime": "2026-12-13T17:00:00+01:00",
-    "round": "16. kolo",
-    "venue": "away",
-    "opponent": "Sršni Photomate Písek",
-    "opponentSlug": "pisek",
-    "nblId": 544636
-   },
-   "net": -1.1,
-   "headline": [
-    {
-     "tone": "good",
-     "title": "Minuty, kdy hrají Švec a Kyzlink"
-    },
-    {
-     "tone": "good",
-     "title": "Hrát přes výmalbu"
-    },
-    {
-     "tone": "warn",
-     "title": "Klíčový hráč: Johnson"
-    }
-   ],
-   "file": "scouting/usk.json"
-  },
-  {
    "slug": "brno",
    "name": "PUMPA Basket Brno",
    "label": "Brno",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/6815a88c3e48a5f5ccf3ab08d26cd924S1.png",
    "record": {
-    "pos": 8,
+    "pos": 7,
     "w": 7,
     "l": 9,
     "streak": "W2",
@@ -323,6 +283,46 @@
    "file": "scouting/brno.json"
   },
   {
+   "slug": "usk",
+   "name": "USK Praha",
+   "label": "USK",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
+   "record": {
+    "pos": 8,
+    "w": 7,
+    "l": 9,
+    "streak": "L1",
+    "home": "4-4",
+    "away": "3-5",
+    "last5": "LWLWL"
+   },
+   "games": 16,
+   "next": {
+    "datetime": "2026-12-19T17:30:00+01:00",
+    "round": "17. kolo",
+    "venue": "away",
+    "opponent": "BK Opava",
+    "opponentSlug": "opava",
+    "nblId": 544647
+   },
+   "net": -0.9,
+   "headline": [
+    {
+     "tone": "good",
+     "title": "Minuty, kdy hrají Švec a Kyzlink"
+    },
+    {
+     "tone": "good",
+     "title": "Hrát přes výmalbu"
+    },
+    {
+     "tone": "warn",
+     "title": "Klíčový hráč: Christmas"
+    }
+   ],
+   "file": "scouting/usk.json"
+  },
+  {
    "slug": "opava",
    "name": "BK Opava",
    "label": "Opava",
@@ -330,22 +330,22 @@
    "record": {
     "pos": 9,
     "w": 6,
-    "l": 10,
-    "streak": "W2",
+    "l": 11,
+    "streak": "L1",
     "home": "4-4",
-    "away": "2-6",
-    "last5": "LLLWW"
+    "away": "2-7",
+    "last5": "LLWWL"
    },
-   "games": 16,
+   "games": 17,
    "next": {
-    "datetime": "2026-12-13T18:00:00+01:00",
-    "round": "16. kolo",
-    "venue": "away",
-    "opponent": "BK Loko BaliMania Plzeň",
-    "opponentSlug": "plzen",
-    "nblId": 544637
+    "datetime": "2026-12-19T17:30:00+01:00",
+    "round": "17. kolo",
+    "venue": "home",
+    "opponent": "USK Praha",
+    "opponentSlug": "usk",
+    "nblId": 544647
    },
-   "net": -5.8,
+   "net": -6.1,
    "headline": [
     {
      "tone": "good",
@@ -357,7 +357,7 @@
     },
     {
      "tone": "good",
-     "title": "Hrát přes výmalbu"
+     "title": "Pustit je ke střele z dálky"
     }
    ],
    "file": "scouting/opava.json"
@@ -409,23 +409,23 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/d233c2d1aeacd8ab47255b298e89fabbS1.png",
    "record": {
     "pos": 11,
-    "w": 1,
+    "w": 2,
     "l": 14,
-    "streak": "L8",
-    "home": "0-6",
+    "streak": "W1",
+    "home": "1-6",
     "away": "1-8",
-    "last5": "LLLLL"
+    "last5": "LLLLW"
    },
-   "games": 15,
+   "games": 16,
    "next": {
-    "datetime": "2026-12-13T18:00:00+01:00",
-    "round": "16. kolo",
-    "venue": "home",
-    "opponent": "BK Opava",
-    "opponentSlug": "opava",
-    "nblId": 544637
+    "datetime": "2026-12-18T16:30:00+01:00",
+    "round": "17. kolo",
+    "venue": "away",
+    "opponent": "PUMPA Basket Brno",
+    "opponentSlug": "brno",
+    "nblId": 544646
    },
-   "net": -19.9,
+   "net": -18.0,
    "headline": [
     {
      "tone": "good",
@@ -436,8 +436,8 @@
      "title": "Rozjet zápas"
     },
     {
-     "tone": "warn",
-     "title": "Klíčový hráč: Muhammad"
+     "tone": "good",
+     "title": "Tlačit na míč"
     }
    ],
    "file": "scouting/plzen.json"

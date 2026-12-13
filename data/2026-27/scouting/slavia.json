@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T09:00:26+00:00",
+ "generatedAt": "2026-12-13T23:51:10+00:00",
  "season": "2026/27",
  "slug": "slavia",
  "name": "SK Slavia Praha ERA NBK",
@@ -82,7 +82,7 @@
    "tone": "bad",
    "title": "Blokovat doskok",
    "text": "Útočný doskok <b>34,8 %</b> (1. v lize), druhé šance 243:180. Útočné doskoky: Brown 26, Kříž 24, Owusu-Anane 19.",
-   "weight": 6.95,
+   "weight": 6.9,
    "key": "orb"
   },
   {
@@ -93,11 +93,11 @@
    "key": "close_good"
   },
   {
-   "tone": "good",
-   "title": "Útočit na koš a na fauly",
-   "text": "Soupeři Slavie chodí často na čáru: 27 proměněných TH na 100 střel (10. v lize). Na faulech: Paulicap 9,1/40 min, Böhm 7,4/40 min, Brown 5,9/40 min.",
-   "weight": 5,
-   "key": "foul_prone"
+   "tone": "warn",
+   "title": "Klíčový hráč: Brown",
+   "text": "S ním je Slavia <b>+32,9</b> na 100 držení, bez něj +16,0. Minuty bez něj (263 z 640) jsou příležitost.",
+   "weight": 5.82,
+   "key": "impact"
   }
  ],
  "keyPlayers": [

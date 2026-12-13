@@ -1,9 +1,9 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-13T09:00:26+00:00",
+ "generatedAt": "2026-12-13T23:51:10+00:00",
  "counts": {
   "fixtures": 132,
-  "final": 95,
+  "final": 97,
   "teams": 12,
   "players": 186
  },
@@ -51,18 +51,18 @@
    "file": "teams/usti.json"
   },
   {
-   "slug": "usk",
-   "name": "USK Praha",
-   "label": "USK",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
-   "file": "teams/usk.json"
-  },
-  {
    "slug": "brno",
    "name": "PUMPA Basket Brno",
    "label": "Brno",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/6815a88c3e48a5f5ccf3ab08d26cd924S1.png",
    "file": "teams/brno.json"
+  },
+  {
+   "slug": "usk",
+   "name": "USK Praha",
+   "label": "USK",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
+   "file": "teams/usk.json"
   },
   {
    "slug": "opava",
@@ -1148,6 +1148,28 @@
    "score": [
     90,
     71
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2956213,
+   "date": "2026-12-13",
+   "home": "pisek",
+   "away": "usk",
+   "score": [
+    119,
+    114
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2956214,
+   "date": "2026-12-13",
+   "home": "plzen",
+   "away": "opava",
+   "score": [
+    85,
+    72
    ],
    "status": "final"
   }
