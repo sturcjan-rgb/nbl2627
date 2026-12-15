@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-14T14:16:56+00:00",
+ "generatedAt": "2026-12-15T11:32:50+00:00",
  "teams": [
   {
    "slug": "slavia",
@@ -10,34 +10,34 @@
    "record": {
     "pos": 1,
     "w": 15,
-    "l": 1,
-    "streak": "W9",
-    "home": "8-0",
+    "l": 2,
+    "streak": "L1",
+    "home": "8-1",
     "away": "7-1",
-    "last5": "WWWWW"
+    "last5": "WWWWL"
    },
-   "games": 16,
+   "games": 17,
    "next": {
-    "datetime": "2026-12-14T18:00:00+01:00",
-    "round": "18. kolo",
-    "venue": "home",
-    "opponent": "NH Ostrava",
-    "opponentSlug": "ostrava",
-    "nblId": 544653
+    "datetime": "2026-12-19T17:30:00+01:00",
+    "round": "17. kolo",
+    "venue": "away",
+    "opponent": "BK KVIS Pardubice",
+    "opponentSlug": "pardubice",
+    "nblId": 544643
    },
-   "net": 23.8,
+   "net": 22.1,
    "headline": [
-    {
-     "tone": "bad",
-     "title": "Pozor na 1. čtvrtinu"
-    },
     {
      "tone": "warn",
      "title": "Zavřít rohy"
     },
     {
      "tone": "bad",
-     "title": "Zavřít koš Böhm a Kříž"
+     "title": "Pozor na 1. čtvrtinu"
+    },
+    {
+     "tone": "bad",
+     "title": "Zavřít trojky"
     }
    ],
    "file": "scouting/slavia.json"
@@ -129,23 +129,23 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/70099a97f1dfb8b8103b6e98c427543cS1.png",
    "record": {
     "pos": 4,
-    "w": 10,
+    "w": 11,
     "l": 5,
-    "streak": "L1",
+    "streak": "W1",
     "home": "7-2",
-    "away": "3-3",
-    "last5": "WWWWL"
+    "away": "4-3",
+    "last5": "WWWLW"
    },
-   "games": 15,
+   "games": 16,
    "next": {
-    "datetime": "2026-12-14T18:00:00+01:00",
-    "round": "18. kolo",
-    "venue": "away",
-    "opponent": "SK Slavia Praha ERA NBK",
-    "opponentSlug": "slavia",
-    "nblId": 544653
+    "datetime": "2026-12-19T17:30:00+01:00",
+    "round": "17. kolo",
+    "venue": "home",
+    "opponent": "Sršni Photomate Písek",
+    "opponentSlug": "pisek",
+    "nblId": 544642
    },
-   "net": 7.2,
+   "net": 7.1,
    "headline": [
     {
      "tone": "good",
@@ -272,12 +272,12 @@
      "title": "Minuty, kdy hrají Rychtecký a Stráněl"
     },
     {
-     "tone": "bad",
-     "title": "Blokovat doskok"
+     "tone": "good",
+     "title": "Pustit je ke střele z dálky"
     },
     {
      "tone": "bad",
-     "title": "Zavřít koš Webb a Křivánek"
+     "title": "Blokovat doskok"
     }
    ],
    "file": "scouting/brno.json"

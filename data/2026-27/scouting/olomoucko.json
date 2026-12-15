@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:16:56+00:00",
+ "generatedAt": "2026-12-15T11:32:50+00:00",
  "season": "2026/27",
  "slug": "olomoucko",
  "name": "BK Olomoucko",
@@ -68,7 +68,7 @@
    "tone": "warn",
    "title": "Když faulovat, tak správné hráče",
    "text": "Trestné hody <b>61 %</b> (183/301, 11. v lize). Garita 32/60, Žák 12/28, Bates 15/28. Naopak nefaulovat Williams (15/18).",
-   "weight": 8.8,
+   "weight": 8.85,
    "key": "ft_low"
   },
   {
@@ -86,18 +86,18 @@
    "key": "drb"
   },
   {
+   "tone": "good",
+   "title": "Pustit je ke střele z dálky",
+   "text": "Trojky <b>29 %</b> (119/406, 8. v lize). Williams 11/52, Žák 5/37. Výjimka: <b>Kot</b> (12/24), toho nenechávat volného.",
+   "weight": 7.07,
+   "key": "three_low"
+  },
+  {
    "tone": "warn",
    "title": "Klíčový hráč: Williams",
    "text": "S ním je Olomoucko <b>−17,1</b> na 100 držení, bez něj −41,5. Minuty bez něj (84 z 640) jsou příležitost.",
    "weight": 7.07,
    "key": "impact"
-  },
-  {
-   "tone": "good",
-   "title": "Slabá lavička",
-   "text": "Lavičky prohrává Olomoucko <b>331:547</b>. Tlačit v minutách, kdy střídají.",
-   "weight": 6.38,
-   "key": "bench_lo"
   }
  ],
  "keyPlayers": [

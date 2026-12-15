@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T14:16:56+00:00",
+ "generatedAt": "2026-12-15T11:32:50+00:00",
  "season": "2026/27",
  "slug": "ostrava",
  "name": "NH Ostrava",
@@ -11,72 +11,79 @@
   "gen": "Ostravy",
   "acc": "Ostravu"
  },
- "games": 15,
+ "games": 16,
  "record": {
   "pos": 4,
-  "w": 10,
+  "w": 11,
   "l": 5,
-  "streak": "L1",
+  "streak": "W1",
   "home": "7-2",
-  "away": "3-3",
-  "last5": "WWWWL"
+  "away": "4-3",
+  "last5": "WWWLW"
  },
  "ratings": {
-  "ortg": 111.9,
-  "drtg": 104.7,
-  "net": 7.2,
+  "ortg": 112.7,
+  "drtg": 105.6,
+  "net": 7.1,
   "pace": 78.0,
   "ranks": {
-   "ortg": 4,
-   "drtg": 6,
-   "net": 4,
+   "ortg": 3,
+   "drtg": 7,
+   "net": 5,
    "pace": 9
   },
   "of": 12
  },
  "next": {
-  "datetime": "2026-12-14T18:00:00+01:00",
-  "round": "18. kolo",
-  "venue": "away",
-  "opponent": "SK Slavia Praha ERA NBK",
-  "opponentSlug": "slavia",
-  "nblId": 544653
+  "datetime": "2026-12-19T17:30:00+01:00",
+  "round": "17. kolo",
+  "venue": "home",
+  "opponent": "Sršni Photomate Písek",
+  "opponentSlug": "pisek",
+  "nblId": 544642
  },
  "plan": [
   {
    "tone": "good",
    "title": "Hrát přes výmalbu",
-   "text": "Soupeři Ostravy trefují ve výmalbě <b>61 %</b> a Ostrava má jen 44 bloků za 15 zápasů (4. v lize).",
-   "weight": 7.02,
+   "text": "Soupeři Ostravy trefují ve výmalbě <b>61 %</b> a Ostrava má jen 45 bloků za 16 zápasů (4. v lize).",
+   "weight": 7.09,
    "key": "rim_d"
   },
   {
    "tone": "bad",
    "title": "Zavřít trojky",
-   "text": "Trojky <b>35 %</b> (3. v lize). Hlídat: Palyza 52/98 (53 %), Svoboda 46/123 (37 %).",
-   "weight": 6.53,
+   "text": "Trojky <b>35 %</b> (3. v lize). Hlídat: Palyza 56/105 (53 %), Svoboda 46/123 (37 %).",
+   "weight": 6.73,
    "key": "three_high"
   },
   {
    "tone": "bad",
    "title": "Zavřít koš Screen a Lomax",
-   "text": "Ve výmalbě <b>Screen 74/121</b>, <b>Lomax 49/86</b>. Body z výmalby 554:574.",
-   "weight": 5.55,
+   "text": "Ve výmalbě <b>Screen 81/134</b>, <b>Lomax 56/98</b>. Body z výmalby 598:606.",
+   "weight": 5.35,
    "key": "rim"
-  },
-  {
-   "tone": "bad",
-   "title": "Pozor na 4. čtvrtinu",
-   "text": "4. čtvrtiny vyhrává Ostrava <b>369:298</b> (+4,7 na zápas).",
-   "weight": 5.21,
-   "key": "q_best"
   },
   {
    "tone": "warn",
    "title": "Klíčový hráč: Palyza",
-   "text": "S ním je Ostrava <b>+10,3</b> na 100 držení, bez něj −2,2. Minuty bez něj (152 z 600) jsou příležitost.",
-   "weight": 5.08,
+   "text": "S ním je Ostrava <b>+10,4</b> na 100 držení, bez něj −3,2. Minuty bez něj (159 z 640) jsou příležitost.",
+   "weight": 5.27,
    "key": "impact"
+  },
+  {
+   "tone": "bad",
+   "title": "Nepustit je do koncovky",
+   "text": "Posledních 5 minut zápasů vyhrává Ostrava <b>201:164</b>, vyrovnané koncovky 4-3.",
+   "weight": 5.09,
+   "key": "close_good"
+  },
+  {
+   "tone": "bad",
+   "title": "Pozor na 4. čtvrtinu",
+   "text": "4. čtvrtiny vyhrává Ostrava <b>395:324</b> (+4,4 na zápas).",
+   "weight": 4.88,
+   "key": "q_best"
   },
   {
    "tone": "good",
@@ -86,14 +93,36 @@
    "key": "bad_pair"
   },
   {
-   "tone": "bad",
-   "title": "Nepustit je do koncovky",
-   "text": "Posledních 5 minut zápasů vyhrává Ostrava <b>187:155</b>, vyrovnané koncovky 3-3.",
-   "weight": 4.69,
-   "key": "close_good"
+   "tone": "warn",
+   "title": "Nefaulovat",
+   "text": "Trestné hody <b>71 %</b> (3. v lize). Lomax 64/76, Palyza 55/68.",
+   "weight": 4.5,
+   "key": "ft_high"
   }
  ],
  "keyPlayers": [
+  {
+   "name": "Lukáš Palyza",
+   "short": "Palyza",
+   "shirt": "23",
+   "role": "střelec",
+   "gp": 16,
+   "gs": 15,
+   "mpg": 30.1,
+   "ppg": 16.9,
+   "rpg": 4.7,
+   "apg": 1.9,
+   "ts": 69.9,
+   "usg": 19.7,
+   "active": true,
+   "notes": [
+    "16,9 bodu na zápas, TS 70 %, USG 20 %",
+    "ve výmalbě 14/29",
+    "trojky 56/105 (53 %)",
+    "TH 55/68 (81 %)",
+    "tým s ním +10,4, bez něj −3,2 na 100 držení"
+   ]
+  },
   {
    "name": "Michal Svoboda",
    "short": "Svoboda",
@@ -116,25 +145,26 @@
    ]
   },
   {
-   "name": "Lukáš Palyza",
-   "short": "Palyza",
-   "shirt": "23",
-   "role": "střelec",
-   "gp": 15,
-   "gs": 14,
-   "mpg": 29.9,
-   "ppg": 16.5,
-   "rpg": 4.7,
-   "apg": 1.9,
-   "ts": 69.2,
-   "usg": 19.7,
+   "name": "Alex Lomax",
+   "short": "Lomax",
+   "shirt": "2",
+   "role": "najíždí na koš",
+   "gp": 14,
+   "gs": 12,
+   "mpg": 27.2,
+   "ppg": 14.4,
+   "rpg": 4.9,
+   "apg": 4.1,
+   "ts": 61.9,
+   "usg": 23.2,
    "active": true,
    "notes": [
-    "16,5 bodu na zápas, TS 69 %, USG 20 %",
-    "ve výmalbě 12/26",
-    "trojky 52/98 (53 %)",
-    "TH 50/62 (81 %)",
-    "tým s ním +10,3, bez něj −2,2 na 100 držení"
+    "14,4 bodu na zápas, TS 62 %, USG 23 %",
+    "ve výmalbě 56/98",
+    "trojky 3/16 (19 %)",
+    "TH 64/76 (84 %)",
+    "6,0 asistence na 40 minut",
+    "4,1 ztráty na 40 minut"
    ]
   },
   {
@@ -142,43 +172,21 @@
    "short": "Howlin",
    "shirt": "3",
    "role": "křídlo",
-   "gp": 15,
-   "gs": 6,
-   "mpg": 23.2,
+   "gp": 16,
+   "gs": 7,
+   "mpg": 23.5,
    "ppg": 9.3,
-   "rpg": 3.2,
+   "rpg": 3.1,
    "apg": 1.6,
-   "ts": 48.0,
-   "usg": 21.3,
+   "ts": 47.9,
+   "usg": 21.0,
    "active": true,
    "notes": [
     "9,3 bodu na zápas, TS 48 %, USG 21 %",
-    "ve výmalbě 36/61",
-    "trojky 13/58 (22 %)",
-    "TH 27/38 (71 %)",
-    "tým s ním +1,6, bez něj +15,1 na 100 držení"
-   ]
-  },
-  {
-   "name": "Alex Lomax",
-   "short": "Lomax",
-   "shirt": "2",
-   "role": "najíždí na koš",
-   "gp": 13,
-   "gs": 11,
-   "mpg": 26.7,
-   "ppg": 13.5,
-   "rpg": 4.8,
-   "apg": 3.9,
-   "ts": 60.5,
-   "usg": 22.6,
-   "active": true,
-   "notes": [
-    "13,5 bodu na zápas, TS 60 %, USG 23 %",
-    "ve výmalbě 49/86",
-    "trojky 3/16 (19 %)",
-    "TH 55/67 (82 %)",
-    "5,9 asistence na 40 minut"
+    "ve výmalbě 40/66",
+    "trojky 13/61 (21 %), z rohu 1/10",
+    "TH 28/40 (70 %)",
+    "tým s ním +2,6, bez něj +13,6 na 100 držení"
    ]
   },
   {
@@ -186,21 +194,21 @@
    "short": "Screen",
    "shirt": "4",
    "role": "podkošový hráč",
-   "gp": 12,
-   "gs": 11,
-   "mpg": 26.9,
-   "ppg": 17.5,
-   "rpg": 8.8,
-   "apg": 1.2,
-   "ts": 63.3,
-   "usg": 27.0,
+   "gp": 13,
+   "gs": 12,
+   "mpg": 27.1,
+   "ppg": 17.6,
+   "rpg": 8.5,
+   "apg": 1.3,
+   "ts": 62.9,
+   "usg": 27.3,
    "active": true,
    "notes": [
-    "17,5 bodu na zápas, TS 63 %, USG 27 %",
-    "ve výmalbě 74/121",
-    "TH 55/84 (65 %)",
-    "4,1 ztráty na 40 minut",
-    "40 útočných doskoků"
+    "17,6 bodu na zápas, TS 63 %, USG 27 %",
+    "ve výmalbě 81/134",
+    "TH 60/91 (66 %)",
+    "4,2 ztráty na 40 minut",
+    "42 útočných doskoků"
    ]
   },
   {
@@ -208,19 +216,19 @@
    "short": "Belikov",
    "shirt": "31",
    "role": "křídlo",
-   "gp": 14,
+   "gp": 15,
    "gs": 10,
-   "mpg": 23.0,
-   "ppg": 8.7,
-   "rpg": 4.1,
+   "mpg": 23.3,
+   "ppg": 8.3,
+   "rpg": 3.9,
    "apg": 0.9,
-   "ts": 47.5,
-   "usg": 19.4,
+   "ts": 47.1,
+   "usg": 18.4,
    "active": true,
    "notes": [
-    "8,7 bodu na zápas, TS 48 %, USG 19 %",
-    "ve výmalbě 45/71",
-    "trojky 5/37 (14 %), z rohu 2/8",
+    "8,3 bodu na zápas, TS 47 %, USG 18 %",
+    "ve výmalbě 46/73",
+    "trojky 5/38 (13 %), z rohu 2/8",
     "TH 15/33 (45 %)"
    ]
   }
@@ -232,7 +240,7 @@
    "ftm": 15,
    "fta": 33,
    "pct": 45.5,
-   "ftaPer40": 4.1
+   "ftaPer40": 3.8
   },
   {
    "name": "Dominik Heinzl",
@@ -241,24 +249,32 @@
    "fta": 13,
    "pct": 30.8,
    "ftaPer40": 2.7
+  },
+  {
+   "name": "Pavel Czudek",
+   "short": "Czudek",
+   "ftm": 3,
+   "fta": 8,
+   "pct": 37.5,
+   "ftaPer40": 4.4
   }
  ],
  "dontFoul": [
   {
    "name": "Alex Lomax",
    "short": "Lomax",
-   "ftm": 55,
-   "fta": 67,
-   "pct": 82.1,
-   "ftaPer40": 7.7
+   "ftm": 64,
+   "fta": 76,
+   "pct": 84.2,
+   "ftaPer40": 8.0
   },
   {
    "name": "Lukáš Palyza",
    "short": "Palyza",
-   "ftm": 50,
-   "fta": 62,
-   "pct": 80.6,
-   "ftaPer40": 5.5
+   "ftm": 55,
+   "fta": 68,
+   "pct": 80.9,
+   "ftaPer40": 5.7
   }
  ],
  "shooters": {
@@ -266,9 +282,9 @@
    {
     "name": "Lukáš Palyza",
     "short": "Palyza",
-    "tpm": 52,
-    "tpa": 98,
-    "pct": 53.1,
+    "tpm": 56,
+    "tpa": 105,
+    "pct": 53.3,
     "share": 64,
     "corner": [
      2,
@@ -293,20 +309,20 @@
     "name": "Erik Howlin",
     "short": "Howlin",
     "tpm": 13,
-    "tpa": 58,
-    "pct": 22.4,
-    "share": 45,
+    "tpa": 61,
+    "pct": 21.3,
+    "share": 44,
     "corner": [
      1,
-     7
+     10
     ]
    },
    {
     "name": "Oleksandr Belikov",
     "short": "Belikov",
     "tpm": 5,
-    "tpa": 37,
-    "pct": 13.5,
+    "tpa": 38,
+    "pct": 13.2,
     "share": 32,
     "corner": [
      2,
@@ -319,25 +335,25 @@
   {
    "name": "Andre Screen",
    "short": "Screen",
-   "m": 74,
-   "a": 121,
-   "pct": 61.2,
-   "oreb": 40
+   "m": 81,
+   "a": 134,
+   "pct": 60.4,
+   "oreb": 42
   },
   {
    "name": "Alex Lomax",
    "short": "Lomax",
-   "m": 49,
-   "a": 86,
-   "pct": 57.0,
-   "oreb": 15
+   "m": 56,
+   "a": 98,
+   "pct": 57.1,
+   "oreb": 18
   },
   {
    "name": "Oleksandr Belikov",
    "short": "Belikov",
-   "m": 45,
-   "a": 71,
-   "pct": 63.4,
+   "m": 46,
+   "a": 73,
+   "pct": 63.0,
    "oreb": 17
   }
  ],
@@ -345,25 +361,25 @@
   "impact": {
    "name": "Lukáš Palyza",
    "short": "Palyza",
-   "on": 10.3,
-   "off": -2.2,
-   "diff": 12.5,
-   "min": 447.9,
-   "offMin": 152.1
+   "on": 10.4,
+   "off": -3.2,
+   "diff": 13.6,
+   "min": 481.2,
+   "offMin": 158.8
   },
   "bestPair": {
    "players": [
-    "Adam Číž",
-    "Lukáš Palyza"
+    "Lukáš Palyza",
+    "Michal Svoboda"
    ],
    "short": [
-    "Číž",
-    "Palyza"
+    "Palyza",
+    "Svoboda"
    ],
-   "min": 211.6,
-   "pf": 491,
-   "pa": 400,
-   "pm": 91
+   "min": 328.1,
+   "pf": 727,
+   "pa": 646,
+   "pm": 81
   },
   "worstPair": {
    "players": [
@@ -403,19 +419,6 @@
  },
  "form": {
   "games": [
-   {
-    "fibaId": 2943465,
-    "date": "2026-11-14",
-    "opponent": "Opava",
-    "opponentSlug": "opava",
-    "venue": "home",
-    "score": [
-     77,
-     72
-    ],
-    "result": "W",
-    "net": 8.3
-   },
    {
     "fibaId": 2945550,
     "date": "2026-11-18",
@@ -467,18 +470,26 @@
     ],
     "result": "L",
     "net": -3.0
+   },
+   {
+    "fibaId": 2957004,
+    "date": "2026-12-14",
+    "opponent": "Slavia",
+    "opponentSlug": "slavia",
+    "venue": "away",
+    "score": [
+     97,
+     92
+    ],
+    "result": "W",
+    "net": 5.7
    }
   ],
-  "pf": 469,
-  "pa": 419
+  "pf": 489,
+  "pa": 439
  },
  "rotation": {
   "recent": [
-   {
-    "fibaId": 2947653,
-    "date": "2026-11-21",
-    "opponent": "Olomoucko"
-   },
    {
     "fibaId": 2953274,
     "date": "2026-12-05",
@@ -488,6 +499,11 @@
     "fibaId": 2956015,
     "date": "2026-12-12",
     "opponent": "Pardubice"
+   },
+   {
+    "fibaId": 2957004,
+    "date": "2026-12-14",
+    "opponent": "Slavia"
    }
   ],
   "out": [],
@@ -496,59 +512,59 @@
  "quarters": [
   {
    "q": 1,
-   "pf": 288,
-   "pa": 304,
-   "won": 9,
-   "perGame": -1.1
+   "pf": 320,
+   "pa": 332,
+   "won": 10,
+   "perGame": -0.8
   },
   {
    "q": 2,
-   "pf": 345,
-   "pa": 308,
-   "won": 8,
+   "pf": 366,
+   "pa": 326,
+   "won": 9,
    "perGame": 2.5
   },
   {
    "q": 3,
-   "pf": 317,
-   "pa": 307,
+   "pf": 335,
+   "pa": 327,
    "won": 7,
-   "perGame": 0.7
+   "perGame": 0.5
   },
   {
    "q": 4,
-   "pf": 369,
-   "pa": 298,
+   "pf": 395,
+   "pa": 324,
    "won": 8,
-   "perGame": 4.7
+   "perGame": 4.4
   }
  ],
  "closing": {
   "last5": [
-   187,
-   155
+   201,
+   164
   ],
   "last3": [
-   442,
-   392
+   468,
+   423
   ],
   "first3": [
-   329,
-   363
+   355,
+   384
   ],
   "clutch": {
-   "pts": 39,
-   "opp": 33,
-   "fgm": 11,
-   "fga": 27,
-   "ftm": 15,
-   "fta": 21,
-   "to": 5,
-   "games": 6,
-   "w": 3,
+   "pts": 53,
+   "opp": 42,
+   "fgm": 13,
+   "fga": 30,
+   "ftm": 24,
+   "fta": 32,
+   "to": 10,
+   "games": 7,
+   "w": 4,
    "l": 3,
-   "fgPct": 40.7,
-   "net": 6
+   "fgPct": 43.3,
+   "net": 11
   }
  }
 }
