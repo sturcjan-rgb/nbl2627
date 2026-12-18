@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-18T12:52:51+00:00",
+ "generatedAt": "2026-12-18T17:37:41+00:00",
  "counts": {
   "fixtures": 132,
-  "final": 98,
+  "final": 99,
   "teams": 12,
-  "players": 187
+  "players": 188
  },
  "teams": [
   {
@@ -1181,6 +1181,17 @@
    "score": [
     92,
     97
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2959013,
+   "date": "2026-12-18",
+   "home": "brno",
+   "away": "plzen",
+   "score": [
+    99,
+    82
    ],
    "status": "final"
   }

@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-18T12:52:51+00:00",
+ "generatedAt": "2026-12-18T17:37:41+00:00",
  "minGames": 7,
  "pts": {
   "label": "Body na zápas",
@@ -34,7 +34,7 @@
     "name": "Jermaine Ballisager Webb",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 16,
+    "gp": 17,
     "value": 18.1
    },
    {
@@ -78,14 +78,6 @@
     "value": 14.8
    },
    {
-    "id": "plzen/troy-thomas-damico",
-    "name": "Troy Thomas Dˇamico",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 14,
-    "value": 14.6
-   },
-   {
     "id": "pardubice/jamonda-roshawn-bryant",
     "name": "Jamonda Roshawn Bryant",
     "team": "pardubice",
@@ -102,14 +94,6 @@
     "value": 14.4
    },
    {
-    "id": "plzen/juraj-palenik",
-    "name": "Juraj Palenik",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 16,
-    "value": 14.2
-   },
-   {
     "id": "hradec/elijah-morgan",
     "name": "Elijah Morgan",
     "team": "hradec",
@@ -122,8 +106,24 @@
     "name": "Jaden Dewar Edwards",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 11,
+    "gp": 12,
     "value": 14.1
+   },
+   {
+    "id": "slavia/ronaldo-segu",
+    "name": "Ronaldo Segu",
+    "team": "slavia",
+    "teamLabel": "Slavia",
+    "gp": 14,
+    "value": 14.1
+   },
+   {
+    "id": "usk/tomas-kyzlink",
+    "name": "Tomáš Kyzlink",
+    "team": "usk",
+    "teamLabel": "USK",
+    "gp": 16,
+    "value": 13.9
    }
   ]
  },
@@ -163,28 +163,36 @@
     "value": 7.4
    },
    {
-    "id": "brno/jaden-dewar-edwards",
-    "name": "Jaden Dewar Edwards",
+    "id": "brno/jermaine-ballisager-webb",
+    "name": "Jermaine Ballisager Webb",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 11,
-    "value": 7.0
+    "gp": 17,
+    "value": 6.9
+   },
+   {
+    "id": "plzen/elijah-s-muhammad",
+    "name": "Elijah S Muhammad",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
+    "gp": 10,
+    "value": 6.8
    },
    {
     "id": "plzen/damon-edward-nicholas-jr",
     "name": "Damon Edward Nicholas Jr",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 14,
-    "value": 6.9
+    "gp": 15,
+    "value": 6.7
    },
    {
-    "id": "brno/jermaine-ballisager-webb",
-    "name": "Jermaine Ballisager Webb",
+    "id": "brno/jaden-dewar-edwards",
+    "name": "Jaden Dewar Edwards",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 16,
-    "value": 6.8
+    "gp": 12,
+    "value": 6.7
    },
    {
     "id": "opava/simon-pursl",
@@ -203,22 +211,6 @@
     "value": 6.5
    },
    {
-    "id": "plzen/elijah-s-muhammad",
-    "name": "Elijah S Muhammad",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 9,
-    "value": 6.4
-   },
-   {
-    "id": "plzen/jakub-kojzar",
-    "name": "Jakub Kojzar",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 16,
-    "value": 6.3
-   },
-   {
     "id": "olomoucko/ethan-elijah-garita",
     "name": "Ethan Elijah Garita",
     "team": "olomoucko",
@@ -231,6 +223,14 @@
     "name": "Ethan Maxwell Chargois",
     "team": "opava",
     "teamLabel": "Opava",
+    "gp": 17,
+    "value": 6.1
+   },
+   {
+    "id": "plzen/jakub-kojzar",
+    "name": "Jakub Kojzar",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
     "gp": 17,
     "value": 6.1
    },
@@ -260,8 +260,8 @@
     "name": "Viktor Půlpán",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 16,
-    "value": 6.9
+    "gp": 17,
+    "value": 7.1
    },
    {
     "id": "pisek/vojtech-sykora",
@@ -300,8 +300,8 @@
     "name": "Michal Svojanovský",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 8,
-    "value": 5.1
+    "gp": 9,
+    "value": 5.0
    },
    {
     "id": "brno/petr-krivanek",
@@ -489,7 +489,7 @@
     "name": "Viktor Půlpán",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 16,
+    "gp": 17,
     "value": 1.4
    },
    {
@@ -510,7 +510,7 @@
     "name": "Elijah S Muhammad",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 9,
+    "gp": 10,
     "value": 2.6
    },
    {
@@ -566,8 +566,8 @@
     "name": "Milan Tomáš Stráněl",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 14,
-    "value": 1.1
+    "gp": 15,
+    "value": 1.0
    },
    {
     "id": "pardubice/kamil-svrdlik",
@@ -606,7 +606,7 @@
     "name": "Michal Svojanovský",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 8,
+    "gp": 9,
     "value": 0.6
    },
    {
@@ -622,7 +622,7 @@
     "name": "Jermaine Ballisager Webb",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 16,
+    "gp": 17,
     "value": 0.5
    }
   ]
@@ -659,7 +659,7 @@
     "name": "Jermaine Ballisager Webb",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 16,
+    "gp": 17,
     "value": 18.5
    },
    {
@@ -711,14 +711,6 @@
     "value": 16.4
    },
    {
-    "id": "plzen/troy-thomas-damico",
-    "name": "Troy Thomas Dˇamico",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 14,
-    "value": 16.3
-   },
-   {
     "id": "hradec/justin-banks",
     "name": "Justin Banks",
     "team": "hradec",
@@ -733,6 +725,14 @@
     "teamLabel": "USK",
     "gp": 14,
     "value": 16.1
+   },
+   {
+    "id": "plzen/troy-thomas-damico",
+    "name": "Troy Thomas Dˇamico",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
+    "gp": 15,
+    "value": 15.7
    },
    {
     "id": "opava/simon-pursl",
@@ -772,14 +772,6 @@
     "value": 15.2
    },
    {
-    "id": "brno/jermaine-ballisager-webb",
-    "name": "Jermaine Ballisager Webb",
-    "team": "brno",
-    "teamLabel": "Brno",
-    "gp": 16,
-    "value": 13.7
-   },
-   {
     "id": "pardubice/robert-lee-bonham",
     "name": "Robert Lee Bonham",
     "team": "pardubice",
@@ -800,6 +792,14 @@
     "name": "Erik Timko",
     "team": "decin",
     "teamLabel": "Děčín",
+    "gp": 17,
+    "value": 13.6
+   },
+   {
+    "id": "brno/jermaine-ballisager-webb",
+    "name": "Jermaine Ballisager Webb",
+    "team": "brno",
+    "teamLabel": "Brno",
     "gp": 17,
     "value": 13.6
    },
@@ -840,8 +840,8 @@
     "name": "Troy Thomas Dˇamico",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 14,
-    "value": 12.4
+    "gp": 15,
+    "value": 11.9
    },
    {
     "id": "slavia/javian-mccollum",
@@ -909,8 +909,8 @@
     "name": "Troy Thomas Dˇamico",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 14,
-    "value": 3.0
+    "gp": 15,
+    "value": 2.8
    },
    {
     "id": "pardubice/robert-lee-bonham",
@@ -941,7 +941,7 @@
     "name": "František Váňa",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 12,
+    "gp": 13,
     "value": 2.5
    },
    {
@@ -969,14 +969,6 @@
     "value": 2.3
    },
    {
-    "id": "brno/jaden-dewar-edwards",
-    "name": "Jaden Dewar Edwards",
-    "team": "brno",
-    "teamLabel": "Brno",
-    "gp": 11,
-    "value": 2.3
-   },
-   {
     "id": "pardubice/ryan-everett-moffatt",
     "name": "Ryan Everett Moffatt",
     "team": "pardubice",
@@ -985,12 +977,12 @@
     "value": 2.2
    },
    {
-    "id": "plzen/juraj-palenik",
-    "name": "Juraj Palenik",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 16,
-    "value": 2.1
+    "id": "brno/jaden-dewar-edwards",
+    "name": "Jaden Dewar Edwards",
+    "team": "brno",
+    "teamLabel": "Brno",
+    "gp": 12,
+    "value": 2.2
    },
    {
     "id": "pisek/mikulas-cank",
@@ -998,6 +990,14 @@
     "team": "pisek",
     "teamLabel": "Písek",
     "gp": 16,
+    "value": 2.1
+   },
+   {
+    "id": "slavia/jaromir-bohacik",
+    "name": "Jaromír Bohačík",
+    "team": "slavia",
+    "teamLabel": "Slavia",
+    "gp": 14,
     "value": 2.1
    }
   ]
@@ -1046,14 +1046,6 @@
     "value": 67.1
    },
    {
-    "id": "plzen/troy-thomas-damico",
-    "name": "Troy Thomas Dˇamico",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 14,
-    "value": 66.1
-   },
-   {
     "id": "usk/patrik-auda",
     "name": "Patrik Auda",
     "team": "usk",
@@ -1062,20 +1054,28 @@
     "value": 65.4
    },
    {
+    "id": "plzen/elijah-s-muhammad",
+    "name": "Elijah S Muhammad",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
+    "gp": 10,
+    "value": 65.3
+   },
+   {
+    "id": "plzen/troy-thomas-damico",
+    "name": "Troy Thomas Dˇamico",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
+    "gp": 15,
+    "value": 64.9
+   },
+   {
     "id": "hradec/cortesao-joao-eduardo",
     "name": "Cortesao Joao Eduardo",
     "team": "hradec",
     "teamLabel": "Hradec",
     "gp": 11,
     "value": 64.4
-   },
-   {
-    "id": "plzen/elijah-s-muhammad",
-    "name": "Elijah S Muhammad",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 9,
-    "value": 64.3
    },
    {
     "id": "opava/simon-pursl",
@@ -1118,12 +1118,12 @@
     "value": 63.2
    },
    {
-    "id": "brno/jermaine-ballisager-webb",
-    "name": "Jermaine Ballisager Webb",
-    "team": "brno",
-    "teamLabel": "Brno",
-    "gp": 16,
-    "value": 63.2
+    "id": "ostrava/andre-screen",
+    "name": "Andre Screen",
+    "team": "ostrava",
+    "teamLabel": "Ostrava",
+    "gp": 13,
+    "value": 62.9
    }
   ]
  },
@@ -1187,14 +1187,6 @@
     "value": 62.8
    },
    {
-    "id": "plzen/troy-thomas-damico",
-    "name": "Troy Thomas Dˇamico",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 14,
-    "value": 62.3
-   },
-   {
     "id": "hradec/cortesao-joao-eduardo",
     "name": "Cortesao Joao Eduardo",
     "team": "hradec",
@@ -1209,6 +1201,14 @@
     "teamLabel": "USK",
     "gp": 16,
     "value": 61.6
+   },
+   {
+    "id": "plzen/troy-thomas-damico",
+    "name": "Troy Thomas Dˇamico",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
+    "gp": 15,
+    "value": 61.1
    },
    {
     "id": "hradec/martin-roub",
@@ -1304,14 +1304,6 @@
     "value": 44.8
    },
    {
-    "id": "plzen/troy-thomas-damico",
-    "name": "Troy Thomas Dˇamico",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 14,
-    "value": 43.8
-   },
-   {
     "id": "hradec/cortesao-joao-eduardo",
     "name": "Cortesao Joao Eduardo",
     "team": "hradec",
@@ -1326,6 +1318,14 @@
     "teamLabel": "Ústí",
     "gp": 14,
     "value": 43.3
+   },
+   {
+    "id": "plzen/troy-thomas-damico",
+    "name": "Troy Thomas Dˇamico",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
+    "gp": 15,
+    "value": 42.4
    },
    {
     "id": "slavia/javian-mccollum",
@@ -1401,7 +1401,7 @@
     "name": "Troy Thomas Dˇamico",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 14,
+    "gp": 15,
     "value": 86.5
    },
    {
@@ -1427,6 +1427,14 @@
     "teamLabel": "Hradec",
     "gp": 15,
     "value": 85.2
+   },
+   {
+    "id": "plzen/elijah-s-muhammad",
+    "name": "Elijah S Muhammad",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
+    "gp": 10,
+    "value": 85.0
    },
    {
     "id": "decin/erik-timko",
@@ -1461,14 +1469,6 @@
     "value": 84.6
    },
    {
-    "id": "plzen/elijah-s-muhammad",
-    "name": "Elijah S Muhammad",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 9,
-    "value": 84.4
-   },
-   {
     "id": "ostrava/alex-lomax",
     "name": "Alex Lomax",
     "team": "ostrava",
@@ -1477,20 +1477,20 @@
     "value": 84.2
    },
    {
-    "id": "brno/vojtech-synacek",
-    "name": "Vojtěch Synáček",
-    "team": "brno",
-    "teamLabel": "Brno",
-    "gp": 16,
-    "value": 83.6
-   },
-   {
     "id": "olomoucko/asa-williams",
     "name": "Asa Williams",
     "team": "olomoucko",
     "teamLabel": "Olomoucko",
     "gp": 7,
     "value": 83.3
+   },
+   {
+    "id": "brno/vojtech-synacek",
+    "name": "Vojtěch Synáček",
+    "team": "brno",
+    "teamLabel": "Brno",
+    "gp": 17,
+    "value": 82.7
    },
    {
     "id": "pardubice/robert-lee-bonham",
@@ -1530,20 +1530,20 @@
     "value": 29.9
    },
    {
-    "id": "brno/vojtech-synacek",
-    "name": "Vojtěch Synáček",
-    "team": "brno",
-    "teamLabel": "Brno",
-    "gp": 16,
-    "value": 29.4
-   },
-   {
     "id": "pisek/jan-karlovsky",
     "name": "Jan Karlovský",
     "team": "pisek",
     "teamLabel": "Písek",
     "gp": 16,
     "value": 29.2
+   },
+   {
+    "id": "brno/vojtech-synacek",
+    "name": "Vojtěch Synáček",
+    "team": "brno",
+    "teamLabel": "Brno",
+    "gp": 17,
+    "value": 28.8
    },
    {
     "id": "slavia/javian-mccollum",
@@ -1586,6 +1586,14 @@
     "value": 26.6
    },
    {
+    "id": "plzen/frantisek-vana",
+    "name": "František Váňa",
+    "team": "plzen",
+    "teamLabel": "Plzeň",
+    "gp": 13,
+    "value": 26.5
+   },
+   {
     "id": "hradec/elijah-morgan",
     "name": "Elijah Morgan",
     "team": "hradec",
@@ -1602,14 +1610,6 @@
     "value": 26.3
    },
    {
-    "id": "plzen/frantisek-vana",
-    "name": "František Váňa",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 12,
-    "value": 26.1
-   },
-   {
     "id": "opava/elijah-kole-tucker",
     "name": "Elijah Kole Tucker",
     "team": "opava",
@@ -1618,12 +1618,12 @@
     "value": 26.0
    },
    {
-    "id": "usk/kenneth-jamar-doucet",
-    "name": "Kenneth Jamar Doucet",
-    "team": "usk",
-    "teamLabel": "USK",
-    "gp": 13,
-    "value": 25.4
+    "id": "brno/jermaine-ballisager-webb",
+    "name": "Jermaine Ballisager Webb",
+    "team": "brno",
+    "teamLabel": "Brno",
+    "gp": 17,
+    "value": 25.7
    }
   ]
  },
@@ -1760,8 +1760,8 @@
     "name": "Elijah S Muhammad",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 9,
-    "value": 26.8
+    "gp": 10,
+    "value": 29.8
    },
    {
     "id": "olomoucko/asa-williams",
@@ -1844,14 +1844,6 @@
     "value": 16.7
    },
    {
-    "id": "plzen/michal-svojanovsky",
-    "name": "Michal Svojanovský",
-    "team": "plzen",
-    "teamLabel": "Plzeň",
-    "gp": 8,
-    "value": 14.3
-   },
-   {
     "id": "ostrava/lukas-palyza",
     "name": "Lukáš Palyza",
     "team": "ostrava",
@@ -1874,6 +1866,14 @@
     "teamLabel": "Pardubice",
     "gp": 16,
     "value": 11.8
+   },
+   {
+    "id": "pardubice/jamonda-roshawn-bryant",
+    "name": "Jamonda Roshawn Bryant",
+    "team": "pardubice",
+    "teamLabel": "Pardubice",
+    "gp": 17,
+    "value": 11.4
    }
   ]
  },
@@ -1897,6 +1897,14 @@
     "value": 4
    },
    {
+    "id": "brno/viktor-pulpan",
+    "name": "Viktor Půlpán",
+    "team": "brno",
+    "teamLabel": "Brno",
+    "gp": 17,
+    "value": 3
+   },
+   {
     "id": "pardubice/zed-jackson-key",
     "name": "Zed Jackson Key",
     "team": "pardubice",
@@ -1905,11 +1913,11 @@
     "value": 3
    },
    {
-    "id": "brno/viktor-pulpan",
-    "name": "Viktor Půlpán",
+    "id": "brno/jermaine-ballisager-webb",
+    "name": "Jermaine Ballisager Webb",
     "team": "brno",
     "teamLabel": "Brno",
-    "gp": 16,
+    "gp": 17,
     "value": 2
    },
    {
@@ -1925,7 +1933,7 @@
     "name": "Damon Edward Nicholas Jr",
     "team": "plzen",
     "teamLabel": "Plzeň",
-    "gp": 14,
+    "gp": 15,
     "value": 2
    },
    {
@@ -1961,6 +1969,14 @@
     "value": 2
    },
    {
+    "id": "brno/jaden-dewar-edwards",
+    "name": "Jaden Dewar Edwards",
+    "team": "brno",
+    "teamLabel": "Brno",
+    "gp": 12,
+    "value": 2
+   },
+   {
     "id": "decin/jan-sterba",
     "name": "Jan Štěrba",
     "team": "decin",
@@ -1977,27 +1993,11 @@
     "value": 2
    },
    {
-    "id": "brno/jaden-dewar-edwards",
-    "name": "Jaden Dewar Edwards",
-    "team": "brno",
-    "teamLabel": "Brno",
-    "gp": 11,
-    "value": 2
-   },
-   {
     "id": "opava/simon-pursl",
     "name": "Šimon Puršl",
     "team": "opava",
     "teamLabel": "Opava",
     "gp": 15,
-    "value": 2
-   },
-   {
-    "id": "brno/milan-tomas-stranel",
-    "name": "Milan Tomáš Stráněl",
-    "team": "brno",
-    "teamLabel": "Brno",
-    "gp": 14,
     "value": 2
    }
   ]

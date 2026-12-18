@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-18T12:52:51+00:00",
+ "generatedAt": "2026-12-18T17:37:41+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
-  "final": 98,
-  "scheduled": 33,
+  "final": 99,
+  "scheduled": 32,
   "withFiba": 132
  },
  "teams": {
@@ -3516,7 +3516,10 @@
    "time": "16:30",
    "home": "PUMPA Basket Brno",
    "away": "BK Loko BaliMania Plzeň",
-   "score": null,
+   "score": {
+    "home": 99,
+    "away": 82
+   },
    "quarters": null,
    "roundNum": 17,
    "date": "2026-12-18",
@@ -3524,14 +3527,14 @@
    "awaySlug": "plzen",
    "homeLabel": "Brno",
    "awayLabel": "Plzeň",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544646",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2959013/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2959013/data.json",
     "stats": "matches/2959013.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544642,
