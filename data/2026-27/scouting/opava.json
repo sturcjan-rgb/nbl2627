@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:18:14+00:00",
+ "generatedAt": "2026-12-19T18:28:53+00:00",
  "season": "2026/27",
  "slug": "opava",
  "name": "BK Opava",
@@ -30,7 +30,7 @@
    "ortg": 10,
    "drtg": 8,
    "net": 9,
-   "pace": 5
+   "pace": 6
   },
   "of": 12
  },
@@ -61,7 +61,7 @@
    "tone": "good",
    "title": "Pustit je ke střele z dálky",
    "text": "Trojky <b>28 %</b> (152/533, 12. v lize). Šiřina 28/112, Montgomery 18/69. Výjimka: <b>Švandrlík</b> (41/113), toho nenechávat volného.",
-   "weight": 7.6,
+   "weight": 7.53,
    "key": "three_low"
   },
   {
@@ -91,6 +91,13 @@
    "text": "Z rychlého útoku prohrává Opava <b>191:247</b>. Návrat do obrany jim nejde.",
    "weight": 4.65,
    "key": "fast_d"
+  },
+  {
+   "tone": "warn",
+   "title": "Míč neztrácí",
+   "text": "Ztráty jen v <b>14,7 % držení</b> (3. v lize). Body z presinku nečekat, bránit postupný útok.",
+   "weight": 4,
+   "key": "tov_low"
   }
  ],
  "keyPlayers": [

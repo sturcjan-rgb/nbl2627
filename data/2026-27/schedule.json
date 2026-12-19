@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-19T12:18:14+00:00",
+ "generatedAt": "2026-12-19T18:28:53+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
-  "final": 99,
-  "scheduled": 32,
+  "final": 101,
+  "scheduled": 28,
   "withFiba": 132
  },
  "teams": {
@@ -3545,7 +3545,10 @@
    "time": "17:30",
    "home": "NH Ostrava",
    "away": "Sršni Photomate Písek",
-   "score": null,
+   "score": {
+    "home": 93,
+    "away": 83
+   },
    "quarters": null,
    "roundNum": 17,
    "date": "2026-12-19",
@@ -3553,14 +3556,14 @@
    "awaySlug": "pisek",
    "homeLabel": "Ostrava",
    "awayLabel": "Písek",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544642",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2959208/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2959208/data.json",
     "stats": "matches/2959208.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544643,
@@ -3571,7 +3574,10 @@
    "time": "17:30",
    "home": "BK KVIS Pardubice",
    "away": "SK Slavia Praha ERA NBK",
-   "score": null,
+   "score": {
+    "home": 76,
+    "away": 71
+   },
    "quarters": null,
    "roundNum": 17,
    "date": "2026-12-19",
@@ -3579,14 +3585,14 @@
    "awaySlug": "slavia",
    "homeLabel": "Pardubice",
    "awayLabel": "Slavia",
-   "status": "scheduled",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544643",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2959209/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2959209/data.json",
     "stats": "matches/2959209.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544647,
@@ -3605,7 +3611,7 @@
    "awaySlug": "usk",
    "homeLabel": "Opava",
    "awayLabel": "USK",
-   "status": "scheduled",
+   "status": "live",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544647",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2959211/",
@@ -3631,7 +3637,7 @@
    "awaySlug": "hradec",
    "homeLabel": "Děčín",
    "awayLabel": "Hradec",
-   "status": "scheduled",
+   "status": "live",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544644",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2959210/",

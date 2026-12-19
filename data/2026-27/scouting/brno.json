@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:18:14+00:00",
+ "generatedAt": "2026-12-19T18:28:53+00:00",
  "season": "2026/27",
  "slug": "brno",
  "name": "PUMPA Basket Brno",
@@ -30,7 +30,7 @@
    "ortg": 9,
    "drtg": 3,
    "net": 6,
-   "pace": 3
+   "pace": 4
   },
   "of": 12
  },
@@ -49,13 +49,6 @@
    "text": "Spolu 103 minut, skóre <b>185:235</b>, soupeř proti nim eFG 52 %. To jsou minuty na útok.",
    "weight": 8.0,
    "key": "bad_pair"
-  },
-  {
-   "tone": "good",
-   "title": "Pustit je ke střele z dálky",
-   "text": "Trojky <b>29 %</b> (132/449, 8. v lize). Synáček 17/63, Křivánek 12/51. Výjimka: <b>Edwards</b> (27/71), toho nenechávat volného.",
-   "weight": 7.0,
-   "key": "three_low"
   },
   {
    "tone": "bad",
@@ -84,6 +77,13 @@
    "text": "Soupeři Brna chodí často na čáru: 28 proměněných TH na 100 střel (12. v lize). Na faulech: Rychtecký 8,0/40 min, Stráněl 7,2/40 min, Ivánek 6,4/40 min.",
    "weight": 5,
    "key": "foul_prone"
+  },
+  {
+   "tone": "warn",
+   "title": "Hlídat střelce",
+   "text": "Edwards trefil trojky 27/71 (38 %), Stráněl 9/24.",
+   "weight": 3.5,
+   "key": "shooter"
   },
   {
    "tone": "bad",

@@ -1,71 +1,31 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-19T12:18:14+00:00",
+ "generatedAt": "2026-12-19T18:28:53+00:00",
  "teams": [
-  {
-   "slug": "slavia",
-   "name": "SK Slavia Praha ERA NBK",
-   "label": "Slavia",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/7aa188dfbe3d731fb1199e1c55a72312S1.png",
-   "record": {
-    "pos": 1,
-    "w": 15,
-    "l": 2,
-    "streak": "L1",
-    "home": "8-1",
-    "away": "7-1",
-    "last5": "WWWWL"
-   },
-   "games": 17,
-   "next": {
-    "datetime": "2026-12-19T17:30:00+01:00",
-    "round": "17. kolo",
-    "venue": "away",
-    "opponent": "BK KVIS Pardubice",
-    "opponentSlug": "pardubice",
-    "nblId": 544643
-   },
-   "net": 22.1,
-   "headline": [
-    {
-     "tone": "warn",
-     "title": "Zavřít rohy"
-    },
-    {
-     "tone": "bad",
-     "title": "Pozor na 1. čtvrtinu"
-    },
-    {
-     "tone": "bad",
-     "title": "Zavřít trojky"
-    }
-   ],
-   "file": "scouting/slavia.json"
-  },
   {
    "slug": "pardubice",
    "name": "BK KVIS Pardubice",
    "label": "Pardubice",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/ea863234232dc6cd5da9faaab40b442eS1.png",
    "record": {
-    "pos": 2,
-    "w": 15,
+    "pos": 1,
+    "w": 16,
     "l": 2,
-    "streak": "W9",
-    "home": "7-1",
+    "streak": "W10",
+    "home": "8-1",
     "away": "8-1",
     "last5": "WWWWW"
    },
-   "games": 17,
+   "games": 18,
    "next": {
-    "datetime": "2026-12-19T17:30:00+01:00",
-    "round": "17. kolo",
+    "datetime": "2026-12-27T15:30:00+01:00",
+    "round": "19. kolo",
     "venue": "home",
-    "opponent": "SK Slavia Praha ERA NBK",
-    "opponentSlug": "slavia",
-    "nblId": 544643
+    "opponent": "SLUNETA Ústí nad Labem",
+    "opponentSlug": "usti",
+    "nblId": 544656
    },
-   "net": 14.6,
+   "net": 14.0,
    "headline": [
     {
      "tone": "bad",
@@ -83,44 +43,44 @@
    "file": "scouting/pardubice.json"
   },
   {
-   "slug": "pisek",
-   "name": "Sršni Photomate Písek",
-   "label": "Písek",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/bd87c5d17b95173283244bbd063bd7c0S1.png",
+   "slug": "slavia",
+   "name": "SK Slavia Praha ERA NBK",
+   "label": "Slavia",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/7aa188dfbe3d731fb1199e1c55a72312S1.png",
    "record": {
-    "pos": 3,
-    "w": 12,
-    "l": 4,
-    "streak": "W1",
-    "home": "6-2",
-    "away": "6-2",
-    "last5": "WWWLW"
+    "pos": 2,
+    "w": 15,
+    "l": 3,
+    "streak": "L2",
+    "home": "8-1",
+    "away": "7-2",
+    "last5": "WWWLL"
    },
-   "games": 16,
+   "games": 18,
    "next": {
-    "datetime": "2026-12-19T17:30:00+01:00",
-    "round": "17. kolo",
-    "venue": "away",
-    "opponent": "NH Ostrava",
-    "opponentSlug": "ostrava",
-    "nblId": 544642
+    "datetime": "2026-12-27T15:00:00+01:00",
+    "round": "19. kolo",
+    "venue": "home",
+    "opponent": "Sršni Photomate Písek",
+    "opponentSlug": "pisek",
+    "nblId": 544654
    },
-   "net": 8.3,
+   "net": 20.6,
    "headline": [
-    {
-     "tone": "bad",
-     "title": "Zavřít koš M. Svoboda a J. Svoboda"
-    },
     {
      "tone": "warn",
      "title": "Zavřít rohy"
     },
     {
-     "tone": "warn",
-     "title": "Nefaulovat"
+     "tone": "bad",
+     "title": "Zavřít trojky"
+    },
+    {
+     "tone": "bad",
+     "title": "Pozor na 1. čtvrtinu"
     }
    ],
-   "file": "scouting/pisek.json"
+   "file": "scouting/slavia.json"
   },
   {
    "slug": "ostrava",
@@ -128,24 +88,24 @@
    "label": "Ostrava",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/70099a97f1dfb8b8103b6e98c427543cS1.png",
    "record": {
-    "pos": 4,
-    "w": 11,
+    "pos": 3,
+    "w": 12,
     "l": 5,
-    "streak": "W1",
-    "home": "7-2",
+    "streak": "W2",
+    "home": "8-2",
     "away": "4-3",
-    "last5": "WWWLW"
+    "last5": "WWLWW"
    },
-   "games": 16,
+   "games": 17,
    "next": {
-    "datetime": "2026-12-19T17:30:00+01:00",
-    "round": "17. kolo",
+    "datetime": "2026-12-27T17:45:00+01:00",
+    "round": "19. kolo",
     "venue": "home",
-    "opponent": "Sršni Photomate Písek",
-    "opponentSlug": "pisek",
-    "nblId": 544642
+    "opponent": "BK ARMEX ENERGY Děčín",
+    "opponentSlug": "decin",
+    "nblId": 544655
    },
-   "net": 7.1,
+   "net": 7.5,
    "headline": [
     {
      "tone": "good",
@@ -157,10 +117,50 @@
     },
     {
      "tone": "bad",
-     "title": "Zavřít koš Screen a Lomax"
+     "title": "Nepustit je do koncovky"
     }
    ],
    "file": "scouting/ostrava.json"
+  },
+  {
+   "slug": "pisek",
+   "name": "Sršni Photomate Písek",
+   "label": "Písek",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/bd87c5d17b95173283244bbd063bd7c0S1.png",
+   "record": {
+    "pos": 4,
+    "w": 12,
+    "l": 5,
+    "streak": "L1",
+    "home": "6-2",
+    "away": "6-3",
+    "last5": "WWLWL"
+   },
+   "games": 17,
+   "next": {
+    "datetime": "2026-12-27T15:00:00+01:00",
+    "round": "19. kolo",
+    "venue": "away",
+    "opponent": "SK Slavia Praha ERA NBK",
+    "opponentSlug": "slavia",
+    "nblId": 544654
+   },
+   "net": 6.9,
+   "headline": [
+    {
+     "tone": "bad",
+     "title": "Zavřít koš M. Svoboda a Slowiak"
+    },
+    {
+     "tone": "warn",
+     "title": "Zavřít rohy"
+    },
+    {
+     "tone": "good",
+     "title": "Minuty, kdy hrají Čank a Klement"
+    }
+   ],
+   "file": "scouting/pisek.json"
   },
   {
    "slug": "decin",
@@ -272,12 +272,12 @@
      "title": "Minuty, kdy hrají Rychtecký a Stráněl"
     },
     {
-     "tone": "good",
-     "title": "Pustit je ke střele z dálky"
-    },
-    {
      "tone": "bad",
      "title": "Blokovat doskok"
+    },
+    {
+     "tone": "warn",
+     "title": "Klíčový hráč: Křivánek"
     }
    ],
    "file": "scouting/brno.json"
