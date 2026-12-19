@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T18:28:53+00:00",
+ "generatedAt": "2026-12-19T18:56:02+00:00",
  "season": "2026/27",
  "slug": "decin",
  "name": "BK ARMEX ENERGY Děčín",
@@ -11,21 +11,21 @@
   "gen": "Děčína",
   "acc": "Děčín"
  },
- "games": 17,
+ "games": 18,
  "record": {
   "pos": 5,
   "w": 10,
-  "l": 7,
-  "streak": "W1",
-  "home": "7-1",
+  "l": 8,
+  "streak": "L1",
+  "home": "7-2",
   "away": "3-6",
-  "last5": "WLWLW"
+  "last5": "LWLWL"
  },
  "ratings": {
-  "ortg": 109.0,
-  "drtg": 101.7,
-  "net": 7.2,
-  "pace": 77.6,
+  "ortg": 108.3,
+  "drtg": 101.4,
+  "net": 6.9,
+  "pace": 77.5,
   "ranks": {
    "ortg": 6,
    "drtg": 3,
@@ -35,67 +35,60 @@
   "of": 12
  },
  "next": {
-  "datetime": "2026-12-19T18:00:00+01:00",
-  "round": "17. kolo",
-  "venue": "home",
-  "opponent": "BK GAPA Hradec Králové",
-  "opponentSlug": "hradec",
-  "nblId": 544644
+  "datetime": "2026-12-27T17:45:00+01:00",
+  "round": "19. kolo",
+  "venue": "away",
+  "opponent": "NH Ostrava",
+  "opponentSlug": "ostrava",
+  "nblId": 544655
  },
  "plan": [
   {
    "tone": "bad",
    "title": "Zavřít koš Timko a Houška",
-   "text": "Ve výmalbě <b>Timko 63/91</b>, <b>Houška 55/87</b>. Body z výmalby 630:488.",
-   "weight": 7.55,
+   "text": "Ve výmalbě <b>Timko 67/96</b>, <b>Houška 58/93</b>. Body z výmalby 654:518.",
+   "weight": 7.7,
    "key": "rim"
   },
   {
    "tone": "good",
    "title": "Pustit je ke střele z dálky",
-   "text": "Trojky <b>29 %</b> (139/483, 11. v lize). Vyoral 22/83, Houška 19/75. Výjimka: <b>Pomikálek</b> (21/58), toho nenechávat volného.",
-   "weight": 7.33,
+   "text": "Trojky <b>29 %</b> (147/514, 12. v lize). Vyoral 23/89, Houška 22/81. Výjimka: <b>Pomikálek</b> (22/61), toho nenechávat volného.",
+   "weight": 7.47,
    "key": "three_low"
   },
   {
    "tone": "bad",
    "title": "Blokovat doskok",
-   "text": "Útočný doskok <b>34,8 %</b> (1. v lize), druhé šance 226:197. Útočné doskoky: Grazulis 47, Pomikálek 27, Timko 25.",
+   "text": "Útočný doskok <b>34,8 %</b> (1. v lize), druhé šance 248:207. Útočné doskoky: Grazulis 49, Timko 29, Pomikálek 27.",
    "weight": 6.9,
    "key": "orb"
   },
   {
-   "tone": "warn",
-   "title": "Klíčový hráč: Timko",
-   "text": "S ním je Děčín <b>+12,3</b> na 100 držení, bez něj −4,8. Minuty bez něj (205 z 685) jsou příležitost.",
-   "weight": 5.85,
-   "key": "impact"
-  },
-  {
    "tone": "good",
    "title": "Minuty, kdy hrají Křišťan a Mortant",
-   "text": "Spolu 72 minut, skóre <b>123:151</b>, soupeř proti nim eFG 48 %. To jsou minuty na útok.",
-   "weight": 5.8,
+   "text": "Spolu 84 minut, skóre <b>141:170</b>, soupeř proti nim eFG 49 %. To jsou minuty na útok.",
+   "weight": 5.9,
    "key": "bad_pair"
   },
   {
    "tone": "warn",
-   "title": "Nefaulovat",
-   "text": "Trestné hody <b>71 %</b> (2. v lize). Timko 78/92, Vyoral 49/52.",
-   "weight": 4.5,
-   "key": "ft_high"
+   "title": "Klíčový hráč: Timko",
+   "text": "S ním je Děčín <b>+11,4</b> na 100 držení, bez něj −4,0. Minuty bez něj (216 z 725) jsou příležitost.",
+   "weight": 5.57,
+   "key": "impact"
   },
   {
    "tone": "bad",
    "title": "Pozor na 4. čtvrtinu",
-   "text": "4. čtvrtiny vyhrává Děčín <b>379:313</b> (+3,9 na zápas).",
-   "weight": 4.27,
+   "text": "4. čtvrtiny vyhrává Děčín <b>395:328</b> (+3,7 na zápas).",
+   "weight": 4.09,
    "key": "q_best"
   },
   {
    "tone": "good",
    "title": "Hrát přes výmalbu",
-   "text": "Soupeři Děčína trefují ve výmalbě <b>50 %</b> a Děčín má jen 24 bloků za 17 zápasů (11. v lize).",
+   "text": "Soupeři Děčína trefují ve výmalbě <b>50 %</b> a Děčín má jen 28 bloků za 18 zápasů (11. v lize).",
    "weight": 4.0,
    "key": "rim_d"
   }
@@ -106,21 +99,22 @@
    "short": "Timko",
    "shirt": "20",
    "role": "najíždí na koš",
-   "gp": 17,
-   "gs": 16,
-   "mpg": 28.3,
-   "ppg": 17.6,
-   "rpg": 3.7,
-   "apg": 2.5,
+   "gp": 18,
+   "gs": 17,
+   "mpg": 28.2,
+   "ppg": 17.3,
+   "rpg": 3.8,
+   "apg": 2.6,
    "ts": 63.2,
-   "usg": 24.7,
+   "usg": 24.2,
    "active": true,
    "notes": [
-    "17,6 bodu na zápas, TS 63 %, USG 25 %",
-    "ve výmalbě 63/91",
-    "trojky 28/90 (31 %), z rohu 4/14",
-    "TH 78/92 (85 %)",
-    "tým s ním +12,3, bez něj −4,8 na 100 držení"
+    "17,3 bodu na zápas, TS 63 %, USG 24 %",
+    "ve výmalbě 67/96",
+    "trojky 29/94 (31 %), z rohu 5/15",
+    "TH 79/93 (85 %)",
+    "29 útočných doskoků",
+    "tým s ním +11,4, bez něj −4,0 na 100 držení"
    ]
   },
   {
@@ -128,42 +122,42 @@
    "short": "Houška",
    "shirt": "15",
    "role": "rozehrávač",
-   "gp": 17,
+   "gp": 18,
    "gs": 6,
    "mpg": 25.7,
-   "ppg": 13.4,
-   "rpg": 5.8,
-   "apg": 4.2,
-   "ts": 55.7,
-   "usg": 24.4,
+   "ppg": 13.7,
+   "rpg": 6.1,
+   "apg": 4.0,
+   "ts": 55.8,
+   "usg": 24.9,
    "active": true,
    "notes": [
-    "13,4 bodu na zápas, TS 56 %, USG 24 %",
-    "ve výmalbě 55/87",
-    "trojky 19/75 (25 %)",
-    "TH 61/95 (64 %)",
-    "6,5 asistence na 40 minut"
+    "13,7 bodu na zápas, TS 56 %, USG 25 %",
+    "ve výmalbě 58/93",
+    "trojky 22/81 (27 %)",
+    "TH 64/103 (62 %)",
+    "6,2 asistence na 40 minut"
    ]
   },
   {
    "name": "Tomáš Pomikálek",
    "short": "Pomikálek",
    "shirt": "5",
-   "role": "křídlo",
-   "gp": 17,
+   "role": "doskakovač",
+   "gp": 18,
    "gs": 7,
-   "mpg": 20.9,
+   "mpg": 20.7,
    "ppg": 9.1,
-   "rpg": 4.6,
-   "apg": 1.4,
-   "ts": 59.2,
-   "usg": 17.5,
+   "rpg": 4.7,
+   "apg": 1.3,
+   "ts": 59.7,
+   "usg": 17.4,
    "active": true,
    "notes": [
-    "9,1 bodu na zápas, TS 59 %, USG 18 %",
+    "9,1 bodu na zápas, TS 60 %, USG 17 %",
     "ve výmalbě 32/54",
-    "trojky 21/58 (36 %)",
-    "TH 26/36 (72 %)",
+    "trojky 22/61 (36 %)",
+    "TH 29/40 (72 %)",
     "27 útočných doskoků"
    ]
   },
@@ -172,43 +166,20 @@
    "short": "Štěrba",
    "shirt": "16",
    "role": "doskakovač",
-   "gp": 14,
-   "gs": 11,
-   "mpg": 22.9,
-   "ppg": 8.6,
-   "rpg": 6.1,
+   "gp": 15,
+   "gs": 12,
+   "mpg": 23.2,
+   "ppg": 8.3,
+   "rpg": 6.3,
    "apg": 1.9,
-   "ts": 61.7,
-   "usg": 15.4,
+   "ts": 58.9,
+   "usg": 15.3,
    "active": true,
    "notes": [
-    "8,6 bodu na zápas, TS 62 %, USG 15 %",
-    "ve výmalbě 26/42",
-    "trojky 15/40 (38 %)",
-    "TH 24/32 (75 %)"
-   ]
-  },
-  {
-   "name": "Marius Grazulis",
-   "short": "Grazulis",
-   "shirt": "7",
-   "role": "podkošový hráč",
-   "gp": 17,
-   "gs": 3,
-   "mpg": 18.3,
-   "ppg": 8.1,
-   "rpg": 6.1,
-   "apg": 1.6,
-   "ts": 52.1,
-   "usg": 21.6,
-   "active": true,
-   "notes": [
-    "8,1 bodu na zápas, TS 52 %, USG 22 %",
-    "ve výmalbě 50/90",
-    "trojky 5/19 (26 %)",
-    "TH 18/35 (51 %)",
-    "6,7 faulu na 40 minut",
-    "47 útočných doskoků"
+    "8,3 bodu na zápas, TS 59 %, USG 15 %",
+    "ve výmalbě 27/45",
+    "trojky 15/42 (36 %)",
+    "TH 25/37 (68 %)"
    ]
   },
   {
@@ -216,21 +187,44 @@
    "short": "Vyoral",
    "shirt": "4",
    "role": "rozehrávač",
-   "gp": 12,
-   "gs": 11,
+   "gp": 13,
+   "gs": 12,
    "mpg": 25.7,
-   "ppg": 12.4,
-   "rpg": 4.1,
-   "apg": 4.4,
-   "ts": 54.0,
-   "usg": 22.2,
+   "ppg": 12.2,
+   "rpg": 3.8,
+   "apg": 4.3,
+   "ts": 53.1,
+   "usg": 22.5,
    "active": true,
    "notes": [
-    "12,4 bodu na zápas, TS 54 %, USG 22 %",
-    "ve výmalbě 12/21",
-    "trojky 22/83 (27 %)",
-    "TH 49/52 (94 %)",
-    "6,9 asistence na 40 minut"
+    "12,2 bodu na zápas, TS 53 %, USG 22 %",
+    "ve výmalbě 13/24",
+    "trojky 23/89 (26 %)",
+    "TH 52/56 (93 %)",
+    "6,7 asistence na 40 minut"
+   ]
+  },
+  {
+   "name": "Marius Grazulis",
+   "short": "Grazulis",
+   "shirt": "7",
+   "role": "podkošový hráč",
+   "gp": 18,
+   "gs": 3,
+   "mpg": 18.3,
+   "ppg": 7.9,
+   "rpg": 5.9,
+   "apg": 1.6,
+   "ts": 51.4,
+   "usg": 21.4,
+   "active": true,
+   "notes": [
+    "7,9 bodu na zápas, TS 51 %, USG 21 %",
+    "ve výmalbě 51/93",
+    "trojky 6/21 (29 %)",
+    "TH 18/39 (46 %)",
+    "6,4 faulu na 40 minut",
+    "49 útočných doskoků"
    ]
   }
  ],
@@ -238,26 +232,26 @@
   {
    "name": "Marek Houška",
    "short": "Houška",
-   "ftm": 61,
-   "fta": 95,
-   "pct": 64.2,
-   "ftaPer40": 8.7
+   "ftm": 64,
+   "fta": 103,
+   "pct": 62.1,
+   "ftaPer40": 8.9
   },
   {
    "name": "Marius Grazulis",
    "short": "Grazulis",
    "ftm": 18,
-   "fta": 35,
-   "pct": 51.4,
-   "ftaPer40": 4.5
+   "fta": 39,
+   "pct": 46.2,
+   "ftaPer40": 4.7
   },
   {
    "name": "Jakub Křišťan",
    "short": "Křišťan",
-   "ftm": 13,
-   "fta": 22,
-   "pct": 59.1,
-   "ftaPer40": 3.7
+   "ftm": 15,
+   "fta": 24,
+   "pct": 62.5,
+   "ftaPer40": 3.9
   },
   {
    "name": "Oliver Žižka",
@@ -272,17 +266,17 @@
   {
    "name": "Erik Timko",
    "short": "Timko",
-   "ftm": 78,
-   "fta": 92,
-   "pct": 84.8,
-   "ftaPer40": 7.7
+   "ftm": 79,
+   "fta": 93,
+   "pct": 84.9,
+   "ftaPer40": 7.3
   },
   {
    "name": "Tomáš Vyoral",
    "short": "Vyoral",
-   "ftm": 49,
-   "fta": 52,
-   "pct": 94.2,
+   "ftm": 52,
+   "fta": 56,
+   "pct": 92.9,
    "ftaPer40": 6.7
   }
  ],
@@ -291,25 +285,13 @@
    {
     "name": "Tomáš Pomikálek",
     "short": "Pomikálek",
-    "tpm": 21,
-    "tpa": 58,
-    "pct": 36.2,
-    "share": 50,
+    "tpm": 22,
+    "tpa": 61,
+    "pct": 36.1,
+    "share": 51,
     "corner": [
      1,
      3
-    ]
-   },
-   {
-    "name": "Jan Štěrba",
-    "short": "Štěrba",
-    "tpm": 15,
-    "tpa": 40,
-    "pct": 37.5,
-    "share": 48,
-    "corner": [
-     4,
-     7
     ]
    }
   ],
@@ -317,21 +299,21 @@
    {
     "name": "Tomáš Vyoral",
     "short": "Vyoral",
-    "tpm": 22,
-    "tpa": 83,
-    "pct": 26.5,
-    "share": 72,
+    "tpm": 23,
+    "tpa": 89,
+    "pct": 25.8,
+    "share": 71,
     "corner": [
      1,
-     4
+     5
     ]
    },
    {
     "name": "Marek Houška",
     "short": "Houška",
-    "tpm": 19,
-    "tpa": 75,
-    "pct": 25.3,
+    "tpm": 22,
+    "tpa": 81,
+    "pct": 27.2,
     "share": 46,
     "corner": [
      0,
@@ -342,12 +324,12 @@
     "name": "Josef Gabriel",
     "short": "Gabriel",
     "tpm": 8,
-    "tpa": 42,
-    "pct": 19.0,
-    "share": 49,
+    "tpa": 44,
+    "pct": 18.2,
+    "share": 50,
     "corner": [
      3,
-     10
+     12
     ]
    }
   ]
@@ -356,37 +338,37 @@
   {
    "name": "Erik Timko",
    "short": "Timko",
-   "m": 63,
-   "a": 91,
-   "pct": 69.2,
-   "oreb": 25
+   "m": 67,
+   "a": 96,
+   "pct": 69.8,
+   "oreb": 29
   },
   {
    "name": "Marek Houška",
    "short": "Houška",
-   "m": 55,
-   "a": 87,
-   "pct": 63.2,
-   "oreb": 20
+   "m": 58,
+   "a": 93,
+   "pct": 62.4,
+   "oreb": 23
   },
   {
-   "name": "Marius Grazulis",
-   "short": "Grazulis",
-   "m": 50,
-   "a": 90,
-   "pct": 55.6,
-   "oreb": 47
+   "name": "Tomáš Pomikálek",
+   "short": "Pomikálek",
+   "m": 32,
+   "a": 54,
+   "pct": 59.3,
+   "oreb": 27
   }
  ],
  "lineups": {
   "impact": {
    "name": "Erik Timko",
    "short": "Timko",
-   "on": 12.3,
-   "off": -4.8,
-   "diff": 17.1,
-   "min": 480.4,
-   "offMin": 204.6
+   "on": 11.4,
+   "off": -4.0,
+   "diff": 15.4,
+   "min": 508.6,
+   "offMin": 216.4
   },
   "bestPair": {
    "players": [
@@ -397,10 +379,10 @@
     "Timko",
     "Houška"
    ],
-   "min": 287.4,
-   "pf": 645,
-   "pa": 542,
-   "pm": 103
+   "min": 301.1,
+   "pf": 673,
+   "pa": 563,
+   "pm": 110
   },
   "worstPair": {
    "players": [
@@ -411,10 +393,10 @@
     "Křišťan",
     "Mortant"
    ],
-   "min": 72.4,
-   "pf": 123,
-   "pa": 151,
-   "pm": -28
+   "min": 84.1,
+   "pf": 141,
+   "pa": 170,
+   "pm": -29
   },
   "topFive": {
    "players": [
@@ -431,28 +413,15 @@
     "Vyoral",
     "Mortant"
    ],
-   "min": 40.2,
-   "pf": 96,
-   "pa": 95,
-   "pm": 1,
-   "games": 10
+   "min": 42.8,
+   "pf": 98,
+   "pa": 100,
+   "pm": -2,
+   "games": 11
   }
  },
  "form": {
   "games": [
-   {
-    "fibaId": 2943464,
-    "date": "2026-11-14",
-    "opponent": "Plzeň",
-    "opponentSlug": "plzen",
-    "venue": "home",
-    "score": [
-     100,
-     79
-    ],
-    "result": "W",
-    "net": 23.4
-   },
    {
     "fibaId": 2945551,
     "date": "2026-11-18",
@@ -504,18 +473,26 @@
     ],
     "result": "W",
     "net": 22.8
+   },
+   {
+    "fibaId": 2959210,
+    "date": "2026-12-19",
+    "opponent": "Hradec",
+    "opponentSlug": "hradec",
+    "venue": "home",
+    "score": [
+     71,
+     73
+    ],
+    "result": "L",
+    "net": -0.2
    }
   ],
-  "pf": 438,
-  "pa": 413
+  "pf": 409,
+  "pa": 407
  },
  "rotation": {
   "recent": [
-   {
-    "fibaId": 2947652,
-    "date": "2026-11-21",
-    "opponent": "Opava"
-   },
    {
     "fibaId": 2953276,
     "date": "2026-12-05",
@@ -525,6 +502,11 @@
     "fibaId": 2956014,
     "date": "2026-12-12",
     "opponent": "Olomoucko"
+   },
+   {
+    "fibaId": 2959210,
+    "date": "2026-12-19",
+    "opponent": "Hradec"
    }
   ],
   "out": [
@@ -542,59 +524,59 @@
  "quarters": [
   {
    "q": 1,
-   "pf": 356,
-   "pa": 325,
-   "won": 10,
-   "perGame": 1.8
+   "pf": 375,
+   "pa": 341,
+   "won": 11,
+   "perGame": 1.9
   },
   {
    "q": 2,
-   "pf": 378,
-   "pa": 374,
+   "pf": 399,
+   "pa": 401,
    "won": 10,
-   "perGame": 0.2
+   "perGame": -0.1
   },
   {
    "q": 3,
-   "pf": 327,
-   "pa": 322,
+   "pf": 342,
+   "pa": 337,
    "won": 9,
    "perGame": 0.3
   },
   {
    "q": 4,
-   "pf": 379,
-   "pa": 313,
-   "won": 10,
-   "perGame": 3.9
+   "pf": 395,
+   "pa": 328,
+   "won": 11,
+   "perGame": 3.7
   }
  ],
  "closing": {
   "last5": [
-   197,
-   179
+   206,
+   187
   ],
   "last3": [
-   455,
-   411
+   481,
+   438
   ],
   "first3": [
-   422,
-   391
+   430,
+   414
   ],
   "clutch": {
-   "pts": 50,
-   "opp": 58,
-   "fgm": 15,
-   "fga": 39,
-   "ftm": 16,
-   "fta": 20,
-   "to": 5,
-   "games": 6,
+   "pts": 59,
+   "opp": 66,
+   "fgm": 18,
+   "fga": 47,
+   "ftm": 17,
+   "fta": 22,
+   "to": 7,
+   "games": 7,
    "w": 3,
-   "l": 3,
-   "fgPct": 38.5,
-   "net": -8
+   "l": 4,
+   "fgPct": 38.3,
+   "net": -7
   }
  }
 }

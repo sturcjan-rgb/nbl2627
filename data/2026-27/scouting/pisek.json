@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T18:28:53+00:00",
+ "generatedAt": "2026-12-19T18:56:02+00:00",
  "season": "2026/27",
  "slug": "pisek",
  "name": "Sršni Photomate Písek",
@@ -29,7 +29,7 @@
   "ranks": {
    "ortg": 2,
    "drtg": 7,
-   "net": 5,
+   "net": 4,
    "pace": 1
   },
   "of": 12
@@ -70,6 +70,13 @@
    "text": "S ním jsou Sršni <b>+10,8</b> na 100 držení, bez něj −2,0. Minuty bez něj (214 z 680) jsou příležitost.",
    "weight": 5.13,
    "key": "impact"
+  },
+  {
+   "tone": "warn",
+   "title": "Nefaulovat",
+   "text": "Trestné hody <b>70 %</b> (3. v lize). Karlovský 57/73, Čank 36/45, Šlechta 17/17.",
+   "weight": 4.5,
+   "key": "ft_high"
   },
   {
    "tone": "good",

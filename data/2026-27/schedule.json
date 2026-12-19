@@ -1,10 +1,10 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-19T18:28:53+00:00",
+ "generatedAt": "2026-12-19T18:56:02+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
-  "final": 101,
+  "final": 103,
   "scheduled": 28,
   "withFiba": 132
  },
@@ -3603,7 +3603,10 @@
    "time": "17:30",
    "home": "BK Opava",
    "away": "USK Praha",
-   "score": null,
+   "score": {
+    "home": 83,
+    "away": 94
+   },
    "quarters": null,
    "roundNum": 17,
    "date": "2026-12-19",
@@ -3611,14 +3614,14 @@
    "awaySlug": "usk",
    "homeLabel": "Opava",
    "awayLabel": "USK",
-   "status": "live",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544647",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2959211/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2959211/data.json",
     "stats": "matches/2959211.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544644,
@@ -3629,7 +3632,10 @@
    "time": "18:00",
    "home": "BK ARMEX ENERGY Děčín",
    "away": "BK GAPA Hradec Králové",
-   "score": null,
+   "score": {
+    "home": 71,
+    "away": 73
+   },
    "quarters": null,
    "roundNum": 17,
    "date": "2026-12-19",
@@ -3637,14 +3643,14 @@
    "awaySlug": "hradec",
    "homeLabel": "Děčín",
    "awayLabel": "Hradec",
-   "status": "live",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544644",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2959210/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2959210/data.json",
     "stats": "matches/2959210.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544645,

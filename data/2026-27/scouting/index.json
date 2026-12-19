@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-19T18:28:53+00:00",
+ "generatedAt": "2026-12-19T18:56:02+00:00",
  "teams": [
   {
    "slug": "pardubice",
@@ -170,22 +170,22 @@
    "record": {
     "pos": 5,
     "w": 10,
-    "l": 7,
-    "streak": "W1",
-    "home": "7-1",
+    "l": 8,
+    "streak": "L1",
+    "home": "7-2",
     "away": "3-6",
-    "last5": "WLWLW"
+    "last5": "LWLWL"
    },
-   "games": 17,
+   "games": 18,
    "next": {
-    "datetime": "2026-12-19T18:00:00+01:00",
-    "round": "17. kolo",
-    "venue": "home",
-    "opponent": "BK GAPA Hradec Králové",
-    "opponentSlug": "hradec",
-    "nblId": 544644
+    "datetime": "2026-12-27T17:45:00+01:00",
+    "round": "19. kolo",
+    "venue": "away",
+    "opponent": "NH Ostrava",
+    "opponentSlug": "ostrava",
+    "nblId": 544655
    },
-   "net": 7.2,
+   "net": 6.9,
    "headline": [
     {
      "tone": "bad",
@@ -289,35 +289,35 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
    "record": {
     "pos": 8,
-    "w": 7,
+    "w": 8,
     "l": 9,
-    "streak": "L1",
+    "streak": "W1",
     "home": "4-4",
-    "away": "3-5",
-    "last5": "LWLWL"
+    "away": "4-5",
+    "last5": "WLWLW"
    },
-   "games": 16,
+   "games": 17,
    "next": {
-    "datetime": "2026-12-19T17:30:00+01:00",
-    "round": "17. kolo",
-    "venue": "away",
-    "opponent": "BK Opava",
-    "opponentSlug": "opava",
-    "nblId": 544647
+    "datetime": "2026-12-22T18:00:00+01:00",
+    "round": "18. kolo",
+    "venue": "home",
+    "opponent": "PUMPA Basket Brno",
+    "opponentSlug": "brno",
+    "nblId": 544649
    },
-   "net": -0.9,
+   "net": -0.1,
    "headline": [
     {
      "tone": "good",
      "title": "Minuty, kdy hrají Švec a Kyzlink"
     },
     {
-     "tone": "good",
-     "title": "Hrát přes výmalbu"
+     "tone": "warn",
+     "title": "Klíčový hráč: Christmas"
     },
     {
      "tone": "warn",
-     "title": "Klíčový hráč: Christmas"
+     "title": "Zavřít rohy"
     }
    ],
    "file": "scouting/usk.json"
@@ -330,22 +330,22 @@
    "record": {
     "pos": 9,
     "w": 6,
-    "l": 11,
-    "streak": "L1",
-    "home": "4-4",
+    "l": 12,
+    "streak": "L2",
+    "home": "4-5",
     "away": "2-7",
-    "last5": "LLWWL"
+    "last5": "LWWLL"
    },
-   "games": 17,
+   "games": 18,
    "next": {
-    "datetime": "2026-12-19T17:30:00+01:00",
-    "round": "17. kolo",
-    "venue": "home",
-    "opponent": "USK Praha",
-    "opponentSlug": "usk",
-    "nblId": 544647
+    "datetime": "2026-12-27T19:00:00+01:00",
+    "round": "19. kolo",
+    "venue": "away",
+    "opponent": "PUMPA Basket Brno",
+    "opponentSlug": "brno",
+    "nblId": 544659
    },
-   "net": -6.1,
+   "net": -6.5,
    "headline": [
     {
      "tone": "good",
@@ -357,7 +357,7 @@
     },
     {
      "tone": "good",
-     "title": "Pustit je ke střele z dálky"
+     "title": "Hrát přes výmalbu"
     }
    ],
    "file": "scouting/opava.json"
@@ -369,23 +369,23 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/7fd3ce6915f30fdebd069914a3b1d4f2S1.png",
    "record": {
     "pos": 10,
-    "w": 4,
+    "w": 5,
     "l": 12,
-    "streak": "L4",
+    "streak": "W1",
     "home": "2-6",
-    "away": "2-6",
-    "last5": "WLLLL"
+    "away": "3-6",
+    "last5": "LLLLW"
    },
-   "games": 16,
+   "games": 17,
    "next": {
-    "datetime": "2026-12-19T18:00:00+01:00",
-    "round": "17. kolo",
+    "datetime": "2026-12-22T17:30:00+01:00",
+    "round": "18. kolo",
     "venue": "away",
-    "opponent": "BK ARMEX ENERGY Děčín",
-    "opponentSlug": "decin",
-    "nblId": 544644
+    "opponent": "SLUNETA Ústí nad Labem",
+    "opponentSlug": "usti",
+    "nblId": 544651
    },
-   "net": -13.1,
+   "net": -12.4,
    "headline": [
     {
      "tone": "good",
@@ -396,8 +396,8 @@
      "title": "Tlačit na míč"
     },
     {
-     "tone": "warn",
-     "title": "Zavřít rohy"
+     "tone": "bad",
+     "title": "Zavřít trojky"
     }
    ],
    "file": "scouting/hradec.json"

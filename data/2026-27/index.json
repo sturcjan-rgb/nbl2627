@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-19T18:28:53+00:00",
+ "generatedAt": "2026-12-19T18:56:02+00:00",
  "counts": {
   "fixtures": 132,
-  "final": 101,
+  "final": 103,
   "teams": 12,
-  "players": 189
+  "players": 190
  },
  "teams": [
   {
@@ -1214,6 +1214,28 @@
    "score": [
     76,
     71
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2959211,
+   "date": "2026-12-19",
+   "home": "opava",
+   "away": "usk",
+   "score": [
+    83,
+    94
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2959210,
+   "date": "2026-12-19",
+   "home": "decin",
+   "away": "hradec",
+   "score": [
+    71,
+    73
    ],
    "status": "final"
   }
