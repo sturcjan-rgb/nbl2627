@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-20T12:26:11+00:00",
+ "generatedAt": "2026-12-20T17:08:09+00:00",
  "teams": [
   {
    "slug": "pardubice",
@@ -209,35 +209,35 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/224b2e75bf412128fdc3dbcb46504262S1.png",
    "record": {
     "pos": 6,
-    "w": 8,
+    "w": 9,
     "l": 8,
-    "streak": "L2",
+    "streak": "W1",
     "home": "5-3",
-    "away": "3-5",
-    "last5": "LWWLL"
+    "away": "4-5",
+    "last5": "WWLLW"
    },
-   "games": 16,
+   "games": 17,
    "next": {
-    "datetime": "2026-12-20T17:00:00+01:00",
-    "round": "17. kolo",
-    "venue": "away",
-    "opponent": "BK Olomoucko",
-    "opponentSlug": "olomoucko",
-    "nblId": 544645
+    "datetime": "2026-12-22T17:30:00+01:00",
+    "round": "18. kolo",
+    "venue": "home",
+    "opponent": "BK GAPA Hradec Králové",
+    "opponentSlug": "hradec",
+    "nblId": 544651
    },
-   "net": 1.0,
+   "net": 2.2,
    "headline": [
     {
      "tone": "good",
-     "title": "Minuty, kdy hrají Potoček a Blackwell"
+     "title": "Minuty, kdy hrají Kábrt a Blackwell"
     },
     {
      "tone": "good",
      "title": "Pustit je ke střele z dálky"
     },
     {
-     "tone": "good",
-     "title": "Jít na útočný doskok"
+     "tone": "warn",
+     "title": "Klíčový hráč: McGhee"
     }
    ],
    "file": "scouting/usti.json"
@@ -450,26 +450,26 @@
    "record": {
     "pos": 12,
     "w": 1,
-    "l": 15,
-    "streak": "L13",
-    "home": "1-7",
+    "l": 16,
+    "streak": "L14",
+    "home": "1-8",
     "away": "0-8",
     "last5": "LLLLL"
    },
-   "games": 16,
+   "games": 17,
    "next": {
-    "datetime": "2026-12-20T17:00:00+01:00",
-    "round": "17. kolo",
-    "venue": "home",
-    "opponent": "SLUNETA Ústí nad Labem",
-    "opponentSlug": "usti",
-    "nblId": 544645
+    "datetime": "2026-12-22T18:00:00+01:00",
+    "round": "18. kolo",
+    "venue": "away",
+    "opponent": "BK Loko BaliMania Plzeň",
+    "opponentSlug": "plzen",
+    "nblId": 544650
    },
-   "net": -26.4,
+   "net": -26.0,
    "headline": [
     {
      "tone": "good",
-     "title": "Minuty, kdy hrají Žák a Šiška"
+     "title": "Minuty, kdy hrají Žák a Garita"
     },
     {
      "tone": "good",

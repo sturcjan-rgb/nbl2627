@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:26:11+00:00",
+ "generatedAt": "2026-12-20T17:08:09+00:00",
  "season": "2026/27",
  "slug": "slavia",
  "name": "SK Slavia Praha ERA NBK",
@@ -54,7 +54,7 @@
    "tone": "bad",
    "title": "Zavřít trojky",
    "text": "Trojky <b>36 %</b> (1. v lize). Hlídat: Harper II 41/91 (45 %), Bohačík 29/77 (38 %), Hruban 28/56 (50 %).",
-   "weight": 7.8,
+   "weight": 7.93,
    "key": "three_high"
   },
   {
@@ -75,7 +75,7 @@
    "tone": "bad",
    "title": "Blokovat doskok",
    "text": "Útočný doskok <b>34,4 %</b> (2. v lize), druhé šance 254:201. Útočné doskoky: Kříž 32, Brown 26, Owusu-Anane 23.",
-   "weight": 6.7,
+   "weight": 6.8,
    "key": "orb"
   },
   {
@@ -93,11 +93,11 @@
    "key": "rim"
   },
   {
-   "tone": "bad",
-   "title": "Chránit míč",
-   "text": "Slavia má 170 zisků (2. v lize), body ze ztrát soupeře <b>355:209</b>.",
-   "weight": 5.5,
-   "key": "stl"
+   "tone": "good",
+   "title": "Útočit na koš a na fauly",
+   "text": "Soupeři Slavie chodí často na čáru: 27 proměněných TH na 100 střel (10. v lize). Na faulech: Paulicap 9,1/40 min, Böhm 7,7/40 min, Brown 5,9/40 min.",
+   "weight": 5,
+   "key": "foul_prone"
   }
  ],
  "keyPlayers": [
