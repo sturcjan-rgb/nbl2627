@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:55:09+00:00",
+ "generatedAt": "2026-12-22T19:06:42+00:00",
  "season": "2026/27",
  "slug": "opava",
  "name": "BK Opava",
@@ -27,8 +27,8 @@
   "net": -6.5,
   "pace": 79.7,
   "ranks": {
-   "ortg": 8,
-   "drtg": 8,
+   "ortg": 9,
+   "drtg": 9,
    "net": 9,
    "pace": 6
   },
@@ -54,7 +54,7 @@
    "tone": "warn",
    "title": "Když faulovat, tak správné hráče",
    "text": "Trestné hody <b>61 %</b> (269/439, 12. v lize). Slavík 45/84, Chargois 45/82, Montgomery 33/51. Naopak nefaulovat Zbránek (16/20).",
-   "weight": 8.55,
+   "weight": 8.6,
    "key": "ft_low"
   },
   {
@@ -70,6 +70,13 @@
    "text": "Trojky <b>29 %</b> (163/564, 9. v lize). Šiřina 28/114, Montgomery 18/69. Výjimka: <b>Švandrlík</b> (46/119), toho nenechávat volného.",
    "weight": 7.13,
    "key": "three_low"
+  },
+  {
+   "tone": "bad",
+   "title": "Blokovat doskok",
+   "text": "Útočný doskok <b>33,2 %</b> (3. v lize), druhé šance 270:227. Útočné doskoky: Puršl 41, Chargois 35, Slavík 22.",
+   "weight": 6.3,
+   "key": "orb"
   },
   {
    "tone": "good",
@@ -91,13 +98,6 @@
    "text": "Z rychlého útoku prohrává Opava <b>199:255</b>. Návrat do obrany jim nejde.",
    "weight": 4.56,
    "key": "fast_d"
-  },
-  {
-   "tone": "warn",
-   "title": "Míč neztrácí",
-   "text": "Ztráty jen v <b>14,9 % držení</b> (3. v lize). Body z presinku nečekat, bránit postupný útok.",
-   "weight": 4,
-   "key": "tov_low"
   }
  ],
  "keyPlayers": [

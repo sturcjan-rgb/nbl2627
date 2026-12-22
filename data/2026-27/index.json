@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-22T15:55:09+00:00",
+ "generatedAt": "2026-12-22T19:06:42+00:00",
  "counts": {
   "fixtures": 132,
-  "final": 104,
+  "final": 108,
   "teams": 12,
-  "players": 190
+  "players": 194
  },
  "teams": [
   {
@@ -23,18 +23,18 @@
    "file": "teams/slavia.json"
   },
   {
-   "slug": "ostrava",
-   "name": "NH Ostrava",
-   "label": "Ostrava",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/70099a97f1dfb8b8103b6e98c427543cS1.png",
-   "file": "teams/ostrava.json"
-  },
-  {
    "slug": "pisek",
    "name": "Sršni Photomate Písek",
    "label": "Písek",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/bd87c5d17b95173283244bbd063bd7c0S1.png",
    "file": "teams/pisek.json"
+  },
+  {
+   "slug": "ostrava",
+   "name": "NH Ostrava",
+   "label": "Ostrava",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/70099a97f1dfb8b8103b6e98c427543cS1.png",
+   "file": "teams/ostrava.json"
   },
   {
    "slug": "decin",
@@ -51,18 +51,18 @@
    "file": "teams/usti.json"
   },
   {
-   "slug": "brno",
-   "name": "PUMPA Basket Brno",
-   "label": "Brno",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/6815a88c3e48a5f5ccf3ab08d26cd924S1.png",
-   "file": "teams/brno.json"
-  },
-  {
    "slug": "usk",
    "name": "USK Praha",
    "label": "USK",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
    "file": "teams/usk.json"
+  },
+  {
+   "slug": "brno",
+   "name": "PUMPA Basket Brno",
+   "label": "Brno",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/6815a88c3e48a5f5ccf3ab08d26cd924S1.png",
+   "file": "teams/brno.json"
   },
   {
    "slug": "opava",
@@ -466,6 +466,17 @@
    "score": [
     88,
     97
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2900134,
+   "date": "2026-10-11",
+   "home": "pisek",
+   "away": "ostrava",
+   "score": [
+    119,
+    109
    ],
    "status": "final"
   },
@@ -1247,6 +1258,39 @@
    "score": [
     69,
     87
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2960920,
+   "date": "2026-12-22",
+   "home": "usti",
+   "away": "hradec",
+   "score": [
+    93,
+    96
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2960918,
+   "date": "2026-12-22",
+   "home": "usk",
+   "away": "brno",
+   "score": [
+    93,
+    82
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2960919,
+   "date": "2026-12-22",
+   "home": "plzen",
+   "away": "olomoucko",
+   "score": [
+    82,
+    66
    ],
    "status": "final"
   }

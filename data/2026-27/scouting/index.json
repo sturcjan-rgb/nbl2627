@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-22T15:55:09+00:00",
+ "generatedAt": "2026-12-22T19:06:42+00:00",
  "teams": [
   {
    "slug": "pardubice",
@@ -36,8 +36,8 @@
      "title": "Zavřít rohy"
     },
     {
-     "tone": "warn",
-     "title": "Klíčový hráč: Bonham"
+     "tone": "bad",
+     "title": "Blokovat doskok"
     }
    ],
    "file": "scouting/pardubice.json"
@@ -83,60 +83,20 @@
    "file": "scouting/slavia.json"
   },
   {
-   "slug": "ostrava",
-   "name": "NH Ostrava",
-   "label": "Ostrava",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/70099a97f1dfb8b8103b6e98c427543cS1.png",
-   "record": {
-    "pos": 3,
-    "w": 12,
-    "l": 5,
-    "streak": "W2",
-    "home": "8-2",
-    "away": "4-3",
-    "last5": "WWLWW"
-   },
-   "games": 17,
-   "next": {
-    "datetime": "2026-12-27T17:45:00+01:00",
-    "round": "19. kolo",
-    "venue": "home",
-    "opponent": "BK ARMEX ENERGY Děčín",
-    "opponentSlug": "decin",
-    "nblId": 544655
-   },
-   "net": 7.5,
-   "headline": [
-    {
-     "tone": "good",
-     "title": "Hrát přes výmalbu"
-    },
-    {
-     "tone": "bad",
-     "title": "Zavřít trojky"
-    },
-    {
-     "tone": "bad",
-     "title": "Nepustit je do koncovky"
-    }
-   ],
-   "file": "scouting/ostrava.json"
-  },
-  {
    "slug": "pisek",
    "name": "Sršni Photomate Písek",
    "label": "Písek",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/bd87c5d17b95173283244bbd063bd7c0S1.png",
    "record": {
-    "pos": 4,
-    "w": 12,
+    "pos": 3,
+    "w": 13,
     "l": 5,
     "streak": "L1",
-    "home": "6-2",
+    "home": "7-2",
     "away": "6-3",
     "last5": "WWLWL"
    },
-   "games": 17,
+   "games": 18,
    "next": {
     "datetime": "2026-12-27T15:00:00+01:00",
     "round": "19. kolo",
@@ -145,7 +105,7 @@
     "opponentSlug": "slavia",
     "nblId": 544654
    },
-   "net": 6.9,
+   "net": 7.1,
    "headline": [
     {
      "tone": "bad",
@@ -161,6 +121,46 @@
     }
    ],
    "file": "scouting/pisek.json"
+  },
+  {
+   "slug": "ostrava",
+   "name": "NH Ostrava",
+   "label": "Ostrava",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/70099a97f1dfb8b8103b6e98c427543cS1.png",
+   "record": {
+    "pos": 4,
+    "w": 12,
+    "l": 6,
+    "streak": "W2",
+    "home": "8-2",
+    "away": "4-4",
+    "last5": "WWLWW"
+   },
+   "games": 18,
+   "next": {
+    "datetime": "2026-12-27T17:45:00+01:00",
+    "round": "19. kolo",
+    "venue": "home",
+    "opponent": "BK ARMEX ENERGY Děčín",
+    "opponentSlug": "decin",
+    "nblId": 544655
+   },
+   "net": 6.4,
+   "headline": [
+    {
+     "tone": "good",
+     "title": "Hrát přes výmalbu"
+    },
+    {
+     "tone": "bad",
+     "title": "Zavřít koš Screen a Lomax"
+    },
+    {
+     "tone": "warn",
+     "title": "Klíčový hráč: Palyza"
+    }
+   ],
+   "file": "scouting/ostrava.json"
   },
   {
    "slug": "decin",
@@ -210,22 +210,22 @@
    "record": {
     "pos": 6,
     "w": 9,
-    "l": 8,
-    "streak": "W1",
-    "home": "5-3",
+    "l": 9,
+    "streak": "L1",
+    "home": "5-4",
     "away": "4-5",
-    "last5": "WWLLW"
+    "last5": "WLLWL"
    },
-   "games": 17,
+   "games": 18,
    "next": {
-    "datetime": "2026-12-22T17:30:00+01:00",
-    "round": "18. kolo",
-    "venue": "home",
-    "opponent": "BK GAPA Hradec Králové",
-    "opponentSlug": "hradec",
-    "nblId": 544651
+    "datetime": "2026-12-27T15:30:00+01:00",
+    "round": "19. kolo",
+    "venue": "away",
+    "opponent": "BK KVIS Pardubice",
+    "opponentSlug": "pardubice",
+    "nblId": 544656
    },
-   "net": 2.2,
+   "net": 1.8,
    "headline": [
     {
      "tone": "good",
@@ -243,84 +243,84 @@
    "file": "scouting/usti.json"
   },
   {
-   "slug": "brno",
-   "name": "PUMPA Basket Brno",
-   "label": "Brno",
-   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/6815a88c3e48a5f5ccf3ab08d26cd924S1.png",
-   "record": {
-    "pos": 7,
-    "w": 8,
-    "l": 9,
-    "streak": "W3",
-    "home": "6-4",
-    "away": "2-5",
-    "last5": "LLWWW"
-   },
-   "games": 17,
-   "next": {
-    "datetime": "2026-12-22T18:00:00+01:00",
-    "round": "18. kolo",
-    "venue": "away",
-    "opponent": "USK Praha",
-    "opponentSlug": "usk",
-    "nblId": 544649
-   },
-   "net": 1.5,
-   "headline": [
-    {
-     "tone": "good",
-     "title": "Minuty, kdy hrají Rychtecký a Stráněl"
-    },
-    {
-     "tone": "bad",
-     "title": "Blokovat doskok"
-    },
-    {
-     "tone": "warn",
-     "title": "Klíčový hráč: Křivánek"
-    }
-   ],
-   "file": "scouting/brno.json"
-  },
-  {
    "slug": "usk",
    "name": "USK Praha",
    "label": "USK",
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/061873e80969d14341a326c95b2798fdS1.png",
    "record": {
-    "pos": 8,
-    "w": 8,
+    "pos": 7,
+    "w": 9,
     "l": 9,
-    "streak": "W1",
-    "home": "4-4",
+    "streak": "W2",
+    "home": "5-4",
     "away": "4-5",
-    "last5": "WLWLW"
+    "last5": "LWLWW"
    },
-   "games": 17,
+   "games": 18,
    "next": {
-    "datetime": "2026-12-22T18:00:00+01:00",
-    "round": "18. kolo",
-    "venue": "home",
-    "opponent": "PUMPA Basket Brno",
-    "opponentSlug": "brno",
-    "nblId": 544649
+    "datetime": "2026-12-27T17:00:00+01:00",
+    "round": "19. kolo",
+    "venue": "away",
+    "opponent": "BK Olomoucko",
+    "opponentSlug": "olomoucko",
+    "nblId": 544658
    },
-   "net": -0.1,
+   "net": 0.8,
    "headline": [
     {
      "tone": "good",
      "title": "Minuty, kdy hrají Švec a Kyzlink"
     },
     {
-     "tone": "warn",
-     "title": "Klíčový hráč: Christmas"
+     "tone": "bad",
+     "title": "Zavřít trojky"
     },
     {
      "tone": "warn",
-     "title": "Zavřít rohy"
+     "title": "Klíčový hráč: Christmas"
     }
    ],
    "file": "scouting/usk.json"
+  },
+  {
+   "slug": "brno",
+   "name": "PUMPA Basket Brno",
+   "label": "Brno",
+   "logo": "https://images.statsengine.playbyplay.api.geniussports.com/6815a88c3e48a5f5ccf3ab08d26cd924S1.png",
+   "record": {
+    "pos": 8,
+    "w": 8,
+    "l": 10,
+    "streak": "L1",
+    "home": "6-4",
+    "away": "2-6",
+    "last5": "LWWWL"
+   },
+   "games": 18,
+   "next": {
+    "datetime": "2026-12-27T19:00:00+01:00",
+    "round": "19. kolo",
+    "venue": "home",
+    "opponent": "BK Opava",
+    "opponentSlug": "opava",
+    "nblId": 544659
+   },
+   "net": 0.6,
+   "headline": [
+    {
+     "tone": "good",
+     "title": "Minuty, kdy hrají Rychtecký a Stráněl"
+    },
+    {
+     "tone": "good",
+     "title": "Pustit je ke střele z dálky"
+    },
+    {
+     "tone": "bad",
+     "title": "Blokovat doskok"
+    }
+   ],
+   "file": "scouting/brno.json"
   },
   {
    "slug": "opava",
@@ -369,27 +369,27 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/7fd3ce6915f30fdebd069914a3b1d4f2S1.png",
    "record": {
     "pos": 10,
-    "w": 5,
+    "w": 6,
     "l": 12,
-    "streak": "W1",
+    "streak": "W2",
     "home": "2-6",
-    "away": "3-6",
-    "last5": "LLLLW"
+    "away": "4-6",
+    "last5": "LLLWW"
    },
-   "games": 17,
+   "games": 18,
    "next": {
-    "datetime": "2026-12-22T17:30:00+01:00",
-    "round": "18. kolo",
-    "venue": "away",
-    "opponent": "SLUNETA Ústí nad Labem",
-    "opponentSlug": "usti",
-    "nblId": 544651
+    "datetime": "2026-12-27T18:00:00+01:00",
+    "round": "19. kolo",
+    "venue": "home",
+    "opponent": "BK Loko BaliMania Plzeň",
+    "opponentSlug": "plzen",
+    "nblId": 544657
    },
-   "net": -12.4,
+   "net": -11.3,
    "headline": [
     {
      "tone": "good",
-     "title": "Minuty, kdy hrají Banks a Dvořák"
+     "title": "Minuty, kdy hrají Ashby a Banks"
     },
     {
      "tone": "good",
@@ -409,35 +409,35 @@
    "logo": "https://images.statsengine.playbyplay.api.geniussports.com/d233c2d1aeacd8ab47255b298e89fabbS1.png",
    "record": {
     "pos": 11,
-    "w": 2,
+    "w": 3,
     "l": 15,
-    "streak": "L1",
-    "home": "1-6",
+    "streak": "W1",
+    "home": "2-6",
     "away": "1-9",
-    "last5": "LLLWL"
+    "last5": "LLWLW"
    },
-   "games": 17,
+   "games": 18,
    "next": {
-    "datetime": "2026-12-22T18:00:00+01:00",
-    "round": "18. kolo",
-    "venue": "home",
-    "opponent": "BK Olomoucko",
-    "opponentSlug": "olomoucko",
-    "nblId": 544650
+    "datetime": "2026-12-27T18:00:00+01:00",
+    "round": "19. kolo",
+    "venue": "away",
+    "opponent": "BK GAPA Hradec Králové",
+    "opponentSlug": "hradec",
+    "nblId": 544657
    },
-   "net": -18.2,
+   "net": -16.3,
    "headline": [
     {
      "tone": "good",
-     "title": "Minuty, kdy hrají Palenik a Dˇamico"
+     "title": "Minuty, kdy hrají Kojzar a Palenik"
     },
     {
      "tone": "good",
      "title": "Rozjet zápas"
     },
     {
-     "tone": "good",
-     "title": "Tlačit na míč"
+     "tone": "warn",
+     "title": "Klíčový hráč: Muhammad"
     }
    ],
    "file": "scouting/plzen.json"
@@ -450,22 +450,22 @@
    "record": {
     "pos": 12,
     "w": 1,
-    "l": 16,
-    "streak": "L14",
+    "l": 17,
+    "streak": "L15",
     "home": "1-8",
-    "away": "0-8",
+    "away": "0-9",
     "last5": "LLLLL"
    },
-   "games": 17,
+   "games": 18,
    "next": {
-    "datetime": "2026-12-22T18:00:00+01:00",
-    "round": "18. kolo",
-    "venue": "away",
-    "opponent": "BK Loko BaliMania Plzeň",
-    "opponentSlug": "plzen",
-    "nblId": 544650
+    "datetime": "2026-12-27T17:00:00+01:00",
+    "round": "19. kolo",
+    "venue": "home",
+    "opponent": "USK Praha",
+    "opponentSlug": "usk",
+    "nblId": 544658
    },
-   "net": -26.0,
+   "net": -25.5,
    "headline": [
     {
      "tone": "good",

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T15:55:09+00:00",
+ "generatedAt": "2026-12-22T19:06:42+00:00",
  "season": "2026/27",
  "slug": "pardubice",
  "name": "BK KVIS Pardubice",
@@ -58,6 +58,13 @@
    "key": "corner"
   },
   {
+   "tone": "bad",
+   "title": "Blokovat doskok",
+   "text": "Útočný doskok <b>33,2 %</b> (3. v lize), druhé šance 256:174. Útočné doskoky: Key 61, Švrdlík 33, Kovář 23.",
+   "weight": 6.3,
+   "key": "orb"
+  },
+  {
    "tone": "warn",
    "title": "Klíčový hráč: Bonham",
    "text": "S ním jsou Pardubice <b>+20,7</b> na 100 držení, bez něj +3,4. Minuty bez něj (255 z 735) jsou příležitost.",
@@ -91,13 +98,6 @@
    "text": "Spolu 102 minut, skóre <b>225:238</b>, soupeř proti nim eFG 56 %. To jsou minuty na útok.",
    "weight": 4.3,
    "key": "bad_pair"
-  },
-  {
-   "tone": "warn",
-   "title": "Míč neztrácí",
-   "text": "Ztráty jen v <b>14,9 % držení</b> (3. v lize). Body z presinku nečekat, bránit postupný útok.",
-   "weight": 4,
-   "key": "tov_low"
   }
  ],
  "keyPlayers": [
