@@ -1,10 +1,10 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-27T18:54:19+00:00",
+ "generatedAt": "2026-12-27T19:15:06+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
-  "final": 112,
+  "final": 113,
   "scheduled": 18,
   "withFiba": 132
  },
@@ -3896,7 +3896,10 @@
    "time": "18:00",
    "home": "BK GAPA Hradec Králové",
    "away": "BK Loko BaliMania Plzeň",
-   "score": null,
+   "score": {
+    "home": 87,
+    "away": 72
+   },
    "quarters": null,
    "roundNum": 19,
    "date": "2026-12-27",
@@ -3904,14 +3907,14 @@
    "awaySlug": "plzen",
    "homeLabel": "Hradec",
    "awayLabel": "Plzeň",
-   "status": "live",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544657",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2962312/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2962312/data.json",
     "stats": "matches/2962312.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544659,
