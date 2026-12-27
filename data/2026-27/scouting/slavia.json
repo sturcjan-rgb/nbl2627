@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:26:25+00:00",
+ "generatedAt": "2026-12-27T18:54:19+00:00",
  "season": "2026/27",
  "slug": "slavia",
  "name": "SK Slavia Praha ERA NBK",
@@ -11,20 +11,20 @@
   "gen": "Slavie",
   "acc": "Slavii"
  },
- "games": 18,
+ "games": 19,
  "record": {
   "pos": 2,
   "w": 15,
-  "l": 3,
-  "streak": "L2",
-  "home": "8-1",
+  "l": 4,
+  "streak": "L3",
+  "home": "8-2",
   "away": "7-2",
-  "last5": "WWWLL"
+  "last5": "WWLLL"
  },
  "ratings": {
-  "ortg": 119.7,
-  "drtg": 99.1,
-  "net": 20.6,
+  "ortg": 119.1,
+  "drtg": 100.1,
+  "net": 19.1,
   "pace": 80.1,
   "ranks": {
    "ortg": 1,
@@ -35,67 +35,67 @@
   "of": 12
  },
  "next": {
-  "datetime": "2026-12-27T15:00:00+01:00",
-  "round": "19. kolo",
-  "venue": "home",
-  "opponent": "Sršni Photomate Písek",
-  "opponentSlug": "pisek",
-  "nblId": 544654
+  "datetime": "2026-12-30T18:30:00+01:00",
+  "round": "20. kolo",
+  "venue": "away",
+  "opponent": "BK ARMEX ENERGY Děčín",
+  "opponentSlug": "decin",
+  "nblId": 544665
  },
  "plan": [
   {
+   "tone": "bad",
+   "title": "Zavřít trojky",
+   "text": "Trojky <b>36 %</b> (3. v lize). Hlídat: Harper II 41/95 (43 %), Bohačík 31/83 (37 %), Hruban 28/62 (45 %).",
+   "weight": 7.6,
+   "key": "three_high"
+  },
+  {
    "tone": "warn",
    "title": "Zavřít rohy",
-   "text": "Z rohu dává Slavia <b>60/132 (46 %)</b>, mimo roh 168/492 (34 %). Z rohu: Hruban 13/16, Bohačík 10/19, Rylich 10/20.",
-   "weight": 8.25,
+   "text": "Z rohu dává Slavia <b>63/143 (44 %)</b>, mimo roh 177/522 (34 %). Z rohu: Hruban 13/19, Bohačík 10/20, Rylich 10/21.",
+   "weight": 7.55,
    "key": "corner"
   },
   {
    "tone": "bad",
-   "title": "Zavřít trojky",
-   "text": "Trojky <b>36 %</b> (1. v lize). Hlídat: Harper II 41/91 (45 %), Bohačík 29/77 (38 %), Hruban 28/56 (50 %).",
-   "weight": 7.93,
-   "key": "three_high"
-  },
-  {
-   "tone": "bad",
    "title": "Pozor na 1. čtvrtinu",
-   "text": "1. čtvrtiny vyhrává Slavia <b>454:327</b> (+7,1 na zápas).",
-   "weight": 7.76,
+   "text": "1. čtvrtiny vyhrává Slavia <b>478:350</b> (+6,7 na zápas).",
+   "weight": 7.41,
    "key": "q_best"
   },
   {
    "tone": "bad",
-   "title": "Silná lavička",
-   "text": "Lavička dává <b>45,6 bodu na zápas</b> (soupeři 28,7). Při střídání nepouštět do hry slabší sestavu.",
-   "weight": 7.21,
-   "key": "bench_hi"
-  },
-  {
-   "tone": "bad",
    "title": "Blokovat doskok",
-   "text": "Útočný doskok <b>34,4 %</b> (2. v lize), druhé šance 254:201. Útočné doskoky: Kříž 32, Brown 26, Owusu-Anane 23.",
+   "text": "Útočný doskok <b>34,3 %</b> (1. v lize), druhé šance 270:212. Útočné doskoky: Kříž 38, Brown 26, Owusu-Anane 24.",
    "weight": 6.9,
    "key": "orb"
   },
   {
-   "tone": "warn",
-   "title": "Klíčový hráč: Rylich",
-   "text": "S ním je Slavia <b>+29,1</b> na 100 držení, bez něj +12,6. Minuty bez něj (340 z 720) jsou příležitost.",
-   "weight": 5.75,
-   "key": "impact"
+   "tone": "bad",
+   "title": "Silná lavička",
+   "text": "Lavička dává <b>45,1 bodu na zápas</b> (soupeři 30,3). Při střídání nepouštět do hry slabší sestavu.",
+   "weight": 6.7,
+   "key": "bench_hi"
   },
   {
    "tone": "bad",
-   "title": "Zavřít koš Kříž a Böhm",
-   "text": "Ve výmalbě <b>Kříž 43/70</b>, <b>Böhm 42/59</b>. Body z výmalby 688:590.",
-   "weight": 5.6,
-   "key": "rim"
+   "title": "Chránit míč",
+   "text": "Slavia má 176 zisků (2. v lize), body ze ztrát soupeře <b>371:222</b>.",
+   "weight": 5.5,
+   "key": "stl"
+  },
+  {
+   "tone": "warn",
+   "title": "Klíčový hráč: Rylich",
+   "text": "S ním je Slavia <b>+26,1</b> na 100 držení, bez něj +11,9. Minuty bez něj (356 z 760) jsou příležitost.",
+   "weight": 5.37,
+   "key": "impact"
   },
   {
    "tone": "good",
    "title": "Útočit na koš a na fauly",
-   "text": "Soupeři Slavie chodí často na čáru: 27 proměněných TH na 100 střel (11. v lize). Na faulech: Paulicap 9,1/40 min, Böhm 7,7/40 min, Brown 5,9/40 min.",
+   "text": "Soupeři Slavie chodí často na čáru: 27 proměněných TH na 100 střel (11. v lize). Na faulech: Paulicap 9,7/40 min, Böhm 7,7/40 min, Brown 5,9/40 min.",
    "weight": 5,
    "key": "foul_prone"
   }
@@ -106,43 +106,42 @@
    "short": "Harper II",
    "shirt": "2",
    "role": "střelec",
-   "gp": 18,
+   "gp": 19,
    "gs": 2,
-   "mpg": 20.0,
-   "ppg": 12.2,
-   "rpg": 3.7,
+   "mpg": 19.5,
+   "ppg": 11.6,
+   "rpg": 3.5,
    "apg": 1.1,
-   "ts": 67.0,
+   "ts": 65.6,
    "usg": 22.4,
    "active": true,
    "notes": [
-    "12,2 bodu na zápas, TS 67 %, USG 22 %",
-    "ve výmalbě 27/40",
-    "trojky 41/91 (45 %), z rohu 4/16",
-    "TH 30/44 (68 %)",
-    "tým s ním +15,3, bez něj +26,1 na 100 držení"
+    "11,6 bodu na zápas, TS 66 %, USG 22 %",
+    "ve výmalbě 28/41",
+    "trojky 41/95 (43 %), z rohu 4/16",
+    "TH 30/44 (68 %)"
    ]
   },
   {
    "name": "Martin Kříž",
    "short": "Kříž",
    "shirt": "31",
-   "role": "křídlo",
-   "gp": 17,
-   "gs": 7,
-   "mpg": 19.9,
-   "ppg": 9.9,
-   "rpg": 4.4,
-   "apg": 1.6,
-   "ts": 57.5,
-   "usg": 20.3,
+   "role": "doskakovač",
+   "gp": 18,
+   "gs": 8,
+   "mpg": 20.4,
+   "ppg": 10.4,
+   "rpg": 4.7,
+   "apg": 1.8,
+   "ts": 58.1,
+   "usg": 20.5,
    "active": true,
    "notes": [
-    "9,9 bodu na zápas, TS 58 %, USG 20 %",
-    "ve výmalbě 43/70",
-    "trojky 20/55 (36 %), z rohu 4/13",
-    "TH 21/41 (51 %)",
-    "32 útočných doskoků"
+    "10,4 bodu na zápas, TS 58 %, USG 20 %",
+    "ve výmalbě 45/75",
+    "trojky 24/62 (39 %), z rohu 6/16",
+    "TH 23/45 (51 %)",
+    "38 útočných doskoků"
    ]
   },
   {
@@ -150,43 +149,21 @@
    "short": "Owusu-Anane",
    "shirt": "11",
    "role": "doskakovač",
-   "gp": 15,
+   "gp": 16,
    "gs": 12,
-   "mpg": 21.2,
-   "ppg": 6.6,
-   "rpg": 5.3,
-   "apg": 2.0,
-   "ts": 53.8,
-   "usg": 13.5,
+   "mpg": 21.1,
+   "ppg": 6.5,
+   "rpg": 5.4,
+   "apg": 1.9,
+   "ts": 52.8,
+   "usg": 13.8,
    "active": true,
    "notes": [
-    "6,6 bodu na zápas, TS 54 %, USG 14 %",
-    "ve výmalbě 20/32",
-    "trojky 12/42 (29 %), z rohu 2/13",
-    "TH 21/25 (84 %)",
-    "23 útočných doskoků"
-   ]
-  },
-  {
-   "name": "Ronaldo Segu",
-   "short": "Segu",
-   "shirt": "10",
-   "role": "rozehrávač",
-   "gp": 14,
-   "gs": 8,
-   "mpg": 22.4,
-   "ppg": 14.1,
-   "rpg": 3.1,
-   "apg": 5.2,
-   "ts": 57.0,
-   "usg": 26.3,
-   "active": false,
-   "notes": [
-    "14,1 bodu na zápas, TS 57 %, USG 26 %",
-    "ve výmalbě 36/48",
-    "trojky 27/80 (34 %), z rohu 4/8",
-    "TH 19/29 (66 %)",
-    "9,3 asistence na 40 minut"
+    "6,5 bodu na zápas, TS 53 %, USG 14 %",
+    "ve výmalbě 22/35",
+    "trojky 12/45 (27 %), z rohu 2/14",
+    "TH 22/26 (85 %)",
+    "24 útočných doskoků"
    ]
   },
   {
@@ -194,21 +171,21 @@
    "short": "Bohačík",
    "shirt": "17",
    "role": "rozehrávač",
-   "gp": 14,
-   "gs": 13,
-   "mpg": 21.7,
-   "ppg": 10.9,
-   "rpg": 3.9,
-   "apg": 3.6,
-   "ts": 59.8,
-   "usg": 20.8,
-   "active": false,
+   "gp": 15,
+   "gs": 14,
+   "mpg": 22.0,
+   "ppg": 11.1,
+   "rpg": 4.2,
+   "apg": 3.3,
+   "ts": 58.8,
+   "usg": 21.0,
+   "active": true,
    "notes": [
-    "10,9 bodu na zápas, TS 60 %, USG 21 %",
-    "ve výmalbě 23/38",
-    "trojky 29/77 (38 %), z rohu 10/19",
-    "TH 20/25 (80 %)",
-    "6,6 asistence na 40 minut"
+    "11,1 bodu na zápas, TS 59 %, USG 21 %",
+    "ve výmalbě 25/43",
+    "trojky 31/83 (37 %), z rohu 10/20",
+    "TH 23/30 (77 %)",
+    "6,1 asistence na 40 minut"
    ]
   },
   {
@@ -216,21 +193,42 @@
    "short": "Rylich",
    "shirt": "73",
    "role": "střelec",
-   "gp": 16,
-   "gs": 13,
-   "mpg": 18.7,
-   "ppg": 6.4,
+   "gp": 17,
+   "gs": 14,
+   "mpg": 19.1,
+   "ppg": 6.2,
    "rpg": 1.6,
-   "apg": 2.1,
-   "ts": 53.3,
-   "usg": 14.6,
+   "apg": 2.2,
+   "ts": 51.7,
+   "usg": 14.4,
    "active": true,
    "notes": [
-    "6,4 bodu na zápas, TS 53 %, USG 15 %",
-    "ve výmalbě 12/26",
-    "trojky 22/62 (35 %), z rohu 10/20",
-    "TH 12/15 (80 %)",
-    "tým s ním +29,1, bez něj +12,6 na 100 držení"
+    "6,2 bodu na zápas, TS 52 %, USG 14 %",
+    "ve výmalbě 13/28",
+    "trojky 22/66 (33 %), z rohu 10/21",
+    "TH 14/17 (82 %)",
+    "tým s ním +26,1, bez něj +11,9 na 100 držení"
+   ]
+  },
+  {
+   "name": "Vojtěch Hruban",
+   "short": "Hruban",
+   "shirt": "77",
+   "role": "křídlo",
+   "gp": 18,
+   "gs": 4,
+   "mpg": 17.7,
+   "ppg": 8.7,
+   "rpg": 2.5,
+   "apg": 2.0,
+   "ts": 60.6,
+   "usg": 19.6,
+   "active": true,
+   "notes": [
+    "8,7 bodu na zápas, TS 61 %, USG 20 %",
+    "ve výmalbě 20/42",
+    "trojky 28/62 (45 %), z rohu 13/19",
+    "TH 20/22 (91 %)"
    ]
   }
  ],
@@ -238,10 +236,18 @@
   {
    "name": "Martin Kříž",
    "short": "Kříž",
-   "ftm": 21,
-   "fta": 41,
-   "pct": 51.2,
+   "ftm": 23,
+   "fta": 45,
+   "pct": 51.1,
    "ftaPer40": 4.9
+  },
+  {
+   "name": "Pauly Paulicap",
+   "short": "Paulicap",
+   "ftm": 11,
+   "fta": 29,
+   "pct": 37.9,
+   "ftaPer40": 10.0
   },
   {
    "name": "Patrick Samoura",
@@ -250,14 +256,6 @@
    "fta": 27,
    "pct": 59.3,
    "ftaPer40": 4.3
-  },
-  {
-   "name": "Pauly Paulicap",
-   "short": "Paulicap",
-   "ftm": 10,
-   "fta": 25,
-   "pct": 40.0,
-   "ftaPer40": 9.5
   },
   {
    "name": "Martez Brown",
@@ -280,18 +278,10 @@
   {
    "name": "Nana Owusu-Anane",
    "short": "Owusu-Anane",
-   "ftm": 21,
-   "fta": 25,
-   "pct": 84.0,
-   "ftaPer40": 3.2
-  },
-  {
-   "name": "Jaromír Bohačík",
-   "short": "Bohačík",
-   "ftm": 20,
-   "fta": 25,
-   "pct": 80.0,
-   "ftaPer40": 3.3
+   "ftm": 22,
+   "fta": 26,
+   "pct": 84.6,
+   "ftaPer40": 3.1
   },
   {
    "name": "Vojtěch Hruban",
@@ -299,7 +289,15 @@
    "ftm": 20,
    "fta": 22,
    "pct": 90.9,
-   "ftaPer40": 2.9
+   "ftaPer40": 2.8
+  },
+  {
+   "name": "František Rylich",
+   "short": "Rylich",
+   "ftm": 14,
+   "fta": 17,
+   "pct": 82.4,
+   "ftaPer40": 2.1
   }
  ],
  "shooters": {
@@ -308,9 +306,9 @@
     "name": "Travis Harper Ii",
     "short": "Harper II",
     "tpm": 41,
-    "tpa": 91,
-    "pct": 45.1,
-    "share": 63,
+    "tpa": 95,
+    "pct": 43.2,
+    "share": 64,
     "corner": [
      4,
      16
@@ -319,25 +317,25 @@
    {
     "name": "Jaromír Bohačík",
     "short": "Bohačík",
-    "tpm": 29,
-    "tpa": 77,
-    "pct": 37.7,
-    "share": 66,
+    "tpm": 31,
+    "tpa": 83,
+    "pct": 37.3,
+    "share": 65,
     "corner": [
      10,
-     19
+     20
     ]
    },
    {
     "name": "Vojtěch Hruban",
     "short": "Hruban",
     "tpm": 28,
-    "tpa": 56,
-    "pct": 50.0,
-    "share": 51,
+    "tpa": 62,
+    "pct": 45.2,
+    "share": 52,
     "corner": [
      13,
-     16
+     19
     ]
    },
    {
@@ -354,6 +352,18 @@
    }
   ],
   "leave": [
+   {
+    "name": "Nana Owusu-Anane",
+    "short": "Owusu-Anane",
+    "tpm": 12,
+    "tpa": 45,
+    "pct": 26.7,
+    "share": 52,
+    "corner": [
+     2,
+     14
+    ]
+   },
    {
     "name": "Patrick Samoura",
     "short": "Samoura",
@@ -384,10 +394,10 @@
   {
    "name": "Martin Kříž",
    "short": "Kříž",
-   "m": 43,
-   "a": 70,
-   "pct": 61.4,
-   "oreb": 32
+   "m": 45,
+   "a": 75,
+   "pct": 60.0,
+   "oreb": 38
   },
   {
    "name": "David Böhm",
@@ -410,39 +420,39 @@
   "impact": {
    "name": "František Rylich",
    "short": "Rylich",
-   "on": 29.1,
-   "off": 12.6,
-   "diff": 16.5,
-   "min": 299.9,
-   "offMin": 340.1
+   "on": 26.1,
+   "off": 11.9,
+   "diff": 14.2,
+   "min": 324.1,
+   "offMin": 355.9
   },
   "bestPair": {
    "players": [
-    "František Rylich",
-    "Jaromír Bohačík"
+    "Jaromír Bohačík",
+    "Ronaldo Segu"
    ],
    "short": [
-    "Rylich",
-    "Bohačík"
+    "Bohačík",
+    "Segu"
    ],
-   "min": 162.6,
-   "pf": 429,
-   "pa": 310,
-   "pm": 119
+   "min": 187.2,
+   "pf": 453,
+   "pa": 338,
+   "pm": 115
   },
   "worstPair": {
    "players": [
-    "Martin Kříž",
-    "Patrick Samoura"
+    "Jaborri Mcghee",
+    "Nana Owusu-Anane"
    ],
    "short": [
-    "Kříž",
-    "Samoura"
+    "McGhee",
+    "Owusu-Anane"
    ],
-   "min": 118.1,
-   "pf": 266,
-   "pa": 263,
-   "pm": 3
+   "min": 53.5,
+   "pf": 116,
+   "pa": 116,
+   "pm": 0
   },
   "topFive": {
    "players": [
@@ -468,19 +478,6 @@
  },
  "form": {
   "games": [
-   {
-    "fibaId": 2947450,
-    "date": "2026-11-21",
-    "opponent": "Brno",
-    "opponentSlug": "brno",
-    "venue": "home",
-    "score": [
-     87,
-     83
-    ],
-    "result": "W",
-    "net": 9.0
-   },
    {
     "fibaId": 2953275,
     "date": "2026-12-05",
@@ -532,18 +529,26 @@
     ],
     "result": "L",
     "net": -4.4
+   },
+   {
+    "fibaId": 2962233,
+    "date": "2026-12-27",
+    "opponent": "Písek",
+    "opponentSlug": "pisek",
+    "venue": "home",
+    "score": [
+     86,
+     92
+    ],
+    "result": "L",
+    "net": -8.6
    }
   ],
-  "pf": 445,
-  "pa": 385
+  "pf": 444,
+  "pa": 394
  },
  "rotation": {
   "recent": [
-   {
-    "fibaId": 2955455,
-    "date": "2026-12-10",
-    "opponent": "Hradec"
-   },
    {
     "fibaId": 2957004,
     "date": "2026-12-14",
@@ -553,6 +558,11 @@
     "fibaId": 2959209,
     "date": "2026-12-19",
     "opponent": "Pardubice"
+   },
+   {
+    "fibaId": 2962233,
+    "date": "2026-12-27",
+    "opponent": "Písek"
    }
   ],
   "out": [
@@ -565,45 +575,37 @@
     "last": "2026-11-21"
    },
    {
-    "name": "Jaromír Bohačík",
-    "short": "Bohačík",
-    "gp": 14,
-    "ppg": 10.9,
-    "mpg": 21.7,
-    "last": "2026-11-21"
-   },
-   {
     "name": "Martez Brown",
     "short": "Brown",
     "gp": 11,
     "ppg": 5.7,
     "mpg": 16.1,
     "last": "2026-11-08"
+   },
+   {
+    "name": "Thomas Stanko",
+    "short": "Stanko",
+    "gp": 8,
+    "ppg": 2.8,
+    "mpg": 14.8,
+    "last": "2026-12-10"
    }
   ],
   "new": [
    {
-    "name": "Jaborri Mcghee",
-    "short": "McGhee",
-    "gp": 3,
-    "ppg": 21.0,
-    "mpg": 28.8,
-    "first": "2026-12-10"
-   },
-   {
     "name": "Isaiah Moses",
     "short": "Moses",
-    "gp": 1,
-    "ppg": 13.0,
-    "mpg": 27.3,
+    "gp": 2,
+    "ppg": 13.5,
+    "mpg": 26.8,
     "first": "2026-12-19"
    },
    {
     "name": "Ondřej Pospíchal",
     "short": "Pospíchal",
-    "gp": 2,
+    "gp": 3,
     "ppg": 2.0,
-    "mpg": 12.2,
+    "mpg": 11.5,
     "first": "2026-12-14"
    }
   ]
@@ -611,45 +613,45 @@
  "quarters": [
   {
    "q": 1,
-   "pf": 454,
-   "pa": 327,
-   "won": 16,
-   "perGame": 7.1
+   "pf": 478,
+   "pa": 350,
+   "won": 17,
+   "perGame": 6.7
   },
   {
    "q": 2,
-   "pf": 425,
-   "pa": 391,
-   "won": 10,
+   "pf": 451,
+   "pa": 415,
+   "won": 11,
    "perGame": 1.9
   },
   {
    "q": 3,
-   "pf": 464,
-   "pa": 355,
+   "pf": 480,
+   "pa": 376,
    "won": 14,
-   "perGame": 6.1
+   "perGame": 5.5
   },
   {
    "q": 4,
-   "pf": 386,
-   "pa": 354,
+   "pf": 406,
+   "pa": 378,
    "won": 11,
-   "perGame": 1.8
+   "perGame": 1.5
   }
  ],
  "closing": {
   "last5": [
-   202,
-   171
+   214,
+   180
   ],
   "last3": [
-   525,
-   435
+   555,
+   461
   ],
   "first3": [
-   473,
-   402
+   486,
+   432
   ],
   "clutch": {
    "pts": 36,

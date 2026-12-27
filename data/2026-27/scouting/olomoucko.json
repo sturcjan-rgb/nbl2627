@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:26:25+00:00",
+ "generatedAt": "2026-12-27T18:54:19+00:00",
  "season": "2026/27",
  "slug": "olomoucko",
  "name": "BK Olomoucko",
@@ -11,21 +11,21 @@
   "gen": "Olomoucka",
   "acc": "Olomoucko"
  },
- "games": 18,
+ "games": 19,
  "record": {
   "pos": 12,
   "w": 1,
-  "l": 17,
-  "streak": "L15",
-  "home": "1-8",
+  "l": 18,
+  "streak": "L16",
+  "home": "1-9",
   "away": "0-9",
   "last5": "LLLLL"
  },
  "ratings": {
-  "ortg": 87.7,
-  "drtg": 113.2,
-  "net": -25.5,
-  "pace": 78.2,
+  "ortg": 88.2,
+  "drtg": 113.1,
+  "net": -24.8,
+  "pace": 78.1,
   "ranks": {
    "ortg": 12,
    "drtg": 10,
@@ -35,69 +35,69 @@
   "of": 12
  },
  "next": {
-  "datetime": "2026-12-27T17:00:00+01:00",
-  "round": "19. kolo",
-  "venue": "home",
-  "opponent": "USK Praha",
-  "opponentSlug": "usk",
-  "nblId": 544658
+  "datetime": "2026-12-30T18:00:00+01:00",
+  "round": "20. kolo",
+  "venue": "away",
+  "opponent": "BK Opava",
+  "opponentSlug": "opava",
+  "nblId": 544661
  },
  "plan": [
   {
    "tone": "good",
    "title": "Minuty, kdy hrají Žák a Garita",
-   "text": "Spolu 256 minut, skóre <b>424:613</b>, soupeř proti nim eFG 60 %. To jsou minuty na útok.",
-   "weight": 21.9,
+   "text": "Spolu 262 minut, skóre <b>429:626</b>, soupeř proti nim eFG 60 %. To jsou minuty na útok.",
+   "weight": 22.7,
    "key": "bad_pair"
   },
   {
    "tone": "good",
    "title": "Tlačit na míč",
-   "text": "Ztráty v <b>19,7 % držení</b> (12. v lize, průměr 15,7 %). Nejvíc ztrát: Šiška 46, Williams 22.",
+   "text": "Ztráty v <b>19,6 % držení</b> (12. v lize, průměr 15,6 %). Nejvíc ztrát: Šiška 51, Williams 22.",
    "weight": 10.0,
    "key": "tov_high"
   },
   {
    "tone": "good",
    "title": "Využít 2. čtvrtinu",
-   "text": "Olomoucko prohrává 2. čtvrtiny <b>296:428</b> (−7,3 na zápas), vyhraných jen 1 z 18.",
-   "weight": 9.53,
+   "text": "Olomoucko prohrává 2. čtvrtiny <b>307:447</b> (−7,4 na zápas), vyhraných jen 1 z 19.",
+   "weight": 9.58,
    "key": "q_worst"
   },
   {
    "tone": "warn",
    "title": "Když faulovat, tak správné hráče",
-   "text": "Trestné hody <b>62 %</b> (218/353, 11. v lize). Garita 45/77, Žák 12/28, Bates 15/28. Naopak nefaulovat Williams (15/18).",
-   "weight": 8.35,
+   "text": "Trestné hody <b>61 %</b> (228/376, 12. v lize). Garita 47/83, Žák 12/30, Bates 15/28. Naopak nefaulovat Williams (15/18).",
+   "weight": 8.9,
    "key": "ft_low"
   },
   {
    "tone": "good",
+   "title": "Koncovky jim nejdou",
+   "text": "Posledních 5 minut zápasů prohrává Olomoucko <b>147:212</b>, vyrovnané koncovky 1-2. Držet se v kontaktu.",
+   "weight": 7.53,
+   "key": "close_bad"
+  },
+  {
+   "tone": "good",
    "title": "Pustit je ke střele z dálky",
-   "text": "Trojky <b>28 %</b> (129/467, 12. v lize). Williams 11/52, Goga 10/39. Výjimka: <b>Kot</b> (12/24), toho nenechávat volného.",
-   "weight": 8.0,
+   "text": "Trojky <b>28 %</b> (143/503, 11. v lize). Williams 11/52, Goga 10/41. Výjimka: <b>Kot</b> (12/24), toho nenechávat volného.",
+   "weight": 7.53,
    "key": "three_low"
   },
   {
    "tone": "warn",
    "title": "Klíčový hráč: Williams",
-   "text": "S ním je Olomoucko <b>−17,1</b> na 100 držení, bez něj −41,5. Minuty bez něj (84 z 720) jsou příležitost.",
+   "text": "S ním je Olomoucko <b>−17,1</b> na 100 držení, bez něj −41,5. Minuty bez něj (84 z 760) jsou příležitost.",
    "weight": 7.07,
    "key": "impact"
   },
   {
    "tone": "good",
    "title": "Jít na útočný doskok",
-   "text": "Olomoucko sbírá jen <b>65,6 %</b> doskoků pod vlastním košem (12. v lize). Druhé šance soupeřů 223 bodů.",
-   "weight": 6.9,
+   "text": "Olomoucko sbírá jen <b>65,9 %</b> doskoků pod vlastním košem (12. v lize). Druhé šance soupeřů 238 bodů.",
+   "weight": 6.8,
    "key": "drb"
-  },
-  {
-   "tone": "good",
-   "title": "Koncovky jim nejdou",
-   "text": "Posledních 5 minut zápasů prohrává Olomoucko <b>140:196</b>, vyrovnané koncovky 1-1. Držet se v kontaktu.",
-   "weight": 6.84,
-   "key": "close_bad"
   }
  ],
  "keyPlayers": [
@@ -106,43 +106,21 @@
    "short": "Šiška",
    "shirt": "9",
    "role": "střelec",
-   "gp": 18,
-   "gs": 16,
-   "mpg": 26.6,
-   "ppg": 11.2,
+   "gp": 19,
+   "gs": 17,
+   "mpg": 27.2,
+   "ppg": 11.1,
    "rpg": 2.7,
-   "apg": 3.4,
-   "ts": 52.0,
+   "apg": 3.6,
+   "ts": 50.7,
    "usg": 22.9,
    "active": true,
    "notes": [
-    "11,2 bodu na zápas, TS 52 %, USG 23 %",
-    "ve výmalbě 26/56",
-    "trojky 38/117 (32 %)",
-    "TH 34/44 (77 %)",
-    "5,1 asistence na 40 minut"
-   ]
-  },
-  {
-   "name": "Dominik Žák",
-   "short": "Žák",
-   "shirt": "22",
-   "role": "křídlo",
-   "gp": 18,
-   "gs": 15,
-   "mpg": 25.0,
-   "ppg": 4.1,
-   "rpg": 3.2,
-   "apg": 1.1,
-   "ts": 36.0,
-   "usg": 13.2,
-   "active": true,
-   "notes": [
-    "4,1 bodu na zápas, TS 36 %, USG 13 %",
-    "ve výmalbě 23/47",
-    "trojky 5/38 (13 %), z rohu 0/8",
-    "TH 12/28 (43 %)",
-    "tým s ním −33,7, bez něj −11,9 na 100 držení"
+    "11,1 bodu na zápas, TS 51 %, USG 23 %",
+    "ve výmalbě 27/59",
+    "trojky 40/127 (31 %)",
+    "TH 35/46 (76 %)",
+    "5,3 asistence na 40 minut"
    ]
   },
   {
@@ -150,21 +128,43 @@
    "short": "Autrey",
    "shirt": "99",
    "role": "křídlo",
-   "gp": 14,
-   "gs": 13,
-   "mpg": 31.7,
-   "ppg": 12.5,
-   "rpg": 5.0,
-   "apg": 4.3,
-   "ts": 47.3,
-   "usg": 22.8,
+   "gp": 15,
+   "gs": 14,
+   "mpg": 32.0,
+   "ppg": 12.9,
+   "rpg": 5.3,
+   "apg": 4.4,
+   "ts": 47.8,
+   "usg": 22.9,
    "active": true,
    "notes": [
-    "12,5 bodu na zápas, TS 47 %, USG 23 %",
-    "ve výmalbě 32/68",
-    "trojky 19/57 (33 %), z rohu 5/11",
-    "TH 30/39 (77 %)",
-    "5,4 asistence na 40 minut"
+    "12,9 bodu na zápas, TS 48 %, USG 23 %",
+    "ve výmalbě 32/72",
+    "trojky 24/67 (36 %), z rohu 7/14",
+    "TH 34/45 (76 %)",
+    "5,5 asistence na 40 minut"
+   ]
+  },
+  {
+   "name": "Dominik Žák",
+   "short": "Žák",
+   "shirt": "22",
+   "role": "křídlo",
+   "gp": 19,
+   "gs": 15,
+   "mpg": 25.1,
+   "ppg": 4.1,
+   "rpg": 3.3,
+   "apg": 1.1,
+   "ts": 36.7,
+   "usg": 12.9,
+   "active": true,
+   "notes": [
+    "4,1 bodu na zápas, TS 37 %, USG 13 %",
+    "ve výmalbě 24/49",
+    "trojky 6/40 (15 %), z rohu 1/9",
+    "TH 12/30 (40 %)",
+    "tým s ním −31,5, bez něj −13,7 na 100 držení"
    ]
   },
   {
@@ -172,20 +172,21 @@
    "short": "Garita",
    "shirt": "20",
    "role": "podkošový hráč",
-   "gp": 15,
-   "gs": 14,
-   "mpg": 27.4,
-   "ppg": 12.1,
-   "rpg": 6.3,
+   "gp": 16,
+   "gs": 15,
+   "mpg": 27.0,
+   "ppg": 11.8,
+   "rpg": 6.0,
    "apg": 1.1,
-   "ts": 60.0,
-   "usg": 20.0,
+   "ts": 58.9,
+   "usg": 20.3,
    "active": true,
    "notes": [
-    "12,1 bodu na zápas, TS 60 %, USG 20 %",
-    "ve výmalbě 67/106",
-    "TH 45/77 (58 %)",
-    "29 útočných doskoků"
+    "11,8 bodu na zápas, TS 59 %, USG 20 %",
+    "ve výmalbě 70/112",
+    "TH 47/83 (57 %)",
+    "30 útočných doskoků",
+    "tým s ním −29,5, bez něj −17,4 na 100 držení"
    ]
   },
   {
@@ -193,19 +194,19 @@
    "short": "Goga",
    "shirt": "4",
    "role": "křídlo",
-   "gp": 15,
+   "gp": 16,
    "gs": 6,
-   "mpg": 18.8,
-   "ppg": 4.5,
-   "rpg": 2.9,
-   "apg": 0.9,
-   "ts": 44.8,
+   "mpg": 18.4,
+   "ppg": 4.2,
+   "rpg": 2.7,
+   "apg": 0.8,
+   "ts": 43.6,
    "usg": 15.2,
    "active": true,
    "notes": [
-    "4,5 bodu na zápas, TS 45 %, USG 15 %",
+    "4,2 bodu na zápas, TS 44 %, USG 15 %",
     "ve výmalbě 16/28",
-    "trojky 10/39 (26 %)",
+    "trojky 10/41 (24 %)",
     "TH 6/18 (33 %)"
    ]
   },
@@ -237,17 +238,17 @@
   {
    "name": "Ethan Elijah Garita",
    "short": "Garita",
-   "ftm": 45,
-   "fta": 77,
-   "pct": 58.4,
-   "ftaPer40": 7.5
+   "ftm": 47,
+   "fta": 83,
+   "pct": 56.6,
+   "ftaPer40": 7.7
   },
   {
    "name": "Dominik Žák",
    "short": "Žák",
    "ftm": 12,
-   "fta": 28,
-   "pct": 42.9,
+   "fta": 30,
+   "pct": 40.0,
    "ftaPer40": 2.5
   },
   {
@@ -325,9 +326,9 @@
     "name": "Adam Goga",
     "short": "Goga",
     "tpm": 10,
-    "tpa": 39,
-    "pct": 25.6,
-    "share": 57,
+    "tpa": 41,
+    "pct": 24.4,
+    "share": 59,
     "corner": [
      0,
      6
@@ -336,22 +337,22 @@
    {
     "name": "Dominik Žák",
     "short": "Žák",
-    "tpm": 5,
-    "tpa": 38,
-    "pct": 13.2,
+    "tpm": 6,
+    "tpa": 40,
+    "pct": 15.0,
     "share": 43,
     "corner": [
-     0,
-     8
+     1,
+     9
     ]
    },
    {
     "name": "Jakob Hanzálek",
     "short": "Hanzálek",
-    "tpm": 10,
-    "tpa": 38,
-    "pct": 26.3,
-    "share": 61,
+    "tpm": 11,
+    "tpa": 40,
+    "pct": 27.5,
+    "share": 62,
     "corner": [
      0,
      4
@@ -363,10 +364,10 @@
   {
    "name": "Ethan Elijah Garita",
    "short": "Garita",
-   "m": 67,
-   "a": 106,
-   "pct": 63.2,
-   "oreb": 29
+   "m": 70,
+   "a": 112,
+   "pct": 62.5,
+   "oreb": 30
   }
  ],
  "lineups": {
@@ -402,10 +403,10 @@
     "Žák",
     "Garita"
    ],
-   "min": 255.8,
-   "pf": 424,
-   "pa": 613,
-   "pm": -189
+   "min": 261.9,
+   "pf": 429,
+   "pa": 626,
+   "pm": -197
   },
   "topFive": {
    "players": [
@@ -431,19 +432,6 @@
  },
  "form": {
   "games": [
-   {
-    "fibaId": 2953275,
-    "date": "2026-12-05",
-    "opponent": "Slavia",
-    "opponentSlug": "slavia",
-    "venue": "home",
-    "score": [
-     76,
-     100
-    ],
-    "result": "L",
-    "net": -27.4
-   },
    {
     "fibaId": 2954133,
     "date": "2026-12-07",
@@ -495,18 +483,26 @@
     ],
     "result": "L",
     "net": -16.8
+   },
+   {
+    "fibaId": 2962313,
+    "date": "2026-12-27",
+    "opponent": "USK",
+    "opponentSlug": "usk",
+    "venue": "home",
+    "score": [
+     74,
+     87
+    ],
+    "result": "L",
+    "net": -12.1
    }
   ],
-  "pf": 341,
-  "pa": 434
+  "pf": 339,
+  "pa": 421
  },
  "rotation": {
   "recent": [
-   {
-    "fibaId": 2956014,
-    "date": "2026-12-12",
-    "opponent": "Děčín"
-   },
    {
     "fibaId": 2958888,
     "date": "2026-12-20",
@@ -516,6 +512,11 @@
     "fibaId": 2960919,
     "date": "2026-12-22",
     "opponent": "Plzeň"
+   },
+   {
+    "fibaId": 2962313,
+    "date": "2026-12-27",
+    "opponent": "USK"
    }
   ],
   "out": [
@@ -552,6 +553,14 @@
     "last": "2026-10-04"
    },
    {
+    "name": "Jordan Oupoh",
+    "short": "Oupoh",
+    "gp": 15,
+    "ppg": 2.2,
+    "mpg": 11.7,
+    "last": "2026-12-12"
+   },
+   {
     "name": "Michal Bálint",
     "short": "Bálint",
     "gp": 12,
@@ -560,81 +569,64 @@
     "last": "2026-11-21"
    }
   ],
-  "new": [
-   {
-    "name": "Matej Kavaš",
-    "short": "Kavaš",
-    "gp": 3,
-    "ppg": 10.0,
-    "mpg": 26.6,
-    "first": "2026-12-12"
-   },
-   {
-    "name": "Drissa Traore",
-    "short": "Traore",
-    "gp": 3,
-    "ppg": 10.3,
-    "mpg": 22.3,
-    "first": "2026-12-12"
-   }
-  ]
+  "new": []
  },
  "quarters": [
   {
    "q": 1,
-   "pf": 300,
-   "pa": 389,
+   "pf": 315,
+   "pa": 410,
    "won": 3,
-   "perGame": -4.9
+   "perGame": -5.0
   },
   {
    "q": 2,
-   "pf": 296,
-   "pa": 428,
+   "pf": 307,
+   "pa": 447,
    "won": 1,
-   "perGame": -7.3
+   "perGame": -7.4
   },
   {
    "q": 3,
-   "pf": 320,
-   "pa": 407,
-   "won": 6,
-   "perGame": -4.8
+   "pf": 350,
+   "pa": 425,
+   "won": 7,
+   "perGame": -3.9
   },
   {
    "q": 4,
-   "pf": 311,
-   "pa": 378,
+   "pf": 329,
+   "pa": 407,
    "won": 6,
-   "perGame": -3.7
+   "perGame": -4.1
   }
  ],
  "closing": {
   "last5": [
-   140,
-   196
+   147,
+   212
   ],
   "last3": [
-   398,
-   487
+   416,
+   519
   ],
   "first3": [
-   310,
-   484
+   339,
+   504
   ],
   "clutch": {
    "pts": 17,
-   "opp": 24,
+   "opp": 32,
    "fgm": 6,
-   "fga": 17,
+   "fga": 18,
    "ftm": 2,
    "fta": 4,
    "to": 3,
-   "games": 2,
+   "games": 3,
    "w": 1,
-   "l": 1,
-   "fgPct": 35.3,
-   "net": -7
+   "l": 2,
+   "fgPct": 33.3,
+   "net": -15
   }
  }
 }
