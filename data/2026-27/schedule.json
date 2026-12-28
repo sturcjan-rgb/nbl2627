@@ -1,10 +1,10 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-27T23:58:09+00:00",
+ "generatedAt": "2026-12-28T06:45:17+00:00",
  "source": "https://nbl.basketball/zapasy",
  "counts": {
   "total": 132,
-  "final": 113,
+  "final": 114,
   "scheduled": 18,
   "withFiba": 132
  },
@@ -3925,7 +3925,10 @@
    "time": "19:00",
    "home": "PUMPA Basket Brno",
    "away": "BK Opava",
-   "score": null,
+   "score": {
+    "home": 45,
+    "away": 44
+   },
    "quarters": null,
    "roundNum": 19,
    "date": "2026-12-27",
@@ -3933,14 +3936,14 @@
    "awaySlug": "opava",
    "homeLabel": "Brno",
    "awayLabel": "Opava",
-   "status": "unknown",
+   "status": "final",
    "links": {
     "nbl": "https://nbl.basketball/zapas/544659",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2962314/",
     "fibaData": "https://fibalivestats.dcd.shared.geniussports.com/data/2962314/data.json",
     "stats": "matches/2962314.json"
    },
-   "hasStats": false
+   "hasStats": true
   },
   {
    "nblId": 544660,

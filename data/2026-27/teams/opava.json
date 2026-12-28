@@ -1,6 +1,6 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-27T23:58:09+00:00",
+ "generatedAt": "2026-12-28T06:45:17+00:00",
  "slug": "opava",
  "name": "BK Opava",
  "label": "Opava",
@@ -23705,8 +23705,11 @@
    "away": "BK Opava",
    "homeSlug": "brno",
    "awaySlug": "opava",
-   "status": "unknown",
-   "score": null,
+   "status": "final",
+   "score": {
+    "home": 45,
+    "away": 44
+   },
    "links": {
     "nbl": "https://nbl.basketball/zapas/544659",
     "livestats": "https://www.fibalivestats.com/webcast/CBFFE/2962314/",
