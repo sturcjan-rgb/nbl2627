@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T11:56:04+00:00",
+ "generatedAt": "2026-12-30T19:27:48+00:00",
  "season": "2026/27",
  "slug": "usti",
  "name": "SLUNETA Ústí nad Labem",
@@ -11,84 +11,84 @@
   "gen": "Ústí",
   "acc": "Ústí"
  },
- "games": 19,
+ "games": 20,
  "record": {
   "pos": 6,
-  "w": 10,
+  "w": 11,
   "l": 9,
-  "streak": "W1",
-  "home": "5-4",
+  "streak": "W2",
+  "home": "6-4",
   "away": "5-5",
-  "last5": "LLWLW"
+  "last5": "LWLWW"
  },
  "ratings": {
-  "ortg": 104.0,
-  "drtg": 102.1,
-  "net": 1.9,
-  "pace": 81.6,
+  "ortg": 105.2,
+  "drtg": 102.8,
+  "net": 2.4,
+  "pace": 81.5,
   "ranks": {
    "ortg": 8,
-   "drtg": 4,
+   "drtg": 3,
    "net": 6,
    "pace": 2
   },
   "of": 12
  },
  "next": {
-  "datetime": "2026-12-30T18:00:00+01:00",
-  "round": "20. kolo",
-  "venue": "home",
-  "opponent": "NH Ostrava",
-  "opponentSlug": "ostrava",
-  "nblId": 544664
+  "datetime": "2027-01-02T15:00:00+01:00",
+  "round": "21. kolo",
+  "venue": "away",
+  "opponent": "SK Slavia Praha ERA NBK",
+  "opponentSlug": "slavia",
+  "nblId": 544667
  },
  "plan": [
   {
    "tone": "good",
    "title": "Minuty, kdy hrají Kábrt a Blackwell",
-   "text": "Spolu 143 minut, skóre <b>257:319</b>, soupeř proti nim eFG 49 %. To jsou minuty na útok.",
-   "weight": 9.2,
+   "text": "Spolu 158 minut, skóre <b>297:363</b>, soupeř proti nim eFG 50 %. To jsou minuty na útok.",
+   "weight": 9.6,
    "key": "bad_pair"
+  },
+  {
+   "tone": "good",
+   "title": "Pustit je ke střele z dálky",
+   "text": "Trojky <b>29 %</b> (159/549, 9. v lize). Potoček 17/78. Výjimka: <b>Polynice</b> (14/37), toho nenechávat volného.",
+   "weight": 7.2,
+   "key": "three_low"
   },
   {
    "tone": "warn",
    "title": "Klíčový hráč: McGhee",
-   "text": "S ním je Ústí <b>+9,4</b> na 100 držení, bez něj −10,0. Minuty bez něj (141 z 760) jsou příležitost.",
+   "text": "S ním je Ústí <b>+9,4</b> na 100 držení, bez něj −10,0. Minuty bez něj (141 z 800) jsou příležitost.",
    "weight": 6.23,
    "key": "impact"
   },
   {
-   "tone": "good",
-   "title": "Jít na útočný doskok",
-   "text": "Ústí sbírá jen <b>67,3 %</b> doskoků pod vlastním košem (10. v lize). Druhé šance soupeřů 281 bodů.",
-   "weight": 6.1,
-   "key": "drb"
+   "tone": "bad",
+   "title": "Zavřít koš McGhee a Polynice",
+   "text": "Ve výmalbě <b>McGhee 69/112</b>, <b>Polynice 59/93</b>. Body z výmalby 732:696.",
+   "weight": 5.65,
+   "key": "rim"
   },
   {
-   "tone": "bad",
-   "title": "Chránit míč",
-   "text": "Ústí má 167 zisků (3. v lize), body ze ztrát soupeře <b>339:245</b>.",
-   "weight": 5.5,
-   "key": "stl"
+   "tone": "warn",
+   "title": "Nefaulovat",
+   "text": "Trestné hody <b>71 %</b> (3. v lize). Blackwell 93/106, Langley 46/59, Shaver Jr. 12/15.",
+   "weight": 4.5,
+   "key": "ft_high"
   },
   {
    "tone": "warn",
    "title": "Míč neztrácí",
-   "text": "Ztráty jen v <b>13,3 % držení</b> (1. v lize). Body z presinku nečekat, bránit postupný útok.",
+   "text": "Ztráty jen v <b>13,2 % držení</b> (1. v lize). Body z presinku nečekat, bránit postupný útok.",
    "weight": 4,
    "key": "tov_low"
   },
   {
    "tone": "warn",
-   "title": "Hlídat střelce",
-   "text": "Polynice trefil trojky 14/36 (39 %).",
-   "weight": 3.5,
-   "key": "shooter"
-  },
-  {
-   "tone": "warn",
    "title": "Nenechat je běhat",
-   "text": "Tempo 81,6 držení na 40 minut (2. v lize), z rychlého útoku 300:239.",
+   "text": "Tempo 81,5 držení na 40 minut (2. v lize), z rychlého útoku 318:243.",
    "weight": 3.5,
    "key": "pace_hi"
   }
@@ -99,22 +99,22 @@
    "short": "Langley",
    "shirt": "3",
    "role": "rozehrávač",
-   "gp": 19,
-   "gs": 15,
-   "mpg": 25.7,
+   "gp": 20,
+   "gs": 16,
+   "mpg": 25.9,
    "ppg": 10.2,
-   "rpg": 3.5,
-   "apg": 4.7,
-   "ts": 48.2,
-   "usg": 22.3,
+   "rpg": 3.6,
+   "apg": 4.8,
+   "ts": 48.6,
+   "usg": 22.1,
    "active": true,
    "notes": [
-    "10,2 bodu na zápas, TS 48 %, USG 22 %",
-    "ve výmalbě 26/53",
-    "trojky 31/103 (30 %)",
-    "TH 44/57 (77 %)",
+    "10,2 bodu na zápas, TS 49 %, USG 22 %",
+    "ve výmalbě 28/55",
+    "trojky 33/111 (30 %)",
+    "TH 46/59 (78 %)",
     "7,3 asistence na 40 minut",
-    "4,2 ztráty na 40 minut"
+    "4,1 ztráty na 40 minut"
    ]
   },
   {
@@ -122,21 +122,21 @@
    "short": "Blackwell",
    "shirt": "4",
    "role": "najíždí na koš",
-   "gp": 19,
+   "gp": 20,
    "gs": 6,
-   "mpg": 24.6,
-   "ppg": 13.7,
-   "rpg": 3.3,
-   "apg": 1.8,
-   "ts": 51.3,
-   "usg": 26.9,
+   "mpg": 24.7,
+   "ppg": 13.8,
+   "rpg": 3.2,
+   "apg": 1.9,
+   "ts": 51.4,
+   "usg": 26.8,
    "active": true,
    "notes": [
-    "13,7 bodu na zápas, TS 51 %, USG 27 %",
-    "ve výmalbě 32/72",
-    "trojky 28/95 (29 %), z rohu 5/13",
-    "TH 83/96 (86 %)",
-    "tým s ním −2,8, bez něj +10,1 na 100 držení"
+    "13,8 bodu na zápas, TS 51 %, USG 27 %",
+    "ve výmalbě 34/75",
+    "trojky 28/99 (28 %), z rohu 5/13",
+    "TH 93/106 (88 %)",
+    "tým s ním −2,6, bez něj +11,2 na 100 držení"
    ]
   },
   {
@@ -144,20 +144,20 @@
    "short": "Pecka",
    "shirt": "44",
    "role": "doskakovač",
-   "gp": 19,
-   "gs": 7,
+   "gp": 20,
+   "gs": 8,
    "mpg": 23.1,
-   "ppg": 6.9,
-   "rpg": 5.5,
-   "apg": 1.7,
-   "ts": 58.9,
-   "usg": 12.7,
+   "ppg": 6.8,
+   "rpg": 5.3,
+   "apg": 1.6,
+   "ts": 57.9,
+   "usg": 12.5,
    "active": true,
    "notes": [
-    "6,9 bodu na zápas, TS 59 %, USG 13 %",
-    "ve výmalbě 22/41",
-    "trojky 16/45 (36 %)",
-    "TH 24/32 (75 %)"
+    "6,8 bodu na zápas, TS 58 %, USG 12 %",
+    "ve výmalbě 23/44",
+    "trojky 16/46 (35 %)",
+    "TH 26/35 (74 %)"
    ]
   },
   {
@@ -188,20 +188,20 @@
    "short": "Lane",
    "shirt": "7",
    "role": "podkošový hráč",
-   "gp": 19,
+   "gp": 20,
    "gs": 6,
-   "mpg": 21.3,
-   "ppg": 11.5,
-   "rpg": 4.3,
+   "mpg": 20.6,
+   "ppg": 10.9,
+   "rpg": 4.2,
    "apg": 0.9,
-   "ts": 54.3,
-   "usg": 23.9,
+   "ts": 53.8,
+   "usg": 24.2,
    "active": true,
    "notes": [
-    "11,5 bodu na zápas, TS 54 %, USG 24 %",
-    "ve výmalbě 84/152",
+    "10,9 bodu na zápas, TS 54 %, USG 24 %",
+    "ve výmalbě 84/154",
     "trojky 3/14 (21 %)",
-    "TH 37/61 (61 %)"
+    "TH 38/63 (60 %)"
    ]
   },
   {
@@ -209,20 +209,21 @@
    "short": "Polynice",
    "shirt": "1",
    "role": "doskakovač",
-   "gp": 17,
-   "gs": 15,
-   "mpg": 22.3,
-   "ppg": 10.8,
-   "rpg": 6.2,
-   "apg": 1.2,
-   "ts": 57.1,
-   "usg": 20.0,
+   "gp": 18,
+   "gs": 16,
+   "mpg": 22.6,
+   "ppg": 11.6,
+   "rpg": 6.6,
+   "apg": 1.3,
+   "ts": 59.6,
+   "usg": 20.3,
    "active": true,
    "notes": [
-    "10,8 bodu na zápas, TS 57 %, USG 20 %",
-    "ve výmalbě 48/81",
-    "trojky 14/36 (39 %)",
-    "TH 27/37 (73 %)"
+    "11,6 bodu na zápas, TS 60 %, USG 20 %",
+    "ve výmalbě 59/93",
+    "trojky 14/37 (38 %)",
+    "TH 27/37 (73 %)",
+    "28 útočných doskoků"
    ]
   }
  ],
@@ -238,17 +239,17 @@
   {
    "name": "Niels Lane",
    "short": "Lane",
-   "ftm": 37,
-   "fta": 61,
-   "pct": 60.7,
-   "ftaPer40": 6.0
+   "ftm": 38,
+   "fta": 63,
+   "pct": 60.3,
+   "ftaPer40": 6.1
   },
   {
    "name": "Filip Kábrt",
    "short": "Kábrt",
-   "ftm": 31,
-   "fta": 58,
-   "pct": 53.4,
+   "ftm": 34,
+   "fta": 62,
+   "pct": 54.8,
    "ftaPer40": 6.6
   }
  ],
@@ -256,10 +257,26 @@
   {
    "name": "Rhyjon Blackwell",
    "short": "Blackwell",
-   "ftm": 83,
-   "fta": 96,
-   "pct": 86.5,
-   "ftaPer40": 8.2
+   "ftm": 93,
+   "fta": 106,
+   "pct": 87.7,
+   "ftaPer40": 8.6
+  },
+  {
+   "name": "Kobe Langley",
+   "short": "Langley",
+   "ftm": 46,
+   "fta": 59,
+   "pct": 78.0,
+   "ftaPer40": 4.6
+  },
+  {
+   "name": "Marcus Shaver Jr.",
+   "short": "Shaver Jr.",
+   "ftm": 12,
+   "fta": 15,
+   "pct": 80.0,
+   "ftaPer40": 5.0
   }
  ],
  "shooters": {
@@ -268,11 +285,23 @@
     "name": "Chayce Polynice",
     "short": "Polynice",
     "tpm": 14,
-    "tpa": 36,
-    "pct": 38.9,
-    "share": 25,
+    "tpa": 37,
+    "pct": 37.8,
+    "share": 23,
     "corner": [
      0,
+     1
+    ]
+   },
+   {
+    "name": "Marcus Shaver Jr.",
+    "short": "Shaver Jr.",
+    "tpm": 8,
+    "tpa": 15,
+    "pct": 53.3,
+    "share": 33,
+    "corner": [
+     1,
      1
     ]
    }
@@ -281,38 +310,18 @@
    {
     "name": "Josef Potoček",
     "short": "Potoček",
-    "tpm": 16,
-    "tpa": 75,
-    "pct": 21.3,
+    "tpm": 17,
+    "tpa": 78,
+    "pct": 21.8,
     "share": 76,
     "corner": [
      3,
-     15
-    ]
-   },
-   {
-    "name": "Filip Kábrt",
-    "short": "Kábrt",
-    "tpm": 11,
-    "tpa": 40,
-    "pct": 27.5,
-    "share": 43,
-    "corner": [
-     7,
-     26
+     16
     ]
    }
   ]
  },
  "rim": [
-  {
-   "name": "Niels Lane",
-   "short": "Lane",
-   "m": 84,
-   "a": 152,
-   "pct": 55.3,
-   "oreb": 27
-  },
   {
    "name": "Jaborri Mcghee",
    "short": "McGhee",
@@ -324,10 +333,18 @@
   {
    "name": "Chayce Polynice",
    "short": "Polynice",
-   "m": 48,
-   "a": 81,
-   "pct": 59.3,
-   "oreb": 23
+   "m": 59,
+   "a": 93,
+   "pct": 63.4,
+   "oreb": 28
+  },
+  {
+   "name": "Filip Kábrt",
+   "short": "Kábrt",
+   "m": 43,
+   "a": 58,
+   "pct": 74.1,
+   "oreb": 18
   }
  ],
  "lineups": {
@@ -363,10 +380,10 @@
     "Kábrt",
     "Blackwell"
    ],
-   "min": 143.1,
-   "pf": 257,
-   "pa": 319,
-   "pm": -62
+   "min": 157.5,
+   "pf": 297,
+   "pa": 363,
+   "pm": -66
   },
   "topFive": {
    "players": [
@@ -392,19 +409,6 @@
  },
  "form": {
   "games": [
-   {
-    "fibaId": 2953277,
-    "date": "2026-12-05",
-    "opponent": "Opava",
-    "opponentSlug": "opava",
-    "venue": "away",
-    "score": [
-     85,
-     93
-    ],
-    "result": "L",
-    "net": -3.7
-   },
    {
     "fibaId": 2956013,
     "date": "2026-12-12",
@@ -456,18 +460,26 @@
     ],
     "result": "W",
     "net": 4.5
+   },
+   {
+    "fibaId": 2963867,
+    "date": "2026-12-30",
+    "opponent": "Ostrava",
+    "opponentSlug": "ostrava",
+    "venue": "home",
+    "score": [
+     103,
+     94
+    ],
+    "result": "W",
+    "net": 13.0
    }
   ],
-  "pf": 407,
-  "pa": 433
+  "pf": 425,
+  "pa": 434
  },
  "rotation": {
   "recent": [
-   {
-    "fibaId": 2958888,
-    "date": "2026-12-20",
-    "opponent": "Olomoucko"
-   },
    {
     "fibaId": 2960920,
     "date": "2026-12-22",
@@ -477,6 +489,11 @@
     "fibaId": 2962234,
     "date": "2026-12-27",
     "opponent": "Pardubice"
+   },
+   {
+    "fibaId": 2963867,
+    "date": "2026-12-30",
+    "opponent": "Ostrava"
    }
   ],
   "out": [
@@ -494,45 +511,45 @@
  "quarters": [
   {
    "q": 1,
-   "pf": 379,
-   "pa": 369,
+   "pf": 399,
+   "pa": 391,
    "won": 10,
-   "perGame": 0.5
+   "perGame": 0.4
   },
   {
    "q": 2,
-   "pf": 437,
-   "pa": 405,
-   "won": 11,
-   "perGame": 1.7
+   "pf": 461,
+   "pa": 421,
+   "won": 12,
+   "perGame": 2.0
   },
   {
    "q": 3,
-   "pf": 406,
-   "pa": 376,
-   "won": 9,
-   "perGame": 1.6
+   "pf": 432,
+   "pa": 397,
+   "won": 10,
+   "perGame": 1.8
   },
   {
    "q": 4,
-   "pf": 391,
-   "pa": 432,
+   "pf": 424,
+   "pa": 467,
    "won": 6,
-   "perGame": -2.2
+   "perGame": -2.1
   }
  ],
  "closing": {
   "last5": [
-   229,
-   219
+   249,
+   246
   ],
   "last3": [
-   545,
-   517
+   574,
+   551
   ],
   "first3": [
-   470,
-   409
+   502,
+   437
   ],
   "clutch": {
    "pts": 75,

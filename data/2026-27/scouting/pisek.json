@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T11:56:04+00:00",
+ "generatedAt": "2026-12-30T19:27:48+00:00",
  "season": "2026/27",
  "slug": "pisek",
  "name": "Sršni Photomate Písek",
@@ -11,20 +11,20 @@
   "gen": "Sršňů",
   "acc": "Sršně"
  },
- "games": 19,
+ "games": 20,
  "record": {
   "pos": 3,
-  "w": 14,
+  "w": 15,
   "l": 5,
-  "streak": "W1",
-  "home": "7-2",
+  "streak": "W2",
+  "home": "8-2",
   "away": "7-3",
-  "last5": "WLWLW"
+  "last5": "LWLWW"
  },
  "ratings": {
-  "ortg": 113.9,
-  "drtg": 106.7,
-  "net": 7.2,
+  "ortg": 115.0,
+  "drtg": 106.0,
+  "net": 9.0,
   "pace": 82.5,
   "ranks": {
    "ortg": 2,
@@ -35,67 +35,60 @@
   "of": 12
  },
  "next": {
-  "datetime": "2026-12-30T18:00:00+01:00",
-  "round": "20. kolo",
-  "venue": "home",
-  "opponent": "PUMPA Basket Brno",
-  "opponentSlug": "brno",
-  "nblId": 544660
+  "datetime": "2027-01-02T18:00:00+01:00",
+  "round": "21. kolo",
+  "venue": "away",
+  "opponent": "BK ARMEX ENERGY Děčín",
+  "opponentSlug": "decin",
+  "nblId": 544666
  },
  "plan": [
   {
    "tone": "bad",
    "title": "Zavřít koš M. Svoboda a Slowiak",
-   "text": "Ve výmalbě <b>M. Svoboda 131/183</b>, <b>Slowiak 48/80</b>. Body z výmalby 786:640.",
-   "weight": 8.15,
+   "text": "Ve výmalbě <b>M. Svoboda 138/193</b>, <b>Slowiak 52/89</b>. Body z výmalby 834:668.",
+   "weight": 8.12,
    "key": "rim"
-  },
-  {
-   "tone": "good",
-   "title": "Minuty, kdy hrají Čank a Klement",
-   "text": "Spolu 49 minut, skóre <b>93:119</b>, soupeř proti nim eFG 51 %. To jsou minuty na útok.",
-   "weight": 5.6,
-   "key": "bad_pair"
   },
   {
    "tone": "warn",
    "title": "Zavřít rohy",
-   "text": "Z rohu dávají Sršni <b>43/110 (39 %)</b>, mimo roh 146/471 (31 %). Z rohu: Čank 8/23, Šlechta 7/22, Ježek 6/13.",
-   "weight": 5.05,
+   "text": "Z rohu dávají Sršni <b>45/114 (40 %)</b>, mimo roh 156/493 (32 %). Z rohu: Čank 8/23, Ježek 7/14, Šlechta 7/22.",
+   "weight": 5.25,
    "key": "corner"
   },
   {
-   "tone": "warn",
-   "title": "Klíčový hráč: Sýkora",
-   "text": "S ním jsou Sršni <b>+10,9</b> na 100 držení, bez něj −1,3. Minuty bez něj (238 z 760) jsou příležitost.",
-   "weight": 5.03,
-   "key": "impact"
-  },
-  {
-   "tone": "warn",
-   "title": "Nefaulovat",
-   "text": "Trestné hody <b>71 %</b> (3. v lize). Čank 43/52, Šlechta 17/17.",
-   "weight": 4.5,
-   "key": "ft_high"
+   "tone": "good",
+   "title": "Minuty, kdy hrají Ježek a Slowiak",
+   "text": "Spolu 154 minut, skóre <b>349:363</b>, soupeř proti nim eFG 53 %. To jsou minuty na útok.",
+   "weight": 4.4,
+   "key": "bad_pair"
   },
   {
    "tone": "good",
    "title": "Hrát přes výmalbu",
-   "text": "Soupeři Sršňů trefují ve výmalbě <b>54 %</b> a Sršni mají jen 32 bloků za 19 zápasů (12. v lize).",
+   "text": "Soupeři Sršňů trefují ve výmalbě <b>53 %</b> a Sršni mají jen 36 bloků za 20 zápasů (11. v lize).",
    "weight": 4.0,
    "key": "rim_d"
   },
   {
+   "tone": "bad",
+   "title": "Pozor na 3. čtvrtinu",
+   "text": "3. čtvrtiny vyhrávají Sršni <b>485:419</b> (+3,3 na zápas).",
+   "weight": 3.63,
+   "key": "q_best"
+  },
+  {
    "tone": "warn",
    "title": "Hlídat střelce",
-   "text": "J. Svoboda trefil trojky 37/100 (37 %), Čank 37/84.",
+   "text": "J. Svoboda trefil trojky 41/106 (39 %), Čank 38/86.",
    "weight": 3.5,
    "key": "shooter"
   },
   {
    "tone": "warn",
    "title": "Nenechat je běhat",
-   "text": "Tempo 82,5 držení na 40 minut (1. v lize), z rychlého útoku 343:276.",
+   "text": "Tempo 82,5 držení na 40 minut (1. v lize), z rychlého útoku 370:284.",
    "weight": 3.5,
    "key": "pace_hi"
   }
@@ -106,20 +99,20 @@
    "short": "M. Svoboda",
    "shirt": "71",
    "role": "podkošový hráč",
-   "gp": 19,
-   "gs": 19,
+   "gp": 20,
+   "gs": 20,
    "mpg": 28.8,
-   "ppg": 22.3,
-   "rpg": 8.3,
+   "ppg": 22.4,
+   "rpg": 8.0,
    "apg": 1.8,
-   "ts": 70.5,
-   "usg": 26.4,
+   "ts": 70.4,
+   "usg": 26.7,
    "active": true,
    "notes": [
-    "22,3 bodu na zápas, TS 70 %, USG 26 %",
-    "ve výmalbě 131/183",
-    "trojky 17/45 (38 %), z rohu 5/13",
-    "TH 109/161 (68 %)",
+    "22,4 bodu na zápas, TS 70 %, USG 27 %",
+    "ve výmalbě 138/193",
+    "trojky 19/50 (38 %), z rohu 5/14",
+    "TH 114/168 (68 %)",
     "47 útočných doskoků"
    ]
   },
@@ -128,43 +121,20 @@
    "short": "J. Svoboda",
    "shirt": "77",
    "role": "střelec",
-   "gp": 19,
+   "gp": 20,
    "gs": 0,
    "mpg": 22.6,
-   "ppg": 12.4,
+   "ppg": 13.0,
    "rpg": 3.3,
    "apg": 2.6,
-   "ts": 61.6,
-   "usg": 21.4,
+   "ts": 63.8,
+   "usg": 21.5,
    "active": true,
    "notes": [
-    "12,4 bodu na zápas, TS 62 %, USG 21 %",
-    "ve výmalbě 32/53",
-    "trojky 37/100 (37 %)",
-    "TH 57/74 (77 %)"
-   ]
-  },
-  {
-   "name": "Jan Karlovský",
-   "short": "Karlovský",
-   "shirt": "41",
-   "role": "podkošový hráč",
-   "gp": 19,
-   "gs": 1,
-   "mpg": 22.4,
-   "ppg": 13.9,
-   "rpg": 5.6,
-   "apg": 2.5,
-   "ts": 56.8,
-   "usg": 28.6,
-   "active": true,
-   "notes": [
-    "13,9 bodu na zápas, TS 57 %, USG 29 %",
-    "ve výmalbě 66/123",
-    "trojky 15/53 (28 %)",
-    "TH 66/85 (78 %)",
-    "5,4 ztráty na 40 minut",
-    "29 útočných doskoků"
+    "13,0 bodu na zápas, TS 64 %, USG 22 %",
+    "ve výmalbě 36/57",
+    "trojky 41/106 (39 %)",
+    "TH 61/79 (77 %)"
    ]
   },
   {
@@ -172,20 +142,43 @@
    "short": "Čank",
    "shirt": "19",
    "role": "střelec",
-   "gp": 19,
-   "gs": 19,
-   "mpg": 22.3,
-   "ppg": 10.8,
-   "rpg": 3.1,
+   "gp": 20,
+   "gs": 20,
+   "mpg": 22.0,
+   "ppg": 10.7,
+   "rpg": 3.0,
    "apg": 1.6,
-   "ts": 66.1,
-   "usg": 17.4,
+   "ts": 66.7,
+   "usg": 17.2,
    "active": true,
    "notes": [
-    "10,8 bodu na zápas, TS 66 %, USG 17 %",
+    "10,7 bodu na zápas, TS 67 %, USG 17 %",
     "ve výmalbě 25/43",
-    "trojky 37/84 (44 %), z rohu 8/23",
-    "TH 43/52 (83 %)"
+    "trojky 38/86 (44 %), z rohu 8/23",
+    "TH 47/56 (84 %)"
+   ]
+  },
+  {
+   "name": "Jan Karlovský",
+   "short": "Karlovský",
+   "shirt": "41",
+   "role": "podkošový hráč",
+   "gp": 20,
+   "gs": 1,
+   "mpg": 22.0,
+   "ppg": 14.0,
+   "rpg": 5.5,
+   "apg": 2.5,
+   "ts": 57.6,
+   "usg": 28.7,
+   "active": true,
+   "notes": [
+    "14,0 bodu na zápas, TS 58 %, USG 29 %",
+    "ve výmalbě 69/129",
+    "trojky 16/54 (30 %)",
+    "TH 72/91 (79 %)",
+    "5,3 ztráty na 40 minut",
+    "32 útočných doskoků"
    ]
   },
   {
@@ -193,23 +186,23 @@
    "short": "Sýkora",
    "shirt": "10",
    "role": "rozehrávač",
-   "gp": 16,
-   "gs": 15,
+   "gp": 17,
+   "gs": 16,
    "mpg": 25.1,
-   "ppg": 6.8,
+   "ppg": 6.5,
    "rpg": 7.8,
-   "apg": 6.0,
-   "ts": 44.9,
-   "usg": 15.3,
+   "apg": 6.2,
+   "ts": 44.6,
+   "usg": 14.9,
    "active": true,
    "notes": [
-    "6,8 bodu na zápas, TS 45 %, USG 15 %",
-    "ve výmalbě 21/38",
-    "trojky 13/63 (21 %)",
+    "6,5 bodu na zápas, TS 45 %, USG 15 %",
+    "ve výmalbě 21/40",
+    "trojky 14/64 (22 %)",
     "TH 21/35 (60 %)",
-    "9,6 asistence na 40 minut",
+    "9,8 asistence na 40 minut",
     "27 útočných doskoků",
-    "tým s ním +10,9, bez něj −1,3 na 100 držení"
+    "tým s ním +13,0, bez něj +1,1 na 100 držení"
    ]
   },
   {
@@ -217,20 +210,20 @@
    "short": "Ježek",
    "shirt": "22",
    "role": "křídlo",
-   "gp": 19,
-   "gs": 18,
-   "mpg": 18.7,
+   "gp": 20,
+   "gs": 19,
+   "mpg": 18.8,
    "ppg": 7.4,
-   "rpg": 2.8,
-   "apg": 1.4,
-   "ts": 53.9,
-   "usg": 17.7,
+   "rpg": 2.9,
+   "apg": 1.3,
+   "ts": 55.4,
+   "usg": 17.2,
    "active": true,
    "notes": [
-    "7,4 bodu na zápas, TS 54 %, USG 18 %",
-    "ve výmalbě 36/69",
-    "trojky 14/40 (35 %), z rohu 6/13",
-    "TH 27/47 (57 %)"
+    "7,4 bodu na zápas, TS 55 %, USG 17 %",
+    "ve výmalbě 37/70",
+    "trojky 15/41 (37 %), z rohu 7/14",
+    "TH 29/49 (59 %)"
    ]
   }
  ],
@@ -238,10 +231,18 @@
   {
    "name": "Matyáš Ježek",
    "short": "Ježek",
-   "ftm": 27,
-   "fta": 47,
-   "pct": 57.4,
-   "ftaPer40": 5.3
+   "ftm": 29,
+   "fta": 49,
+   "pct": 59.2,
+   "ftaPer40": 5.2
+  },
+  {
+   "name": "Tadeáš Slowiak",
+   "short": "Slowiak",
+   "ftm": 19,
+   "fta": 35,
+   "pct": 54.3,
+   "ftaPer40": 3.8
   },
   {
    "name": "Vojtěch Sýkora",
@@ -249,15 +250,7 @@
    "ftm": 21,
    "fta": 35,
    "pct": 60.0,
-   "ftaPer40": 3.5
-  },
-  {
-   "name": "Tadeáš Slowiak",
-   "short": "Slowiak",
-   "ftm": 17,
-   "fta": 31,
-   "pct": 54.8,
-   "ftaPer40": 3.6
+   "ftaPer40": 3.3
   },
   {
    "name": "Matěj Burda",
@@ -270,12 +263,20 @@
  ],
  "dontFoul": [
   {
+   "name": "Jan Karlovský",
+   "short": "Karlovský",
+   "ftm": 72,
+   "fta": 91,
+   "pct": 79.1,
+   "ftaPer40": 8.3
+  },
+  {
    "name": "Mikuláš Čank",
    "short": "Čank",
-   "ftm": 43,
-   "fta": 52,
-   "pct": 82.7,
-   "ftaPer40": 4.9
+   "ftm": 47,
+   "fta": 56,
+   "pct": 83.9,
+   "ftaPer40": 5.1
   },
   {
    "name": "Petr Šlechta",
@@ -291,22 +292,22 @@
    {
     "name": "Josef Svoboda",
     "short": "J. Svoboda",
-    "tpm": 37,
-    "tpa": 100,
-    "pct": 37.0,
+    "tpm": 41,
+    "tpa": 106,
+    "pct": 38.7,
     "share": 63,
     "corner": [
      3,
-     6
+     7
     ]
    },
    {
     "name": "Mikuláš Čank",
     "short": "Čank",
-    "tpm": 37,
-    "tpa": 84,
-    "pct": 44.0,
-    "share": 63,
+    "tpm": 38,
+    "tpa": 86,
+    "pct": 44.2,
+    "share": 64,
     "corner": [
      8,
      23
@@ -315,13 +316,25 @@
    {
     "name": "Martin Svoboda",
     "short": "M. Svoboda",
-    "tpm": 17,
-    "tpa": 45,
-    "pct": 37.8,
+    "tpm": 19,
+    "tpa": 50,
+    "pct": 38.0,
     "share": 20,
     "corner": [
      5,
-     13
+     14
+    ]
+   },
+   {
+    "name": "Matyáš Ježek",
+    "short": "Ježek",
+    "tpm": 15,
+    "tpa": 41,
+    "pct": 36.6,
+    "share": 37,
+    "corner": [
+     7,
+     14
     ]
    }
   ],
@@ -329,10 +342,10 @@
    {
     "name": "Vojtěch Sýkora",
     "short": "Sýkora",
-    "tpm": 13,
-    "tpa": 63,
-    "pct": 20.6,
-    "share": 60,
+    "tpm": 14,
+    "tpa": 64,
+    "pct": 21.9,
+    "share": 59,
     "corner": [
      1,
      2
@@ -354,9 +367,9 @@
     "name": "Tadeáš Slowiak",
     "short": "Slowiak",
     "tpm": 5,
-    "tpa": 25,
-    "pct": 20.0,
-    "share": 23,
+    "tpa": 26,
+    "pct": 19.2,
+    "share": 22,
     "corner": [
      2,
      5
@@ -368,25 +381,25 @@
   {
    "name": "Martin Svoboda",
    "short": "M. Svoboda",
-   "m": 131,
-   "a": 183,
-   "pct": 71.6,
+   "m": 138,
+   "a": 193,
+   "pct": 71.5,
    "oreb": 47
   },
   {
    "name": "Tadeáš Slowiak",
    "short": "Slowiak",
-   "m": 48,
-   "a": 80,
-   "pct": 60.0,
-   "oreb": 10
+   "m": 52,
+   "a": 89,
+   "pct": 58.4,
+   "oreb": 13
   },
   {
    "name": "Josef Svoboda",
    "short": "J. Svoboda",
-   "m": 32,
-   "a": 53,
-   "pct": 60.4,
+   "m": 36,
+   "a": 57,
+   "pct": 63.2,
    "oreb": 13
   }
  ],
@@ -394,11 +407,11 @@
   "impact": {
    "name": "Vojtěch Sýkora",
    "short": "Sýkora",
-   "on": 10.9,
-   "off": -1.3,
-   "diff": 12.2,
-   "min": 402.1,
-   "offMin": 237.9
+   "on": 13.0,
+   "off": 1.1,
+   "diff": 11.9,
+   "min": 427.4,
+   "offMin": 252.7
   },
   "bestPair": {
    "players": [
@@ -409,24 +422,24 @@
     "Karlovský",
     "J. Svoboda"
    ],
-   "min": 283.1,
-   "pf": 715,
-   "pa": 606,
-   "pm": 109
+   "min": 292.2,
+   "pf": 738,
+   "pa": 622,
+   "pm": 116
   },
   "worstPair": {
    "players": [
-    "Mikuláš Čank",
-    "Ondřej Klement"
+    "Matyáš Ježek",
+    "Tadeáš Slowiak"
    ],
    "short": [
-    "Čank",
-    "Klement"
+    "Ježek",
+    "Slowiak"
    ],
-   "min": 48.6,
-   "pf": 93,
-   "pa": 119,
-   "pm": -26
+   "min": 153.5,
+   "pf": 349,
+   "pa": 363,
+   "pm": -14
   },
   "topFive": {
    "players": [
@@ -452,19 +465,6 @@
  },
  "form": {
   "games": [
-   {
-    "fibaId": 2952391,
-    "date": "2026-12-02",
-    "opponent": "Opava",
-    "opponentSlug": "opava",
-    "venue": "home",
-    "score": [
-     105,
-     80
-    ],
-    "result": "W",
-    "net": 28.7
-   },
    {
     "fibaId": 2953273,
     "date": "2026-12-05",
@@ -516,18 +516,26 @@
     ],
     "result": "W",
     "net": 8.6
+   },
+   {
+    "fibaId": 2963864,
+    "date": "2026-12-30",
+    "opponent": "Brno",
+    "opponentSlug": "brno",
+    "venue": "home",
+    "score": [
+     111,
+     77
+    ],
+    "result": "W",
+    "net": 43.4
    }
   ],
-  "pf": 473,
-  "pa": 484
+  "pf": 479,
+  "pa": 481
  },
  "rotation": {
   "recent": [
-   {
-    "fibaId": 2956213,
-    "date": "2026-12-13",
-    "opponent": "USK"
-   },
    {
     "fibaId": 2959208,
     "date": "2026-12-19",
@@ -537,6 +545,11 @@
     "fibaId": 2962233,
     "date": "2026-12-27",
     "opponent": "Slavia"
+   },
+   {
+    "fibaId": 2963864,
+    "date": "2026-12-30",
+    "opponent": "Brno"
    }
   ],
   "out": [
@@ -547,6 +560,14 @@
     "ppg": 7.7,
     "mpg": 22.2,
     "last": "2026-11-01"
+   },
+   {
+    "name": "Petr Šlechta",
+    "short": "Šlechta",
+    "gp": 16,
+    "ppg": 5.2,
+    "mpg": 16.2,
+    "last": "2026-12-13"
    }
   ],
   "new": []
@@ -554,45 +575,45 @@
  "quarters": [
   {
    "q": 1,
-   "pf": 466,
-   "pa": 420,
+   "pf": 489,
+   "pa": 447,
    "won": 9,
-   "perGame": 2.4
+   "perGame": 2.1
   },
   {
    "q": 2,
-   "pf": 445,
-   "pa": 411,
-   "won": 10,
-   "perGame": 1.8
+   "pf": 473,
+   "pa": 428,
+   "won": 11,
+   "perGame": 2.2
   },
   {
    "q": 3,
-   "pf": 451,
-   "pa": 400,
-   "won": 12,
-   "perGame": 2.7
+   "pf": 485,
+   "pa": 419,
+   "won": 13,
+   "perGame": 3.3
   },
   {
    "q": 4,
-   "pf": 431,
-   "pa": 436,
-   "won": 11,
-   "perGame": -0.3
+   "pf": 457,
+   "pa": 450,
+   "won": 12,
+   "perGame": 0.3
   }
  ],
  "closing": {
   "last5": [
-   238,
-   257
+   253,
+   264
   ],
   "last3": [
-   534,
-   564
+   571,
+   586
   ],
   "first3": [
-   485,
-   438
+   516,
+   458
   ],
   "clutch": {
    "pts": 24,

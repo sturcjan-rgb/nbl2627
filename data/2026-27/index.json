@@ -1,11 +1,11 @@
 {
  "season": "2026/27",
- "generatedAt": "2026-12-30T11:56:04+00:00",
+ "generatedAt": "2026-12-30T19:27:48+00:00",
  "counts": {
   "fixtures": 132,
-  "final": 113,
+  "final": 119,
   "teams": 12,
-  "players": 194
+  "players": 196
  },
  "teams": [
   {
@@ -1359,6 +1359,72 @@
     44
    ],
    "status": "live"
+  },
+  {
+   "fibaId": 2963729,
+   "date": "2026-12-30",
+   "home": "plzen",
+   "away": "pardubice",
+   "score": [
+    86,
+    93
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2963864,
+   "date": "2026-12-30",
+   "home": "pisek",
+   "away": "brno",
+   "score": [
+    111,
+    77
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2963865,
+   "date": "2026-12-30",
+   "home": "opava",
+   "away": "olomoucko",
+   "score": [
+    88,
+    61
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2963866,
+   "date": "2026-12-30",
+   "home": "usk",
+   "away": "hradec",
+   "score": [
+    97,
+    99
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2963867,
+   "date": "2026-12-30",
+   "home": "usti",
+   "away": "ostrava",
+   "score": [
+    103,
+    94
+   ],
+   "status": "final"
+  },
+  {
+   "fibaId": 2963868,
+   "date": "2026-12-30",
+   "home": "decin",
+   "away": "slavia",
+   "score": [
+    73,
+    94
+   ],
+   "status": "final"
   }
  ]
 }
